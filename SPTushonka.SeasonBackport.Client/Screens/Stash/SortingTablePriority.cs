@@ -123,6 +123,8 @@ internal static class SortingTablePriority
         _button = UnityEngine.Object.Instantiate(template._priorityWindowToggle, _header.transform, false);
         _button.transform.SetSiblingIndex(window._closeButton.transform.GetSiblingIndex());
         _border = UnityEngine.Object.Instantiate(template._selectBorder, window.transform, false);
+        // The border covers the whole window, title bar and close button included
+        _border.raycastTarget = false;
     }
 
     private static void SetSelected(bool selected)
