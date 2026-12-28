@@ -1,0 +1,11 @@
+# Normalize Line Endings.
+* text=auto eol=lf
+# LFS tracking for bundles, media, libraries and large JSON files
+SPTushonka.SeasonBackport.Server/bundles/** filter=lfs diff=lfs merge=lfs -text
+SPTushonka.SeasonBackport.Server/SPT_Data/images/** filter=lfs diff=lfs merge=lfs -text
+SPTushonka.SeasonBackport.Server/SPT_Data/database/locations/**/looseLoot.json filter=lfs diff=lfs merge=lfs -text
+SPTushonka.SeasonBackport.Server/SPT_Data/database/templates/items.json filter=lfs diff=lfs merge=lfs -text
+SPTushonka.SeasonBackport.Client/PluginFiles/** filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.dll filter=lfs diff=lfs merge=lfs -text

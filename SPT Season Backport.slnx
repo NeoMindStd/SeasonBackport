@@ -1,0 +1,5 @@
+<Solution>
+    <Project Path="SPTushonka.SeasonBackport.Client/SPTushonka.SeasonBackport.Client.csproj" />
+    <Project Path="SPTushonka.SeasonBackport.Fika/SPTushonka.SeasonBackport.Fika.csproj" />
+    <Project Path="SPTushonka.SeasonBackport.Server/SPTushonka.SeasonBackport.Server.csproj" />
+</Solution>
