@@ -115,7 +115,8 @@ public static class MoveRunner
             MultiSelectErrors.Show(planError ?? (moves.Count == 0 ? fallback : null));
             Error error = null;
             var stopped = false;
-            for (var i = 0; i < moves.Count && !stopped && IsCurrent(controller); i++)
+            var screenController = ItemUiContext.Instance._itemController;
+            for (var i = 0; i < moves.Count && !stopped && IsCurrent(screenController); i++)
             {
                 var operation = moves[i].Operation;
                 if (operation != null)
@@ -170,10 +171,10 @@ public static class MoveRunner
         return result.Succeed ? null : new StringError(result.Error ?? string.Empty);
     }
 
-    // The player can leave the inventory while the server still answers
-    private static bool IsCurrent(ItemController controller)
+    // The player can open another inventory while the server still answers
+    private static bool IsCurrent(ItemController screenController)
     {
         var uiContext = ItemUiContext.Instance;
-        return uiContext != null && (controller.IsSame(uiContext._itemController) || controller.IsSame(uiContext._inventoryController));
+        return uiContext != null && screenController.IsSame(uiContext._itemController);
     }
 }
