@@ -1,0 +1,147 @@
+name: Release
+
+on:
+  push:
+    tags:
+      # Version tags with a leading "v", e.g. v1.0.0 or v1.0.0-pre1
+      - 'v[0-9]+.[0-9]+.[0-9]+'
+      - 'v[0-9]+.[0-9]+.[0-9]+-*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version to build (with or without leading v, e.g. v1.0.0)'
+        required: true
+
+env:
+  MOD_NAME: SeasonBackport
+  CLIENT_DIR: Build/BepInEx/plugins/SPTushonka.SeasonBackport
+  SERVER_DIR: Build/SPT_Runtime/user/mods/SPTushonka.SeasonBackport
+  R2_FOLDER: mods
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      # The bundles need 7 GB in Git LFS, the same again in the checkout and 4 GB in the archive
+      - name: Free disk space
+        run: sudo rm -rf /usr/local/lib/android /opt/ghc /usr/share/swift
+
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Download LFS files
+        run: |
+          git lfs install
+          git lfs pull
+          rm -rf .git/lfs/objects
+
+      - name: Determine version
+        id: version
+        shell: bash
+        env:
+          RAW: ${{ github.event_name == 'workflow_dispatch' && inputs.version || github.ref_name }}
+        run: |
+          # Tag is v-prefixed (e.g. v1.0.0); strip the v for the DLL version and archive name
+          VERSION="${RAW#v}"
+          if [[ ! "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error::'$RAW' is not a version like v1.0.0."
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=v$VERSION" >> "$GITHUB_OUTPUT"
+          echo "archive=$MOD_NAME-$VERSION.7z" >> "$GITHUB_OUTPUT"
+          echo "Building version $VERSION (tag v$VERSION)"
+
+      - name: Setup .NET
+        uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '10.0.x'
+
+      - name: Build (Release)
+        run: dotnet build "SPT Season Backport.slnx" --configuration Release -p:Version=${{ steps.version.outputs.version }}
+
+      - name: Package
+        shell: bash
+        run: |
+          mkdir -p "$CLIENT_DIR" "$SERVER_DIR"
+          mv SPTushonka.SeasonBackport.Client/bin/Release/* SPTushonka.SeasonBackport.Fika/bin/Release/*.dll "$CLIENT_DIR"
+          mv SPTushonka.SeasonBackport.Server/bin/Release/* "$SERVER_DIR"
+          cp LICENSE "$CLIENT_DIR"
+          cp LICENSE "$SERVER_DIR"
+          # Pack the contents of Build/ so the archive root holds BepInEx/... and SPT_Runtime/... (standard SPT layout)
+          ( cd Build && 7z a -t7z -mx=5 -xr'!*.pdb' -xr'!*.deps.json' "../${{ steps.version.outputs.archive }}" . )
+          ls -lh "${{ steps.version.outputs.archive }}"
+
+      # The archive is over VirusTotal's 650 MB limit, so only the DLLs are scanned
+      - name: VirusTotal scan
+        id: vt
+        uses: crazy-max/ghaction-virustotal@v5
+        with:
+          vt_api_key: ${{ secrets.VIRUSTOTAL_API_KEY }}
+          files: |
+            ${{ env.CLIENT_DIR }}/SPTushonka.SeasonBackport.Client.dll
+            ${{ env.CLIENT_DIR }}/SPTushonka.SeasonBackport.Fika.dll
+            ${{ env.SERVER_DIR }}/SPTushonka.SeasonBackport.Server.dll
+
+      - name: Upload to R2
+        shell: bash
+        env:
+          ARCHIVE: ${{ steps.version.outputs.archive }}
+          BUCKET: ${{ secrets.R2_BUCKET_NAME }}
+          LINK: ${{ secrets.RELEASE_PRIMARY_BASE }}/${{ env.R2_FOLDER }}/${{ steps.version.outputs.archive }}
+          RCLONE_CONFIG_R2_TYPE: s3
+          RCLONE_CONFIG_R2_PROVIDER: Cloudflare
+          RCLONE_CONFIG_R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY }}
+          RCLONE_CONFIG_R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          RCLONE_CONFIG_R2_REGION: auto
+          RCLONE_CONFIG_R2_ENDPOINT: ${{ secrets.R2_ENDPOINT }}
+          RCLONE_CONFIG_R2_NO_CHECK_BUCKET: 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq rclone
+          rclone copy "$ARCHIVE" "r2:$BUCKET/$R2_FOLDER/" --s3-chunk-size 64M -v
+          # Stop here when players can't download the file
+          curl -fsSI --retry 3 "$LINK"
+
+      - name: Build release notes
+        shell: bash
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+          ARCHIVE: ${{ steps.version.outputs.archive }}
+          LINK: ${{ secrets.RELEASE_PRIMARY_BASE }}/${{ env.R2_FOLDER }}/${{ steps.version.outputs.archive }}
+          VT_ANALYSIS: ${{ steps.vt.outputs.analysis }}
+        run: |
+          SPT=$(dotnet msbuild SPTushonka.SeasonBackport.Server -getProperty:SptVersion)
+          {
+            echo "# This release is for SPT $SPT"
+            echo ""
+            echo "## [Download $ARCHIVE]($LINK) ($(du -h "$ARCHIVE" | cut -f1))"
+            echo ""
+            echo "SHA-256 \`$(sha256sum "$ARCHIVE" | cut -d' ' -f1)\`"
+            echo ""
+            echo "## SPTushonka Season Backport $VERSION"
+            echo ""
+            echo "_Changelog goes here._"
+            echo ""
+            echo "### VirusTotal"
+            # The action outputs comma-separated "filepath=url" pairs, one per scanned file
+            IFS=',' read -ra RESULTS <<< "$VT_ANALYSIS"
+            for entry in "${RESULTS[@]}"; do
+              [ -z "$entry" ] && continue
+              echo "- [\`$(basename "${entry%%=*}")\`](${entry#*=})"
+            done
+          } > notes.md
+
+      - name: Create draft release
+        uses: softprops/action-gh-release@v3
+        with:
+          draft: true
+          prerelease: ${{ contains(steps.version.outputs.version, '-') }}
+          name: ${{ steps.version.outputs.tag }}
+          tag_name: ${{ steps.version.outputs.tag }}
+          body_path: notes.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
