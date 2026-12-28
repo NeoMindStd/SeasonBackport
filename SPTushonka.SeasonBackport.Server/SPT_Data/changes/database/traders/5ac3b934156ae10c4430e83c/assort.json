@@ -1,0 +1,97 @@
+{
+  "items": {
+    "6b2fac7f906cca7e47033be8": {
+      "_id": "6b2fac7f906cca7e47033be8",
+      "_tpl": "5aa2b9aee5b5b00015693121",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 25000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 5,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac7f906cca7e47033bf4": {
+      "_id": "6b2fac7f906cca7e47033bf4",
+      "_tpl": "59e7708286f7742cbd762753",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 25000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 5,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac80906cca7e47033c0b": {
+      "_id": "6b2fac80906cca7e47033c0b",
+      "_tpl": "5b4329075acfc400153b78ff",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 25000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 5,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac88906cca7e47034051": {
+      "_id": "6b2fac88906cca7e47034051",
+      "_tpl": "6a82dcf00e3db08b8b0af104",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 25000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 3,
+        "BuyRestrictionCurrent": 0
+      }
+    }
+  },
+  "barter_scheme": {
+    "6b2fac7f906cca7e47033be8": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 4977.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac7f906cca7e47033bf4": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 6969.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac80906cca7e47033c0b": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 6339.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac88906cca7e47034051": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2085.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ]
+  },
+  "loyal_level_items": {
+    "6b09ba62deec90b71400c095": 1,
+    "6b2fac7f906cca7e47033be8": 1,
+    "6b2fac7f906cca7e47033bf4": 1,
+    "6b2fac80906cca7e47033c0b": 1,
+    "6b2fac88906cca7e47034051": 3
+  }
+}

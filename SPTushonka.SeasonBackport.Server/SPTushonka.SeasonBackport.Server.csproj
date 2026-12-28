@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>SPTushonka.SeasonBackport.Server</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CreateHardLinksForAdditionalFilesIfPossible>true</CreateHardLinksForAdditionalFilesIfPossible>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SPTushonka.Common" Version="5.0.1" ExcludeAssets="runtime" />
+    <PackageReference Include="SPTushonka.DI" Version="5.0.1" ExcludeAssets="runtime" />
+    <PackageReference Include="SPTushonka.Server.Core" Version="5.0.1" ExcludeAssets="runtime" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="SPT_Data/**/*" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="bundles.json;bundles/**/*" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

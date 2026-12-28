@@ -1,0 +1,598 @@
+{
+  "Banners": [
+    {
+      "id": "67d1abc6c5fbfe1a95025e93",
+      "pic": {
+        "path": "banners/Banner_Interchange_NEW.jpg",
+        "rcid": "",
+        "file": "Banner_Interchange_NEW.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a609ac4f58fcc8978057b75",
+      "pic": {
+        "path": "banners/banner_scav_dontshutovich.jpg",
+        "rcid": "",
+        "file": "banner_scav_dontshutovich.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "6a609acf5cc248b1670be7aa",
+      "pic": {
+        "path": "banners/6a60a0c7d6e55302580ed970.jpg",
+        "rcid": "",
+        "file": "6a60a0c7d6e55302580ed970.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "5807c3f124597746bf2db2ce",
+      "pic": {
+        "path": "banners/Banner_SCAVS.jpg",
+        "rcid": "",
+        "file": "Banner_SCAVS.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1aea6c853359b7d304ac57",
+      "pic": {
+        "path": "banners/Banner_UNTARConrtol.jpg",
+        "rcid": "",
+        "file": "Banner_UNTARConrtol.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "64c0acf85174e095610734a0",
+      "pic": {
+        "path": "banners/Banner_Sherpas.jpg",
+        "rcid": "",
+        "file": "Banner_Sherpas.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1ae96050a36bcbe4070f65",
+      "pic": {
+        "path": "banners/banner_Killa.jpg",
+        "rcid": "",
+        "file": "banner_Killa.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "GpsDefaultExit": true,
+      "Name": "ex_interchange_pmc_railway"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "ex_interchange_pmc_emercom"
+    }
+  ],
+  "GpsAvailable": true,
+  "secretExits": [
+    {
+      "Id": "6900a54ae85e475e590c96be",
+      "Name": "interchange_secret_extraction"
+    }
+  ],
+  "AdditionalHostilitySettings": [
+    {
+      "BotRole": "marksman",
+      "AlwaysFriends": [
+        "bossKilla",
+        "marksman",
+        "peacefullZryachiyEvent",
+        "ravangeZryachiyEvent",
+        "gifter",
+        "bossBoar",
+        "bossBully",
+        "bossGluhar",
+        "bossKnight",
+        "bossKojaniy",
+        "bossKolontay",
+        "bossPartisan",
+        "bossSanitar",
+        "bossTagilla",
+        "bossZryachiy",
+        "exUsec",
+        "followerBigPipe",
+        "followerBirdEye",
+        "followerBully"
+      ],
+      "Neutral": [
+        "pmcUSEC",
+        "pmcBEAR",
+        "infectedScreamer",
+        "infectedTagilla"
+      ],
+      "SavagePlayerBehaviour": "Neutral"
+    }
+  ],
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "6a31824878450ec91c0ea1ae",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f6c40bc141ae6e05f8",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a31807f17005505b70d5827",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f3179ad57c2e08dc67",
+      "Value": 4
+    },
+    {
+      "TemplateId": "634959225289190e5e773b3b",
+      "Value": 6
+    }
+  ],
+  "scavExits": [
+    {
+      "Name": "ex_interchange_scav_emercom",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "ex_interchange_scav_railway",
+      "ExfiltrationTime": 8
+    }
+  ],
+  "SpawnPointParams": [
+    {
+      "Id": "03b999f1-ac1a-4c44-ad73-8ef61626863e",
+      "Position": {
+        "x": -353.9156,
+        "y": 24.4521942,
+        "z": 180.631836
+      }
+    },
+    {
+      "Id": "24caed4f-2614-4916-bbe3-a82c05ec2c25",
+      "Position": {
+        "x": 281.6709,
+        "y": 21.4521942,
+        "z": -81.4389648
+      },
+      "Rotation": 195.628128
+    },
+    {
+      "Id": "2bf91af1-5ccc-44b0-9a4a-6149455b4494",
+      "Position": {
+        "x": 280.583374,
+        "y": 21.4136887,
+        "z": -80.49243
+      },
+      "Rotation": 217.259842
+    },
+    {
+      "Id": "33a8dd43-670c-4bc8-ae6e-ab88b9971618",
+      "Position": {
+        "x": -354.269165,
+        "y": 24.3921967,
+        "z": 183.009888
+      }
+    },
+    {
+      "Id": "3ce23dba-5c1d-4ed8-aefd-9a6a2e2b7f4e",
+      "Position": {
+        "x": -351.678528,
+        "y": 24.5121918,
+        "z": 178.681152
+      }
+    },
+    {
+      "Id": "4d4bfcb0-0de5-409f-a815-852b996bcaa3",
+      "Position": {
+        "x": 281.298584,
+        "y": 21.8041916,
+        "z": -97.16467
+      },
+      "Rotation": 221.854462
+    },
+    {
+      "Id": "d30b1c3a-e98e-43bc-b875-82e3bd2c5ff0",
+      "Position": {
+        "x": -353.677856,
+        "y": 24.3921967,
+        "z": 184.943848
+      }
+    },
+    {
+      "Id": "d456aa65-b5c5-473f-92d5-85f28f55fef3",
+      "Position": {
+        "x": -351.998474,
+        "y": 24.3921967,
+        "z": 181.963989
+      }
+    },
+    {
+      "Id": "db112e77-f0bc-45f7-90d3-3fadd6ea75a4",
+      "Position": {
+        "x": 280.957642,
+        "y": 21.4521942,
+        "z": -78.30481
+      },
+      "Rotation": 189.737686
+    },
+    {
+      "Id": "dc76e355-8fbb-4dd0-bf93-d5b981a8275d",
+      "Position": {
+        "x": 281.2943,
+        "y": 21.7251968,
+        "z": -99.47424
+      }
+    },
+    {
+      "Id": "15b90531-bf89-42e7-9469-67592adb6e5e",
+      "Position": {
+        "x": 281.22,
+        "y": 21.362606,
+        "z": 2.10700035
+      }
+    },
+    {
+      "Id": "19e752b4-0de5-4070-a1e2-1ffe9c74152b",
+      "Position": {
+        "x": -253.06,
+        "y": 21.3149986,
+        "z": -378.590027
+      }
+    },
+    {
+      "Id": "241780fa-bfb2-4ba5-b9e7-b680d6ab0880",
+      "Position": {
+        "x": 490.49,
+        "y": 30.4230843,
+        "z": 189.799988
+      }
+    },
+    {
+      "Id": "25e96d6a-3b7a-4465-a54e-f051c9f69c2d",
+      "Position": {
+        "x": 164.577,
+        "y": 21.32936,
+        "z": -69.529
+      }
+    },
+    {
+      "Id": "2806779b-7c93-4029-bd80-3965259cdcbb",
+      "Position": {
+        "x": -260.36,
+        "y": 21.2799988,
+        "z": 219.11
+      }
+    },
+    {
+      "Id": "28918e93-aa97-4af4-b32f-147668466b9c",
+      "Position": {
+        "x": -169.36,
+        "y": 21.3378868,
+        "z": -362.37
+      }
+    },
+    {
+      "Id": "2af6a7ee-c029-4c57-beaa-0c1859dfca1f",
+      "Position": {
+        "x": 104.100006,
+        "y": 19.2798977,
+        "z": -393.88
+      }
+    },
+    {
+      "Id": "2be135f4-268c-4895-8bbb-be8732a3aa67",
+      "Position": {
+        "x": 112.840004,
+        "y": 18.4963017,
+        "z": -366.81
+      }
+    },
+    {
+      "Id": "310a0f02-5e28-411d-a628-90dd8417caa0",
+      "Position": {
+        "x": 515.6744,
+        "y": 25.16913,
+        "z": 107.53
+      }
+    },
+    {
+      "Id": "3182db90-bb71-44e9-b179-547f6ac637df",
+      "Position": {
+        "x": 507.284,
+        "y": 25.403471,
+        "z": 148.496
+      }
+    },
+    {
+      "Id": "3f109d05-fe80-4d32-9f4c-11dcb64ccbd0",
+      "Position": {
+        "x": 515.75,
+        "y": 25.2533817,
+        "z": 105.78
+      }
+    },
+    {
+      "Id": "4c1b43bb-ffa0-4e77-b0b3-92b790547bc9",
+      "Position": {
+        "x": 488.69,
+        "y": 30.6389961,
+        "z": 189.31
+      }
+    },
+    {
+      "Id": "5d2b6645-df84-4335-936d-7605a13a4710",
+      "Position": {
+        "x": -164.06,
+        "y": 21.2799988,
+        "z": 194.040009
+      }
+    },
+    {
+      "Id": "5de63524-777d-415f-bb65-176f2cc66b96",
+      "Position": {
+        "x": 264.680023,
+        "y": 21.2029858,
+        "z": -1.15999985
+      }
+    },
+    {
+      "Id": "626ca8f2-74e6-48e5-a2d3-e8b06041afcb",
+      "Position": {
+        "x": 517.0044,
+        "y": 26.5277824,
+        "z": 72.56998
+      }
+    },
+    {
+      "Id": "6516947c-f98f-4d6b-b619-6b14c6236551",
+      "Position": {
+        "x": 515.1244,
+        "y": 24.9975147,
+        "z": 132.94
+      }
+    },
+    {
+      "Id": "660bbec3-e1c8-4abb-8df9-79ebb1e32afe",
+      "Position": {
+        "x": 423.628967,
+        "y": 27.0808945,
+        "z": 169.698
+      }
+    },
+    {
+      "Id": "68985426-7ea3-4426-9ee3-17ab7006c78c",
+      "Position": {
+        "x": 424.405518,
+        "y": 27.4254932,
+        "z": 171.537231
+      }
+    },
+    {
+      "Id": "69fb210c-d48f-4220-b10a-793013eaa9ae",
+      "Position": {
+        "x": 398.5,
+        "y": 18.2311058,
+        "z": -393.0
+      }
+    },
+    {
+      "Id": "718f2e0b-708a-40e8-a4f1-ef4c66bbdb0d",
+      "Position": {
+        "x": 517.08,
+        "y": 26.3235149,
+        "z": 70.81998
+      }
+    },
+    {
+      "Id": "80d1afb9-d671-4bf5-a5e3-9f528b84b25a",
+      "Position": {
+        "x": 304.99,
+        "y": 18.7654839,
+        "z": -302.77002
+      }
+    },
+    {
+      "Id": "819d59ac-f111-4e9c-ae36-a970d5e21b7a",
+      "Position": {
+        "x": -256.849976,
+        "y": 21.268959,
+        "z": 131.94
+      }
+    },
+    {
+      "Id": "81af7c46-f927-453c-825e-cb334e7477c6",
+      "Position": {
+        "x": 433.659973,
+        "y": 31.17632,
+        "z": 80.8499756
+      }
+    },
+    {
+      "Id": "835eb7ac-471f-4330-9e72-9358c2d73349",
+      "Position": {
+        "x": -163.34,
+        "y": 21.2799988,
+        "z": 160.96
+      }
+    },
+    {
+      "Id": "8ac5dd68-de14-4ad8-9190-15ac35961c77",
+      "Position": {
+        "x": -3.50999451,
+        "y": 21.44748,
+        "z": -399.28
+      }
+    },
+    {
+      "Id": "93eac7d9-d232-4006-b7d9-206baa14f61e",
+      "Position": {
+        "x": 201.6,
+        "y": 18.8914,
+        "z": -389.19
+      }
+    },
+    {
+      "Id": "9868f9fa-bb66-4e87-82b3-b773cbc080c3",
+      "Position": {
+        "x": 284.123,
+        "y": 20.8689957,
+        "z": -195.844009
+      }
+    },
+    {
+      "Id": "a080fd80-804f-47a8-8ce5-14ace76b9d2d",
+      "Position": {
+        "x": 515.2,
+        "y": 25.0867157,
+        "z": 131.19
+      }
+    },
+    {
+      "Id": "b1b94db6-a075-4a18-bafc-9ea6128d3972",
+      "Position": {
+        "x": 252.91,
+        "y": 21.33336,
+        "z": 15.58
+      }
+    },
+    {
+      "Id": "b1d02816-ea93-4acd-8eec-8b5dcbd10367",
+      "Position": {
+        "x": 306.2,
+        "y": 17.36801,
+        "z": -388.7
+      }
+    },
+    {
+      "Id": "b4ef2b41-c78e-418f-8a9c-5902b3d25c8c",
+      "Position": {
+        "x": -251.92,
+        "y": 21.3149986,
+        "z": -375.93
+      }
+    },
+    {
+      "Id": "bb121bed-8bff-4482-990d-6da2233c7c85",
+      "Position": {
+        "x": 496.349976,
+        "y": 26.1489487,
+        "z": 49.3499756
+      }
+    },
+    {
+      "Id": "c43b5829-1635-4fac-863e-1adb7ac5aee5",
+      "Position": {
+        "x": -252.84,
+        "y": 21.2799988,
+        "z": 64.03
+      }
+    },
+    {
+      "Id": "c962eb91-85b2-4f55-b96f-1727ce370a42",
+      "Position": {
+        "x": -22.916,
+        "y": 20.4619923,
+        "z": -348.080017
+      }
+    },
+    {
+      "Id": "d04ce946-ae12-4c6d-8998-f9cf2d109770",
+      "Position": {
+        "x": -179.200012,
+        "y": 21.2799988,
+        "z": 109.593
+      }
+    },
+    {
+      "Id": "d597f4d1-8935-4585-86af-a1470ff57eba",
+      "Position": {
+        "x": 507.359619,
+        "y": 25.0737267,
+        "z": 146.746
+      }
+    },
+    {
+      "Id": "dabc659a-836d-4070-81b2-f828fec299e4",
+      "Position": {
+        "x": 496.274353,
+        "y": 26.1624546,
+        "z": 51.0999756
+      }
+    },
+    {
+      "Id": "df799e48-93d9-4f54-8d66-0899be786d8d",
+      "Position": {
+        "x": -241.2,
+        "y": 21.3149986,
+        "z": -376.030029
+      }
+    },
+    {
+      "Id": "e8addc44-c799-47e4-bb78-29d7cb41f820",
+      "Position": {
+        "x": 242.690018,
+        "y": 19.9529419,
+        "z": 94.02
+      }
+    },
+    {
+      "Id": "ea01f1cb-2cac-42bc-a26c-8551dfb3d9e5",
+      "Position": {
+        "x": 273.330017,
+        "y": 21.3149986,
+        "z": -46.0
+      }
+    },
+    {
+      "Id": "edddd446-8987-4e22-87da-35a017f6cfc6",
+      "Position": {
+        "x": 434.900024,
+        "y": 16.69392,
+        "z": -258.8
+      }
+    },
+    {
+      "Id": "f2357f7c-bc36-49c6-a523-71f47f400bc4",
+      "Position": {
+        "x": 280.868774,
+        "y": 21.3149986,
+        "z": 27.9209728
+      }
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "inventory": {
+    "items": {
+      "Backpack": {
+        "6b168e9ab43390c36b0b18d3": 17,
+        "6b168a635358b04f6e0bd0ee": 13,
+        "6b168ca34880df7c7107d565": 17,
+        "6b168c5bb43390c36b0b18c7": 21,
+        "6b168c6e8c81cc01f20c5918": 21,
+        "6b168d2b450fe2a5f4060090": 17,
+        "6b168d612a49f9541a0ee54d": 9,
+        "6b168db4450fe2a5f4060094": 4,
+        "6b1754fa829cee5aa8069b86": 4,
+        "6b168ea25358b04f6e0bd0fe": 21,
+        "6b168e8b2a79bae6880d2cf1": 17,
+        "6b1756739c83d303e4078996": 4,
+        "6b168cfa261207f73205a680": 4,
+        "6adf68e383fff1ae2904848e": 9,
+        "6b17565fee50e98bc80d8bc5": 13,
+        "6b168ec12bffe1c4f90ed5a1": 4,
+        "6b168e252bffe1c4f90ed59d": 9,
+        "6ae9b395b78a889b6a09e4fa": 4,
+        "6b1755e9afc1d2fa500c50bc": 4,
+        "6b1fb529d53f2e7531055d06": 4,
+        "6b16b7a897c6caa1fa048774": 4
+      },
+      "Pockets": {
+        "6b0cdd6b1fff799df507d9ed": 4
+      }
+    }
+  }
+}

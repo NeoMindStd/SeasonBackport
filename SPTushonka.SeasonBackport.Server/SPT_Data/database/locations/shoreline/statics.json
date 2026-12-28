@@ -1,0 +1,244 @@
+{
+  "containersGroups": {
+    "LOOTABLE_pve/pvp": {
+      "minContainers": 22,
+      "maxContainers": 33
+    }
+  },
+  "containers": {
+    "season_Lootable_00000": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "season_Lootable_00001": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "season_Lootable_00002": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "season_Lootable_00003": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "season_Lootable_00009": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TEMP_00000": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00000": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00001": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00002": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00003": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00004": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00005": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00006": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00007": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00008": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00009": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00010": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00011": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00012": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00013": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_PavlovMaksim_TMP_00014": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_main_00008": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_main_00012": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_main_00013": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_2nd_Season_main_00018": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_EmptyScene_00001": {
+      "groupId": ""
+    },
+    "container_ProfileEditor_00001": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "season_container_Test_for_export_00000": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "season_container_shoreline_DesignStuff_00690": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "season_container_shoreline_DesignStuff_00700": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00739": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00741": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00742": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00752": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00753": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00754": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00755": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00756": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00757": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00758": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00759": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00760": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00761": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00762": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00763": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00764": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00765": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00766": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00767": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00768": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00769": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00770": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00771": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00772": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00773": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00774": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00775": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00776": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00777": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00778": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00779": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00780": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00781": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00782": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00783": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00784": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00785": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00786": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00787": {
+      "groupId": "LOOTABLE_pve/pvp"
+    },
+    "container_shoreline_DesignStuff_00788": {
+      "groupId": ""
+    },
+    "container_shoreline_DesignStuff_00789": {
+      "groupId": ""
+    },
+    "container_shoreline_DesignStuff_00790": {
+      "groupId": ""
+    },
+    "container_shoreline_DesignStuff_00791": {
+      "groupId": ""
+    },
+    "container_shoreline_DesignStuff_00792": {
+      "groupId": ""
+    },
+    "container_shoreline_DesignStuff_00793": {
+      "groupId": ""
+    },
+    "container_shoreline_DesignStuff_00794": {
+      "groupId": ""
+    },
+    "container_shoreline_DesignStuff_00795": {
+      "groupId": ""
+    },
+    "season_n1": {
+      "groupId": "LOOTABLE_pve/pvp"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "Banners": [
+    {
+      "id": "5803a58524597710ca36fcb2",
+      "pic": {
+        "path": "banners/Banner_Terragroup.jpg",
+        "rcid": "",
+        "file": "Banner_Terragroup.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5c1b857086f77465f465faa4",
+      "pic": {
+        "path": "banners/banner_scav_raiders.jpg",
+        "rcid": "",
+        "file": "banner_scav_raiders.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    }
+  ]
+}

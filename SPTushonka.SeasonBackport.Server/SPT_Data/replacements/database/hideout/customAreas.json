@@ -1,0 +1,40 @@
+{
+  "5df8a81f8f77747fcf5f5702": {
+    "stages": {
+      "1": {
+        "requirements": [
+          {
+            "areaType": 4,
+            "requiredLevel": 1,
+            "type": "Area"
+          },
+          {
+            "templateId": "5df8a77486f77412672a1e3f",
+            "count": 1,
+            "isFunctional": false,
+            "isEncoded": false,
+            "isSpawnedInSession": true,
+            "type": "Item"
+          },
+          {
+            "templateId": "5df8a72c86f77412640e2e83",
+            "count": 1,
+            "isFunctional": false,
+            "isEncoded": false,
+            "isSpawnedInSession": true,
+            "type": "Item"
+          },
+          {
+            "templateId": "5df8a6a186f77412640e2e80",
+            "count": 1,
+            "isFunctional": false,
+            "isEncoded": false,
+            "isSpawnedInSession": true,
+            "type": "Item"
+          }
+        ],
+        "globalCounterId": "676e783a37141d44ba0e3e7d"
+      }
+    }
+  }
+}

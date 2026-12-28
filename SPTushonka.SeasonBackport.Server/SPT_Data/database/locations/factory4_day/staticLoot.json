@@ -1,0 +1,60 @@
+{
+  "6b211a3f5ae9fca8fd03d5bc": {
+    "itemcountDistribution": [
+      {
+        "count": 1,
+        "relativeProbability": 3685
+      },
+      {
+        "count": 2,
+        "relativeProbability": 3597
+      }
+    ],
+    "itemDistribution": [
+      {
+        "tpl": "5c06779c86f77426e00dd782",
+        "relativeProbability": 1677
+      },
+      {
+        "tpl": "5c06782b86f77426df5407d2",
+        "relativeProbability": 1654
+      },
+      {
+        "tpl": "5734779624597737e04bf329",
+        "relativeProbability": 1293
+      },
+      {
+        "tpl": "5734781f24597737e04bf32a",
+        "relativeProbability": 1146
+      },
+      {
+        "tpl": "590a386e86f77429692b27ab",
+        "relativeProbability": 1115
+      },
+      {
+        "tpl": "59e36c6f86f774176c10a2a7",
+        "relativeProbability": 989
+      },
+      {
+        "tpl": "590a3b0486f7743954552bdb",
+        "relativeProbability": 908
+      },
+      {
+        "tpl": "573477e124597737dd42e191",
+        "relativeProbability": 679
+      },
+      {
+        "tpl": "57347c2e24597744902c94a1",
+        "relativeProbability": 562
+      },
+      {
+        "tpl": "57347baf24597738002c6178",
+        "relativeProbability": 537
+      },
+      {
+        "tpl": "6389c70ca33d8c4cdf4932c6",
+        "relativeProbability": 319
+      }
+    ]
+  }
+}

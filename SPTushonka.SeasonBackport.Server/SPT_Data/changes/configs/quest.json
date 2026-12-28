@@ -1,0 +1,42 @@
+{
+  "questLocationUnlocks": {
+    "6afff81825e7cd0e1237ec0b": "End_of_line"
+  },
+  "hiddenVariableGates": {
+    "6b23954a94fc85aa490af7d4": {
+      "quests": [
+        "6b23950e626dbe7e720e00a7"
+      ]
+    }
+  },
+  "eventQuests": {
+    "6b23950e626dbe7e720e00a7": {
+      "name": "Christmas Dinner",
+      "season": "Christmas",
+      "startTimestamp": 1798243200000,
+      "endTimestamp": 1800230399000,
+      "yearly": true
+    },
+    "6b23954a94fc85aa490af7d4": {
+      "name": "Cheer Up",
+      "season": "Christmas",
+      "startTimestamp": 1798243200000,
+      "endTimestamp": 1800230399000,
+      "yearly": true
+    },
+    "6b2396a07833ef20140f9f64": {
+      "name": "Holiday Beyond the Means",
+      "season": "Christmas",
+      "startTimestamp": 1798243200000,
+      "endTimestamp": 1800230399000,
+      "yearly": true
+    },
+    "6b239795eceaeca68203fa4d": {
+      "name": "Illegal Logging",
+      "season": "Christmas",
+      "startTimestamp": 1798243200000,
+      "endTimestamp": 1800230399000,
+      "yearly": true
+    }
+  }
+}

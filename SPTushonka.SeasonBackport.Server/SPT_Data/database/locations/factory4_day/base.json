@@ -1,0 +1,128 @@
+{
+  "Banners": [
+    {
+      "id": "67d13656443d3073a3a92427",
+      "pic": {
+        "path": "banners/banner_Factory.jpg",
+        "rcid": "",
+        "file": "banner_Factory.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a609ac4f58fcc8978057b75",
+      "pic": {
+        "path": "banners/banner_scav_dontshutovich.jpg",
+        "rcid": "",
+        "file": "banner_scav_dontshutovich.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "6a609acf5cc248b1670be7aa",
+      "pic": {
+        "path": "banners/6a60a0c7d6e55302580ed970.jpg",
+        "rcid": "",
+        "file": "6a60a0c7d6e55302580ed970.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "5807c3f124597746bf2db2ce",
+      "pic": {
+        "path": "banners/Banner_SCAVS.jpg",
+        "rcid": "",
+        "file": "Banner_SCAVS.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5805f617245977100b2c1f41",
+      "pic": {
+        "path": "banners/Banner_TGLabs.jpg",
+        "rcid": "",
+        "file": "Banner_TGLabs.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "67e41856bf56c419c2861a30",
+      "pic": {
+        "path": "banners/banner_Tagilla.jpg",
+        "rcid": "",
+        "file": "banner_Tagilla.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "GpsDefaultExit": true,
+      "Name": "Gate 3"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "Gate_o"
+    }
+  ],
+  "GpsAvailable": true,
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "6a3181f178450ec91c0ea1aa",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f52510c33996f99bd6",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a31824878450ec91c0ea1ae",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f6c40bc141ae6e05f8",
+      "Value": 4
+    },
+    {
+      "TemplateId": "634959225289190e5e773b3b",
+      "Value": 6
+    }
+  ],
+  "scavExits": [
+    {
+      "Name": "Camera Bunker Door",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Gate 3",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Office Window",
+      "ExfiltrationTime": 10
+    }
+  ]
+}

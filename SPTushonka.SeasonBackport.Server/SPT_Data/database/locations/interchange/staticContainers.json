@@ -1,0 +1,1702 @@
+{
+  "staticWeapons": [],
+  "staticContainers": [
+    {
+      "probability": 0.636,
+      "template": {
+        "Id": "container_2nd_Season_AigulGalimova_TMP_00003",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c326792d22cf9de5",
+        "Items": [
+          {
+            "_id": "6a4dd615c326792d22cf9de5",
+            "_tpl": "5909e4b686f7747f5b744fa4",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.567,
+      "template": {
+        "Id": "container_2nd_Season_AigulGalimova_TMP_00004",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6156085734c0b0c0dda",
+        "Items": [
+          {
+            "_id": "6a4dd6156085734c0b0c0dda",
+            "_tpl": "5909d50c86f774659e6aaebe",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.519,
+      "template": {
+        "Id": "container_2nd_Season_AigulGalimova_TMP_00005",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c8c5e2bff9638265",
+        "Items": [
+          {
+            "_id": "6a4dd615c8c5e2bff9638265",
+            "_tpl": "5909d5ef86f77467974efbd8",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.59,
+      "template": {
+        "Id": "container_2nd_Season_AndreiNikolaev_TMP_00000",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6152e9597ba5bf1844f",
+        "Items": [
+          {
+            "_id": "6a4dd6152e9597ba5bf1844f",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.581,
+      "template": {
+        "Id": "container_2nd_Season_AndreiNikolaev_TMP_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615cfe2b11fb27b4fee",
+        "Items": [
+          {
+            "_id": "6a4dd615cfe2b11fb27b4fee",
+            "_tpl": "5909d4c186f7746ad34e805a",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.592,
+      "template": {
+        "Id": "container_2nd_Season_AndreiNikolaev_TMP_00002",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615f1b51255e7f6a7d2",
+        "Items": [
+          {
+            "_id": "6a4dd615f1b51255e7f6a7d2",
+            "_tpl": "578f87a3245977356274f2cb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_2nd_Season_AndreiNikolaev_TMP_00003",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615fadec34066f753e9",
+        "Items": [
+          {
+            "_id": "6a4dd615fadec34066f753e9",
+            "_tpl": "5d6fd45b86f774317075ed43",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.591,
+      "template": {
+        "Id": "container_2nd_Season_AndreiNikolaev_TMP_00004",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61586a34a91ac4362a7",
+        "Items": [
+          {
+            "_id": "6a4dd61586a34a91ac4362a7",
+            "_tpl": "578f87a3245977356274f2cb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.573,
+      "template": {
+        "Id": "container_2nd_Season_AndreiNikolaev_TMP_00005",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615d56d5b9c0ebfc905",
+        "Items": [
+          {
+            "_id": "6a4dd615d56d5b9c0ebfc905",
+            "_tpl": "578f87a3245977356274f2cb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.578,
+      "template": {
+        "Id": "container_2nd_Season_AndreiNikolaev_TMP_00006",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6151add40b704ee4756",
+        "Items": [
+          {
+            "_id": "6a4dd6151add40b704ee4756",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.589,
+      "template": {
+        "Id": "container_2nd_Season_AndreiNikolaev_TMP_00008",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6155055198336b16255",
+        "Items": [
+          {
+            "_id": "6a4dd6155055198336b16255",
+            "_tpl": "5909d4c186f7746ad34e805a",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.372,
+      "template": {
+        "Id": "container_2nd_Season_NikitaEgorenkov_TMP_00025",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c06aafcbd5a52084",
+        "Items": [
+          {
+            "_id": "6a4dd615c06aafcbd5a52084",
+            "_tpl": "5909d5ef86f77467974efbd8",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_2nd_Season_Shopping_Mall_TMP_00002",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6159f46c6e5297bc29c",
+        "Items": [
+          {
+            "_id": "6a4dd6159f46c6e5297bc29c",
+            "_tpl": "5d6fd45b86f774317075ed43",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.687,
+      "template": {
+        "Id": "container_2nd_Season_main_00010",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c90e3ff70fe636a2",
+        "Items": [
+          {
+            "_id": "6a4dd615c90e3ff70fe636a2",
+            "_tpl": "578f87ad245977356274f2cc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.687,
+      "template": {
+        "Id": "container_2nd_Season_main_00021",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c7d7ea6789dc3bb1",
+        "Items": [
+          {
+            "_id": "6a4dd615c7d7ea6789dc3bb1",
+            "_tpl": "5909d4c186f7746ad34e805a",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.633,
+      "template": {
+        "Id": "container_2nd_Season_main_00022",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615077ede2b6d4f5840",
+        "Items": [
+          {
+            "_id": "6a4dd615077ede2b6d4f5840",
+            "_tpl": "5909d36d86f774660f0bb900",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.671,
+      "template": {
+        "Id": "container_2nd_Season_main_00024",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615e9a89e4f60f22b54",
+        "Items": [
+          {
+            "_id": "6a4dd615e9a89e4f60f22b54",
+            "_tpl": "5909d24f86f77466f56e6855",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.663,
+      "template": {
+        "Id": "container_2nd_Season_main_00025",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615ef0f1671492efee5",
+        "Items": [
+          {
+            "_id": "6a4dd615ef0f1671492efee5",
+            "_tpl": "5909d4c186f7746ad34e805a",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.61,
+      "template": {
+        "Id": "container_2nd_Season_main_00026",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6159e50fd2a8e2cb639",
+        "Items": [
+          {
+            "_id": "6a4dd6159e50fd2a8e2cb639",
+            "_tpl": "5909d50c86f774659e6aaebe",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.611,
+      "template": {
+        "Id": "container_2nd_Season_main_00027",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6155a999a7a71ccb451",
+        "Items": [
+          {
+            "_id": "6a4dd6155a999a7a71ccb451",
+            "_tpl": "578f87ad245977356274f2cc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.625,
+      "template": {
+        "Id": "container_2nd_Season_main_00028",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615e4e71d246966876a",
+        "Items": [
+          {
+            "_id": "6a4dd615e4e71d246966876a",
+            "_tpl": "5c052cea86f7746b2101e8d8",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.795,
+      "template": {
+        "Id": "container_EmptyScene_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6153e83ed3737b4b685",
+        "Items": [
+          {
+            "_id": "6a4dd6153e83ed3737b4b685",
+            "_tpl": "6b2115cec78c3dbfcb01e3ef",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.622,
+      "template": {
+        "Id": "container_ProfileEditor_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615a7178cea2d589010",
+        "Items": [
+          {
+            "_id": "6a4dd615a7178cea2d589010",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.366,
+      "template": {
+        "Id": "container_Shopping_Mall_2_00000",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61513d76e5dc87708cb",
+        "Items": [
+          {
+            "_id": "6a4dd61513d76e5dc87708cb",
+            "_tpl": "59139c2186f77411564f8e42",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00899",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615cf5c7f6cbc11d406",
+        "Items": [
+          {
+            "_id": "6a4dd615cf5c7f6cbc11d406",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00900",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615b3f39908dd628769",
+        "Items": [
+          {
+            "_id": "6a4dd615b3f39908dd628769",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00901",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615acae0fd32108fabd",
+        "Items": [
+          {
+            "_id": "6a4dd615acae0fd32108fabd",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00902",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615fb94c0376c56f2bd",
+        "Items": [
+          {
+            "_id": "6a4dd615fb94c0376c56f2bd",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.38,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00903",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c4823021f983089a",
+        "Items": [
+          {
+            "_id": "6a4dd615c4823021f983089a",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00904",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615162cc910642cd94e",
+        "Items": [
+          {
+            "_id": "6a4dd615162cc910642cd94e",
+            "_tpl": "5909d89086f77472591234a0",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.364,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00905",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61597555db6a3a73494",
+        "Items": [
+          {
+            "_id": "6a4dd61597555db6a3a73494",
+            "_tpl": "5909d4c186f7746ad34e805a",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.649,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00906",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6154e4cfc572d394b3c",
+        "Items": [
+          {
+            "_id": "6a4dd6154e4cfc572d394b3c",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.665,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00907",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615ad3d4deb4c4787c6",
+        "Items": [
+          {
+            "_id": "6a4dd615ad3d4deb4c4787c6",
+            "_tpl": "5909d50c86f774659e6aaebe",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.656,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00908",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61536513cb7f8a874ce",
+        "Items": [
+          {
+            "_id": "6a4dd61536513cb7f8a874ce",
+            "_tpl": "5909d50c86f774659e6aaebe",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.57,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00911",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615f79aadc645a5dc72",
+        "Items": [
+          {
+            "_id": "6a4dd615f79aadc645a5dc72",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.574,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00912",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615dcb3f87d3da34fd1",
+        "Items": [
+          {
+            "_id": "6a4dd615dcb3f87d3da34fd1",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.574,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00913",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615ee423af4a1604b59",
+        "Items": [
+          {
+            "_id": "6a4dd615ee423af4a1604b59",
+            "_tpl": "5909d4c186f7746ad34e805a",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.589,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00914",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6158aa657b77e3de05b",
+        "Items": [
+          {
+            "_id": "6a4dd6158aa657b77e3de05b",
+            "_tpl": "578f87a3245977356274f2cb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.739,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00915",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61565fd5c6053d9498a",
+        "Items": [
+          {
+            "_id": "6a4dd61565fd5c6053d9498a",
+            "_tpl": "5c052cea86f7746b2101e8d8",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.758,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00916",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615e235f8c8c45604de",
+        "Items": [
+          {
+            "_id": "6a4dd615e235f8c8c45604de",
+            "_tpl": "5909d50c86f774659e6aaebe",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.575,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00918",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615da1a95672fa7f2ef",
+        "Items": [
+          {
+            "_id": "6a4dd615da1a95672fa7f2ef",
+            "_tpl": "578f87ad245977356274f2cc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.554,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00919",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6151e868b355f480fae",
+        "Items": [
+          {
+            "_id": "6a4dd6151e868b355f480fae",
+            "_tpl": "5909d45286f77465a8136dc6",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00920",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c96a3e274289076f",
+        "Items": [
+          {
+            "_id": "6a4dd615c96a3e274289076f",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00921",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615088ec25278cd8763",
+        "Items": [
+          {
+            "_id": "6a4dd615088ec25278cd8763",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00922",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c4475ca857cb753d",
+        "Items": [
+          {
+            "_id": "6a4dd615c4475ca857cb753d",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00923",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61543315e4afcd43696",
+        "Items": [
+          {
+            "_id": "6a4dd61543315e4afcd43696",
+            "_tpl": "5909d89086f77472591234a0",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.569,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00924",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615a4663d14969db75e",
+        "Items": [
+          {
+            "_id": "6a4dd615a4663d14969db75e",
+            "_tpl": "59139c2186f77411564f8e42",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.554,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00925",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615e562ce147a7a982f",
+        "Items": [
+          {
+            "_id": "6a4dd615e562ce147a7a982f",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.788,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00926",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615744702dac383886a",
+        "Items": [
+          {
+            "_id": "6a4dd615744702dac383886a",
+            "_tpl": "6b2115cec78c3dbfcb01e3ef",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.748,
+      "template": {
+        "Id": "container_Shopping_Mall_Scripts_00000",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615161dcbfa592f8270",
+        "Items": [
+          {
+            "_id": "6a4dd615161dcbfa592f8270",
+            "_tpl": "5c052cea86f7746b2101e8d8",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_Scripts_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615eb18f8944afd205d",
+        "Items": [
+          {
+            "_id": "6a4dd615eb18f8944afd205d",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Shopping_Mall_Scripts_00004",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615d098025a0bde6655",
+        "Items": [
+          {
+            "_id": "6a4dd615d098025a0bde6655",
+            "_tpl": "578f87b7245977356274f2cd",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0,
+      "template": {
+        "Id": "container_Shopping_Mall_DesignStuff_00881",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6b21b2317a3d19f0ff213f0b",
+        "Items": [
+          {
+            "_id": "6b21b2317a3d19f0ff213f0b",
+            "_tpl": "5909d5ef86f77467974efbd8",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "staticForced": []
+}

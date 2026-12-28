@@ -1,0 +1,2725 @@
+{
+  "6afeecc8acce8cec9505e9ec": {
+    "_id": "6afeecc8acce8cec9505e9ec",
+    "_name": "Top_Arena_BEAR_Fleece_Grade2",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_Arena_BEAR_Fleece_Grade2",
+      "Name": "Top_Arena_BEAR_Fleece_Grade2",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_Arena_BEAR_Fleece_Grade2",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_arena_bear_fleece_grade2.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6afeec816e23b47cfd0223bc": {
+    "_id": "6afeec816e23b47cfd0223bc",
+    "_name": "Top_Arena_Fleece_Grade1_Forest_Green",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_Arena_Fleece_Grade1_Forest_Green",
+      "Name": "Top_Arena_Fleece_Grade1_Forest_Green",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_Arena_Fleece_Grade1_Forest_Green",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_arena_fleece_grade1_forest_green.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6afeec97c75b99d50604196b": {
+    "_id": "6afeec97c75b99d50604196b",
+    "_name": "Top_Arena_Fleece_Grade1_Green_Gray",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_Arena_Fleece_Grade1_Green_Gray",
+      "Name": "Top_Arena_Fleece_Grade1_Green_Gray",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_Arena_Fleece_Grade1_Green_Gray",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_arena_fleece_grade1_green_gray.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6afeeca76e23b47cfd0223c0": {
+    "_id": "6afeeca76e23b47cfd0223c0",
+    "_name": "Top_Arena_Fleece_Grade1_Moss_Green",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_Arena_Fleece_Grade1_Moss_Green",
+      "Name": "Top_Arena_Fleece_Grade1_Moss_Green",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_Arena_Fleece_Grade1_Moss_Green",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_arena_fleece_grade1_moss_green.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6b03fa1157dcc6066a072970": {
+    "_id": "6b03fa1157dcc6066a072970",
+    "_name": "Top_Arena_Fleece_Grade3_Black_Gray",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_Arena_Fleece_Grade3_Black_Gray",
+      "Name": "Top_Arena_Fleece_Grade3_Black_Gray",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_Arena_Fleece_Grade3_Black_Gray",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_arena_fleece_grade3_black_gray.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6b03fa27da2ef1eee300765e": {
+    "_id": "6b03fa27da2ef1eee300765e",
+    "_name": "Top_Arena_Fleece_Grade3_Green_Gray",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_Arena_Fleece_Grade3_Green_Gray",
+      "Name": "Top_Arena_Fleece_Grade3_Green_Gray",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_Arena_Fleece_Grade3_Green_Gray",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_arena_fleece_grade3_green_gray.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6afeece2acce8cec9505e9f0": {
+    "_id": "6afeece2acce8cec9505e9f0",
+    "_name": "Top_Arena_USEC_Fleece_Grade2",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_Arena_USEC_Fleece_Grade2",
+      "Name": "Top_Arena_USEC_Fleece_Grade2",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_Arena_USEC_Fleece_Grade2",
+      "Side": [
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_arena_usec_fleece_grade2.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6b183f9ac4d86a6a07040d49": {
+    "_id": "6b183f9ac4d86a6a07040d49",
+    "_name": "Top_BOSS_Povodyr",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_BOSS_Povodyr",
+      "Name": "Top_BOSS_Povodyr",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_BOSS_Povodyr",
+      "Side": [
+        "Savage"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_boss_povodyr.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cdea33e7d6c8b0474535dac"
+  },
+  "6ab3e2a9326d54f0940bfba8": {
+    "_id": "6ab3e2a9326d54f0940bfba8",
+    "_name": "Top_UN",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_UN",
+      "Name": "Top_UN",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_UN",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_un.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6b0ec13582c7cd54ee0eeb0a": {
+    "_id": "6b0ec13582c7cd54ee0eeb0a",
+    "_name": "Top_UN_woodland",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Top_UN_woodland",
+      "Name": "Top_UN_woodland",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Top_UN_woodland",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_un_woodland.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6ad5f713a214238a8a0a4e1d": {
+    "_id": "6ad5f713a214238a8a0a4e1d",
+    "_name": "bear_upper_triada_tko3",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_upper_triada_tko3",
+      "Name": "bear_upper_triada_tko3",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "bear_upper_triada_tko3",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_bear_triada_tko3.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "assets/content/hands/bear/watch_amfibia_reef.bundle",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cc0858d14c02e000c6bea66"
+  },
+  "6b0eda2fcd0527717a0d2a3f": {
+    "_id": "6b0eda2fcd0527717a0d2a3f",
+    "_name": "pmc_upper_canadian",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_upper_canadian",
+      "Name": "pmc_upper_canadian",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_upper_canadian",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_pmc_canadian.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6b0ec092cd0527717a0d2a12": {
+    "_id": "6b0ec092cd0527717a0d2a12",
+    "_name": "pmc_upper_equalizer",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_upper_equalizer",
+      "Name": "pmc_upper_equalizer",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_upper_equalizer",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_pmc_equalizer.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6b055f183b37bd6f3e01675a": {
+    "_id": "6b055f183b37bd6f3e01675a",
+    "_name": "pmc_upper_veteran",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_upper_veteran",
+      "Name": "pmc_upper_veteran",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_upper_veteran",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_pmc_veteran.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6adf489da27cf1f17d05c5fe": {
+    "_id": "6adf489da27cf1f17d05c5fe",
+    "_name": "usec_upper_enduring",
+    "_parent": "5cc0868e14c02e000c6bea68",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "usec_upper_enduring",
+      "Name": "usec_upper_enduring",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "usec_upper_enduring",
+      "Side": [
+        "Usec"
+      ],
+      "BodyPart": "Body",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/top_usec_enduring.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cde95d97d6c8b647a3769b0"
+  },
+  "6b183fbac4d86a6a07040d4d": {
+    "_id": "6b183fbac4d86a6a07040d4d",
+    "_name": "Pants_BOSS_Povodyr",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Pants_BOSS_Povodyr",
+      "Name": "Pants_BOSS_Povodyr",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Pants_BOSS_Povodyr",
+      "Side": [
+        "Savage"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_boss_povodyr.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cdea3c47d6c8b0475341734"
+  },
+  "6ab3e21c81644d4e6d07f612": {
+    "_id": "6ab3e21c81644d4e6d07f612",
+    "_name": "Pants_UN_1",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Pants_UN_1",
+      "Name": "Pants_UN_1",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Pants_UN_1",
+      "Side": [
+        "Savage"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_un_1.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cdea3c47d6c8b0475341734"
+  },
+  "6b0ec19baf18796d6d0965e9": {
+    "_id": "6b0ec19baf18796d6d0965e9",
+    "_name": "Pants_UN_1_woodland",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Pants_UN_1_woodland",
+      "Name": "Pants_UN_1_woodland",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Pants_UN_1_woodland",
+      "Side": [
+        "Savage"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_un_1_woodland.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cdea3c47d6c8b0475341734"
+  },
+  "6ab3e25a326d54f0940bfba4": {
+    "_id": "6ab3e25a326d54f0940bfba4",
+    "_name": "Pants_UN_2",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Pants_UN_2",
+      "Name": "Pants_UN_2",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Pants_UN_2",
+      "Side": [
+        "Savage"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_un_2.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cdea3c47d6c8b0475341734"
+  },
+  "6b0ec1c27412fbf8fb0a96f4": {
+    "_id": "6b0ec1c27412fbf8fb0a96f4",
+    "_name": "Pants_UN_2_woodland",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Pants_UN_2_woodland",
+      "Name": "Pants_UN_2_woodland",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Pants_UN_2_woodland",
+      "Side": [
+        "Savage"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_un_2_woodland.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cdea3c47d6c8b0475341734"
+  },
+  "6ad5f746a214238a8a0a4e21": {
+    "_id": "6ad5f746a214238a8a0a4e21",
+    "_name": "bear_lower_triada_tko3",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_lower_triada_tko3",
+      "Name": "bear_lower_triada_tko3",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "bear_lower_triada_tko3",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_bear_triada_tko3.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cc085bb14c02e000e67a5c5"
+  },
+  "6b0eda603014f981de07e9e8": {
+    "_id": "6b0eda603014f981de07e9e8",
+    "_name": "pmc_lower_canadian",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_lower_canadian",
+      "Name": "pmc_lower_canadian",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_lower_canadian",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_pmc_canadian.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6b0ec0bdcd0527717a0d2a15": {
+    "_id": "6b0ec0bdcd0527717a0d2a15",
+    "_name": "pmc_lower_equalizer",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_lower_equalizer",
+      "Name": "pmc_lower_equalizer",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_lower_equalizer",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_pmc_equalizer.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6b0428e9ee2b6c068b0f1982": {
+    "_id": "6b0428e9ee2b6c068b0f1982",
+    "_name": "pmc_lower_veteran",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_lower_veteran",
+      "Name": "pmc_lower_veteran",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_lower_veteran",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_pmc_veteran.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    }
+  },
+  "6adf48bea27cf1f17d05c602": {
+    "_id": "6adf48bea27cf1f17d05c602",
+    "_name": "usec_lower_enduring",
+    "_parent": "5cc0869814c02e000a4cad94",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "usec_lower_enduring",
+      "Name": "usec_lower_enduring",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "usec_lower_enduring",
+      "Side": [
+        "Usec"
+      ],
+      "BodyPart": "Feet",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/pants_usec_enduring.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cde95ef7d6c8b04713c4f2d"
+  },
+  "6b0562a6a3304b97f0027233": {
+    "_id": "6b0562a6a3304b97f0027233",
+    "_name": "Hand_PMC_Veteran",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Hand_PMC_Veteran",
+      "Name": "Hand_PMC_Veteran",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Hand_PMC_Veteran",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_pmc_veteran/hands_pmc_veteran.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": -0.052,
+        "y": -0.011,
+        "z": -0.042
+      },
+      "WatchPrefab": {
+        "path": "assets/content/hands/usec/usec_watch_rolex_gmt_master2.bundle",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 10.55,
+        "y": -180.062,
+        "z": 32.937
+      }
+    },
+    "_proto": "5cc0876314c02e000c6bea6b"
+  },
+  "6b0693a90074276067085bb6": {
+    "_id": "6b0693a90074276067085bb6",
+    "_name": "Hands_Arena_Fleece_Grade1_Forest_Green",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearHands",
+      "Name": "Hands_Arena_Fleece_Grade1_Forest_Green",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearHands",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_arena_feece_grade1/hands_arena_fleece_grade1_forest_green.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": -0.052,
+        "y": -0.011,
+        "z": -0.042
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 10.55,
+        "y": -180.062,
+        "z": 32.937
+      }
+    },
+    "_proto": "5cc0876314c02e000c6bea6b"
+  },
+  "6b06938e079e3572810044e1": {
+    "_id": "6b06938e079e3572810044e1",
+    "_name": "Hands_Arena_Fleece_Grade1_Green_Grey",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearHands",
+      "Name": "Hands_Arena_Fleece_Grade1_Green_Grey",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearHands",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_arena_feece_grade_1/hands_arena_fleece_grade1_green_grey.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": -0.052,
+        "y": -0.011,
+        "z": -0.042
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 10.55,
+        "y": -180.062,
+        "z": 32.937
+      }
+    },
+    "_proto": "5cc0876314c02e000c6bea6b"
+  },
+  "6b0693fc307a9a75940ba03d": {
+    "_id": "6b0693fc307a9a75940ba03d",
+    "_name": "Hands_Arena_Fleece_Grade3_Black_Gray",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearHands",
+      "Name": "Hands_Arena_Fleece_Grade3_Black_Gray",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearHands",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_arena_fleece_grade_3/hands_arena_fleece_grade3_black_gray.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": -0.052,
+        "y": -0.011,
+        "z": -0.042
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 10.55,
+        "y": -180.062,
+        "z": 32.937
+      }
+    },
+    "_proto": "5cc0876314c02e000c6bea6b"
+  },
+  "6b0693d6307a9a75940ba039": {
+    "_id": "6b0693d6307a9a75940ba039",
+    "_name": "Hands_BEAR_Fleece_Grade2",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearHands",
+      "Name": "Hands_BEAR_Fleece_Grade2",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearHands",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_arena_fleece_grade_2/hands_bear_fleece_grade2.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": -0.055,
+        "y": -0.001,
+        "z": -0.038
+      },
+      "WatchPrefab": {
+        "path": "assets/content/hands/bear/bear_watch_traserp66.bundle",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 1.678,
+        "y": -168.55,
+        "z": 47.082
+      }
+    },
+    "_proto": "5cc0876314c02e000c6bea6b"
+  },
+  "6b0693e80074276067085bbb": {
+    "_id": "6b0693e80074276067085bbb",
+    "_name": "Hands_USEC_Fleece_Grade2",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "DefaultBearHands",
+      "Name": "Hands_USEC_Fleece_Grade2",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "DefaultBearHands",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_arena_fleece_grade_2/hands_usec_fleece_grade2.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": -0.055,
+        "y": -0.001,
+        "z": -0.037
+      },
+      "WatchPrefab": {
+        "path": "assets/content/hands/usec/usec_watch_garmintactix.bundle",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": -2.109,
+        "y": -174.071,
+        "z": 44.261
+      }
+    },
+    "_proto": "5cc0876314c02e000c6bea6b"
+  },
+  "6ad5f767a214238a8a0a4e25": {
+    "_id": "6ad5f767a214238a8a0a4e25",
+    "_name": "bear_hands_triada_tko3",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_hands_triada_tko3",
+      "Name": "bear_hands_triada_tko3",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "bear_hands_triada_tko3",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_bear_triada_tko3/hands_bear_triada_tko3.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": -0.059,
+        "y": -0.018,
+        "z": 0.046
+      },
+      "WatchPrefab": {
+        "path": "assets/content/hands/bear/watch_amfibia_reef.bundle",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 12.752,
+        "y": 4.641,
+        "z": -0.048
+      }
+    },
+    "_proto": "5cc0876314c02e000c6bea6b"
+  },
+  "6b0eda9dcd0527717a0d2a45": {
+    "_id": "6b0eda9dcd0527717a0d2a45",
+    "_name": "pmc_hands_canadian",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_hands_canadian",
+      "Name": "pmc_hands_canadian",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_hands_canadian",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_pmc_canadian/hands_pmc_canadian.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cde95fa7d6c8b04737c2d13"
+  },
+  "6b0ec10bd18e3df3040688c2": {
+    "_id": "6b0ec10bd18e3df3040688c2",
+    "_name": "pmc_hands_equalizer",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_hands_equalizer",
+      "Name": "pmc_hands_equalizer",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_hands_equalizer",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_pmc_equalizer/hands_pmc_equalizer.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cde95fa7d6c8b04737c2d13"
+  },
+  "6adf48fd98ccdaef2306c6b8": {
+    "_id": "6adf48fd98ccdaef2306c6b8",
+    "_name": "usec_hands_enduring",
+    "_parent": "5cc086a314c02e000c6bea69",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "usec_hands_enduring",
+      "Name": "usec_hands_enduring",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "usec_hands_enduring",
+      "Side": [
+        "Usec"
+      ],
+      "BodyPart": "Hands",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/hands/hands_usec_enduring/hands_usec_enduring.skin.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": -0.0805,
+        "y": -0.00675,
+        "z": -0.04166
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 4.175096,
+        "y": -172.2915,
+        "z": -178.331
+      }
+    },
+    "_proto": "5cde95fa7d6c8b04737c2d13"
+  },
+  "6b183fd84ab5bdb753005a0f": {
+    "_id": "6b183fd84ab5bdb753005a0f",
+    "_name": "Head_BOSS_Povodyr",
+    "_parent": "5cc085e214c02e000c6bea67",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Head_BOSS_Povodyr",
+      "Name": "Head_BOSS_Povodyr",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Head_BOSS_Povodyr",
+      "Side": [
+        "Savage"
+      ],
+      "BodyPart": "Head",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/head_boss_povodyr.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cde9ff17d6c8b0474535daa"
+  },
+  "6af2de39dc167f42720d72ae": {
+    "_id": "6af2de39dc167f42720d72ae",
+    "_name": "bear_head_bp_den_vA",
+    "_parent": "5cc085e214c02e000c6bea67",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_head_bp_den_vA",
+      "Name": "bear_head_bp_den_vA",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "bear_head_bp_den_vA",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Head",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/bear_head_den_va.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cc084dd14c02e000b0550a3"
+  },
+  "6af2de984ee75a859d0fd21b": {
+    "_id": "6af2de984ee75a859d0fd21b",
+    "_name": "bear_head_bp_den_vB",
+    "_parent": "5cc085e214c02e000c6bea67",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_head_bp_den_vB",
+      "Name": "bear_head_bp_den_vB",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "bear_head_bp_den_vB",
+      "Side": [
+        "Bear"
+      ],
+      "BodyPart": "Head",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/bear_head_den_vb.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cc084dd14c02e000b0550a3"
+  },
+  "6af2dee06ccbb3857105b317": {
+    "_id": "6af2dee06ccbb3857105b317",
+    "_name": "bear_head_bp_kurt_vA",
+    "_parent": "5cc085e214c02e000c6bea67",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_head_bp_kurt_vA",
+      "Name": "bear_head_bp_kurt_vA",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "bear_head_bp_kurt_vA",
+      "Side": [
+        "Usec"
+      ],
+      "BodyPart": "Head",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/usec_head_kurt_va.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cc2e4d014c02e000d0115f8"
+  },
+  "6af2defadc167f42720d72b4": {
+    "_id": "6af2defadc167f42720d72b4",
+    "_name": "bear_head_bp_kurt_vB",
+    "_parent": "5cc085e214c02e000c6bea67",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_head_bp_kurt_vB",
+      "Name": "bear_head_bp_kurt_vB",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "bear_head_bp_kurt_vB",
+      "Side": [
+        "Usec"
+      ],
+      "BodyPart": "Head",
+      "IntegratedArmorVest": false,
+      "Prefab": {
+        "path": "assets/content/characters/character/prefabs/usec_head_kurt_vb.bundle",
+        "rcid": ""
+      },
+      "WatchPosition": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "WatchPrefab": {
+        "path": "",
+        "rcid": ""
+      },
+      "WatchRotation": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    },
+    "_proto": "5cc2e4d014c02e000d0115f8"
+  },
+  "6b0fdf9a0d1e3861ca633ba4": {
+    "_id": "6b0fdf9a0d1e3861ca633ba4",
+    "_name": "dogtag_un_01",
+    "_parent": "6746fafabafff8500804880e",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "dogtag_un_01",
+      "Name": "dogtag_un_01",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "dogtag_un_01",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BearTemplateId": "6b0fdf9a0d1e3861ca633ba2",
+      "UsecTemplateId": "6b0fdf9a0d1e3861ca633ba3"
+    }
+  },
+  "6b0fdf9a0d1e3861ca633ba7": {
+    "_id": "6b0fdf9a0d1e3861ca633ba7",
+    "_name": "dogtag_un_02",
+    "_parent": "6746fafabafff8500804880e",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "dogtag_un_02",
+      "Name": "dogtag_un_02",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "dogtag_un_02",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BearTemplateId": "6b0fdf9a0d1e3861ca633ba5",
+      "UsecTemplateId": "6b0fdf9a0d1e3861ca633ba6"
+    }
+  },
+  "6b0fdf9a0d1e3861ca633baa": {
+    "_id": "6b0fdf9a0d1e3861ca633baa",
+    "_name": "dogtag_un_03",
+    "_parent": "6746fafabafff8500804880e",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "dogtag_un_03",
+      "Name": "dogtag_un_03",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "dogtag_un_03",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BearTemplateId": "6b0fdf9a0d1e3861ca633ba8",
+      "UsecTemplateId": "6b0fdf9a0d1e3861ca633ba9"
+    }
+  },
+  "6b0fdf9a0d1e3861ca633bad": {
+    "_id": "6b0fdf9a0d1e3861ca633bad",
+    "_name": "dogtag_un_04",
+    "_parent": "6746fafabafff8500804880e",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "dogtag_un_04",
+      "Name": "dogtag_un_04",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "dogtag_un_04",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "BearTemplateId": "6b0fdf9a0d1e3861ca633bab",
+      "UsecTemplateId": "6b0fdf9a0d1e3861ca633bac"
+    }
+  },
+  "6b06f4251c5edb2d6d043b07": {
+    "_id": "6b06f4251c5edb2d6d043b07",
+    "_name": "GermanyCeiling",
+    "_parent": "673b3f595bf6b605c90fcdc2",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "GermanyCeiling",
+      "Name": "GermanyCeiling",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "GermanyCeiling",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/ceilings/ceiling_germany.bundle",
+        "rcid": ""
+      }
+    }
+  },
+  "6b095b125848c2e7a004ff2c": {
+    "_id": "6b095b125848c2e7a004ff2c",
+    "_name": "OldRussianCeiling",
+    "_parent": "673b3f595bf6b605c90fcdc2",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "OldRussianCeiling",
+      "Name": "OldRussianCeiling",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "OldRussianCeiling",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/ceilings/ceiling_old_russian.bundle",
+        "rcid": ""
+      }
+    }
+  },
+  "6b070faeb635c7e99c0ecc2e": {
+    "_id": "6b070faeb635c7e99c0ecc2e",
+    "_name": "UntarCeiling",
+    "_parent": "673b3f595bf6b605c90fcdc2",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "UntarCeiling",
+      "Name": "UntarCeiling",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "UntarCeiling",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/ceilings/ceiling_untar.bundle",
+        "rcid": ""
+      }
+    }
+  },
+  "6b06f473541c273acd0e789c": {
+    "_id": "6b06f473541c273acd0e789c",
+    "_name": "GermanyFloor",
+    "_parent": "67373f170eca6e03ab0d5391",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "GermanyFloor",
+      "Name": "GermanyFloor",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "GermanyFloor",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/floors/floor_germany.bundle",
+        "rcid": ""
+      },
+      "HideGarbage": true
+    }
+  },
+  "6b095ba219685ffd870eb95f": {
+    "_id": "6b095ba219685ffd870eb95f",
+    "_name": "OldRussianFloor",
+    "_parent": "67373f170eca6e03ab0d5391",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "OldRussianFloor",
+      "Name": "OldRussianFloor",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "OldRussianFloor",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/floors/floor_old_russian.bundle",
+        "rcid": ""
+      },
+      "HideGarbage": true
+    }
+  },
+  "6b070ffba5cd6a65950b0724": {
+    "_id": "6b070ffba5cd6a65950b0724",
+    "_name": "UntarFloor",
+    "_parent": "67373f170eca6e03ab0d5391",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "UntarFloor",
+      "Name": "UntarFloor",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "UntarFloor",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/floors/floor_untar.bundle",
+        "rcid": ""
+      },
+      "HideGarbage": true
+    }
+  },
+  "6b06f495604cc5a1b404aa1c": {
+    "_id": "6b06f495604cc5a1b404aa1c",
+    "_name": "GermanyWall",
+    "_parent": "67373f1e5a5ee73f2a081baf",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "GermanyWall",
+      "Name": "GermanyWall",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "GermanyWall",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/walls/wall_germany.bundle",
+        "rcid": ""
+      },
+      "HideGarbage": true
+    }
+  },
+  "6b095c03c8c680aa5708dfd4": {
+    "_id": "6b095c03c8c680aa5708dfd4",
+    "_name": "OldRussianWall",
+    "_parent": "67373f1e5a5ee73f2a081baf",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "OldRussianWall",
+      "Name": "OldRussianWall",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "OldRussianWall",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/walls/wall_old_russian.bundle",
+        "rcid": ""
+      },
+      "HideGarbage": true
+    }
+  },
+  "6b0710462a1296b24701a748": {
+    "_id": "6b0710462a1296b24701a748",
+    "_name": "UntarAbandonedWall",
+    "_parent": "67373f1e5a5ee73f2a081baf",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "UntarAbandonedWall",
+      "Name": "UntarAbandonedWall",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "UntarAbandonedWall",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/walls/wall_untar_abandoned.bundle",
+        "rcid": ""
+      },
+      "HideGarbage": true
+    }
+  },
+  "6b07102365069c457d0dab15": {
+    "_id": "6b07102365069c457d0dab15",
+    "_name": "UntarWall",
+    "_parent": "67373f1e5a5ee73f2a081baf",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "UntarWall",
+      "Name": "UntarWall",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "UntarWall",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "assets/content/location_objects/00_hideout/prefabs/customization/walls/wall_untar.bundle",
+        "rcid": ""
+      },
+      "HideGarbage": true
+    }
+  },
+  "6ad5f7dd3996765a39075dc7": {
+    "_id": "6ad5f7dd3996765a39075dc7",
+    "_name": "bear_kit_lower_triada_tko3",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_kit_lower_triada_tko3",
+      "Name": "bear_kit_lower_triada_tko3",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "/catalog-item/6b226afea4690078ec47ab58?pageId=6a1c99825c6a7bf33a5499a4",
+      "ShortName": "bear_kit_lower_triada_tko3",
+      "Side": [
+        "Bear"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "DisableForMannequin": false,
+      "Feet": "6ad5f746a214238a8a0a4e21"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "6b0edac2ddac4a0e3e03037f": {
+    "_id": "6b0edac2ddac4a0e3e03037f",
+    "_name": "pmc_kit_lower_canadian",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_kit_lower_canadian",
+      "Name": "pmc_kit_lower_canadian",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_kit_lower_canadian",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "DisableForMannequin": false,
+      "Feet": "6b0eda603014f981de07e9e8"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "6b0ec13bcd0527717a0d2a1b": {
+    "_id": "6b0ec13bcd0527717a0d2a1b",
+    "_name": "pmc_kit_lower_equalizer",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_kit_lower_equalizer",
+      "Name": "pmc_kit_lower_equalizer",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_kit_lower_equalizer",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "DisableForMannequin": false,
+      "Feet": "6b0ec0bdcd0527717a0d2a15"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "6b057336307a9a75940ba00c": {
+    "_id": "6b057336307a9a75940ba00c",
+    "_name": "pmc_kit_lower_veteran",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_kit_lower_veteran",
+      "Name": "pmc_kit_lower_veteran",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_kit_lower_veteran",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "DisableForMannequin": false,
+      "Feet": "6b0428e9ee2b6c068b0f1982"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "6adf4955756d1ada390d8c85": {
+    "_id": "6adf4955756d1ada390d8c85",
+    "_name": "usec_kit_lower_enduring",
+    "_parent": "5cd944d01388ce000a659df9",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "usec_kit_lower_enduring",
+      "Name": "usec_kit_lower_enduring",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "/catalog-item/6b2256bd0fe21b9ca5dd57e2?pageId=6a1c99825c6a7bf33a5499a4",
+      "ShortName": "usec_kit_lower_enduring",
+      "Side": [
+        "Usec"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "DisableForMannequin": false,
+      "Feet": "6adf48bea27cf1f17d05c602"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "6b06cd05f5bfd205a20043b0": {
+    "_id": "6b06cd05f5bfd205a20043b0",
+    "_name": "bear_fleece_grade2",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_fleece_grade2",
+      "Name": "bear_fleece_grade2",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "/catalog-item/69c4053832fe5cd8cac32d9f?pageId=6a1c7482fd42cc88d7e32e0c",
+      "ShortName": "bear_fleece_grade2",
+      "Side": [
+        "Bear"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "Body": "6afeecc8acce8cec9505e9ec",
+      "Hands": "6b0693d6307a9a75940ba039"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "6ad5f7b6b73b7594a1012d92": {
+    "_id": "6ad5f7b6b73b7594a1012d92",
+    "_name": "bear_kit_upper_triada_tko3",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "bear_kit_upper_triada_tko3",
+      "Name": "bear_kit_upper_triada_tko3",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "/catalog-item/6b226a13db8a69c9cf8dbcc3?pageId=6a1c7482fd42cc88d7e32e0c",
+      "ShortName": "bear_kit_upper_triada_tko3",
+      "Side": [
+        "Bear"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "Body": "6ad5f713a214238a8a0a4e1d",
+      "Hands": "6ad5f767a214238a8a0a4e25"
+    },
+    "_proto": "5cd946231388ce000d572fe3"
+  },
+  "6b06ccd42b2ebb72f00a5c93": {
+    "_id": "6b06ccd42b2ebb72f00a5c93",
+    "_name": "pmc_arena_fleece_grade1_forest_green",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_arena_fleece_grade1_forest_green",
+      "Name": "pmc_arena_fleece_grade1_forest_green",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_arena_fleece_grade1_forest_green",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6afeec816e23b47cfd0223bc",
+      "Hands": "6b0693a90074276067085bb6"
+    }
+  },
+  "6b06cc9c5875b98fe90f68a9": {
+    "_id": "6b06cc9c5875b98fe90f68a9",
+    "_name": "pmc_arena_fleece_grade1_green_grey",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_arena_fleece_grade1_green_grey",
+      "Name": "pmc_arena_fleece_grade1_green_grey",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_arena_fleece_grade1_green_grey",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6afeec97c75b99d50604196b",
+      "Hands": "6b06938e079e3572810044e1"
+    }
+  },
+  "6b06cd965875b98fe90f68b4": {
+    "_id": "6b06cd965875b98fe90f68b4",
+    "_name": "pmc_arena_fleece_grade3_black_gray",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_arena_fleece_grade3_black_gray",
+      "Name": "pmc_arena_fleece_grade3_black_gray",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_arena_fleece_grade3_black_gray",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [],
+      "Body": "6b03fa1157dcc6066a072970",
+      "Hands": "6b0693fc307a9a75940ba03d"
+    }
+  },
+  "6b0edadf0d848dfe790c0213": {
+    "_id": "6b0edadf0d848dfe790c0213",
+    "_name": "pmc_kit_upper_canadian",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_kit_upper_canadian",
+      "Name": "pmc_kit_upper_canadian",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_kit_upper_canadian",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6b0eda2fcd0527717a0d2a3f",
+      "Hands": "6b0eda9dcd0527717a0d2a45"
+    }
+  },
+  "6b0ec165ddac4a0e3e030348": {
+    "_id": "6b0ec165ddac4a0e3e030348",
+    "_name": "pmc_kit_upper_equalizer",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_kit_upper_equalizer",
+      "Name": "pmc_kit_upper_equalizer",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_kit_upper_equalizer",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6b0ec092cd0527717a0d2a12",
+      "Hands": "6b0ec10bd18e3df3040688c2"
+    }
+  },
+  "6b05737b079e3572810044c2": {
+    "_id": "6b05737b079e3572810044c2",
+    "_name": "pmc_kit_upper_veteran",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "pmc_kit_upper_veteran",
+      "Name": "pmc_kit_upper_veteran",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "pmc_kit_upper_veteran",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "Game": [
+        "arena",
+        "regular"
+      ],
+      "Body": "6b055f183b37bd6f3e01675a",
+      "Hands": "6b0562a6a3304b97f0027233"
+    }
+  },
+  "6b06cd3af5bfd205a20043b4": {
+    "_id": "6b06cd3af5bfd205a20043b4",
+    "_name": "usec_fleece_grade2",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "usec_fleece_grade2",
+      "Name": "usec_fleece_grade2",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "",
+      "ShortName": "usec_fleece_grade2",
+      "Side": [
+        "Usec"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "Body": "6afeece2acce8cec9505e9f0",
+      "Hands": "6b0693e80074276067085bbb"
+    },
+    "_proto": "5cde9ec17d6c8b04723cf479"
+  },
+  "6adf4939a27cf1f17d05c609": {
+    "_id": "6adf4939a27cf1f17d05c609",
+    "_name": "usec_kit_upper_enduring",
+    "_parent": "5cd944ca1388ce03a44dc2a4",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "usec_kit_upper_enduring",
+      "Name": "usec_kit_upper_enduring",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [
+        "eod_tue_edition",
+        "unheard_edition",
+        "unheard_steam_edition"
+      ],
+      "ShopCustomizationUrl": "/catalog-item/6b21616a59d97afa7c6f157c?pageId=6a1c7482fd42cc88d7e32e0c",
+      "ShortName": "usec_kit_upper_enduring",
+      "Side": [
+        "Usec"
+      ],
+      "Game": [
+        "regular",
+        "arena"
+      ],
+      "Body": "6adf489da27cf1f17d05c5fe",
+      "Hands": "6adf48fd98ccdaef2306c6b8"
+    },
+    "_proto": "5cde9ec17d6c8b04723cf479"
+  },
+  "6b1bb10a6d1f80000a0d583e": {
+    "_id": "6b1bb10a6d1f80000a0d583e",
+    "_name": "EnvUI_Season_S02_Untar01",
+    "_parent": "67584ea0ff58ff0e7909e435",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "EnvUI_Season_S02_Untar01",
+      "Name": "EnvUI_Season_S02_Untar01",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "EnvUI_Season_S02_Untar01",
+      "Side": [
+        "Savage",
+        "Bear",
+        "Usec"
+      ],
+      "EnvironmentUIType": "Season02UNTAR01EnvironmentUiType",
+      "HiddenByDefault": false
+    }
+  },
+  "6b1bb1246d1f80000a0d5841": {
+    "_id": "6b1bb1246d1f80000a0d5841",
+    "_name": "EnvUI_Season_S02_Untar02",
+    "_parent": "67584ea0ff58ff0e7909e435",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "EnvUI_Season_S02_Untar02",
+      "Name": "EnvUI_Season_S02_Untar02",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "EnvUI_Season_S02_Untar02",
+      "Side": [
+        "Savage",
+        "Bear",
+        "Usec"
+      ],
+      "EnvironmentUIType": "Season02UNTAR02EnvironmentUiType",
+      "HiddenByDefault": false
+    }
+  },
+  "6b1bb1374163ba53b00ef049": {
+    "_id": "6b1bb1374163ba53b00ef049",
+    "_name": "EnvUI_Season_S02_EndOfLine",
+    "_parent": "67584ea0ff58ff0e7909e435",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "EnvUI_Season_S02_EndOfLine",
+      "Name": "EnvUI_Season_S02_EndOfLine",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "EnvUI_Season_S02_EndOfLine",
+      "Side": [
+        "Savage",
+        "Bear",
+        "Usec"
+      ],
+      "EnvironmentUIType": "Season02EndOfLineEnvironmentUiType",
+      "HiddenByDefault": false
+    }
+  },
+  "6b17d07d6724d006e60149c9": {
+    "_id": "6b17d07d6724d006e60149c9",
+    "_name": "Boss_Povodyr",
+    "_parent": "5fc100cf95572123ae738483",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Boss_Povodyr",
+      "Name": "Boss_Povodyr",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Boss_Povodyr",
+      "Side": [
+        "Savage"
+      ],
+      "IsNotRandom": true,
+      "Prefab": "Boss_Povodyr"
+    },
+    "_proto": "5fc100cf95572123ae738483"
+  },
+  "6b17d14f8fc45ba6dc097e36": {
+    "_id": "6b17d14f8fc45ba6dc097e36",
+    "_name": "Boss_Povodyr_Follower",
+    "_parent": "5fc100cf95572123ae738483",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Boss_Povodyr_Follower",
+      "Name": "Boss_Povodyr_Follower",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Boss_Povodyr_Follower",
+      "Side": [
+        "Savage"
+      ],
+      "IsNotRandom": true,
+      "Prefab": "Boss_Povodyr_Follower"
+    },
+    "_proto": "5fc100cf95572123ae738483"
+  },
+  "6b17d12f321a53c79501eece": {
+    "_id": "6b17d12f321a53c79501eece",
+    "_name": "Boss_Povodyr_Phantom",
+    "_parent": "5fc100cf95572123ae738483",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Boss_Povodyr_Phantom",
+      "Name": "Boss_Povodyr_Phantom",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Boss_Povodyr_Phantom",
+      "Side": [
+        "Savage"
+      ],
+      "IsNotRandom": true,
+      "Prefab": "Boss_Povodyr_Phantom"
+    },
+    "_proto": "5fc100cf95572123ae738483"
+  },
+  "6b279ea96739007b440bbeca": {
+    "_id": "6b279ea96739007b440bbeca",
+    "_name": "BeanPose",
+    "_parent": "675ff48ce8d2356707079617",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "",
+      "Name": "",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "MannequinPoseName": "bean"
+    },
+    "_proto": "675ff48ce8d2356707079617"
+  },
+  "6b279ece6e2bce8ad90f2b29": {
+    "_id": "6b279ece6e2bce8ad90f2b29",
+    "_name": "MaskPose",
+    "_parent": "675ff48ce8d2356707079617",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "",
+      "Name": "",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "",
+      "Side": [
+        "Usec",
+        "Bear"
+      ],
+      "HiddenByDefault": false,
+      "MannequinPoseName": "mask"
+    },
+    "_proto": "675ff48ce8d2356707079617"
+  },
+  "6b279f8a42c5f04e3f01adca": {
+    "_id": "6b279f8a42c5f04e3f01adca",
+    "_name": "Wheel_smitt_Pose",
+    "_parent": "675ff48ce8d2356707079617",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "",
+      "Name": "",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "HiddenByDefault": false,
+      "MannequinPoseName": "wheel_smitt"
+    },
+    "_proto": "675ff48ce8d2356707079617"
+  },
+  "6b0812ebb130ecfcb50333b7": {
+    "_id": "6b0812ebb130ecfcb50333b7",
+    "_name": "TargetGuy",
+    "_parent": "67373f330eca6e03ab0d5394",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "TargetGuy",
+      "Name": "TargetGuy",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "TargetGuy",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "",
+        "rcid": "TargetGuy"
+      }
+    }
+  },
+  "6b08117cedf796158f0d41f4": {
+    "_id": "6b08117cedf796158f0d41f4",
+    "_name": "TargetHeart",
+    "_parent": "67373f330eca6e03ab0d5394",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "TargetHeart",
+      "Name": "TargetHeart",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "TargetHeart",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "",
+        "rcid": "TargetHeart"
+      }
+    }
+  },
+  "6b081299b5ee1d1cd20b319e": {
+    "_id": "6b081299b5ee1d1cd20b319e",
+    "_name": "TargetHostage",
+    "_parent": "67373f330eca6e03ab0d5394",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "TargetHostage",
+      "Name": "TargetHostage",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "TargetHostage",
+      "Side": [
+        "Bear",
+        "Usec"
+      ],
+      "HiddenByDefault": false,
+      "AssetPath": {
+        "path": "",
+        "rcid": "TargetHostage"
+      }
+    }
+  },
+  "6b1fbfc43251c69eaf0e32ae": {
+    "_id": "6b1fbfc43251c69eaf0e32ae",
+    "_name": "Untar_1",
+    "_parent": "5fc100cf95572123ae738483",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Untar_1",
+      "Name": "Untar_1",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Untar_1",
+      "Side": [
+        "Savage"
+      ],
+      "IsNotRandom": true,
+      "Prefab": "Untar_1"
+    },
+    "_proto": "5fc100cf95572123ae738483"
+  },
+  "6b1fc00793ab1173e40a9d12": {
+    "_id": "6b1fc00793ab1173e40a9d12",
+    "_name": "Untar_2",
+    "_parent": "5fc100cf95572123ae738483",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Untar_2",
+      "Name": "Untar_2",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Untar_2",
+      "Side": [
+        "Savage"
+      ],
+      "IsNotRandom": true,
+      "Prefab": "Untar_2"
+    },
+    "_proto": "5fc100cf95572123ae738483"
+  },
+  "6b1fc02473c4fb2c860c0574": {
+    "_id": "6b1fc02473c4fb2c860c0574",
+    "_name": "Untar_3",
+    "_parent": "5fc100cf95572123ae738483",
+    "_type": "Item",
+    "_props": {
+      "AvailableAsDefault": false,
+      "Description": "Untar_3",
+      "Name": "Untar_3",
+      "ProfileVersions": [],
+      "ProfileVersionsIgnoresSide": [],
+      "ShopCustomizationUrl": "",
+      "ShortName": "Untar_3",
+      "Side": [
+        "Savage"
+      ],
+      "IsNotRandom": true,
+      "Prefab": "Untar_3"
+    },
+    "_proto": "5fc100cf95572123ae738483"
+  }
+}

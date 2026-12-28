@@ -1,0 +1,35 @@
+{
+  "items_buy": {
+    "category": [],
+    "id_list": [
+      "6b08042fe5dcda6c9c0fc8fc",
+      "6b08046322775665db0d2543",
+      "6ae1df856a31ff35ce07edbc"
+    ]
+  },
+  "items_buy_prohibited": {
+    "category": [],
+    "id_list": [
+      "6aede7f459cabf487f9259ad",
+      "6aede7f3179ad57c2e08dc67",
+      "6aede7f52510c33996f99bd6",
+      "6aede7f6c40bc141ae6e05f8",
+      "6aede7f7493dd60fdd6aec84",
+      "6aede7f80d6d8715ffecbd7d",
+      "6aede7f95a386fe500765966",
+      "6aede7fa93dc8cb89cdfb5df",
+      "6b0401d8f347231bd00ef03e",
+      "6b0401f73f58d399500f8493",
+      "6b040218f0ca0514be019121",
+      "6b040194c45e27d0a609a45f",
+      "6b040151288249de14023529",
+      "6b0401b127ce56db5b00e053",
+      "6b1eecc5891b90f78e02ba69",
+      "6b1ee1fec5f32a044908fe95",
+      "6b224d374527311f79d8a0b3",
+      "6b224d374527311f79d8a0b4",
+      "6b256de4f6f3c604c6088dcf",
+      "6b20005ec865c046c9fc8c92"
+    ]
+  }
+}

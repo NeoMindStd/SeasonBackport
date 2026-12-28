@@ -1,0 +1,174 @@
+{
+  "Banners": [
+    {
+      "id": "67d1ac822b87c1a5a30e5ae8",
+      "pic": {
+        "path": "banners/banner_Ground_Zero.jpg",
+        "rcid": "",
+        "file": "banner_Ground_Zero.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b23f457b2f08bf05d0425c4",
+      "pic": {
+        "path": "banners/Banner_UNTAR_Mission.jpg",
+        "rcid": "",
+        "file": "Banner_UNTAR_Mission.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a609ac4f58fcc8978057b75",
+      "pic": {
+        "path": "banners/banner_scav_dontshutovich.jpg",
+        "rcid": "",
+        "file": "banner_scav_dontshutovich.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "6a609acf5cc248b1670be7aa",
+      "pic": {
+        "path": "banners/6a60a0c7d6e55302580ed970.jpg",
+        "rcid": "",
+        "file": "6a60a0c7d6e55302580ed970.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "5807bfe124597742a92e0a4c",
+      "pic": {
+        "path": "banners/Banner_TarkovCity.jpg",
+        "rcid": "",
+        "file": "Banner_TarkovCity.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5803a58524597710ca36fcb2",
+      "pic": {
+        "path": "banners/Banner_Terragroup.jpg",
+        "rcid": "",
+        "file": "Banner_Terragroup.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5807c3f124597746bf2db2ce",
+      "pic": {
+        "path": "banners/Banner_SCAVS.jpg",
+        "rcid": "",
+        "file": "Banner_SCAVS.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5464e0454bdc2d06708b4567",
+      "pic": {
+        "path": "banners/Banner_BEAR.jpg",
+        "rcid": "",
+        "file": "Banner_BEAR.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5464e0404bdc2d2a708b4567",
+      "pic": {
+        "path": "banners/Banner_USEC.jpg",
+        "rcid": "usec",
+        "file": "Banner_USEC.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "GpsDefaultExit": true,
+      "Name": "Unity_free_exit"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "Nakatani_stairs_free_exit"
+    }
+  ],
+  "GpsAvailable": true,
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "6a3182dc6cd8de21cf0a3a7d",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f95a386fe500765966",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a3182b72fd891345e047eef",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f80d6d8715ffecbd7d",
+      "Value": 4
+    },
+    {
+      "TemplateId": "634959225289190e5e773b3b",
+      "Value": 6
+    }
+  ],
+  "scavExits": [
+    {
+      "Name": "Nakatani_stairs_free_exit",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Unity_free_exit",
+      "ExfiltrationTime": 8
+    }
+  ],
+  "SpawnPointParams": [
+    {
+      "Id": "14fe5ae5-cb3a-443f-b063-7e2675341190",
+      "Position": {
+        "x": 141.5868,
+        "y": 22.745821,
+        "z": 253.935822
+      }
+    }
+  ]
+}

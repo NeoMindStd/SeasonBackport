@@ -1,0 +1,92 @@
+{
+  "bosses": [
+    "bossPovadyr"
+  ],
+  "currencyStackSize": {
+    "bosspovadyr": {
+      "5696686a4bdc2da3298b456a": {
+        "2500": 90,
+        "3000": 84,
+        "3500": 86,
+        "4000": 83,
+        "4500": 81,
+        "5000": 101
+      },
+      "569668774bdc2da2298b4568": {
+        "2500": 175,
+        "3000": 194,
+        "3500": 174,
+        "4000": 147,
+        "4500": 151,
+        "5000": 165
+      }
+    }
+  },
+  "durability": {
+    "botDurabilities": {
+      "bosspovadyr": {
+        "armor": {
+          "maxDelta": 0,
+          "minDelta": 0,
+          "minLimitPercent": 100
+        },
+        "weapon": {
+          "highestMax": 100,
+          "lowestMax": 100,
+          "maxDelta": 0,
+          "minDelta": 0,
+          "minLimitPercent": 100
+        }
+      }
+    }
+  },
+  "equipment": {
+    "bosspovadyr": {
+      "faceShieldIsActiveChancePercent": 100,
+      "forceOnlyArmoredRigWhenNoArmor": true,
+      "forceStock": true,
+      "laserIsActiveChancePercent": 0,
+      "lightIsActiveDayChancePercent": 0,
+      "lightIsActiveNightChancePercent": 0,
+      "nvgIsActiveChanceDayPercent": 0,
+      "nvgIsActiveChanceNightPercent": 0
+    },
+    "followerpovadyr": {
+      "faceShieldIsActiveChancePercent": 100,
+      "forceOnlyArmoredRigWhenNoArmor": false,
+      "forceStock": true,
+      "laserIsActiveChancePercent": 0,
+      "lightIsActiveDayChancePercent": 0,
+      "lightIsActiveNightChancePercent": 0,
+      "nvgIsActiveChanceDayPercent": 100,
+      "nvgIsActiveChanceNightPercent": 100
+    },
+    "followerpovadyrphantom": {
+      "faceShieldIsActiveChancePercent": 100,
+      "forceOnlyArmoredRigWhenNoArmor": false,
+      "forceStock": true,
+      "laserIsActiveChancePercent": 0,
+      "lightIsActiveDayChancePercent": 0,
+      "lightIsActiveNightChancePercent": 0,
+      "nvgIsActiveChanceDayPercent": 100,
+      "nvgIsActiveChanceNightPercent": 100
+    }
+  },
+  "guaranteedLoot": {
+    "bosspovadyr": {
+      "6b0cdddbc894c2293f00fe40": 71,
+      "6b1054ec890e372afd0ae56f": 100,
+      "6b0845d2e75ad38c4d093c41": 100
+    }
+  },
+  "itemSpawnLimits": {
+    "bosspovadyr": {},
+    "followerpovadyr": {},
+    "followerpovadyrphantom": {}
+  },
+  "presetBatch": {
+    "bossPovadyr": 5,
+    "followerPovadyr": 10,
+    "followerPovadyrPhantom": 10
+  }
+}

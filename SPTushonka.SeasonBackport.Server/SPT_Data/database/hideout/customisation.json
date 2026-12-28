@@ -1,0 +1,434 @@
+{
+  "globals": [
+    {
+      "id": "6b06f4eb2e84f06e24f715a0",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b19594e72eab5eef6d3daec",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "wall",
+      "index": 0,
+      "systemName": "Wall_Germany",
+      "isEnabled": true,
+      "itemId": "6b06f495604cc5a1b404aa1c"
+    },
+    {
+      "id": "6b06f56b7ab45c31b26fa3ba",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b195952c323655e881cef83",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "ceiling",
+      "index": 0,
+      "systemName": "Ceiling_Germany",
+      "isEnabled": true,
+      "itemId": "6b06f4251c5edb2d6d043b07"
+    },
+    {
+      "id": "6b06f59cc58f3c686c64a0c8",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b195955dd0ed01e70558652",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "floor",
+      "index": 0,
+      "systemName": "Floor_Germany",
+      "isEnabled": true,
+      "itemId": "6b06f473541c273acd0e789c"
+    },
+    {
+      "id": "6b0710b69946e4320521d8f6",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b1b1d8942a3c33e1644e62d",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "ceiling",
+      "index": 0,
+      "systemName": "Ceiling_untar",
+      "isEnabled": true,
+      "itemId": "6b070faeb635c7e99c0ecc2e"
+    },
+    {
+      "id": "6b0710fd8dc4fd373723186d",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b1b1d8e5ac0282005f95546",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "floor",
+      "index": 0,
+      "systemName": "Floor_untar",
+      "isEnabled": true,
+      "itemId": "6b070ffba5cd6a65950b0724"
+    },
+    {
+      "id": "6b0711285f93d0e89e21722e",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b1b1d927b65877e7374b393",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "wall",
+      "index": 0,
+      "systemName": "Wall_untar_abandoned",
+      "isEnabled": true,
+      "itemId": "6b0710462a1296b24701a748"
+    },
+    {
+      "id": "6b071148549554a8fde43606",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b1b1d9615862d482e108995",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "wall",
+      "index": 0,
+      "systemName": "Wall_untar",
+      "isEnabled": true,
+      "itemId": "6b07102365069c457d0dab15"
+    },
+    {
+      "id": "6b095c859525c7be68fdd038",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b1959404d00a8ca815ffd28",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "wall",
+      "index": 0,
+      "systemName": "Wall_Old_Russian",
+      "isEnabled": true,
+      "itemId": "6b095c03c8c680aa5708dfd4"
+    },
+    {
+      "id": "6b095cdddf238f72ca730ff9",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b19593bf631a577df345aeb",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "floor",
+      "index": 0,
+      "systemName": "Floor_Old_Russian",
+      "isEnabled": true,
+      "itemId": "6b095ba219685ffd870eb95f"
+    },
+    {
+      "id": "6b095d1bec5f5d275ce3c5e6",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b1959496f6ccba90076a052",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "ceiling",
+      "index": 0,
+      "systemName": "Ceiling_Old_Russian",
+      "isEnabled": true,
+      "itemId": "6b095b125848c2e7a004ff2c"
+    },
+    {
+      "id": "6b08125670932a32c46b8430",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b227c6d686c4c97220b5b7d",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "shootingRangeMark",
+      "index": 0,
+      "systemName": "Target_Heart",
+      "isEnabled": true,
+      "itemId": "6b08117cedf796158f0d41f4"
+    },
+    {
+      "id": "6b0812aad0fa08e12cbe0329",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b227c6d686c4c97220b5b7e",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "shootingRangeMark",
+      "index": 0,
+      "systemName": "Target_Hostage",
+      "isEnabled": true,
+      "itemId": "6b081299b5ee1d1cd20b319e"
+    },
+    {
+      "id": "6b08130fab65b5256d4ba223",
+      "conditions": [
+        {
+          "index": 0,
+          "dynamicLocale": false,
+          "visibilityConditions": [],
+          "globalQuestCounterId": "",
+          "parentId": "",
+          "dialogId": null,
+          "entryPoint": null,
+          "fromTraderId": null,
+          "id": "6b227c6d686c4c97220b5b7c",
+          "props": {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "entryPoint": null,
+            "dialogId": null,
+            "fromTraderId": null
+          },
+          "questNoteId": null,
+          "conditionType": "Block"
+        }
+      ],
+      "type": "shootingRangeMark",
+      "index": 0,
+      "systemName": "Target_Guy",
+      "isEnabled": true,
+      "itemId": "6b0812ebb130ecfcb50333b7"
+    }
+  ],
+  "slots": []
+}

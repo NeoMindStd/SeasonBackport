@@ -1,0 +1,209 @@
+{
+  "containersGroups": {
+    "BagSport_N13_2_custom": {
+      "minContainers": 0,
+      "maxContainers": 3
+    },
+    "LOOTABLE4": {
+      "minContainers": 2,
+      "maxContainers": 6
+    },
+    "WeapnoBox_N16_2_custom": {
+      "minContainers": 0,
+      "maxContainers": 3
+    },
+    "meds1": {
+      "minContainers": 7,
+      "maxContainers": 10
+    },
+    "supplyBoxMedicine_N2_2_custom": {
+      "minContainers": 0,
+      "maxContainers": 1
+    }
+  },
+  "containers": {
+    "container_2nd_Season_Customs_TMP_00000": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00000": {
+      "groupId": "supplyBoxMedicine_N2_2_custom"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00004": {
+      "groupId": "supplyBoxMedicine_N2_2_custom"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00006": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00007": {
+      "groupId": "meds1"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00008": {
+      "groupId": "WeapnoBox_N16_2_custom"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00010": {
+      "groupId": "BagSport_N13_2_custom"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00012": {
+      "groupId": "WeapnoBox_N16_2_custom"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00015": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00016": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00017": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00018": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00019": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00020": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00021": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00022": {
+      "groupId": ""
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00023": {
+      "groupId": "BagSport_N13_2_custom"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00024": {
+      "groupId": ""
+    },
+    "container_EmptyScene_00000": {
+      "groupId": ""
+    },
+    "container_EmptyScene_00001": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00428": {
+      "groupId": "office_ind1"
+    },
+    "container_custom_DesignStuff_00429": {
+      "groupId": "office_ind1"
+    },
+    "container_custom_DesignStuff_00430": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00431": {
+      "groupId": "meds1"
+    },
+    "container_custom_DesignStuff_00432": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00433": {
+      "groupId": "WeapnoBox_N16_2_custom"
+    },
+    "container_custom_DesignStuff_00434": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00435": {
+      "groupId": "LOOTABLE4"
+    },
+    "container_custom_DesignStuff_00436": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00437": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00438": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00439": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00442": {
+      "groupId": "BagSport_N13_2_custom"
+    },
+    "container_custom_DesignStuff_00443": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00445": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00446": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00447": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00448": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00449": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00450": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00451": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00452": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00453": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00454": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00455": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00456": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00457": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00458": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00459": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00460": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00461": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00462": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00463": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00464": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00465": {
+      "groupId": ""
+    },
+    "container_custom_DesignStuff_00466": {
+      "groupId": ""
+    },
+    "container_custom_Scripts_00000": {
+      "groupId": ""
+    },
+    "container_custom_Scripts_00001": {
+      "groupId": ""
+    },
+    "container_custom_Scripts_00002": {
+      "groupId": ""
+    },
+    "container_custom_Scripts_00003": {
+      "groupId": ""
+    },
+    "container_custom_Scripts_00004": {
+      "groupId": ""
+    }
+  }
+}

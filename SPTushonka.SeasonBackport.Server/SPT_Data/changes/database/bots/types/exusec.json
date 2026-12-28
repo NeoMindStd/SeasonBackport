@@ -1,0 +1,23 @@
+{
+  "inventory": {
+    "Ammo": {
+      "Caliber57x28": {
+        "6b1fb529d53f2e7531055d06": 1,
+        "5cc80f8fe4a949033b0224a2": null
+      }
+    },
+    "items": {
+      "Backpack": {
+        "6b165187f7ad8b47700d15ad": 2,
+        "6b180a2a9c83d303e40789ce": 2,
+        "6b180a7118ee0bbfb80de505": 2,
+        "6b1755fd632d517d6c016fe4": 2,
+        "6b168e9ab43390c36b0b18d3": 2
+      },
+      "SecuredContainer": {
+        "6b1fb529d53f2e7531055d06": 3761,
+        "5cc80f8fe4a949033b0224a2": null
+      }
+    }
+  }
+}

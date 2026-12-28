@@ -1,0 +1,1510 @@
+{
+  "staticWeapons": [],
+  "staticContainers": [
+    {
+      "probability": 0.519,
+      "template": {
+        "Id": "container_2nd_Season_EvgeniySimonov_TMP_00000",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6156a0cf24ea6aacf45",
+        "Items": [
+          {
+            "_id": "6a4dd6156a0cf24ea6aacf45",
+            "_tpl": "5909d45286f77465a8136dc6",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.636,
+      "template": {
+        "Id": "container_2nd_Season_NikitaEgorenkov_TMP_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6156f3b789244a4f5ab",
+        "Items": [
+          {
+            "_id": "6a4dd6156f3b789244a4f5ab",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.634,
+      "template": {
+        "Id": "container_2nd_Season_NikitaEgorenkov_TMP_00002",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61524872dce2915c70d",
+        "Items": [
+          {
+            "_id": "6a4dd61524872dce2915c70d",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.609,
+      "template": {
+        "Id": "container_2nd_Season_NikitaEgorenkov_TMP_00003",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61517732f380d747c61",
+        "Items": [
+          {
+            "_id": "6a4dd61517732f380d747c61",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.633,
+      "template": {
+        "Id": "container_2nd_Season_main_00000",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615f6c33e0a9f5082d7",
+        "Items": [
+          {
+            "_id": "6a4dd615f6c33e0a9f5082d7",
+            "_tpl": "5909d45286f77465a8136dc6",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.599,
+      "template": {
+        "Id": "container_2nd_Season_main_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61540b10a59e8fc6bec",
+        "Items": [
+          {
+            "_id": "6a4dd61540b10a59e8fc6bec",
+            "_tpl": "578f87ad245977356274f2cc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.615,
+      "template": {
+        "Id": "container_2nd_Season_main_00002",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61551140f9207748d44",
+        "Items": [
+          {
+            "_id": "6a4dd61551140f9207748d44",
+            "_tpl": "578f8778245977358849a9b5",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.609,
+      "template": {
+        "Id": "container_2nd_Season_main_00003",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615dd2039a0638c48f9",
+        "Items": [
+          {
+            "_id": "6a4dd615dd2039a0638c48f9",
+            "_tpl": "5909d45286f77465a8136dc6",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.638,
+      "template": {
+        "Id": "container_2nd_Season_main_00004",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615328d46e952c52f13",
+        "Items": [
+          {
+            "_id": "6a4dd615328d46e952c52f13",
+            "_tpl": "578f87ad245977356274f2cc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.603,
+      "template": {
+        "Id": "container_2nd_Season_main_00005",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615d1c41b546da92c7c",
+        "Items": [
+          {
+            "_id": "6a4dd615d1c41b546da92c7c",
+            "_tpl": "5909d36d86f774660f0bb900",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.627,
+      "template": {
+        "Id": "container_2nd_Season_main_00006",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615551d26be2fe56dae",
+        "Items": [
+          {
+            "_id": "6a4dd615551d26be2fe56dae",
+            "_tpl": "578f87a3245977356274f2cb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_EmptyScene_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615bfe381a4ff6a1eed",
+        "Items": [
+          {
+            "_id": "6a4dd615bfe381a4ff6a1eed",
+            "_tpl": "6b2115cec78c3dbfcb01e3ef",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.751,
+      "template": {
+        "Id": "season_container_ProfileEditor_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615ee6803c881622322",
+        "Items": [
+          {
+            "_id": "6a4dd615ee6803c881622322",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.602,
+      "template": {
+        "Id": "container_woods_design_stuff_00331",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615bd96acf3349acf78",
+        "Items": [
+          {
+            "_id": "6a4dd615bd96acf3349acf78",
+            "_tpl": "5909d45286f77465a8136dc6",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.601,
+      "template": {
+        "Id": "container_woods_design_stuff_00332",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61533c8857cc6ab24ff",
+        "Items": [
+          {
+            "_id": "6a4dd61533c8857cc6ab24ff",
+            "_tpl": "5909d24f86f77466f56e6855",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.622,
+      "template": {
+        "Id": "container_woods_design_stuff_00333",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615c84a752fc6e47d59",
+        "Items": [
+          {
+            "_id": "6a4dd615c84a752fc6e47d59",
+            "_tpl": "5909d7cf86f77470ee57d75a",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.594,
+      "template": {
+        "Id": "container_woods_design_stuff_00334",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615acc1f1a165cfbd71",
+        "Items": [
+          {
+            "_id": "6a4dd615acc1f1a165cfbd71",
+            "_tpl": "5909d50c86f774659e6aaebe",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.605,
+      "template": {
+        "Id": "container_woods_design_stuff_00335",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61541880c2fc7362f23",
+        "Items": [
+          {
+            "_id": "6a4dd61541880c2fc7362f23",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.626,
+      "template": {
+        "Id": "container_woods_design_stuff_00336",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615a04621b381c59e2d",
+        "Items": [
+          {
+            "_id": "6a4dd615a04621b381c59e2d",
+            "_tpl": "5909e4b686f7747f5b744fa4",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.622,
+      "template": {
+        "Id": "container_woods_design_stuff_00337",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615adef6a0d57af01e1",
+        "Items": [
+          {
+            "_id": "6a4dd615adef6a0d57af01e1",
+            "_tpl": "5909e4b686f7747f5b744fa4",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.642,
+      "template": {
+        "Id": "container_woods_design_stuff_00338",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615cc23e20612cb9b60",
+        "Items": [
+          {
+            "_id": "6a4dd615cc23e20612cb9b60",
+            "_tpl": "5909e4b686f7747f5b744fa4",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.601,
+      "template": {
+        "Id": "container_woods_design_stuff_00339",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615f8b600eb9f6c0500",
+        "Items": [
+          {
+            "_id": "6a4dd615f8b600eb9f6c0500",
+            "_tpl": "5909e4b686f7747f5b744fa4",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.625,
+      "template": {
+        "Id": "container_woods_design_stuff_00340",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615df0211edc92fd1c4",
+        "Items": [
+          {
+            "_id": "6a4dd615df0211edc92fd1c4",
+            "_tpl": "5909e4b686f7747f5b744fa4",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.608,
+      "template": {
+        "Id": "container_woods_design_stuff_00341",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61599e11331e71c4f4f",
+        "Items": [
+          {
+            "_id": "6a4dd61599e11331e71c4f4f",
+            "_tpl": "5909d24f86f77466f56e6855",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.609,
+      "template": {
+        "Id": "container_woods_design_stuff_00342",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615ca0bb899ae8372a8",
+        "Items": [
+          {
+            "_id": "6a4dd615ca0bb899ae8372a8",
+            "_tpl": "5909d45286f77465a8136dc6",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.617,
+      "template": {
+        "Id": "container_woods_design_stuff_00343",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61570a24e8ce6e4682d",
+        "Items": [
+          {
+            "_id": "6a4dd61570a24e8ce6e4682d",
+            "_tpl": "578f87ad245977356274f2cc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.615,
+      "template": {
+        "Id": "container_woods_design_stuff_00344",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615e9277b46380d907a",
+        "Items": [
+          {
+            "_id": "6a4dd615e9277b46380d907a",
+            "_tpl": "578f87ad245977356274f2cc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.633,
+      "template": {
+        "Id": "container_woods_design_stuff_00345",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6153bcc90892dd0648d",
+        "Items": [
+          {
+            "_id": "6a4dd6153bcc90892dd0648d",
+            "_tpl": "5909d50c86f774659e6aaebe",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.619,
+      "template": {
+        "Id": "container_woods_design_stuff_00346",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61515793c2c8583c5fa",
+        "Items": [
+          {
+            "_id": "6a4dd61515793c2c8583c5fa",
+            "_tpl": "5909d24f86f77466f56e6855",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.601,
+      "template": {
+        "Id": "container_woods_design_stuff_00347",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615ffc47e838b471796",
+        "Items": [
+          {
+            "_id": "6a4dd615ffc47e838b471796",
+            "_tpl": "5909d45286f77465a8136dc6",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.61,
+      "template": {
+        "Id": "container_woods_design_stuff_00348",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6158228a3c258a96f99",
+        "Items": [
+          {
+            "_id": "6a4dd6158228a3c258a96f99",
+            "_tpl": "5909d36d86f774660f0bb900",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.63,
+      "template": {
+        "Id": "container_woods_design_stuff_00349",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615d592ab962d6b8f21",
+        "Items": [
+          {
+            "_id": "6a4dd615d592ab962d6b8f21",
+            "_tpl": "578f87a3245977356274f2cb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.615,
+      "template": {
+        "Id": "container_woods_design_stuff_00350",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615f910e6cbec932516",
+        "Items": [
+          {
+            "_id": "6a4dd615f910e6cbec932516",
+            "_tpl": "5909d4c186f7746ad34e805a",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.614,
+      "template": {
+        "Id": "container_woods_design_stuff_00351",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61521c911c95fd05f2e",
+        "Items": [
+          {
+            "_id": "6a4dd61521c911c95fd05f2e",
+            "_tpl": "578f87a3245977356274f2cb",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.622,
+      "template": {
+        "Id": "container_woods_design_stuff_00352",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61547e1e3d36263e408",
+        "Items": [
+          {
+            "_id": "6a4dd61547e1e3d36263e408",
+            "_tpl": "5909d5ef86f77467974efbd8",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.629,
+      "template": {
+        "Id": "container_woods_design_stuff_00353",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd61559f5247b8f7cd9fd",
+        "Items": [
+          {
+            "_id": "6a4dd61559f5247b8f7cd9fd",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.62,
+      "template": {
+        "Id": "container_woods_design_stuff_00354",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615eb371ac041b3221f",
+        "Items": [
+          {
+            "_id": "6a4dd615eb371ac041b3221f",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.606,
+      "template": {
+        "Id": "container_woods_design_stuff_00355",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6157fc16ccefaa8498e",
+        "Items": [
+          {
+            "_id": "6a4dd6157fc16ccefaa8498e",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_woods_design_stuff_00356",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6152c22c29a9fc177de",
+        "Items": [
+          {
+            "_id": "6a4dd6152c22c29a9fc177de",
+            "_tpl": "5d6fd45b86f774317075ed43",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_woods_design_stuff_00357",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6159cff2bc05f66dfe3",
+        "Items": [
+          {
+            "_id": "6a4dd6159cff2bc05f66dfe3",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.597,
+      "template": {
+        "Id": "container_woods_design_stuff_00358",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6151e747c3ca8ab9298",
+        "Items": [
+          {
+            "_id": "6a4dd6151e747c3ca8ab9298",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.614,
+      "template": {
+        "Id": "container_woods_design_stuff_00359",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615007cc46bf997a340",
+        "Items": [
+          {
+            "_id": "6a4dd615007cc46bf997a340",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_woods_design_stuff_00361",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615dd7601dccc83e281",
+        "Items": [
+          {
+            "_id": "6a4dd615dd7601dccc83e281",
+            "_tpl": "6b2115cec78c3dbfcb01e3ef",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_woods_design_stuff_00362",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615b53eb6d1536a675b",
+        "Items": [
+          {
+            "_id": "6a4dd615b53eb6d1536a675b",
+            "_tpl": "6b2115cec78c3dbfcb01e3ef",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_woods_design_stuff_00363",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615aeb57499cd2ea26d",
+        "Items": [
+          {
+            "_id": "6a4dd615aeb57499cd2ea26d",
+            "_tpl": "6b2115cec78c3dbfcb01e3ef",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0,
+      "template": {
+        "Id": "container_Woods_Blockout2b_00008",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6b15b076c8eb9d6fca0b35d1",
+        "Items": [
+          {
+            "_id": "6b15b076c8eb9d6fca0b35d1",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0,
+      "template": {
+        "Id": "container_Woods_Blockout2b_00012",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6b15b0b587e94ef941139d45",
+        "Items": [
+          {
+            "_id": "6b15b0b587e94ef941139d45",
+            "_tpl": "6582e6d7b14c3f72eb071420",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "staticForced": []
+}

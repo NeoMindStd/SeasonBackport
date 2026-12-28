@@ -1,0 +1,50 @@
+{
+  "items": {
+    "6b2fac9f906cca7e47034ee7": {
+      "_id": "6b2fac9f906cca7e47034ee7",
+      "_tpl": "57372d4c245977685a3da2a1",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 25000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 3,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac9f906cca7e47034ee8": {
+      "_id": "6b2fac9f906cca7e47034ee8",
+      "_tpl": "56dff2ced2720bb4668b4567",
+      "parentId": "6b2fac9f906cca7e47034ee7",
+      "slotId": "cartridges",
+      "location": 0,
+      "upd": {
+        "StackObjectsCount": 80
+      }
+    },
+    "6b2fac9f906cca7e47034ee9": {
+      "_id": "6b2fac9f906cca7e47034ee9",
+      "_tpl": "56dff2ced2720bb4668b4567",
+      "parentId": "6b2fac9f906cca7e47034ee7",
+      "slotId": "cartridges",
+      "location": 1,
+      "upd": {
+        "StackObjectsCount": 40
+      }
+    }
+  },
+  "barter_scheme": {
+    "6b2fac9f906cca7e47034ee7": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 97613.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ]
+  },
+  "loyal_level_items": {
+    "6b2fac9f906cca7e47034ee7": 2
+  }
+}

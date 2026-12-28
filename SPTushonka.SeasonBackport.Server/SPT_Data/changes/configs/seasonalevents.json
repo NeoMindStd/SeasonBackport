@@ -1,0 +1,26 @@
+{
+  "events": {
+    "christmas": {
+      "enabled": true,
+      "endDay": 31,
+      "endMonth": 12,
+      "startDay": 26,
+      "startMonth": 12
+    },
+    "christmas January": {
+      "enabled": true,
+      "endDay": 17,
+      "endMonth": 1,
+      "name": "christmas January",
+      "settings": {
+        "adjustBotAppearances": true,
+        "enableChristmasHideout": true,
+        "enableSanta": true,
+        "christmasLootBoostAmount": 0.03
+      },
+      "startDay": 1,
+      "startMonth": 1,
+      "type": "CHRISTMAS"
+    }
+  }
+}

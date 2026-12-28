@@ -1,0 +1,870 @@
+{
+  "elements": {
+    "69baa47002d9d13faac7094e": {
+      "Lines": {
+        "69baa7de8dad6f4b0ac4d9cf": {
+          "Actions": {
+            "fefbbfa6e599b37fae74cec0": null,
+            "bab4e1e78029139a122472b4": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 16,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "bab4e1e78029139a122472b4"
+            }
+          }
+        },
+        "69baa79c7e4397afe56c3bc9": {
+          "Actions": {
+            "6b253a9b0f33066691f25f95": {
+              "variableId": "69ba9579bf4a9df5050a56a0",
+              "value": 1,
+              "saveScope": "Profile",
+              "type": "SetVariable",
+              "id": "6b253a9b0f33066691f25f95"
+            }
+          }
+        },
+        "69baa79fc6a4c582191fdc90": {
+          "Actions": {
+            "ca573a9365ada583e5a8d0e2": null,
+            "69baa7d2dd42a7be0bc38a0d": {
+              "dialogId": "68c960fa858010816fc886c0",
+              "splitterNodeId": "68c960fa494e4788197c0288",
+              "type": "SwitchDialog",
+              "needNotification": false,
+              "id": "69baa7d2dd42a7be0bc38a0d"
+            },
+            "795dec6bc18d58f27f283a92": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 20,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "795dec6bc18d58f27f283a92"
+            }
+          }
+        },
+        "69baa7a52eb1d8e9ecbde5e1": {
+          "Actions": {
+            "d67f688b6905cb7cbef92bda": null,
+            "a14f1788c127a17afd179578": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 8,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "a14f1788c127a17afd179578"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 6
+                  },
+                  "1": {
+                    "variableId": "6b253ac00d902bc640fdb987",
+                    "value": 1,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7aedc085bf6b2357522": {
+          "Actions": {
+            "927a28deba8dd41b9babc730": null,
+            "07d02127891489e5703c9d88": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 9,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "07d02127891489e5703c9d88"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 8
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7b2c44ba302961bc60d": {
+          "Actions": {
+            "85062459ebb364819435fd56": null,
+            "898b22a5ea1f48aee1a9163f": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 10,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "898b22a5ea1f48aee1a9163f"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 9
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7b59023c15d3a782212": {
+          "Actions": {
+            "bd70c3693258615944ea0d48": null,
+            "27b9b00801524ec3dfa0af9d": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 11,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "27b9b00801524ec3dfa0af9d"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 10
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7ba85f47757d35b97b2": {
+          "Actions": {
+            "bdb9c1f04a924de84b95b14b": null,
+            "240367c25d80204f0be82777": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 12,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "240367c25d80204f0be82777"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 11
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7be7a56fb309d5c981f": {
+          "Actions": {
+            "70952c397db120635a91d8d9": null,
+            "d38bcee73e4cd179a04d2bcf": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 13,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "d38bcee73e4cd179a04d2bcf"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 12
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7c25f24b092d4648efb": {
+          "Actions": {
+            "bf2e1280bbde7c8e0066200f": null,
+            "38c7af957466119a752da8ca": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 14,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "38c7af957466119a752da8ca"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 13
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7c6d72b0f5c09b33464": {
+          "Actions": {
+            "d10fecc47677237032df1572": null,
+            "1ab377ce890d7ced38863f8a": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 15,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "1ab377ce890d7ced38863f8a"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 14
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7e780cafcef281d7617": {
+          "Actions": {
+            "f746369c4833d8f1f5ed6c9c": null,
+            "bfcfb82f68ee6b738759da00": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 17,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "bfcfb82f68ee6b738759da00"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 16
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7eb1abc5c19bc526804": {
+          "Actions": {
+            "e241bf9baa7a49f2682d1e86": null,
+            "10322ecfba1569837046884f": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 18,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "10322ecfba1569837046884f"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 17
+                  }
+                }
+              }
+            }
+          }
+        },
+        "69baa7ef2fae542e5f469493": {
+          "Actions": {
+            "9fc3b05b45f129f4226b42a2": null,
+            "8fb86dbb8e23edce2b04d0a1": {
+              "variableId": "69baa47002d9d13faac7094e",
+              "value": 19,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "8fb86dbb8e23edce2b04d0a1"
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "0": {
+                    "value": 18
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "StartPoints": {
+        "69baa7ae3e4959e6b7aae6a4": 8,
+        "69baa7b2eab6a80a3053a1b3": 9,
+        "69baa7b5b8a44d47f569c796": 10,
+        "69baa7baca9a4a86d8a35405": 11,
+        "69baa7be4299f900e3526594": 12,
+        "69baa7c26fc5aa19f9cedb27": 13,
+        "69baa7c6eb9b851db35b04da": 14,
+        "69baa7caf35bf0aa8ee884bc": 15,
+        "69baa7e78819029f3eb9852f": 16,
+        "69baa7ebe5d9b09d6e36ca17": 17,
+        "69baa7efc040736bafff5b48": 18,
+        "69baa85ce4b7a3c5e3ab9595": 19,
+        "6b253a09a1b09085003e18b5": 20,
+        "69baa7a5d654149a1b66a9f4": null
+      }
+    },
+    "67f6916731de488b189fac00": {
+      "Lines": {
+        "6b210af0465f2019edb99cc4": {
+          "Id": "6b210af0465f2019edb99cc4",
+          "DialogSide": "Npc",
+          "IconType": "DialogBubble",
+          "ConfirmationKey": null,
+          "AnimationData": {
+            "animations": [],
+            "secondaryAnimations": [],
+            "lipSyncs": [],
+            "subtitles": [
+              {
+                "id": "6b210af0917a4e4a194beed6",
+                "start": 0.0,
+                "end": 5.0
+              }
+            ],
+            "media": {
+              "image": null,
+              "music": null,
+              "sound": null
+            }
+          },
+          "Actions": [
+            {
+              "variableId": "67f54e168050738d8f38b0a7",
+              "value": 5,
+              "saveScope": "Session",
+              "type": "SetVariable",
+              "id": "67f69a06fe4534af2234cf57"
+            },
+            {
+              "variableId": "67f6916731de488b189fac00",
+              "value": 2,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "7973da6aaee76fae298afc12"
+            }
+          ],
+          "Trigger": {
+            "type": "MainLogicalGroup",
+            "Conditions": [
+              {
+                "type": "LogicalSubGroup",
+                "Conditions": [
+                  {
+                    "variableId": "67f6916731de488b189fac00",
+                    "value": 3,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "67f54e168050738d8f38b0a7",
+                    "value": 4,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "6b2106e23404eebc651a67ea",
+                    "value": 1,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "6b210a4a8563e35cc699b5e1",
+                    "value": 0,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  }
+                ]
+              }
+            ]
+          },
+          "TraderId": "656f0f98d80a697f855d34b1"
+        },
+        "6b210975ddfead8f9f16767c": {
+          "Id": "6b210975ddfead8f9f16767c",
+          "DialogSide": "Npc",
+          "IconType": "DialogBubble",
+          "ConfirmationKey": null,
+          "AnimationData": {
+            "animations": [],
+            "secondaryAnimations": [],
+            "lipSyncs": [],
+            "subtitles": [
+              {
+                "id": "6b21099d4e858f9f1d5b6ecd",
+                "start": 0.0,
+                "end": 5.0
+              }
+            ],
+            "media": {
+              "image": null,
+              "music": null,
+              "sound": null
+            }
+          },
+          "Actions": [
+            {
+              "variableId": "67f54e168050738d8f38b0a7",
+              "value": 4,
+              "saveScope": "Session",
+              "type": "SetVariable",
+              "id": "67f699f57e637dd18a4be9c7"
+            },
+            {
+              "variableId": "67f6916731de488b189fac00",
+              "value": 2,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "04c81de0d13c660ac25da4fd"
+            }
+          ],
+          "Trigger": {
+            "type": "MainLogicalGroup",
+            "Conditions": [
+              {
+                "type": "LogicalSubGroup",
+                "Conditions": [
+                  {
+                    "variableId": "67f6916731de488b189fac00",
+                    "value": 3,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "6b2106e23404eebc651a67ea",
+                    "value": 1,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "67f54e168050738d8f38b0a7",
+                    "value": 3,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  }
+                ]
+              }
+            ]
+          },
+          "TraderId": "656f0f98d80a697f855d34b1"
+        },
+        "6b2108baeb56a8c248bc27f1": {
+          "Id": "6b2108baeb56a8c248bc27f1",
+          "DialogSide": "Npc",
+          "IconType": "DialogBubble",
+          "ConfirmationKey": null,
+          "AnimationData": {
+            "animations": [],
+            "secondaryAnimations": [],
+            "lipSyncs": [],
+            "subtitles": [
+              {
+                "id": "6b21091c0d77c19d8458e7f2",
+                "start": 0.0,
+                "end": 5.0
+              }
+            ],
+            "media": {
+              "image": null,
+              "music": null,
+              "sound": null
+            }
+          },
+          "Actions": [
+            {
+              "variableId": "67f54e168050738d8f38b0a7",
+              "value": 3,
+              "saveScope": "Session",
+              "type": "SetVariable",
+              "id": "67f699df05608b5fbf6ef973"
+            },
+            {
+              "variableId": "67f6916731de488b189fac00",
+              "value": 2,
+              "saveScope": "Dialogue",
+              "type": "SetVariable",
+              "id": "f8bf5c32b70ba9a8faec7c84"
+            }
+          ],
+          "Trigger": {
+            "type": "MainLogicalGroup",
+            "Conditions": [
+              {
+                "type": "LogicalSubGroup",
+                "Conditions": [
+                  {
+                    "variableId": "67f6916731de488b189fac00",
+                    "value": 3,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "6b2106e23404eebc651a67ea",
+                    "value": 1,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "67f54e168050738d8f38b0a7",
+                    "value": 2,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  }
+                ]
+              }
+            ]
+          },
+          "TraderId": "656f0f98d80a697f855d34b1"
+        },
+        "67f6920b91c45954b8d49c60": {
+          "AnimationData": {
+            "subtitles": {
+              "682f27b44be3dad78f0f759c": null,
+              "6b21087a889fe02bdc791063": {
+                "id": "6b21087a889fe02bdc791063",
+                "start": 0.0,
+                "end": 5.0
+              }
+            }
+          }
+        },
+        "67f6920a15c8c091353fb41c": {
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "2": {
+                    "variableId": "6b2106e23404eebc651a67ea",
+                    "value": 0,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "67f6920a843a0186be9ed8f0": {
+          "AnimationData": {
+            "subtitles": {
+              "682f27b44be3dad78f0f75a1": null,
+              "6b2108a556f8840067eb44de": {
+                "id": "6b2108a556f8840067eb44de",
+                "start": 0.0,
+                "end": 5.0
+              }
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "2": {
+                    "variableId": "6b2106e23404eebc651a67ea",
+                    "value": 0,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "67f6921c6306b904e93fc2ad": {
+          "AnimationData": {
+            "subtitles": {
+              "682f27b44be3dad78f0f75a4": null,
+              "6b210850d481a8b710b58dd9": {
+                "id": "6b210850d481a8b710b58dd9",
+                "start": 0.0,
+                "end": 5.0
+              }
+            }
+          },
+          "Trigger": {
+            "Conditions": {
+              "0": {
+                "Conditions": {
+                  "2": {
+                    "variableId": "6b2106e23404eebc651a67ea",
+                    "value": 0,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  }
+                }
+              },
+              "1": {
+                "type": "LogicalSubGroup",
+                "Conditions": [
+                  {
+                    "variableId": "67f6916731de488b189fac00",
+                    "value": 3,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "67f54e168050738d8f38b0a7",
+                    "value": 4,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "6b2106e23404eebc651a67ea",
+                    "value": 1,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  },
+                  {
+                    "variableId": "6b210a4a8563e35cc699b5e1",
+                    "value": 1,
+                    "operator": "==",
+                    "type": "VariableValue"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "localization": {
+        "ch": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "cz": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "en": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "fr": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "ge": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "hu": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "it": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "jp": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "kr": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "pl": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "po": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "sk": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "es": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "es-mx": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "tu": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "ru": {
+          "6b210850d481a8b710b58dd9": "Клиентура растёт! Даже пришлось GPS-метками все свои остановки отметить, для тех, кто недавно в Таркове. Теперь в лесу не потеряются!",
+          "6b21087a889fe02bdc791063": "Недавно с Механиком виделся, он мне сказал, что у Таркова в каком-то туристическом справочнике в интернете отзывы резко взлетели. «В основном положительные» теперь. Я хер знает, кто в закрытом городе эти отзывы оставляет, но стопочку за нашу общую победу бахнул. И ты не грусти, а то как там говорится… Без вас не было бы и нас?",
+          "6b2108a556f8840067eb44de": "Зима в этом году более мягкая, чем в прошлом. Во всяком случае, пока.",
+          "6b21091c0d77c19d8458e7f2": "Я вот никак привыкнуть не могу к этим блокпостам. И знаю же, что синие каски всегда тут были, а всё равно иногда кажется, что что-то не сходится!",
+          "6b21099d4e858f9f1d5b6ecd": "Давеча мне один знакомый из ваших задвигал чё-то про бойцов в чёрном, прикинь! Говорит, операция целая была в Таркове. Корд бич или код брич. За это его и люблю, вечно какие-то истории придумывает.",
+          "6b210af0917a4e4a194beed6": "Я слышал, что унтаровцы готовят какую-то крупную операцию по эвакуации, даже с нашими спасателями вроде как объединятся. Дело хорошее. Может быть, и не такие уж они гандоны… Хотя не, всё равно гандоны!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "ro": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "vi": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "in": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        },
+        "th": {
+          "6b210850d481a8b710b58dd9": "My clientele is growing! I even had to put GPS markers on all my stops for the folks who haven't been in Tarkov that long. Now they won't get lost in the woods!",
+          "6b21087a889fe02bdc791063": "Ran into Mechanic the other day. He told me Tarkov's reviews on some online travel guide had shot up. We're \"Mostly Positive\" now, apparently. Fuck if I know who's leaving reviews for a city that's been sealed off, but I knocked back a shot to celebrate our shared victory. And you keep your chin up too, dude. What's that saying again... Without you, there'd be no us?",
+          "6b2108a556f8840067eb44de": "Winter's been milder this year than last. So far, anyway.",
+          "6b21091c0d77c19d8458e7f2": "Man, I just can't get used to all these checkpoints. I know the blues have always been here, but sometimes I still get this feeling that something doesn't quite add up!",
+          "6b21099d4e858f9f1d5b6ecd": "The other day, a buddy of mine, one of you PMC guys, was telling me some story about SOF dude in black gear. Get this, apparently there was a whole operation here in Tarkov. Cord Beach or Code Breach, something like that. That's what I love about the guy. Always making up some new bullshit story.",
+          "6b210af0917a4e4a194beed6": "Heard the UNTAR guys are planning some big evacuation operation. Sounds like they're even teaming up with our local rescue crews. They're doing a good thing. Maybe they're not such assholes after all... Nah, they're still assholes!",
+          "682f27b44be3dad78f0f759c": null,
+          "682f27b44be3dad78f0f75a1": null,
+          "682f27b44be3dad78f0f75a4": null
+        }
+      }
+    }
+  }
+}

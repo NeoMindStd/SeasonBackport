@@ -1,0 +1,13 @@
+{
+  "items_buy": {
+    "category": [],
+    "id_list": []
+  },
+  "items_buy_prohibited": {
+    "category": [],
+    "id_list": [
+      "6b1eecc5891b90f78e02ba69",
+      "6b1ee1fec5f32a044908fe95"
+    ]
+  }
+}

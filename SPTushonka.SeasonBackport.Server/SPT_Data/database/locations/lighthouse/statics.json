@@ -1,0 +1,139 @@
+{
+  "containersGroups": {
+    "LOOTABLE_pvp_01": {
+      "minContainers": 2,
+      "maxContainers": 5
+    },
+    "LOOTABLE_pvp_02": {
+      "minContainers": 4,
+      "maxContainers": 7
+    },
+    "Lighthouse": {
+      "minContainers": 51,
+      "maxContainers": 62
+    },
+    "Treatment": {
+      "minContainers": 101,
+      "maxContainers": 113
+    }
+  },
+  "containers": {
+    "container_2nd_Season_AigulGalimova_TMP_00000": {
+      "groupId": "UNTAR_Outpost"
+    },
+    "container_2nd_Season_DenisN_TMP_00002": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00003": {
+      "groupId": "LOOTABLE_pvp_01"
+    },
+    "container_2nd_Season_DenisN_TMP_00004": {
+      "groupId": "LOOTABLE_pvp_01"
+    },
+    "container_2nd_Season_DenisN_TMP_00005": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00011": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00017": {
+      "groupId": "LOOTABLE_pvp_01"
+    },
+    "container_2nd_Season_DenisN_TMP_00018": {
+      "groupId": "LOOTABLE_pvp_01"
+    },
+    "container_2nd_Season_DenisN_TMP_00019": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00020": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00021": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00022": {
+      "groupId": "LOOTABLE_pvp_01"
+    },
+    "container_2nd_Season_DenisN_TMP_00023": {
+      "groupId": "LOOTABLE_pvp_01"
+    },
+    "container_2nd_Season_DenisN_TMP_00024": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00025": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00026": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00027": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00028": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00029": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00030": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00031": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00032": {
+      "groupId": ""
+    },
+    "container_2nd_Season_DenisN_TMP_00033": {
+      "groupId": "LOOTABLE_pvp_01"
+    },
+    "container_2nd_Season_EvgeniySimonov_TMP_00002": {
+      "groupId": "Treatment"
+    },
+    "container_EmptyScene_00000": {
+      "groupId": ""
+    },
+    "container_EmptyScene_00001": {
+      "groupId": ""
+    },
+    "container_Lighthouse_DesignStuff_00527": {
+      "groupId": "Lighthouse"
+    },
+    "container_Lighthouse_DesignStuff_00528": {
+      "groupId": "Lighthouse"
+    },
+    "container_Lighthouse_DesignStuff_00529": {
+      "groupId": ""
+    },
+    "container_Lighthouse_DesignStuff_00530": {
+      "groupId": "LOOTABLE_pvp_02"
+    },
+    "container_Lighthouse_DesignStuff_00531": {
+      "groupId": "LOOTABLE_pvp_02"
+    },
+    "container_Lighthouse_DesignStuff_00532": {
+      "groupId": "LOOTABLE_pvp_02"
+    },
+    "container_Lighthouse_DesignStuff_00533": {
+      "groupId": "LOOTABLE_pvp_02"
+    },
+    "container_Lighthouse_DesignStuff_00534": {
+      "groupId": "LOOTABLE_pvp_02"
+    },
+    "container_Lighthouse_DesignStuff_00535": {
+      "groupId": "LOOTABLE_pvp_02"
+    },
+    "container_Lighthouse_DesignStuff_00536": {
+      "groupId": "LOOTABLE_pvp_02"
+    },
+    "container_Lighthouse_DesignStuff_00537": {
+      "groupId": "LOOTABLE_pvp_02"
+    },
+    "container_Lighthouse_DesignStuff_00538": {
+      "groupId": ""
+    },
+    "container_Lighthouse_DesignStuff_00539": {
+      "groupId": "Treatment"
+    }
+  }
+}

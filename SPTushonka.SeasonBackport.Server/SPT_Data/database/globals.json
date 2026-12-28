@@ -1,0 +1,5642 @@
+{
+  "config": {
+    "Customization": {
+      "SavageHead": {
+        "bear_head_bp_den_vA": {
+          "NotRandom": false,
+          "head": "6af2de39dc167f42720d72ae",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "bear_head_bp_den_vB": {
+          "NotRandom": false,
+          "head": "6af2de984ee75a859d0fd21b",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "bear_head_bp_kurt_vA": {
+          "NotRandom": false,
+          "head": "6af2dee06ccbb3857105b317",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "bear_head_bp_kurt_vB": {
+          "NotRandom": false,
+          "head": "6af2defadc167f42720d72b4",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Head_BOSS_Povodyr": {
+          "NotRandom": false,
+          "head": "6b183fd84ab5bdb753005a0f",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        }
+      },
+      "SavageBody": {
+        "bear_upper_triada_tko3": {
+          "body": "6ad5f713a214238a8a0a4e1d",
+          "hands": "6ad5f767a214238a8a0a4e25",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "usec_kit_upper_enduring": {
+          "body": "6adf489da27cf1f17d05c5fe",
+          "hands": "6adf48fd98ccdaef2306c6b8",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "pmc_upper_veteran": {
+          "body": "6b055f183b37bd6f3e01675a",
+          "hands": "6b0562a6a3304b97f0027233",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "pmc_upper_canadian": {
+          "body": "6b0eda2fcd0527717a0d2a3f",
+          "hands": "6b0eda9dcd0527717a0d2a45",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "pmc_upper_equalizer": {
+          "body": "6b0ec092cd0527717a0d2a12",
+          "hands": "6b0ec10bd18e3df3040688c2",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Top_BOSS_Povodyr": {
+          "body": "6b183f9ac4d86a6a07040d49",
+          "hands": "5cc2e68f14c02e28b47de290",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Top_UN": {
+          "body": "6ab3e2a9326d54f0940bfba8",
+          "hands": "5cc2e68f14c02e28b47de290",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Top_UN_woodland": {
+          "body": "6b0ec13582c7cd54ee0eeb0a",
+          "hands": "5cc2e68f14c02e28b47de290",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        }
+      },
+      "SavageFeet": {
+        "bear_lower_triada_tko3": {
+          "NotRandom": false,
+          "feet": "6ad5f746a214238a8a0a4e21",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "usec_lower_enduring": {
+          "NotRandom": false,
+          "feet": "6adf48bea27cf1f17d05c602",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "pmc_lower_veteran": {
+          "NotRandom": false,
+          "feet": "6b0428e9ee2b6c068b0f1982",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "pmc_lower_canadian": {
+          "NotRandom": false,
+          "feet": "6b0eda603014f981de07e9e8",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "pmc_lower_equalizer": {
+          "NotRandom": false,
+          "feet": "6b0ec0bdcd0527717a0d2a15",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Pants_BOSS_Povodyr": {
+          "NotRandom": false,
+          "feet": "6b183fbac4d86a6a07040d4d",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Pants_UN_1": {
+          "NotRandom": false,
+          "feet": "6ab3e21c81644d4e6d07f612",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Pants_UN_1_woodland": {
+          "NotRandom": false,
+          "feet": "6b0ec19baf18796d6d0965e9",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Pants_UN_2": {
+          "NotRandom": false,
+          "feet": "6ab3e25a326d54f0940bfba4",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        },
+        "Pants_UN_2_woodland": {
+          "NotRandom": false,
+          "feet": "6b0ec1c27412fbf8fb0a96f4",
+          "isNotRandom": true,
+          "isSupportingSimpleAnimator": false
+        }
+      },
+      "CustomizationVoice": [
+        {
+          "isNotRandom": true,
+          "side": [
+            "Savage"
+          ],
+          "voice": "Boss_Povodyr"
+        },
+        {
+          "isNotRandom": true,
+          "side": [
+            "Savage"
+          ],
+          "voice": "Boss_Povodyr_Phantom"
+        },
+        {
+          "isNotRandom": true,
+          "side": [
+            "Savage"
+          ],
+          "voice": "Boss_Povodyr_Follower"
+        },
+        {
+          "isNotRandom": true,
+          "side": [
+            "Savage"
+          ],
+          "voice": "Untar_1"
+        },
+        {
+          "isNotRandom": true,
+          "side": [
+            "Savage"
+          ],
+          "voice": "Untar_2"
+        },
+        {
+          "isNotRandom": true,
+          "side": [
+            "Savage"
+          ],
+          "voice": "Untar_3"
+        }
+      ]
+    },
+    "Mastering": [
+      {
+        "Name": "G28",
+        "Templates": [
+          "6b168ecf4880df7c7107d56e"
+        ]
+      },
+      {
+        "Level2": 600,
+        "Level3": 1300,
+        "Name": "G3",
+        "Templates": [
+          "6ad60d6077a60172bf07a135"
+        ]
+      },
+      {
+        "Level2": 600,
+        "Level3": 1300,
+        "Name": "FAMAS",
+        "Templates": [
+          "6ae9b09047721861e7031565"
+        ]
+      }
+    ],
+    "RestrictionsInRaid": [
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 5,
+        "TemplateId": "6ae886501311b703c409831b"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 5,
+        "TemplateId": "6ae886c3e51158fc900c7f1d"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6ae886f310f915f80e072689"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 5,
+        "TemplateId": "6ae88620c2a3e0fedd05b0d6"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 2,
+        "TemplateId": "6aede7fbb7967b4f540fd89d"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b0401d8f347231bd00ef03e"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b0401f73f58d399500f8493"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b040218f0ca0514be019121"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b040194c45e27d0a609a45f"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b040151288249de14023529"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b0401b127ce56db5b00e053"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b256de4f6f3c604c6088dcf"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 1,
+        "TemplateId": "6b1054ec890e372afd0ae56f"
+      },
+      {
+        "MaxInLobby": 1,
+        "MaxInRaid": 99,
+        "TemplateId": "6b0845d2e75ad38c4d093c41"
+      },
+      {
+        "MaxInLobby": 1,
+        "MaxInRaid": 10,
+        "TemplateId": "6b107659bb418733390b35a5"
+      },
+      {
+        "MaxInLobby": 1,
+        "MaxInRaid": 10,
+        "TemplateId": "6b1079cff4aa126ae405f8f4"
+      },
+      {
+        "MaxInLobby": 1,
+        "MaxInRaid": 10,
+        "TemplateId": "5d0378d486f77420421a5ff4"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 10,
+        "TemplateId": "6aede7f3179ad57c2e08dc67"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 10,
+        "TemplateId": "6aede7f459cabf487f9259ad"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 10,
+        "TemplateId": "6aede7f52510c33996f99bd6"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 10,
+        "TemplateId": "6aede7f6c40bc141ae6e05f8"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 10,
+        "TemplateId": "6aede7f7493dd60fdd6aec84"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 10,
+        "TemplateId": "6aede7f80d6d8715ffecbd7d"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 10,
+        "TemplateId": "6aede7f95a386fe500765966"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 10,
+        "TemplateId": "6aede7fa93dc8cb89cdfb5df"
+      },
+      {
+        "MaxInLobby": 1,
+        "MaxInRaid": 1,
+        "TemplateId": "6b0c1d4a64f2b83e5e03d3f8"
+      },
+      {
+        "MaxInLobby": 1,
+        "MaxInRaid": 1,
+        "TemplateId": "6b0cdddbc894c2293f00fe40"
+      },
+      {
+        "MaxInLobby": 1,
+        "MaxInRaid": 1,
+        "TemplateId": "6b1ee1fec5f32a044908fe95"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 99,
+        "TemplateId": "6b1eecc5891b90f78e02ba69"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b20005ec865c046c9fc8c92"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b224d374527311f79d8a0b3"
+      },
+      {
+        "MaxInLobby": 0,
+        "MaxInRaid": 0,
+        "TemplateId": "6b224d374527311f79d8a0b4"
+      }
+    ],
+    "AmmoEffectsEnabled": true,
+    "EliteLoadMagazineMinFactor": 0.55,
+    "GlobalAmmoEffectsRules": {
+      "World": {
+        "Value": []
+      },
+      "Sides": {
+        "Value": []
+      },
+      "Roles": {
+        "Value": {
+          "followerPovadyrPhantom": [
+            {
+              "Operation": "Add",
+              "Effects": {
+                "PhantomPreset": {
+                  "Effects": {
+                    "Orexigenic": {
+                      "Phases": "End",
+                      "Value": [
+                        {
+                          "Key": "Value",
+                          "Type": "Float",
+                          "Value": 0.3
+                        }
+                      ]
+                    },
+                    "AimPunchReducer": {
+                      "Phases": "End",
+                      "Value": [
+                        {
+                          "Key": "ReduceMultiplier",
+                          "Type": "Float",
+                          "Value": 0
+                        }
+                      ]
+                    },
+                    "NoBodyReaction": {
+                      "Phases": "Hit",
+                      "Value": []
+                    },
+                    "NoHitSound": {
+                      "Phases": "End, Hit",
+                      "Value": []
+                    },
+                    "NoHitBlood": {
+                      "Phases": "Hit",
+                      "Value": []
+                    },
+                    "NoBodyHitEffects": {
+                      "Phases": "Hit",
+                      "Value": []
+                    },
+                    "ArmorDamageReducer": {
+                      "Phases": "End",
+                      "Value": [
+                        {
+                          "Key": "Multiplier",
+                          "Type": "Float",
+                          "Value": 0
+                        }
+                      ]
+                    },
+                    "BodyDamageReducer": {
+                      "Phases": "End",
+                      "Value": [
+                        {
+                          "Key": "Multiplier",
+                          "Type": "Float",
+                          "Value": 0
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ],
+          "followerPovadyr": [
+            {
+              "Operation": "Add",
+              "Effects": {
+                "NoBodyHitEffects": {
+                  "Phases": "Hit",
+                  "Value": []
+                }
+              }
+            }
+          ],
+          "bossPovadyr": [
+            {
+              "Operation": "Add",
+              "Effects": {
+                "NoBodyHitEffects": {
+                  "Phases": "Hit",
+                  "Value": []
+                }
+              }
+            }
+          ]
+        }
+      },
+      "Players": {
+        "Value": []
+      }
+    },
+    "EffectsParams": {
+      "AcidIntoxication": {
+        "Base": {
+          "Weight": 1,
+          "DoubleVision": 0,
+          "RadialBlur": 0,
+          "Contrast": 1,
+          "Saturation": 1,
+          "HueShift": 0,
+          "Temperature": 0,
+          "Tint": 0,
+          "ColorFilter": {
+            "r": 1,
+            "g": 1,
+            "b": 1,
+            "a": 1
+          }
+        },
+        "FadeInTime": 1,
+        "FadeOutTime": 1,
+        "PresetCooldown": {
+          "x": 6,
+          "y": 14
+        },
+        "PresetChance": 0.6,
+        "Presets": [
+          {
+            "Name": "Wave 01",
+            "Duration": 40,
+            "BlendIn": 0.02,
+            "BlendOut": 0.02,
+            "DoubleVision": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0.3544971,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0.2424537,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.230031,
+                  "Value": 0.2486263,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3169,
+                  "Value": 0.07732467,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.392588,
+                  "Value": 0.07830873,
+                  "InTangent": 0,
+                  "OutTangent": -0.073037
+                },
+                {
+                  "Time": 0.476738,
+                  "Value": 0.07437377,
+                  "InTangent": -0.073037,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.571044,
+                  "Value": 0.260341,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.677175,
+                  "Value": 0.051054,
+                  "InTangent": 0,
+                  "OutTangent": 3.08
+                },
+                {
+                  "Time": 0.784815,
+                  "Value": 0.2633168,
+                  "InTangent": 3.08,
+                  "OutTangent": -0.402107
+                },
+                {
+                  "Time": 0.846193,
+                  "Value": 0.2475148,
+                  "InTangent": -0.402107,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0.1304102,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "RadialBlur": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0.015,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0.01,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.230031,
+                  "Value": 0.010275,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3169,
+                  "Value": 0.002631,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.392588,
+                  "Value": 0.002675,
+                  "InTangent": 0,
+                  "OutTangent": -0.002087
+                },
+                {
+                  "Time": 0.476738,
+                  "Value": 0.002499,
+                  "InTangent": -0.002087,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.571044,
+                  "Value": 0.010798,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.677175,
+                  "Value": 0.001459,
+                  "InTangent": 0,
+                  "OutTangent": 0.088
+                },
+                {
+                  "Time": 0.784815,
+                  "Value": 0.010931,
+                  "InTangent": 0.088,
+                  "OutTangent": -0.011489
+                },
+                {
+                  "Time": 0.846193,
+                  "Value": 0.010226,
+                  "InTangent": -0.011489,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0.005,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Contrast": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 1.075,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 1.05,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.230031,
+                  "Value": 1.051377,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3169,
+                  "Value": 1.013155,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.392588,
+                  "Value": 1.013375,
+                  "InTangent": 0,
+                  "OutTangent": -0.010434
+                },
+                {
+                  "Time": 0.476738,
+                  "Value": 1.012497,
+                  "InTangent": -0.010434,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.571044,
+                  "Value": 1.053991,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.677175,
+                  "Value": 1.007293,
+                  "InTangent": 0,
+                  "OutTangent": 0.44
+                },
+                {
+                  "Time": 0.784815,
+                  "Value": 1.054655,
+                  "InTangent": 0.44,
+                  "OutTangent": -0.057444
+                },
+                {
+                  "Time": 0.846193,
+                  "Value": 1.051129,
+                  "InTangent": -0.057444,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 1.025,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Saturation": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 2.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 2,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.230031,
+                  "Value": 2.027545,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3169,
+                  "Value": 1.263102,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.392588,
+                  "Value": 1.267494,
+                  "InTangent": 0,
+                  "OutTangent": -0.208677
+                },
+                {
+                  "Time": 0.476738,
+                  "Value": 1.249934,
+                  "InTangent": -0.208677,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.571044,
+                  "Value": 2.079822,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.677175,
+                  "Value": 1.145869,
+                  "InTangent": 0,
+                  "OutTangent": 8.8
+                },
+                {
+                  "Time": 0.784815,
+                  "Value": 2.093102,
+                  "InTangent": 8.8,
+                  "OutTangent": -1.148878
+                },
+                {
+                  "Time": 0.846193,
+                  "Value": 2.022586,
+                  "InTangent": -1.148878,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 1.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "HueShift": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 15,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 10,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.230031,
+                  "Value": 10.27545,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3169,
+                  "Value": 2.631023,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.392588,
+                  "Value": 2.674942,
+                  "InTangent": 0,
+                  "OutTangent": -2.086766
+                },
+                {
+                  "Time": 0.476738,
+                  "Value": 2.49934,
+                  "InTangent": -2.086766,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.571044,
+                  "Value": 10.79822,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.677175,
+                  "Value": 1.458686,
+                  "InTangent": 0,
+                  "OutTangent": 88
+                },
+                {
+                  "Time": 0.784815,
+                  "Value": 10.93102,
+                  "InTangent": 88,
+                  "OutTangent": -11.48878
+                },
+                {
+                  "Time": 0.846193,
+                  "Value": 10.22586,
+                  "InTangent": -11.48878,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Temperature": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 18.75,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 12.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.230031,
+                  "Value": 12.84431,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3169,
+                  "Value": 3.288779,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.392588,
+                  "Value": 3.343678,
+                  "InTangent": 0,
+                  "OutTangent": -2.608458
+                },
+                {
+                  "Time": 0.476738,
+                  "Value": 3.124175,
+                  "InTangent": -2.608458,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.571044,
+                  "Value": 13.49777,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.677175,
+                  "Value": 1.823357,
+                  "InTangent": 0,
+                  "OutTangent": 110
+                },
+                {
+                  "Time": 0.784815,
+                  "Value": 13.66377,
+                  "InTangent": 110,
+                  "OutTangent": -14.36097
+                },
+                {
+                  "Time": 0.846193,
+                  "Value": 12.78232,
+                  "InTangent": -14.36097,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 6.25,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Tint": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.230031,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3169,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.392588,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.476738,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.571044,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.677175,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.784815,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.846193,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "ColorFilter": {
+              "Mode": 0,
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                },
+                {
+                  "Time": 1,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                }
+              ],
+              "AlphaKeys": [
+                {
+                  "Time": 0,
+                  "Alpha": 1
+                },
+                {
+                  "Time": 1,
+                  "Alpha": 1
+                }
+              ]
+            }
+          },
+          {
+            "Name": "Shake 02",
+            "Duration": 20,
+            "BlendIn": 0.02,
+            "BlendOut": 0.02,
+            "DoubleVision": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2363636,
+                  "Value": 0.2234588,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2751226,
+                  "Value": 0.1942778,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3262396,
+                  "Value": 0.2874148,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3523956,
+                  "Value": 0.2051198,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.4071866,
+                  "Value": 0.2437088,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.4581986,
+                  "Value": 0.1548598,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.5114396,
+                  "Value": 0.2723288,
+                  "InTangent": 0,
+                  "OutTangent": -2.169655
+                },
+                {
+                  "Time": 0.5536776,
+                  "Value": 0.1806868,
+                  "InTangent": -2.169655,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.5994076,
+                  "Value": 0.2640928,
+                  "InTangent": 0,
+                  "OutTangent": -2.347339
+                },
+                {
+                  "Time": 0.6302106,
+                  "Value": 0.1917878,
+                  "InTangent": -2.347339,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.6720876,
+                  "Value": 0.2932218,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.7266396,
+                  "Value": 0.2013308,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.8363636,
+                  "Value": 0.2234588,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "RadialBlur": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2488636,
+                  "Value": 0.005948136,
+                  "InTangent": 0,
+                  "OutTangent": 0.033977
+                },
+                {
+                  "Time": 0.2807666,
+                  "Value": 0.007032136,
+                  "InTangent": 0.033977,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3174106,
+                  "Value": 0.005363136,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3462726,
+                  "Value": 0.007254136,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3735196,
+                  "Value": 0.004297136,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.4216446,
+                  "Value": 0.006485137,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.4462776,
+                  "Value": 0.004714136,
+                  "InTangent": 0,
+                  "OutTangent": 0.078887
+                },
+                {
+                  "Time": 0.4798886,
+                  "Value": 0.007365136,
+                  "InTangent": 0.078887,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.5024136,
+                  "Value": 0.004885137,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.5250427,
+                  "Value": 0.007402136,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.5763747,
+                  "Value": 0.004640136,
+                  "InTangent": 0,
+                  "OutTangent": 0.060972
+                },
+                {
+                  "Time": 0.6291556,
+                  "Value": 0.007858137,
+                  "InTangent": 0.060972,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.6739916,
+                  "Value": 0.005235136,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.7153146,
+                  "Value": 0.007557136,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.7385826,
+                  "Value": 0.004134137,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.8488637,
+                  "Value": 0.005948136,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Contrast": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.25,
+                  "Value": 1.05,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.301689,
+                  "Value": 1.04529,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.3358,
+                  "Value": 1.053526,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.387723,
+                  "Value": 1.044995,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.442723,
+                  "Value": 1.057765,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.472198,
+                  "Value": 1.04183,
+                  "InTangent": 0,
+                  "OutTangent": 0.24033
+                },
+                {
+                  "Time": 0.524268,
+                  "Value": 1.054344,
+                  "InTangent": 0.24033,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.570952,
+                  "Value": 1.044231,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.614394,
+                  "Value": 1.055269,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.644419,
+                  "Value": 1.040014,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.672459,
+                  "Value": 1.05696,
+                  "InTangent": 0,
+                  "OutTangent": -0.414327
+                },
+                {
+                  "Time": 0.706389,
+                  "Value": 1.042902,
+                  "InTangent": -0.414327,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.757182,
+                  "Value": 1.057979,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.85,
+                  "Value": 1.05,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Saturation": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.25,
+                  "Value": 2,
+                  "InTangent": 0,
+                  "OutTangent": -4.294145
+                },
+                {
+                  "Time": 0.294144,
+                  "Value": 1.810439,
+                  "InTangent": -4.294145,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.327075,
+                  "Value": 2.178821,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.374687,
+                  "Value": 1.868396,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.417953,
+                  "Value": 2.137576,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.44511,
+                  "Value": 1.949684,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.472175,
+                  "Value": 2.096889,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.503403,
+                  "Value": 1.948458,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.527191,
+                  "Value": 2.186852,
+                  "InTangent": 0,
+                  "OutTangent": -10.61807
+                },
+                {
+                  "Time": 0.562543,
+                  "Value": 1.811478,
+                  "InTangent": -10.61807,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.613906,
+                  "Value": 2.123459,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.64202,
+                  "Value": 1.808028,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.696224,
+                  "Value": 2.160991,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.721702,
+                  "Value": 1.839753,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.755566,
+                  "Value": 2.196729,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.85,
+                  "Value": 2,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "HueShift": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.25,
+                  "Value": 10,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.289104,
+                  "Value": 8.460325,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.320389,
+                  "Value": 10.91822,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.365926,
+                  "Value": 9.415982,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.4081,
+                  "Value": 10.85,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.434283,
+                  "Value": 8.624391,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.488411,
+                  "Value": 11.28559,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.530166,
+                  "Value": 9.081265,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.577324,
+                  "Value": 11.05538,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.612553,
+                  "Value": 8.969602,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.639308,
+                  "Value": 10.72241,
+                  "InTangent": 0,
+                  "OutTangent": -46.10312
+                },
+                {
+                  "Time": 0.685616,
+                  "Value": 8.587494,
+                  "InTangent": -46.10312,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.72535,
+                  "Value": 11.84634,
+                  "InTangent": 0,
+                  "OutTangent": -117.1431
+                },
+                {
+                  "Time": 0.757439,
+                  "Value": 8.08736,
+                  "InTangent": -117.1431,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.85,
+                  "Value": 10,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Temperature": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.25,
+                  "Value": 12.5,
+                  "InTangent": 0,
+                  "OutTangent": 44.08754
+                },
+                {
+                  "Time": 0.301386,
+                  "Value": 14.7655,
+                  "InTangent": 44.08754,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.336342,
+                  "Value": 11.0981,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.375565,
+                  "Value": 14.03783,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.408351,
+                  "Value": 11.38977,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.436943,
+                  "Value": 14.95081,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.464726,
+                  "Value": 10.68431,
+                  "InTangent": 0,
+                  "OutTangent": 92.88109
+                },
+                {
+                  "Time": 0.491909,
+                  "Value": 13.20907,
+                  "InTangent": 92.88109,
+                  "OutTangent": -65.50316
+                },
+                {
+                  "Time": 0.525725,
+                  "Value": 10.99401,
+                  "InTangent": -65.50316,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.554225,
+                  "Value": 14.81212,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.585514,
+                  "Value": 10.11645,
+                  "InTangent": 0,
+                  "OutTangent": 98.28424
+                },
+                {
+                  "Time": 0.624742,
+                  "Value": 13.97191,
+                  "InTangent": 98.28424,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.670057,
+                  "Value": 11.5899,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.704778,
+                  "Value": 13.33264,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.754883,
+                  "Value": 10.11633,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.85,
+                  "Value": 12.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Tint": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "ColorFilter": {
+              "Mode": 0,
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                },
+                {
+                  "Time": 1,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                }
+              ],
+              "AlphaKeys": [
+                {
+                  "Time": 0,
+                  "Alpha": 1
+                },
+                {
+                  "Time": 1,
+                  "Alpha": 1
+                }
+              ]
+            }
+          },
+          {
+            "Name": "Wave 03",
+            "Duration": 40,
+            "BlendIn": 0.02,
+            "BlendOut": 0.02,
+            "DoubleVision": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0.3432281,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0.2361663,
+                  "InTangent": -3.276596,
+                  "OutTangent": -3.276596
+                },
+                {
+                  "Time": 0.260092,
+                  "Value": 0.07582807,
+                  "InTangent": 0,
+                  "OutTangent": 0.08471
+                },
+                {
+                  "Time": 0.343477,
+                  "Value": 0.0801497,
+                  "InTangent": 0.08471,
+                  "OutTangent": 0.164885
+                },
+                {
+                  "Time": 0.405446,
+                  "Value": 0.1969162,
+                  "InTangent": 0.403554,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.449182,
+                  "Value": 0.2026939,
+                  "InTangent": 0,
+                  "OutTangent": 0.195135
+                },
+                {
+                  "Time": 0.509048,
+                  "Value": 0.209213,
+                  "InTangent": 0.245709,
+                  "OutTangent": 0.245709
+                },
+                {
+                  "Time": 0.597201,
+                  "Value": 0.2305991,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.68502,
+                  "Value": 0.1962335,
+                  "InTangent": -1.059303,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.749403,
+                  "Value": 0.07491712,
+                  "InTangent": 0,
+                  "OutTangent": -0.887288
+                },
+                {
+                  "Time": 0.806604,
+                  "Value": 0.05677901,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.883443,
+                  "Value": 0.2015664,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0.1291045,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "RadialBlur": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0.015,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0.01,
+                  "InTangent": -0.093617,
+                  "OutTangent": -0.093617
+                },
+                {
+                  "Time": 0.260092,
+                  "Value": 0.002512,
+                  "InTangent": 0,
+                  "OutTangent": 0.00242
+                },
+                {
+                  "Time": 0.343477,
+                  "Value": 0.002714,
+                  "InTangent": 0.00242,
+                  "OutTangent": 0.004711
+                },
+                {
+                  "Time": 0.405446,
+                  "Value": 0.008167,
+                  "InTangent": 0.01153,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.449182,
+                  "Value": 0.008437,
+                  "InTangent": 0,
+                  "OutTangent": 0.005575
+                },
+                {
+                  "Time": 0.509048,
+                  "Value": 0.008741,
+                  "InTangent": 0.00702,
+                  "OutTangent": 0.00702
+                },
+                {
+                  "Time": 0.597201,
+                  "Value": 0.00974,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.68502,
+                  "Value": 0.008135,
+                  "InTangent": -0.030266,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.749403,
+                  "Value": 0.002469,
+                  "InTangent": 0,
+                  "OutTangent": -0.025351
+                },
+                {
+                  "Time": 0.806604,
+                  "Value": 0.001622,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.883443,
+                  "Value": 0.008384,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0.005,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Contrast": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 1.075,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 1.05,
+                  "InTangent": -0.468085,
+                  "OutTangent": -0.468085
+                },
+                {
+                  "Time": 0.260092,
+                  "Value": 1.012559,
+                  "InTangent": 0,
+                  "OutTangent": 0.012101
+                },
+                {
+                  "Time": 0.343477,
+                  "Value": 1.013569,
+                  "InTangent": 0.012101,
+                  "OutTangent": 0.023555
+                },
+                {
+                  "Time": 0.405446,
+                  "Value": 1.040835,
+                  "InTangent": 0.057651,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.449182,
+                  "Value": 1.042184,
+                  "InTangent": 0,
+                  "OutTangent": 0.027876
+                },
+                {
+                  "Time": 0.509048,
+                  "Value": 1.043706,
+                  "InTangent": 0.035101,
+                  "OutTangent": 0.035101
+                },
+                {
+                  "Time": 0.597201,
+                  "Value": 1.0487,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.68502,
+                  "Value": 1.040675,
+                  "InTangent": -0.151329,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.749403,
+                  "Value": 1.012347,
+                  "InTangent": 0,
+                  "OutTangent": -0.126755
+                },
+                {
+                  "Time": 0.806604,
+                  "Value": 1.008111,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.883443,
+                  "Value": 1.041921,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 1.025,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Saturation": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 2.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 2,
+                  "InTangent": -9.361702,
+                  "OutTangent": -9.361702
+                },
+                {
+                  "Time": 0.260092,
+                  "Value": 1.25119,
+                  "InTangent": 0,
+                  "OutTangent": 0.242028
+                },
+                {
+                  "Time": 0.343477,
+                  "Value": 1.271371,
+                  "InTangent": 0.242028,
+                  "OutTangent": 0.4711
+                },
+                {
+                  "Time": 0.405446,
+                  "Value": 1.816696,
+                  "InTangent": 1.153011,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.449182,
+                  "Value": 1.843677,
+                  "InTangent": 0,
+                  "OutTangent": 0.55753
+                },
+                {
+                  "Time": 0.509048,
+                  "Value": 1.874123,
+                  "InTangent": 0.702025,
+                  "OutTangent": 0.702025
+                },
+                {
+                  "Time": 0.597201,
+                  "Value": 1.974001,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.68502,
+                  "Value": 1.813506,
+                  "InTangent": -3.026581,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.749403,
+                  "Value": 1.246933,
+                  "InTangent": 0,
+                  "OutTangent": -2.535108
+                },
+                {
+                  "Time": 0.806604,
+                  "Value": 1.162227,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.883443,
+                  "Value": 1.838412,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 1.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "HueShift": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 15,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 10,
+                  "InTangent": -93.61702,
+                  "OutTangent": -93.61702
+                },
+                {
+                  "Time": 0.260092,
+                  "Value": 2.511895,
+                  "InTangent": 0,
+                  "OutTangent": 2.420282
+                },
+                {
+                  "Time": 0.343477,
+                  "Value": 2.713711,
+                  "InTangent": 2.420282,
+                  "OutTangent": 4.710997
+                },
+                {
+                  "Time": 0.405446,
+                  "Value": 8.166956,
+                  "InTangent": 11.53011,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.449182,
+                  "Value": 8.436771,
+                  "InTangent": 0,
+                  "OutTangent": 5.575299
+                },
+                {
+                  "Time": 0.509048,
+                  "Value": 8.741232,
+                  "InTangent": 7.020246,
+                  "OutTangent": 7.020246
+                },
+                {
+                  "Time": 0.597201,
+                  "Value": 9.740013,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.68502,
+                  "Value": 8.135057,
+                  "InTangent": -30.26581,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.749403,
+                  "Value": 2.469329,
+                  "InTangent": 0,
+                  "OutTangent": -25.35108
+                },
+                {
+                  "Time": 0.806604,
+                  "Value": 1.622268,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.883443,
+                  "Value": 8.384118,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Temperature": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 18.75,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 12.5,
+                  "InTangent": -117.0213,
+                  "OutTangent": -117.0213
+                },
+                {
+                  "Time": 0.260092,
+                  "Value": 3.139869,
+                  "InTangent": 0,
+                  "OutTangent": 3.025353
+                },
+                {
+                  "Time": 0.343477,
+                  "Value": 3.392139,
+                  "InTangent": 3.025353,
+                  "OutTangent": 5.888746
+                },
+                {
+                  "Time": 0.405446,
+                  "Value": 10.2087,
+                  "InTangent": 14.41263,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.449182,
+                  "Value": 10.54596,
+                  "InTangent": 0,
+                  "OutTangent": 6.969124
+                },
+                {
+                  "Time": 0.509048,
+                  "Value": 10.92654,
+                  "InTangent": 8.775307,
+                  "OutTangent": 8.775307
+                },
+                {
+                  "Time": 0.597201,
+                  "Value": 12.17502,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.68502,
+                  "Value": 10.16882,
+                  "InTangent": -37.83226,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.749403,
+                  "Value": 3.086662,
+                  "InTangent": 0,
+                  "OutTangent": -31.68885
+                },
+                {
+                  "Time": 0.806604,
+                  "Value": 2.027835,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.883443,
+                  "Value": 10.48015,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 6.25,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Tint": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.260092,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.343477,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.405446,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.449182,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.509048,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.597201,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.68502,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.749403,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.806604,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.883443,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "ColorFilter": {
+              "Mode": 0,
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                },
+                {
+                  "Time": 1,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                }
+              ],
+              "AlphaKeys": [
+                {
+                  "Time": 0,
+                  "Alpha": 1
+                },
+                {
+                  "Time": 1,
+                  "Alpha": 1
+                }
+              ]
+            }
+          },
+          {
+            "Name": "Wave 04",
+            "Duration": 40,
+            "BlendIn": 0.02,
+            "BlendOut": 0.02,
+            "DoubleVision": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0.3663396,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0.2499915,
+                  "InTangent": -3.276596,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.26774,
+                  "Value": 0.06008612,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.305334,
+                  "Value": 0.06398677,
+                  "InTangent": 0.296224,
+                  "OutTangent": 0.296224
+                },
+                {
+                  "Time": 0.386332,
+                  "Value": 0.2208333,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.471417,
+                  "Value": 0.05490564,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.563295,
+                  "Value": 0.2430458,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.654031,
+                  "Value": 0.05724324,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.729984,
+                  "Value": 0.05160401,
+                  "InTangent": 0,
+                  "OutTangent": 0.579819
+                },
+                {
+                  "Time": 0.790963,
+                  "Value": 0.07511098,
+                  "InTangent": 0.579819,
+                  "OutTangent": 2.049977
+                },
+                {
+                  "Time": 0.886493,
+                  "Value": 0.2053105,
+                  "InTangent": 2.049977,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0.1336434,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "RadialBlur": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0.015,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0.01,
+                  "InTangent": -0.093617,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.26774,
+                  "Value": 0.001839,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.305334,
+                  "Value": 0.002007,
+                  "InTangent": 0.008464,
+                  "OutTangent": 0.008464
+                },
+                {
+                  "Time": 0.386332,
+                  "Value": 0.008747,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.471417,
+                  "Value": 0.001616,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.563295,
+                  "Value": 0.009702,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.654031,
+                  "Value": 0.001717,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.729984,
+                  "Value": 0.001474,
+                  "InTangent": 0,
+                  "OutTangent": 0.016566
+                },
+                {
+                  "Time": 0.790963,
+                  "Value": 0.002485,
+                  "InTangent": 0.016566,
+                  "OutTangent": 0.058571
+                },
+                {
+                  "Time": 0.886493,
+                  "Value": 0.00808,
+                  "InTangent": 0.058571,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0.005,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Contrast": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 1.075,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 1.05,
+                  "InTangent": -0.468085,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.26774,
+                  "Value": 1.009195,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.305334,
+                  "Value": 1.010033,
+                  "InTangent": 0.042318,
+                  "OutTangent": 0.042318
+                },
+                {
+                  "Time": 0.386332,
+                  "Value": 1.043735,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.471417,
+                  "Value": 1.008081,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.563295,
+                  "Value": 1.048508,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.654031,
+                  "Value": 1.008584,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.729984,
+                  "Value": 1.007372,
+                  "InTangent": 0,
+                  "OutTangent": 0.082831
+                },
+                {
+                  "Time": 0.790963,
+                  "Value": 1.012423,
+                  "InTangent": 0.082831,
+                  "OutTangent": 0.292854
+                },
+                {
+                  "Time": 0.886493,
+                  "Value": 1.040399,
+                  "InTangent": 0.292854,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 1.025,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Saturation": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 2.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 2,
+                  "InTangent": -9.361702,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.26774,
+                  "Value": 1.183892,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.305334,
+                  "Value": 1.200653,
+                  "InTangent": 0.846356,
+                  "OutTangent": 0.846356
+                },
+                {
+                  "Time": 0.386332,
+                  "Value": 1.874694,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.471417,
+                  "Value": 1.161629,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.563295,
+                  "Value": 1.970151,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.654031,
+                  "Value": 1.171676,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.729984,
+                  "Value": 1.147441,
+                  "InTangent": 0,
+                  "OutTangent": 1.656627
+                },
+                {
+                  "Time": 0.790963,
+                  "Value": 1.248461,
+                  "InTangent": 1.656627,
+                  "OutTangent": 5.857077
+                },
+                {
+                  "Time": 0.886493,
+                  "Value": 1.807986,
+                  "InTangent": 5.857077,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 1.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "HueShift": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 15,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 10,
+                  "InTangent": -93.61702,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.26774,
+                  "Value": 1.838921,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.305334,
+                  "Value": 2.006535,
+                  "InTangent": 8.463555,
+                  "OutTangent": 8.463555
+                },
+                {
+                  "Time": 0.386332,
+                  "Value": 8.746945,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.471417,
+                  "Value": 1.616286,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.563295,
+                  "Value": 9.701506,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.654031,
+                  "Value": 1.716756,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.729984,
+                  "Value": 1.474413,
+                  "InTangent": 0,
+                  "OutTangent": 16.56627
+                },
+                {
+                  "Time": 0.790963,
+                  "Value": 2.484609,
+                  "InTangent": 16.56627,
+                  "OutTangent": 58.57077
+                },
+                {
+                  "Time": 0.886493,
+                  "Value": 8.079865,
+                  "InTangent": 58.57077,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Temperature": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 18.75,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 12.5,
+                  "InTangent": -117.0213,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.26774,
+                  "Value": 2.298651,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.305334,
+                  "Value": 2.508168,
+                  "InTangent": 10.57944,
+                  "OutTangent": 10.57944
+                },
+                {
+                  "Time": 0.386332,
+                  "Value": 10.93368,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.471417,
+                  "Value": 2.020358,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.563295,
+                  "Value": 12.12688,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.654031,
+                  "Value": 2.145945,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.729984,
+                  "Value": 1.843016,
+                  "InTangent": 0,
+                  "OutTangent": 20.70783
+                },
+                {
+                  "Time": 0.790963,
+                  "Value": 3.105762,
+                  "InTangent": 20.70783,
+                  "OutTangent": 73.21346
+                },
+                {
+                  "Time": 0.886493,
+                  "Value": 10.09983,
+                  "InTangent": 73.21346,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 6.25,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Tint": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.125,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.175,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.26774,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.305334,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.386332,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.471417,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.563295,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.654031,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.729984,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.790963,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.886493,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.925,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "ColorFilter": {
+              "Mode": 0,
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                },
+                {
+                  "Time": 1,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                }
+              ],
+              "AlphaKeys": [
+                {
+                  "Time": 0,
+                  "Alpha": 1
+                },
+                {
+                  "Time": 1,
+                  "Alpha": 1
+                }
+              ]
+            }
+          },
+          {
+            "Name": "Soft 05",
+            "Duration": 50,
+            "BlendIn": 0.02,
+            "BlendOut": 0.02,
+            "DoubleVision": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.1,
+                  "Value": 0.291206,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.15,
+                  "Value": 0.2158251,
+                  "InTangent": -1.909091,
+                  "OutTangent": -1.909091
+                },
+                {
+                  "Time": 0.277796,
+                  "Value": 0.05526899,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.332583,
+                  "Value": 0.05694029,
+                  "InTangent": 0.033032,
+                  "OutTangent": 0.033032
+                },
+                {
+                  "Time": 0.439074,
+                  "Value": 0.05900573,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.499789,
+                  "Value": 0.0525,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.593378,
+                  "Value": 0.1700805,
+                  "InTangent": 0.198252,
+                  "OutTangent": 0.198252
+                },
+                {
+                  "Time": 0.66511,
+                  "Value": 0.1754921,
+                  "InTangent": 0.006268,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.770258,
+                  "Value": 0.1757355,
+                  "InTangent": 0,
+                  "OutTangent": 0.0064
+                },
+                {
+                  "Time": 0.882673,
+                  "Value": 0.2029975,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.93,
+                  "Value": 0.1435392,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "RadialBlur": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.1,
+                  "Value": 0.011,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.15,
+                  "Value": 0.008,
+                  "InTangent": -0.054545,
+                  "OutTangent": -0.054545
+                },
+                {
+                  "Time": 0.277796,
+                  "Value": 0.00161,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.332583,
+                  "Value": 0.001677,
+                  "InTangent": 0.000944,
+                  "OutTangent": 0.000944
+                },
+                {
+                  "Time": 0.439074,
+                  "Value": 0.001759,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.499789,
+                  "Value": 0.0015,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.593378,
+                  "Value": 0.006179,
+                  "InTangent": 0.005664,
+                  "OutTangent": 0.005664
+                },
+                {
+                  "Time": 0.66511,
+                  "Value": 0.006395,
+                  "InTangent": 0.000179,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.770258,
+                  "Value": 0.006405,
+                  "InTangent": 0,
+                  "OutTangent": 0.000183
+                },
+                {
+                  "Time": 0.882673,
+                  "Value": 0.007489,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.93,
+                  "Value": 0.005123,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Contrast": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.1,
+                  "Value": 1.055,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.15,
+                  "Value": 1.04,
+                  "InTangent": -0.272727,
+                  "OutTangent": -0.272727
+                },
+                {
+                  "Time": 0.277796,
+                  "Value": 1.008051,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.332583,
+                  "Value": 1.008384,
+                  "InTangent": 0.004719,
+                  "OutTangent": 0.004719
+                },
+                {
+                  "Time": 0.439074,
+                  "Value": 1.008795,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.499789,
+                  "Value": 1.0075,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.593378,
+                  "Value": 1.030897,
+                  "InTangent": 0.028322,
+                  "OutTangent": 0.028322
+                },
+                {
+                  "Time": 0.66511,
+                  "Value": 1.031974,
+                  "InTangent": 0.000895,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.770258,
+                  "Value": 1.032023,
+                  "InTangent": 0,
+                  "OutTangent": 0.000914
+                },
+                {
+                  "Time": 0.882673,
+                  "Value": 1.037447,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.93,
+                  "Value": 1.025616,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Saturation": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.1,
+                  "Value": 2.1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.15,
+                  "Value": 1.8,
+                  "InTangent": -5.454545,
+                  "OutTangent": -5.454545
+                },
+                {
+                  "Time": 0.277796,
+                  "Value": 1.161019,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.332583,
+                  "Value": 1.167671,
+                  "InTangent": 0.094376,
+                  "OutTangent": 0.094376
+                },
+                {
+                  "Time": 0.439074,
+                  "Value": 1.17589,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.499789,
+                  "Value": 1.15,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.593378,
+                  "Value": 1.617946,
+                  "InTangent": 0.566435,
+                  "OutTangent": 0.566435
+                },
+                {
+                  "Time": 0.66511,
+                  "Value": 1.639482,
+                  "InTangent": 0.017909,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.770258,
+                  "Value": 1.640452,
+                  "InTangent": 0,
+                  "OutTangent": 0.018284
+                },
+                {
+                  "Time": 0.882673,
+                  "Value": 1.74895,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.93,
+                  "Value": 1.512317,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "HueShift": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.1,
+                  "Value": 11,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.15,
+                  "Value": 8,
+                  "InTangent": -54.54546,
+                  "OutTangent": -54.54546
+                },
+                {
+                  "Time": 0.277796,
+                  "Value": 1.610187,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.332583,
+                  "Value": 1.676711,
+                  "InTangent": 0.943759,
+                  "OutTangent": 0.943759
+                },
+                {
+                  "Time": 0.439074,
+                  "Value": 1.758904,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.499789,
+                  "Value": 1.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.593378,
+                  "Value": 6.179464,
+                  "InTangent": 5.664351,
+                  "OutTangent": 5.664351
+                },
+                {
+                  "Time": 0.66511,
+                  "Value": 6.394819,
+                  "InTangent": 0.179087,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.770258,
+                  "Value": 6.404524,
+                  "InTangent": 0,
+                  "OutTangent": 0.182844
+                },
+                {
+                  "Time": 0.882673,
+                  "Value": 7.489496,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.93,
+                  "Value": 5.123169,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Temperature": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.1,
+                  "Value": 13.75,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.15,
+                  "Value": 10,
+                  "InTangent": -68.18182,
+                  "OutTangent": -68.18182
+                },
+                {
+                  "Time": 0.277796,
+                  "Value": 2.012734,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.332583,
+                  "Value": 2.095889,
+                  "InTangent": 1.179699,
+                  "OutTangent": 1.179699
+                },
+                {
+                  "Time": 0.439074,
+                  "Value": 2.198631,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.499789,
+                  "Value": 1.875,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.593378,
+                  "Value": 7.72433,
+                  "InTangent": 7.080439,
+                  "OutTangent": 7.080439
+                },
+                {
+                  "Time": 0.66511,
+                  "Value": 7.993524,
+                  "InTangent": 0.223858,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.770258,
+                  "Value": 8.005655,
+                  "InTangent": 0,
+                  "OutTangent": 0.228555
+                },
+                {
+                  "Time": 0.882673,
+                  "Value": 9.36187,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.93,
+                  "Value": 6.403961,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Tint": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.15,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.277796,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.332583,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.439074,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.499789,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.593378,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.66511,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.770258,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.882673,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.93,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "ColorFilter": {
+              "Mode": 0,
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                },
+                {
+                  "Time": 1,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                }
+              ],
+              "AlphaKeys": [
+                {
+                  "Time": 0,
+                  "Alpha": 1
+                },
+                {
+                  "Time": 1,
+                  "Alpha": 1
+                }
+              ]
+            }
+          },
+          {
+            "Name": "Strong 06",
+            "Duration": 30,
+            "BlendIn": 0.02,
+            "BlendOut": 0.02,
+            "DoubleVision": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.1547573,
+                  "Value": 0.3258356,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2214233,
+                  "Value": 0.1941678,
+                  "InTangent": -2.405113,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2687903,
+                  "Value": 0.1150784,
+                  "InTangent": 0,
+                  "OutTangent": 0.210842
+                },
+                {
+                  "Time": 0.3446183,
+                  "Value": 0.1271075,
+                  "InTangent": 0.210842,
+                  "OutTangent": 0.389623
+                },
+                {
+                  "Time": 0.3984203,
+                  "Value": 0.2308279,
+                  "InTangent": 0,
+                  "OutTangent": -1.483755
+                },
+                {
+                  "Time": 0.4522873,
+                  "Value": 0.1706941,
+                  "InTangent": -1.483755,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.5319153,
+                  "Value": 0.2104675,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.5671303,
+                  "Value": 0.1782819,
+                  "InTangent": 0,
+                  "OutTangent": 0.963877
+                },
+                {
+                  "Time": 0.6283453,
+                  "Value": 0.2226758,
+                  "InTangent": 0.963877,
+                  "OutTangent": -1.560177
+                },
+                {
+                  "Time": 0.6961462,
+                  "Value": 0.1430875,
+                  "InTangent": -1.560177,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.7362204,
+                  "Value": 0.2126058,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.7832263,
+                  "Value": 0.1590035,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.8550553,
+                  "Value": 0.2463805,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.8880903,
+                  "Value": 0.1941678,
+                  "InTangent": -2.625547,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "RadialBlur": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.166667,
+                  "Value": 0.015,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.233333,
+                  "Value": 0.01,
+                  "InTangent": -0.068718,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2807,
+                  "Value": 0.006997,
+                  "InTangent": 0,
+                  "OutTangent": 0.006024
+                },
+                {
+                  "Time": 0.356528,
+                  "Value": 0.007453,
+                  "InTangent": 0.006024,
+                  "OutTangent": 0.011132
+                },
+                {
+                  "Time": 0.41033,
+                  "Value": 0.011392,
+                  "InTangent": 0,
+                  "OutTangent": -0.042393
+                },
+                {
+                  "Time": 0.464197,
+                  "Value": 0.009109,
+                  "InTangent": -0.042393,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.543825,
+                  "Value": 0.010619,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.57904,
+                  "Value": 0.009397,
+                  "InTangent": 0,
+                  "OutTangent": 0.027539
+                },
+                {
+                  "Time": 0.640255,
+                  "Value": 0.011083,
+                  "InTangent": 0.027539,
+                  "OutTangent": -0.044576
+                },
+                {
+                  "Time": 0.708056,
+                  "Value": 0.00806,
+                  "InTangent": -0.044576,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.74813,
+                  "Value": 0.0107,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.795136,
+                  "Value": 0.008665,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.866965,
+                  "Value": 0.011983,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.9,
+                  "Value": 0.01,
+                  "InTangent": -0.075016,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Contrast": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.166667,
+                  "Value": 1.075,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.233333,
+                  "Value": 1.05,
+                  "InTangent": -0.343588,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2807,
+                  "Value": 1.034983,
+                  "InTangent": 0,
+                  "OutTangent": 0.03012
+                },
+                {
+                  "Time": 0.356528,
+                  "Value": 1.037267,
+                  "InTangent": 0.03012,
+                  "OutTangent": 0.05566
+                },
+                {
+                  "Time": 0.41033,
+                  "Value": 1.056961,
+                  "InTangent": 0,
+                  "OutTangent": -0.211965
+                },
+                {
+                  "Time": 0.464197,
+                  "Value": 1.045543,
+                  "InTangent": -0.211965,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.543825,
+                  "Value": 1.053095,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.57904,
+                  "Value": 1.046984,
+                  "InTangent": 0,
+                  "OutTangent": 0.137697
+                },
+                {
+                  "Time": 0.640255,
+                  "Value": 1.055413,
+                  "InTangent": 0.137697,
+                  "OutTangent": -0.222882
+                },
+                {
+                  "Time": 0.708056,
+                  "Value": 1.040301,
+                  "InTangent": -0.222882,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.74813,
+                  "Value": 1.053501,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.795136,
+                  "Value": 1.043323,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.866965,
+                  "Value": 1.059914,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.9,
+                  "Value": 1.05,
+                  "InTangent": -0.375078,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Saturation": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.166667,
+                  "Value": 2.5,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.233333,
+                  "Value": 2,
+                  "InTangent": -6.871751,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2807,
+                  "Value": 1.699664,
+                  "InTangent": 0,
+                  "OutTangent": 0.602405
+                },
+                {
+                  "Time": 0.356528,
+                  "Value": 1.745343,
+                  "InTangent": 0.602405,
+                  "OutTangent": 1.113207
+                },
+                {
+                  "Time": 0.41033,
+                  "Value": 2.139214,
+                  "InTangent": 0,
+                  "OutTangent": -4.239301
+                },
+                {
+                  "Time": 0.464197,
+                  "Value": 1.91086,
+                  "InTangent": -4.239301,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.543825,
+                  "Value": 2.061897,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.57904,
+                  "Value": 1.939674,
+                  "InTangent": 0,
+                  "OutTangent": 2.753935
+                },
+                {
+                  "Time": 0.640255,
+                  "Value": 2.108257,
+                  "InTangent": 2.753935,
+                  "OutTangent": -4.457649
+                },
+                {
+                  "Time": 0.708056,
+                  "Value": 1.806025,
+                  "InTangent": -4.457649,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.74813,
+                  "Value": 2.070018,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.795136,
+                  "Value": 1.866466,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.866965,
+                  "Value": 2.198275,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.9,
+                  "Value": 2,
+                  "InTangent": -7.501562,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 1,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "HueShift": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.166667,
+                  "Value": 15,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.233333,
+                  "Value": 10,
+                  "InTangent": -68.71751,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2807,
+                  "Value": 6.996641,
+                  "InTangent": 0,
+                  "OutTangent": 6.024052
+                },
+                {
+                  "Time": 0.356528,
+                  "Value": 7.453432,
+                  "InTangent": 6.024052,
+                  "OutTangent": 11.13207
+                },
+                {
+                  "Time": 0.41033,
+                  "Value": 11.39214,
+                  "InTangent": 0,
+                  "OutTangent": -42.39301
+                },
+                {
+                  "Time": 0.464197,
+                  "Value": 9.108596,
+                  "InTangent": -42.39301,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.543825,
+                  "Value": 10.61897,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.57904,
+                  "Value": 9.396742,
+                  "InTangent": 0,
+                  "OutTangent": 27.53935
+                },
+                {
+                  "Time": 0.640255,
+                  "Value": 11.08257,
+                  "InTangent": 27.53935,
+                  "OutTangent": -44.57649
+                },
+                {
+                  "Time": 0.708056,
+                  "Value": 8.060248,
+                  "InTangent": -44.57649,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.74813,
+                  "Value": 10.70018,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.795136,
+                  "Value": 8.664658,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.866965,
+                  "Value": 11.98275,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.9,
+                  "Value": 10,
+                  "InTangent": -75.01562,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Temperature": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.166667,
+                  "Value": 18.75,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.233333,
+                  "Value": 12.5,
+                  "InTangent": -85.8969,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2807,
+                  "Value": 8.745801,
+                  "InTangent": 0,
+                  "OutTangent": 7.530065
+                },
+                {
+                  "Time": 0.356528,
+                  "Value": 9.31679,
+                  "InTangent": 7.530065,
+                  "OutTangent": 13.91509
+                },
+                {
+                  "Time": 0.41033,
+                  "Value": 14.24018,
+                  "InTangent": 0,
+                  "OutTangent": -52.99126
+                },
+                {
+                  "Time": 0.464197,
+                  "Value": 11.38575,
+                  "InTangent": -52.99126,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.543825,
+                  "Value": 13.27371,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.57904,
+                  "Value": 11.74593,
+                  "InTangent": 0,
+                  "OutTangent": 34.42419
+                },
+                {
+                  "Time": 0.640255,
+                  "Value": 13.85321,
+                  "InTangent": 34.42419,
+                  "OutTangent": -55.72062
+                },
+                {
+                  "Time": 0.708056,
+                  "Value": 10.07531,
+                  "InTangent": -55.72062,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.74813,
+                  "Value": 13.37522,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.795136,
+                  "Value": 10.83082,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.866965,
+                  "Value": 14.97843,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.9,
+                  "Value": 12.5,
+                  "InTangent": -93.76953,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "Tint": {
+              "Keys": [
+                {
+                  "Time": 0,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.166667,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.233333,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.2807,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.356528,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.41033,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.464197,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.543825,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.57904,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.640255,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.708056,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.74813,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.795136,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.866965,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 0.9,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                },
+                {
+                  "Time": 1,
+                  "Value": 0,
+                  "InTangent": 0,
+                  "OutTangent": 0
+                }
+              ],
+              "PreWrapMode": 8,
+              "PostWrapMode": 8
+            },
+            "ColorFilter": {
+              "Mode": 0,
+              "ColorKeys": [
+                {
+                  "Time": 0,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                },
+                {
+                  "Time": 1,
+                  "Color": {
+                    "r": 1,
+                    "g": 1,
+                    "b": 1,
+                    "a": 1
+                  }
+                }
+              ],
+              "AlphaKeys": [
+                {
+                  "Time": 0,
+                  "Alpha": 1
+                },
+                {
+                  "Time": 1,
+                  "Alpha": 1
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "BodyHitReactions": {
+      "Effects": {
+        "Dissolve": "assets/content/bodyhitreactions/dissolve.bundle"
+      },
+      "Roles": {
+        "followerPovadyrPhantom": [
+          "Dissolve"
+        ],
+        "bossPovadyr": [
+          "Dissolve"
+        ]
+      },
+      "ForceOnly": {
+        "bossPovadyr": [
+          "Dissolve"
+        ]
+      }
+    }
+  },
+  "bot_presets": [
+    {
+      "BotDifficulty": "normal",
+      "COEF_IF_MOVE": 1,
+      "FIRST_CONTACT_ADD_SEC": 0.65,
+      "HearingSense": 1.9,
+      "MAX_AIMING_UPGRADE_BY_TIME": 0.8,
+      "Role": "bossPovadyr",
+      "SCATTERING_DIST_MODIF": 0.75,
+      "ScatteringPerMeter": 0.095,
+      "UseThis": true,
+      "VISIBILITY_CHANGE_SPEED": 2,
+      "VisibleAngle": 160,
+      "VisibleDistance": 140
+    },
+    {
+      "BotDifficulty": "normal",
+      "COEF_IF_MOVE": 1.2,
+      "FIRST_CONTACT_ADD_SEC": 0.8,
+      "HearingSense": 1,
+      "MAX_AIMING_UPGRADE_BY_TIME": 0.8,
+      "Role": "followerPovadyr",
+      "SCATTERING_DIST_MODIF": 0.85,
+      "ScatteringPerMeter": 0.095,
+      "UseThis": true,
+      "VISIBILITY_CHANGE_SPEED": 2,
+      "VisibleAngle": 95,
+      "VisibleDistance": 80
+    },
+    {
+      "BotDifficulty": "normal",
+      "COEF_IF_MOVE": 1.2,
+      "FIRST_CONTACT_ADD_SEC": 0.8,
+      "HearingSense": 10,
+      "MAX_AIMING_UPGRADE_BY_TIME": 0.8,
+      "Role": "followerPovadyrPhantom",
+      "SCATTERING_DIST_MODIF": 0.85,
+      "ScatteringPerMeter": 0.095,
+      "UseThis": true,
+      "VISIBILITY_CHANGE_SPEED": 2,
+      "VisibleAngle": 105,
+      "VisibleDistance": 140
+    }
+  ],
+  "ItemPresets": {
+    "6b286985980153da22031e0c": {
+      "_id": "6b286985980153da22031e0c",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Body armor IWEAPONS UNTAR Standart",
+      "_parent": "6b286985980153da22031e15",
+      "_items": [
+        {
+          "_id": "6b286985980153da22031e15",
+          "_tpl": "6ab4cf67054249385e0ff7e2"
+        },
+        {
+          "_id": "6b286985980153da22031e16",
+          "_tpl": "6b2847e6691f0f083b0b62c7",
+          "parentId": "6b286985980153da22031e15",
+          "slotId": "Soft_armor_front"
+        },
+        {
+          "_id": "6b286985980153da22031e17",
+          "_tpl": "6b283a6795165cd130096f47",
+          "parentId": "6b286985980153da22031e15",
+          "slotId": "Soft_armor_back"
+        },
+        {
+          "_id": "6b286985980153da22031e18",
+          "_tpl": "6b28487c8891ad40640678c7",
+          "parentId": "6b286985980153da22031e15",
+          "slotId": "Soft_armor_left"
+        },
+        {
+          "_id": "6b286985980153da22031e19",
+          "_tpl": "6b2848b0fec130a08b08fa28",
+          "parentId": "6b286985980153da22031e15",
+          "slotId": "soft_armor_right"
+        },
+        {
+          "_id": "6b286985980153da22031e1a",
+          "_tpl": "6b284848980153da22031dc4",
+          "parentId": "6b286985980153da22031e15",
+          "slotId": "Collar"
+        },
+        {
+          "_id": "6b286985980153da22031e1b",
+          "_tpl": "656f9d5900d62bcd2e02407c",
+          "parentId": "6b286985980153da22031e15",
+          "slotId": "Front_plate"
+        },
+        {
+          "_id": "6b286985980153da22031e1c",
+          "_tpl": "656f9d5900d62bcd2e02407c",
+          "parentId": "6b286985980153da22031e15",
+          "slotId": "Back_plate"
+        }
+      ],
+      "_encyclopedia": "6ab4cf67054249385e0ff7e2"
+    },
+    "6b286d93691f0f083b0b6340": {
+      "_id": "6b286d93691f0f083b0b6340",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Ops Core Fast MT green camo Standart",
+      "_parent": "6b286d93691f0f083b0b6344",
+      "_items": [
+        {
+          "_id": "6b286d93691f0f083b0b6344",
+          "_tpl": "6afc50d265e3a0910e0a0456"
+        },
+        {
+          "_id": "6b286d93691f0f083b0b6345",
+          "_tpl": "6b282ebd356ae104040b9c8f",
+          "parentId": "6b286d93691f0f083b0b6344",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286d93691f0f083b0b6346",
+          "_tpl": "6b282e60038532e44e0566af",
+          "parentId": "6b286d93691f0f083b0b6344",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "6afc50d265e3a0910e0a0456"
+    },
+    "6b213f2389d29c2e6d0c2879": {
+      "_id": "6b213f2389d29c2e6d0c2879",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Vest tv110 povodir Standard",
+      "_parent": "6b2860e9980153da22031dfc",
+      "_items": [
+        {
+          "_id": "6b2860e9980153da22031dfc",
+          "_tpl": "6b18401b404465091a087936"
+        },
+        {
+          "_id": "6b2860e9980153da22031dfd",
+          "_tpl": "6b284d2ba9f7424cdc017cc2",
+          "parentId": "6b2860e9980153da22031dfc",
+          "slotId": "Soft_armor_front"
+        },
+        {
+          "_id": "6b2860e9980153da22031dfe",
+          "_tpl": "6b284e08980153da22031ddc",
+          "parentId": "6b2860e9980153da22031dfc",
+          "slotId": "Soft_armor_back"
+        },
+        {
+          "_id": "6b2860e9980153da22031dff",
+          "_tpl": "6b284e62691f0f083b0b62fb",
+          "parentId": "6b2860e9980153da22031dfc",
+          "slotId": "Groin"
+        },
+        {
+          "_id": "6b2860e9980153da22031e00",
+          "_tpl": "656fa8d700d62bcd2e024084",
+          "parentId": "6b2860e9980153da22031dfc",
+          "slotId": "Front_plate"
+        },
+        {
+          "_id": "6b2860e9980153da22031e01",
+          "_tpl": "656fa8d700d62bcd2e024084",
+          "parentId": "6b2860e9980153da22031dfc",
+          "slotId": "Back_plate"
+        }
+      ],
+      "_encyclopedia": "6b18401b404465091a087936"
+    },
+    "6b2166ab687e107bc606b6e1": {
+      "_id": "6b2166ab687e107bc606b6e1",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "hk417a2_std",
+      "_parent": "6b2166ab687e107bc606b6e2",
+      "_items": [
+        {
+          "_id": "6b2166ab687e107bc606b6e2",
+          "_tpl": "6b168ecf4880df7c7107d56e",
+          "upd": {
+            "FireMode": {
+              "FireMode": "single"
+            },
+            "Repairable": {
+              "Durability": 100,
+              "MaxDurability": 100
+            }
+          }
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6e3",
+          "_tpl": "5bb20e0ed4351e3bac1212dc",
+          "parentId": "6b2166ab687e107bc606b6e2",
+          "slotId": "mod_pistol_grip"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6e4",
+          "_tpl": "6b1755fd632d517d6c016fe4",
+          "parentId": "6b2166ab687e107bc606b6e2",
+          "slotId": "mod_magazine"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6e5",
+          "_tpl": "617153016c780c1e710c9a2f",
+          "parentId": "6b2166ab687e107bc606b6e2",
+          "slotId": "mod_stock"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6e6",
+          "_tpl": "6b17557bee50e98bc80d8bbf",
+          "parentId": "6b2166ab687e107bc606b6e5",
+          "slotId": "mod_stock_000"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6e7",
+          "_tpl": "6b168f039aad3d5986047629",
+          "parentId": "6b2166ab687e107bc606b6e2",
+          "slotId": "mod_reciever"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6e8",
+          "_tpl": "6a28137cc55ac6942e06ba16",
+          "parentId": "6b2166ab687e107bc606b6e7",
+          "slotId": "mod_barrel"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6e9",
+          "_tpl": "6b18094fafc1d2fa500c50ea",
+          "parentId": "6b2166ab687e107bc606b6e8",
+          "slotId": "mod_muzzle"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6ea",
+          "_tpl": "61702f1b67085e45ef140b26",
+          "parentId": "6b2166ab687e107bc606b6e8",
+          "slotId": "mod_gas_block"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6eb",
+          "_tpl": "6b1755a0afc1d2fa500c50b4",
+          "parentId": "6b2166ab687e107bc606b6e7",
+          "slotId": "mod_handguard"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6ec",
+          "_tpl": "5bb20e49d4351e3bac1212de",
+          "parentId": "6b2166ab687e107bc606b6e7",
+          "slotId": "mod_sight_rear"
+        },
+        {
+          "_id": "6b2166ab687e107bc606b6ed",
+          "_tpl": "6b17558d632d517d6c016fe0",
+          "parentId": "6b2166ab687e107bc606b6e2",
+          "slotId": "mod_charge"
+        }
+      ],
+      "_encyclopedia": "6b168ecf4880df7c7107d56e"
+    },
+    "6b285ffa0a9f20cb900bfe4e": {
+      "_id": "6b285ffa0a9f20cb900bfe4e",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Vest ferro fcpc v5 multicam s2 Standard",
+      "_parent": "6b285ffa0a9f20cb900bfe54",
+      "_items": [
+        {
+          "_id": "6b285ffa0a9f20cb900bfe54",
+          "_tpl": "6b0983120b4d315df70a640a"
+        },
+        {
+          "_id": "6b285ffa0a9f20cb900bfe55",
+          "_tpl": "68a5ec952295a9739b032dd8",
+          "parentId": "6b285ffa0a9f20cb900bfe54",
+          "slotId": "Soft_armor_front"
+        },
+        {
+          "_id": "6b285ffa0a9f20cb900bfe56",
+          "_tpl": "68a5ec3731f944d6be0efd64",
+          "parentId": "6b285ffa0a9f20cb900bfe54",
+          "slotId": "Soft_armor_back"
+        },
+        {
+          "_id": "6b285ffa0a9f20cb900bfe57",
+          "_tpl": "68a5ecd83acdf023050b1c1c",
+          "parentId": "6b285ffa0a9f20cb900bfe54",
+          "slotId": "Soft_armor_left"
+        },
+        {
+          "_id": "6b285ffa0a9f20cb900bfe58",
+          "_tpl": "68a5ee4b91ebcb4d0c019d88",
+          "parentId": "6b285ffa0a9f20cb900bfe54",
+          "slotId": "soft_armor_right"
+        }
+      ],
+      "_encyclopedia": "6b0983120b4d315df70a640a"
+    },
+    "6b21671305d1d1631b035372": {
+      "_id": "6b21671305d1d1631b035372",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "famas_g2_std",
+      "_parent": "6b21671305d1d1631b035373",
+      "_items": [
+        {
+          "_id": "6b21671305d1d1631b035373",
+          "_tpl": "6ae9b09047721861e7031565",
+          "upd": {
+            "FireMode": {
+              "FireMode": "single"
+            },
+            "Repairable": {
+              "Durability": 100,
+              "MaxDurability": 100
+            }
+          }
+        },
+        {
+          "_id": "6b21671305d1d1631b035374",
+          "_tpl": "61840bedd92c473c77021635",
+          "parentId": "6b21671305d1d1631b035373",
+          "slotId": "mod_magazine"
+        },
+        {
+          "_id": "6b21671305d1d1631b035375",
+          "_tpl": "6ae9b318b78a889b6a09e4f6",
+          "parentId": "6b21671305d1d1631b035373",
+          "slotId": "mod_reciever"
+        },
+        {
+          "_id": "6b21671305d1d1631b035376",
+          "_tpl": "6ae9b395b78a889b6a09e4fa",
+          "parentId": "6b21671305d1d1631b035375",
+          "slotId": "mod_bipod"
+        },
+        {
+          "_id": "6b21671305d1d1631b035377",
+          "_tpl": "6ae9b384d72a0b881d0da859",
+          "parentId": "6b21671305d1d1631b035373",
+          "slotId": "mod_stock"
+        },
+        {
+          "_id": "6b21671305d1d1631b035378",
+          "_tpl": "6ae9b3584bec7b6085007306",
+          "parentId": "6b21671305d1d1631b035373",
+          "slotId": "mod_barrel"
+        }
+      ],
+      "_encyclopedia": "6ae9b09047721861e7031565"
+    },
+    "6b286dc54f89d6120d07b28e": {
+      "_id": "6b286dc54f89d6120d07b28e",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Ops Core XP camo mesh Standart",
+      "_parent": "6b286dc54f89d6120d07b292",
+      "_items": [
+        {
+          "_id": "6b286dc54f89d6120d07b292",
+          "_tpl": "6afc49403ba317f73b0ef750"
+        },
+        {
+          "_id": "6b286dc54f89d6120d07b293",
+          "_tpl": "657f8ec5f4c82973640b234c",
+          "parentId": "6b286dc54f89d6120d07b292",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286dc54f89d6120d07b294",
+          "_tpl": "657f8f10f4c82973640b2350",
+          "parentId": "6b286dc54f89d6120d07b292",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "6afc49403ba317f73b0ef750"
+    },
+    "6b286a904f89d6120d07b285": {
+      "_id": "6b286a904f89d6120d07b285",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Ops Core Fast MT tan Standart",
+      "_parent": "6b286c7b980153da22031e1f",
+      "_items": [
+        {
+          "_id": "6b286c7b980153da22031e1f",
+          "_tpl": "6afc505a0fcf5a52bc07592b"
+        },
+        {
+          "_id": "6b286c7b980153da22031e20",
+          "_tpl": "6b282ebd356ae104040b9c8f",
+          "parentId": "6b286c7b980153da22031e1f",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286c7b980153da22031e21",
+          "_tpl": "6b282e60038532e44e0566af",
+          "parentId": "6b286c7b980153da22031e1f",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "6afc505a0fcf5a52bc07592b"
+    },
+    "6b286a3e691f0f083b0b6336": {
+      "_id": "6b286a3e691f0f083b0b6336",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet ops core Sentry black mesh Standart",
+      "_parent": "6b286a3e691f0f083b0b633b",
+      "_items": [
+        {
+          "_id": "6b286a3e691f0f083b0b633b",
+          "_tpl": "6afc54aac6b7f0d3ee0550b4"
+        },
+        {
+          "_id": "6b286a3e691f0f083b0b633c",
+          "_tpl": "6b2833d94716ba63b40d160a",
+          "parentId": "6b286a3e691f0f083b0b633b",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286a3e691f0f083b0b633d",
+          "_tpl": "6b28343452937b5537064ffa",
+          "parentId": "6b286a3e691f0f083b0b633b",
+          "slotId": "Helmet_back"
+        },
+        {
+          "_id": "6b286a3e691f0f083b0b633e",
+          "_tpl": "6b28345b95165cd130096f3c",
+          "parentId": "6b286a3e691f0f083b0b633b",
+          "slotId": "Helmet_ears"
+        }
+      ],
+      "_encyclopedia": "6afc54aac6b7f0d3ee0550b4"
+    },
+    "6af592a2e5f215e0f1002f4c": {
+      "_id": "6af592a2e5f215e0f1002f4c",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "USGI PASGT High Cut Green Mesh Standart",
+      "_parent": "6af6fed65586f642f206babb",
+      "_items": [
+        {
+          "_id": "6af6fed65586f642f206babb",
+          "_tpl": "6ae1df008ace4abca60d3a69"
+        },
+        {
+          "_id": "6af6fed65586f642f206babc",
+          "_tpl": "654a90aff4f81a421b0a7c86",
+          "parentId": "6af6fed65586f642f206babb",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6af6fed65586f642f206babd",
+          "_tpl": "654a91068e1ce698150fd1e2",
+          "parentId": "6af6fed65586f642f206babb",
+          "slotId": "Helmet_back"
+        },
+        {
+          "_id": "6af6fed65586f642f206babe",
+          "_tpl": "6ae1df856a31ff35ce07edbc",
+          "parentId": "6af6fed65586f642f206babb",
+          "slotId": "mod_nvg"
+        }
+      ],
+      "_encyclopedia": "6ae1df008ace4abca60d3a69"
+    },
+    "6b28606aa9f7424cdc017cdc": {
+      "_id": "6b28606aa9f7424cdc017cdc",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Vest ferro fcpc v5 green s2 Standard",
+      "_parent": "6b286c8a80a01b6d99070233",
+      "_items": [
+        {
+          "_id": "6b286c8a80a01b6d99070233",
+          "_tpl": "6afc40287cd65848c80f28f5"
+        },
+        {
+          "_id": "6b286c8a80a01b6d99070234",
+          "_tpl": "68a5ec952295a9739b032dd8",
+          "parentId": "6b286c8a80a01b6d99070233",
+          "slotId": "Soft_armor_front"
+        },
+        {
+          "_id": "6b286c8a80a01b6d99070235",
+          "_tpl": "68a5ec3731f944d6be0efd64",
+          "parentId": "6b286c8a80a01b6d99070233",
+          "slotId": "Soft_armor_back"
+        },
+        {
+          "_id": "6b286c8a80a01b6d99070236",
+          "_tpl": "6b2855d3fec130a08b08fa63",
+          "parentId": "6b286c8a80a01b6d99070233",
+          "slotId": "Soft_armor_left"
+        },
+        {
+          "_id": "6b286c8a80a01b6d99070237",
+          "_tpl": "6b285689fec130a08b08fa68",
+          "parentId": "6b286c8a80a01b6d99070233",
+          "slotId": "soft_armor_right"
+        },
+        {
+          "_id": "6b286c8a80a01b6d99070238",
+          "_tpl": "6b2856d080a01b6d9907021c",
+          "parentId": "6b286c8a80a01b6d99070233",
+          "slotId": "Groin"
+        }
+      ],
+      "_encyclopedia": "6afc40287cd65848c80f28f5"
+    },
+    "6b286d64b06be05387038054": {
+      "_id": "6b286d64b06be05387038054",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Ops Core Fast MT brown camo Standart",
+      "_parent": "6b286d64b06be05387038058",
+      "_items": [
+        {
+          "_id": "6b286d64b06be05387038058",
+          "_tpl": "6afc508f65e3a0910e0a0448"
+        },
+        {
+          "_id": "6b286d64b06be05387038059",
+          "_tpl": "6b282ebd356ae104040b9c8f",
+          "parentId": "6b286d64b06be05387038058",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286d64b06be0538703805a",
+          "_tpl": "6b282e60038532e44e0566af",
+          "parentId": "6b286d64b06be05387038058",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "6afc508f65e3a0910e0a0448"
+    },
+    "6b285f8ac06a7e88f70a79c3": {
+      "_id": "6b285f8ac06a7e88f70a79c3",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Vest ferro fcpc v5 black s2 Standard",
+      "_parent": "6b285f8ac06a7e88f70a79c7",
+      "_items": [
+        {
+          "_id": "6b285f8ac06a7e88f70a79c7",
+          "_tpl": "6afc3ffc581a8ea8a30ce648"
+        },
+        {
+          "_id": "6b285f8ac06a7e88f70a79c8",
+          "_tpl": "68a5ec952295a9739b032dd8",
+          "parentId": "6b285f8ac06a7e88f70a79c7",
+          "slotId": "Soft_armor_front"
+        },
+        {
+          "_id": "6b285f8ac06a7e88f70a79c9",
+          "_tpl": "68a5ec3731f944d6be0efd64",
+          "parentId": "6b285f8ac06a7e88f70a79c7",
+          "slotId": "Soft_armor_back"
+        }
+      ],
+      "_encyclopedia": "6afc3ffc581a8ea8a30ce648"
+    },
+    "6b216760fabd74b6d50ea808": {
+      "_id": "6b216760fabd74b6d50ea808",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "hk_g3a3_std",
+      "_parent": "6b216760fabd74b6d50ea809",
+      "_items": [
+        {
+          "_id": "6b216760fabd74b6d50ea809",
+          "_tpl": "6ad60d6077a60172bf07a135",
+          "upd": {
+            "FireMode": {
+              "FireMode": "single"
+            },
+            "Repairable": {
+              "Durability": 100,
+              "MaxDurability": 100
+            }
+          }
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea80a",
+          "_tpl": "6ad7940b149a0bb47002598c",
+          "parentId": "6b216760fabd74b6d50ea809",
+          "slotId": "mod_pistol_grip"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea80b",
+          "_tpl": "6ad793ef3daba1113e04832c",
+          "parentId": "6b216760fabd74b6d50ea809",
+          "slotId": "mod_magazine"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea80c",
+          "_tpl": "6ad61299e735958c950ae648",
+          "parentId": "6b216760fabd74b6d50ea809",
+          "slotId": "mod_reciever"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea80d",
+          "_tpl": "6ad793d4489aa06ff704be2a",
+          "parentId": "6b216760fabd74b6d50ea80c",
+          "slotId": "mod_handguard"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea80e",
+          "_tpl": "6adf68e383fff1ae2904848e",
+          "parentId": "6b216760fabd74b6d50ea80d",
+          "slotId": "mod_bipod"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea80f",
+          "_tpl": "6ad79eb5c30239f4be07c8ee",
+          "parentId": "6b216760fabd74b6d50ea80c",
+          "slotId": "mod_sight_rear"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea810",
+          "_tpl": "6ad79ed53daba1113e048330",
+          "parentId": "6b216760fabd74b6d50ea80c",
+          "slotId": "mod_stock"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea811",
+          "_tpl": "6ad79ef7c30239f4be07c8f1",
+          "parentId": "6b216760fabd74b6d50ea810",
+          "slotId": "mod_stock"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea812",
+          "_tpl": "6ad9f5180d1305d1e0005860",
+          "parentId": "6b216760fabd74b6d50ea80c",
+          "slotId": "mod_muzzle"
+        },
+        {
+          "_id": "6b216760fabd74b6d50ea813",
+          "_tpl": "6ad62055b129e7a68209ceb9",
+          "parentId": "6b216760fabd74b6d50ea809",
+          "slotId": "mod_charge"
+        }
+      ],
+      "_encyclopedia": "6ad60d6077a60172bf07a135"
+    },
+    "6b2869da25bf0bd521067973": {
+      "_id": "6b2869da25bf0bd521067973",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet ops core Sentry green Standart",
+      "_parent": "6b286c6725bf0bd52106797d",
+      "_items": [
+        {
+          "_id": "6b286c6725bf0bd52106797d",
+          "_tpl": "6afc551dc6b7f0d3ee0550bf"
+        },
+        {
+          "_id": "6b286c6725bf0bd52106797e",
+          "_tpl": "6b2833d94716ba63b40d160a",
+          "parentId": "6b286c6725bf0bd52106797d",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286c6725bf0bd52106797f",
+          "_tpl": "6b28343452937b5537064ffa",
+          "parentId": "6b286c6725bf0bd52106797d",
+          "slotId": "Helmet_back"
+        },
+        {
+          "_id": "6b286c6725bf0bd521067980",
+          "_tpl": "6b28345b95165cd130096f3c",
+          "parentId": "6b286c6725bf0bd52106797d",
+          "slotId": "Helmet_ears"
+        }
+      ],
+      "_encyclopedia": "6afc551dc6b7f0d3ee0550bf"
+    },
+    "6b286c500a9f20cb900bfe63": {
+      "_id": "6b286c500a9f20cb900bfe63",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Ops Core Fast MT multicam Standart",
+      "_parent": "6b286c500a9f20cb900bfe67",
+      "_items": [
+        {
+          "_id": "6b286c500a9f20cb900bfe67",
+          "_tpl": "6afc507d0fcf5a52bc075936"
+        },
+        {
+          "_id": "6b286c500a9f20cb900bfe68",
+          "_tpl": "6b282ebd356ae104040b9c8f",
+          "parentId": "6b286c500a9f20cb900bfe67",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286c500a9f20cb900bfe69",
+          "_tpl": "6b282e60038532e44e0566af",
+          "parentId": "6b286c500a9f20cb900bfe67",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "6afc507d0fcf5a52bc075936"
+    },
+    "6b286e27fec130a08b08fa7e": {
+      "_id": "6b286e27fec130a08b08fa7e",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Ops Core XP untar Standart",
+      "_parent": "6b286e27fec130a08b08fa82",
+      "_items": [
+        {
+          "_id": "6b286e27fec130a08b08fa82",
+          "_tpl": "6afc491153ea725edb0b2b3f"
+        },
+        {
+          "_id": "6b286e27fec130a08b08fa83",
+          "_tpl": "657f8ec5f4c82973640b234c",
+          "parentId": "6b286e27fec130a08b08fa82",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286e27fec130a08b08fa84",
+          "_tpl": "657f8f10f4c82973640b2350",
+          "parentId": "6b286e27fec130a08b08fa82",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "6afc491153ea725edb0b2b3f"
+    },
+    "6b286e5a980153da22031e22": {
+      "_id": "6b286e5a980153da22031e22",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet felin Standart",
+      "_parent": "6b286e5a980153da22031e27",
+      "_items": [
+        {
+          "_id": "6b286e5a980153da22031e27",
+          "_tpl": "6b080526e5dcda6c9c0fc909"
+        },
+        {
+          "_id": "6b286e5a980153da22031e28",
+          "_tpl": "6b2823baa27a1149360c8534",
+          "parentId": "6b286e5a980153da22031e27",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286e5a980153da22031e29",
+          "_tpl": "6b28223e33cdceba4e082265",
+          "parentId": "6b286e5a980153da22031e27",
+          "slotId": "Helmet_back"
+        },
+        {
+          "_id": "6b286e5a980153da22031e2a",
+          "_tpl": "6b28288a33cdceba4e0822a6",
+          "parentId": "6b286e5a980153da22031e27",
+          "slotId": "Helmet_ears"
+        }
+      ],
+      "_encyclopedia": "6b080526e5dcda6c9c0fc909"
+    },
+    "6b286d2db22d7f1dea0a99b0": {
+      "_id": "6b286d2db22d7f1dea0a99b0",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Ops Core Fast MT camo mesh Standart",
+      "_parent": "6b286d2db22d7f1dea0a99b4",
+      "_items": [
+        {
+          "_id": "6b286d2db22d7f1dea0a99b4",
+          "_tpl": "6afc50b60fcf5a52bc075943"
+        },
+        {
+          "_id": "6b286d2db22d7f1dea0a99b5",
+          "_tpl": "6b282ebd356ae104040b9c8f",
+          "parentId": "6b286d2db22d7f1dea0a99b4",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286d2db22d7f1dea0a99b6",
+          "_tpl": "6b282e60038532e44e0566af",
+          "parentId": "6b286d2db22d7f1dea0a99b4",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "6afc50b60fcf5a52bc075943"
+    },
+    "6af702910c93b1f294004524": {
+      "_id": "6af702910c93b1f294004524",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "USGI PASGT (OD) Standard",
+      "_parent": "6af702910c93b1f294004529",
+      "_items": [
+        {
+          "_id": "6af702910c93b1f294004529",
+          "_tpl": "6ae1d9fd18e64747350f6566"
+        },
+        {
+          "_id": "6af702910c93b1f29400452a",
+          "_tpl": "654a90aff4f81a421b0a7c86",
+          "parentId": "6af702910c93b1f294004529",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6af702910c93b1f29400452b",
+          "_tpl": "654a91068e1ce698150fd1e2",
+          "parentId": "6af702910c93b1f294004529",
+          "slotId": "Helmet_back"
+        },
+        {
+          "_id": "6af702910c93b1f29400452c",
+          "_tpl": "654a9189bcc67a392b056c79",
+          "parentId": "6af702910c93b1f294004529",
+          "slotId": "Helmet_ears"
+        }
+      ],
+      "_encyclopedia": "6ae1d9fd18e64747350f6566"
+    },
+    "6af45ecebcdfeb1c5c08612a": {
+      "_id": "6af45ecebcdfeb1c5c08612a",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "FORT Gladiator-S Spartan Standard",
+      "_parent": "6af45ecebcdfeb1c5c086133",
+      "_items": [
+        {
+          "_id": "6af45ecebcdfeb1c5c086133",
+          "_tpl": "6aedb5bc849da7413b0f836d"
+        },
+        {
+          "_id": "6af45ecebcdfeb1c5c086134",
+          "_tpl": "69d417691b47755f0f0aa678",
+          "parentId": "6af45ecebcdfeb1c5c086133",
+          "slotId": "Soft_armor_front"
+        },
+        {
+          "_id": "6af45ecebcdfeb1c5c086135",
+          "_tpl": "69d416249db8f66e870a8a65",
+          "parentId": "6af45ecebcdfeb1c5c086133",
+          "slotId": "Soft_armor_back"
+        },
+        {
+          "_id": "6af45ecebcdfeb1c5c086136",
+          "_tpl": "69d42a54fe02b60eed07a3cb",
+          "parentId": "6af45ecebcdfeb1c5c086133",
+          "slotId": "Soft_armor_left"
+        },
+        {
+          "_id": "6af45ecebcdfeb1c5c086137",
+          "_tpl": "69d429f7944e2afebd028bf8",
+          "parentId": "6af45ecebcdfeb1c5c086133",
+          "slotId": "soft_armor_right"
+        },
+        {
+          "_id": "6af45ecebcdfeb1c5c086138",
+          "_tpl": "69d4299657b9d0b39908cf8d",
+          "parentId": "6af45ecebcdfeb1c5c086133",
+          "slotId": "Collar"
+        },
+        {
+          "_id": "6af45ecebcdfeb1c5c086139",
+          "_tpl": "65573fa5655447403702a816",
+          "parentId": "6af45ecebcdfeb1c5c086133",
+          "slotId": "Front_plate"
+        },
+        {
+          "_id": "6af45ecebcdfeb1c5c08613a",
+          "_tpl": "65573fa5655447403702a816",
+          "parentId": "6af45ecebcdfeb1c5c086133",
+          "slotId": "Back_plate"
+        }
+      ],
+      "_encyclopedia": "6aedb5bc849da7413b0f836d"
+    },
+    "6af4c702391179945605642a": {
+      "_id": "6af4c702391179945605642a",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet DevTac Ronin Urban Winter Standard",
+      "_parent": "6af4c7023911799456056433",
+      "_items": [
+        {
+          "_id": "6af4c7023911799456056433",
+          "_tpl": "6af4b2c357cf4232e7095ba5"
+        },
+        {
+          "_id": "6af4c7023911799456056434",
+          "_tpl": "66bdc2ea8cbd597c9c2f9360",
+          "parentId": "6af4c7023911799456056433",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6af4c7023911799456056435",
+          "_tpl": "66bdc2e25f17154509115d1e",
+          "parentId": "6af4c7023911799456056433",
+          "slotId": "Helmet_back"
+        },
+        {
+          "_id": "6af4c7023911799456056436",
+          "_tpl": "66bdc2d051aa8c345646d03f",
+          "parentId": "6af4c7023911799456056433",
+          "slotId": "helmet_eyes"
+        },
+        {
+          "_id": "6af4c7023911799456056437",
+          "_tpl": "66bdc2d9408f1e66eb4fd957",
+          "parentId": "6af4c7023911799456056433",
+          "slotId": "helmet_jaw"
+        },
+        {
+          "_id": "6af4c7023911799456056438",
+          "_tpl": "66bdc2c90b603c26902b2018",
+          "parentId": "6af4c7023911799456056433",
+          "slotId": "Helmet_ears"
+        },
+        {
+          "_id": "6af4c7023911799456056439",
+          "_tpl": "6ae36429854b397c9e065df2",
+          "parentId": "6af4c7023911799456056433",
+          "slotId": "mod_equipment_001"
+        },
+        {
+          "_id": "6af4c702391179945605643a",
+          "_tpl": "6ae363c7854b397c9e065ded",
+          "parentId": "6af4c7023911799456056433",
+          "slotId": "mod_equipment_000"
+        }
+      ],
+      "_encyclopedia": "6af4b2c357cf4232e7095ba5"
+    },
+    "6b286dff4f89d6120d07b296": {
+      "_id": "6b286dff4f89d6120d07b296",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Ops Core XP green lines Standart",
+      "_parent": "6b286dff4f89d6120d07b29a",
+      "_items": [
+        {
+          "_id": "6b286dff4f89d6120d07b29a",
+          "_tpl": "6afc48933ba317f73b0ef743"
+        },
+        {
+          "_id": "6b286dff4f89d6120d07b29b",
+          "_tpl": "657f8ec5f4c82973640b234c",
+          "parentId": "6b286dff4f89d6120d07b29a",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286dff4f89d6120d07b29c",
+          "_tpl": "657f8f10f4c82973640b2350",
+          "parentId": "6b286dff4f89d6120d07b29a",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "6afc48933ba317f73b0ef743"
+    },
+    "6af472e0586e9ba46e05d57b": {
+      "_id": "6af472e0586e9ba46e05d57b",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "USGI PASGT (Black) Standard",
+      "_parent": "6af7025e0c93b1f294004520",
+      "_items": [
+        {
+          "_id": "6af7025e0c93b1f294004520",
+          "_tpl": "6ae1de676a31ff35ce07edb1"
+        },
+        {
+          "_id": "6af7025e0c93b1f294004521",
+          "_tpl": "654a90aff4f81a421b0a7c86",
+          "parentId": "6af7025e0c93b1f294004520",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6af7025e0c93b1f294004522",
+          "_tpl": "654a91068e1ce698150fd1e2",
+          "parentId": "6af7025e0c93b1f294004520",
+          "slotId": "Helmet_back"
+        },
+        {
+          "_id": "6af7025e0c93b1f294004523",
+          "_tpl": "654a9189bcc67a392b056c79",
+          "parentId": "6af7025e0c93b1f294004520",
+          "slotId": "Helmet_ears"
+        }
+      ],
+      "_encyclopedia": "6ae1de676a31ff35ce07edb1"
+    },
+    "6b103fbfcf141bb0bd036e98": {
+      "_id": "6b103fbfcf141bb0bd036e98",
+      "_type": "Preset",
+      "_changeWeaponName": false,
+      "_name": "Helmet Crye Precision AirFrame Green Mesh Standart",
+      "_parent": "6b103fbfcf141bb0bd036e9c",
+      "_items": [
+        {
+          "_id": "6b103fbfcf141bb0bd036e9c",
+          "_tpl": "69cbfe1f6dbaa9badb0c6b13"
+        },
+        {
+          "_id": "6b103fbfcf141bb0bd036e9d",
+          "_tpl": "657f9897f4c82973640b235e",
+          "parentId": "6b103fbfcf141bb0bd036e9c",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b103fbfcf141bb0bd036e9e",
+          "_tpl": "657f98fbada5fadd1f07a585",
+          "parentId": "6b103fbfcf141bb0bd036e9c",
+          "slotId": "Helmet_back"
+        }
+      ],
+      "_encyclopedia": "69cbfe1f6dbaa9badb0c6b13"
+    }
+  }
+}

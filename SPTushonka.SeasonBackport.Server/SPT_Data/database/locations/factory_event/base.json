@@ -1,0 +1,56 @@
+{
+  "Banners": [
+    {
+      "id": "6ade546fbae2e6a9110e818a",
+      "pic": {
+        "path": "banners/6adecaa72937fb6f29077032.jpg",
+        "rcid": "",
+        "file": "6adecaa72937fb6f29077032.jpg",
+        "type": "banners"
+      },
+      "sides": []
+    },
+    {
+      "id": "5803a58524597710ca36fcb2",
+      "pic": {
+        "path": "banners/Banner_Terragroup.jpg",
+        "rcid": "",
+        "file": "Banner_Terragroup.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6724cde3b1130abeee0c3db7",
+      "pic": {
+        "path": "banners/67e404fc22d6081b78031de3.jpg",
+        "rcid": "",
+        "file": "67e404fc22d6081b78031de3.jpg",
+        "type": "banners"
+      },
+      "sides": []
+    },
+    {
+      "id": "64c0acf85174e095610734a0",
+      "pic": {
+        "path": "banners/Banner_Sherpas.jpg",
+        "rcid": "",
+        "file": "Banner_Sherpas.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ],
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "634959225289190e5e773b3b",
+      "Value": 6
+    }
+  ]
+}

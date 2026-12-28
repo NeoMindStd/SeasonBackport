@@ -1,0 +1,61 @@
+{
+  "inventory": {
+    "Ammo": {
+      "Caliber57x28": {
+        "6b1fb529d53f2e7531055d06": 1,
+        "5cc80f8fe4a949033b0224a2": null
+      }
+    },
+    "modWeights": {
+      "5fbcc1d9016cce60e8341ab3": {
+        "mod_pistol_grip": {
+          "empty": 0,
+          "items": {
+            "5bb20e0ed4351e3bac1212dc": 147,
+            "5fbcbd6c187fea44d52eda14": 191,
+            "57c55efc2459772d2c6271e7": 208
+          }
+        },
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "5fbcc437d724d907e2077d5c": 187,
+            "5fbcc429900b1d5091531dd7": 151,
+            "6529348224cbe3c74a05e5c4": 208
+          }
+        }
+      },
+      "5fbc227aa56d053a3543f79e": {
+        "mod_foregrip": {
+          "empty": 208,
+          "items": {
+            "59e0bed186f774156f04ce84": 151
+          }
+        }
+      }
+    },
+    "items": {
+      "Backpack": {
+        "6ae9b395b78a889b6a09e4fa": 3,
+        "6af5eeed7e912a046d056b89": 6,
+        "6b168c6e8c81cc01f20c5918": 8,
+        "6b180a7118ee0bbfb80de505": 3,
+        "6b168ea25358b04f6e0bd0fe": 6,
+        "6b192b7f763dd57f6706f340": 3,
+        "6b1755e9afc1d2fa500c50bc": 3,
+        "6b168e8b2a79bae6880d2cf1": 3,
+        "6b107659bb418733390b35a5": 6,
+        "6b168d2b450fe2a5f4060090": 3,
+        "6b18094fafc1d2fa500c50ea": 3,
+        "6b168ca34880df7c7107d565": 3,
+        "6b1ac4263e0503a78c0a54e0": 3,
+        "6b168c9c2a79bae6880d2ce7": 3,
+        "6b1756739c83d303e4078996": 3
+      },
+      "SecuredContainer": {
+        "6b1fb529d53f2e7531055d06": 5400,
+        "5cc80f8fe4a949033b0224a2": null
+      }
+    }
+  }
+}

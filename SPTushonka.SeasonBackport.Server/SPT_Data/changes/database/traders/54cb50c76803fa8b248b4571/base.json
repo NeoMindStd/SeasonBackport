@@ -1,0 +1,76 @@
+{
+  "loyaltyLevels": {
+    "0": {
+      "buy_price_coef": 59
+    },
+    "1": {
+      "buy_price_coef": 57
+    },
+    "2": {
+      "buy_price_coef": 55
+    },
+    "3": {
+      "buy_price_coef": 53
+    }
+  },
+  "items_buy": {
+    "id_list": [
+      "62a09f32621468534a797acb",
+      "5e8f3423fd7471236e6e3b64",
+      "5d403f9186f7743cac3f229b",
+      "573475fb24597737fb1379e1",
+      "59e3577886f774176a362503",
+      "635a758bfefc88a93f021b8a",
+      "5bc9c29cd4351e003562b8a3",
+      "57347d9c245977448b40fa85",
+      "57347d8724597744596b4e76",
+      "67586af7036d7f3da60c3612",
+      "5aafbde786f774389d0cbc0f",
+      "6ae886501311b703c409831b",
+      "5e2af55f86f7746d4159f07c",
+      "5c093e3486f77430cb02e593",
+      "619bdd8886e01e16f839a99c",
+      "619bdeb986e01e16f839a99e"
+    ],
+    "category": [
+      "543be5cb4bdc2deb348b4568",
+      "6aa0113024680d57d406b661"
+    ]
+  },
+  "items_buy_prohibited": {
+    "id_list": [
+      "6aede7f459cabf487f9259ad",
+      "6aede7f3179ad57c2e08dc67",
+      "6aede7f52510c33996f99bd6",
+      "6aede7f6c40bc141ae6e05f8",
+      "6aede7f7493dd60fdd6aec84",
+      "6aede7f80d6d8715ffecbd7d",
+      "6aede7f95a386fe500765966",
+      "6aede7fa93dc8cb89cdfb5df",
+      "6b1eecc5891b90f78e02ba69",
+      "6b1ee1fec5f32a044908fe95",
+      "6b20005ec865c046c9fc8c92",
+      "6b256de4f6f3c604c6088dcf"
+    ]
+  },
+  "items_sell": {
+    "1": {
+      "id_list": [
+        "544fb62a4bdc2dfb738b4568",
+        "6113d6c3290d254f5e6b27db",
+        "57ae0171245977343c27bfcf"
+      ]
+    },
+    "2": {
+      "id_list": [
+        "60391b0fb847c71012789415"
+      ]
+    },
+    "3": {
+      "id_list": [
+        "6b17560dafc1d2fa500c50bf",
+        "5c0d668f86f7747ccb7f13b2"
+      ]
+    }
+  }
+}

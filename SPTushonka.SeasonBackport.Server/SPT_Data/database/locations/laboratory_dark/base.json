@@ -1,0 +1,91 @@
+{
+  "Banners": [
+    {
+      "id": "67d1ad1b5df2d64de808e1da",
+      "pic": {
+        "path": "banners/banner_Labs.jpg",
+        "rcid": "",
+        "file": "banner_Labs.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5805f617245977100b2c1f41",
+      "pic": {
+        "path": "banners/Banner_TGLabs.jpg",
+        "rcid": "",
+        "file": "Banner_TGLabs.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5c1b857086f77465f465faa4",
+      "pic": {
+        "path": "banners/banner_scav_raiders.jpg",
+        "rcid": "",
+        "file": "banner_scav_raiders.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5464e0454bdc2d06708b4567",
+      "pic": {
+        "path": "banners/Banner_BEAR.jpg",
+        "rcid": "",
+        "file": "Banner_BEAR.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5464e0404bdc2d2a708b4567",
+      "pic": {
+        "path": "banners/Banner_USEC.jpg",
+        "rcid": "usec",
+        "file": "Banner_USEC.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ],
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "634959225289190e5e773b3b",
+      "Value": 6
+    }
+  ],
+  "scavExits": [
+    {
+      "Name": "lab_Elevator_Cargo",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "lab_Elevator_Main",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "lab_Elevator_Med",
+      "ExfiltrationTime": 8
+    }
+  ]
+}

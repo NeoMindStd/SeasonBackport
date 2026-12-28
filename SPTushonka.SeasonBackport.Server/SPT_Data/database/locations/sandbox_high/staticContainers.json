@@ -1,0 +1,38 @@
+{
+  "staticWeapons": [],
+  "staticContainers": [
+    {
+      "probability": 0,
+      "template": {
+        "Id": "container_Sandbox_Design_Stuff_00468",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6b0fe8dcfaff56c4753114ec",
+        "Items": [
+          {
+            "_id": "6b0fe8dcfaff56c4753114ec",
+            "_tpl": "5909d45286f77465a8136dc6",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "staticForced": []
+}

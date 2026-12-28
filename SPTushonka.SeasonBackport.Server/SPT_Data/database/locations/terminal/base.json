@@ -1,0 +1,59 @@
+{
+  "BotLocationModifier": {
+    "NoReactionToArtillery": true
+  },
+  "Banners": [
+    {
+      "id": "6901f52709598eae190be134",
+      "pic": {
+        "path": "banners/banner_Terminal.jpg",
+        "rcid": "",
+        "file": "banner_Terminal.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5807bfe124597742a92e0a4c",
+      "pic": {
+        "path": "banners/Banner_TarkovCity.jpg",
+        "rcid": "",
+        "file": "Banner_TarkovCity.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1aea6c853359b7d304ac57",
+      "pic": {
+        "path": "banners/Banner_UNTARConrtol.jpg",
+        "rcid": "",
+        "file": "Banner_UNTARConrtol.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a0af633921cc16e0f0055ef",
+      "pic": {
+        "path": "banners/banner_wedge.jpg",
+        "rcid": "",
+        "file": "banner_wedge.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ]
+}

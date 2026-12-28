@@ -1,0 +1,142 @@
+{
+  "Banners": [
+    {
+      "id": "67d1ac705df2d64de808e1d2",
+      "pic": {
+        "path": "banners/Banner_Reserve_NEW.jpg",
+        "rcid": "",
+        "file": "Banner_Reserve_NEW.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b23f457b2f08bf05d0425c4",
+      "pic": {
+        "path": "banners/Banner_UNTAR_Mission.jpg",
+        "rcid": "",
+        "file": "Banner_UNTAR_Mission.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a609ac4f58fcc8978057b75",
+      "pic": {
+        "path": "banners/banner_scav_dontshutovich.jpg",
+        "rcid": "",
+        "file": "banner_scav_dontshutovich.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "6a609acf5cc248b1670be7aa",
+      "pic": {
+        "path": "banners/6a60a0c7d6e55302580ed970.jpg",
+        "rcid": "",
+        "file": "6a60a0c7d6e55302580ed970.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "5464e0454bdc2d06708b4567",
+      "pic": {
+        "path": "banners/Banner_BEAR.jpg",
+        "rcid": "",
+        "file": "Banner_BEAR.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5c1b857086f77465f465faa4",
+      "pic": {
+        "path": "banners/banner_scav_raiders.jpg",
+        "rcid": "",
+        "file": "banner_scav_raiders.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1aea1c79c2e0214200a4d0",
+      "pic": {
+        "path": "banners/banner_Glukhar.jpg",
+        "rcid": "",
+        "file": "banner_Glukhar.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "GpsDefaultExit": true,
+      "Name": "EXFIL_vent"
+    }
+  ],
+  "GpsAvailable": true,
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "6a317b9692cfdcddcb02a58e",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f459cabf487f9259ad",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a3181f178450ec91c0ea1aa",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f52510c33996f99bd6",
+      "Value": 4
+    },
+    {
+      "TemplateId": "634959225289190e5e773b3b",
+      "Value": 6
+    }
+  ],
+  "scavExits": [
+    {
+      "Name": "Exit1",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Exit2",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Exit3",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Exit4",
+      "ExfiltrationTime": 8
+    }
+  ]
+}

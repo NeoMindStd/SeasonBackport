@@ -1,0 +1,1649 @@
+{
+  "67586c61a0c49554ed0bb4a8": {
+    "_props": {
+      "RarityPvE": "Superrare"
+    }
+  },
+  "5df8a6a186f77412640e2e80": {
+    "_props": {
+      "RarityPvE": "Rare"
+    }
+  },
+  "5df8a72c86f77412640e2e83": {
+    "_props": {
+      "RarityPvE": "Common"
+    }
+  },
+  "5df8a77486f77412672a1e3f": {
+    "_props": {
+      "RarityPvE": "Superrare"
+    }
+  },
+  "6937ed118715e9fd1b0f286d": {
+    "_props": {
+      "RarityPvE": "Superrare"
+    }
+  },
+  "655c67ab0d37ca5135388f4b": {
+    "_props": {
+      "RarityPvE": "Superrare"
+    }
+  },
+  "69cbfe1f6dbaa9badb0c6b13": {
+    "_props": {
+      "ExaminedByDefault": false
+    }
+  },
+  "5aa7d03ae5b5b00016327db5": {
+    "_props": {
+      "MergesWithChildren": true,
+      "Weight": 1.65
+    }
+  },
+  "6a845cd5a5d91e080c06b6e1": {
+    "_props": {
+      "ExaminedByDefault": false
+    }
+  },
+  "6a845d4013c5fb027c0768b2": {
+    "_props": {
+      "ExaminedByDefault": false
+    }
+  },
+  "6a82dcf00e3db08b8b0af104": {
+    "_props": {
+      "ExaminedByDefault": false,
+      "Weight": 0.07
+    }
+  },
+  "6a82dce8385a6cfafe0d4fa9": {
+    "_props": {
+      "ExaminedByDefault": false,
+      "CanSellOnRagfair": false,
+      "RarityPvE": "Not_exist",
+      "Weight": 0.07
+    }
+  },
+  "66740c3739b9da6ce402ee65": {
+    "_props": {
+      "Grids": {
+        "66740c3739b9da6ce402ee67": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6aede7f3179ad57c2e08dc67",
+                  "6aede7f95a386fe500765966",
+                  "6aede7fa93dc8cb89cdfb5df",
+                  "6aede7f459cabf487f9259ad",
+                  "6aede7f52510c33996f99bd6",
+                  "6aede7f6c40bc141ae6e05f8",
+                  "6aede7f7493dd60fdd6aec84",
+                  "6aede7f80d6d8715ffecbd7d",
+                  "6b20005ec865c046c9fc8c92"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5c5db6b32e221600102611a0": {
+    "_props": {
+      "Ergonomics": 2.5,
+      "Weight": 0.035
+    }
+  },
+  "5df8a4d786f77412672a1e3b": {
+    "_props": {
+      "Grids": {
+        "5df8a4d786f77412672a1e3d": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "6038d614d10cbf667352dd44": {
+    "_props": {
+      "Grids": {
+        "6038d614d10cbf667352dd46": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5ab8ebf186f7742d8b372e80": {
+    "_props": {
+      "Grids": {
+        "5ab8ebf186f7742d8b372e82": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5b44c6ae86f7742d1627baea": {
+    "_props": {
+      "Grids": {
+        "5b44c6ae86f7742d1627baec": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5c0e774286f77468413cc5b2": {
+    "_props": {
+      "Grids": {
+        "5c0e774286f77468413cc5b4": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "66b5f22b78bbc0200425f904": {
+    "_props": {
+      "Grids": {
+        "66b5f22b78bbc0200425f906": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5e9dcf5986f7746c417435b3": {
+    "_props": {
+      "Grids": {
+        "5e9dcf5986f7746c417435b5": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "656f198fb27298d6fd005466": {
+    "_props": {
+      "Grids": {
+        "656f198fb27298d6fd005467": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "658006d6077bbc49fc10c019": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "658008e9a9176671262fe360": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "60a272cc93ef783291411d8e": {
+    "_props": {
+      "Grids": {
+        "60a272cd93ef783291411d90": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5f5e46b96bdad616ad46d613": {
+    "_props": {
+      "Grids": {
+        "5f5e46b96bdad616ad46d615": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "64ad22222b49b454630e0151": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "64ad22222b49b454630e0152": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "6034d2d697633951dc245ea6": {
+    "_props": {
+      "Grids": {
+        "6034d2d697633951dc245ea8": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "64ad22022b49b454630e014f": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "64ad22022b49b454630e0150": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "544a5cde4bdc2d39388b456b": {
+    "_props": {
+      "Grids": {
+        "55d4a1374bdc2d8b2f8b456c": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "56e294cdd2720b603a8b4575": {
+    "_props": {
+      "Grids": {
+        "56e294d8d2720bbb668b456a": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae886501311b703c409831b",
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5f5e467b0bc58666c37e7821": {
+    "_props": {
+      "Grids": {
+        "5f5e467b0bc58666c37e7823": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "628e1ffc83ec92260c0f437f": {
+    "_props": {
+      "Grids": {
+        "628e1ffc83ec92260c0f4381": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "56e33634d2720bd8058b456b": {
+    "_props": {
+      "Grids": {
+        "56e33661d2720b4c098b456a": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5d5d940f86f7742797262046": {
+    "_props": {
+      "Grids": {
+        "5d5d940f86f7742797262048": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "64ad21682b49b454630e014e": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "62a1b7fbc30cfa1d366af586": {
+    "_props": {
+      "Grids": {
+        "62a1b7fbc30cfa1d366af588": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "618bb76513f5097c8d5aa2d5": {
+    "_props": {
+      "Grids": {
+        "618bb76513f5097c8d5aa2d7": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5ab8f04f86f774585f4237d8": {
+    "_props": {
+      "Grids": {
+        "5ab8f04f86f774585f4237da": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5c0e805e86f774683f3dd637": {
+    "_props": {
+      "Grids": {
+        "5c0e805e86f774683f3dd639": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "64ad21c41fffb70b540dee8e": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "64ad21c41fffb70b540dee8f": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "59e763f286f7742ee57895da": {
+    "_props": {
+      "Grids": {
+        "59e763f286f7742ee57895db": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "60a2828e8689911a226117f9": {
+    "_props": {
+      "Grids": {
+        "60a2828e8689911a226117fb": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5f5e45cc5021ce62144be7aa": {
+    "_props": {
+      "Grids": {
+        "5f5e45cc5021ce62144be7ac": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "619cf0335771dd3c390269ae": {
+    "_props": {
+      "Grids": {
+        "619cf0335771dd3c390269b0": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5ab8ee7786f7742d8f33f0b9": {
+    "_props": {
+      "Grids": {
+        "5ab8ee7786f7742d8f33f0bb": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "618cfae774bb2d036a049e7c": {
+    "_props": {
+      "Grids": {
+        "618cfae774bb2d036a049e7e": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "56e335e4d2720b6c058b456d": {
+    "_props": {
+      "Grids": {
+        "56e33614d2720b6c058b456e": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "67458794e21e5d724e066976": {
+    "_props": {
+      "Grids": {
+        "67458794e21e5d724e066978": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5ca20d5986f774331e7c9602": {
+    "_props": {
+      "Grids": {
+        "5ca20d5986f774331e7c9604": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "656e0436d44a1bb4220303a0": {
+    "_props": {
+      "Grids": {
+        "656e0436d44a1bb4220303a1": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "65800aed077bbc49fc10c01d": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "65800ba124d2053bb360b530": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "674da107c512807d1a0e7436": {
+    "_props": {
+      "Grids": {
+        "674da107c512807d1a0e7438": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "67613eb1b612744c0009ccb8": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886f310f915f80e072689",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "674da9cf0cb4bcde7103c07b": {
+    "_props": {
+      "Grids": {
+        "674da9cf0cb4bcde7103c07d": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "67613f9f81b244c5c702203a": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "6034d103ca006d2dca39b3f0": {
+    "_props": {
+      "Grids": {
+        "6034d103ca006d2dca39b3f2": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "656ddcf0f02d7bcea90bf395": {
+    "_props": {
+      "Grids": {
+        "656ddcf0f02d7bcea90bf396": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "6580094ef093f41e35629745": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "65800a6c46a703073a5b9228": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "639346cc1c8f182ad90c8972": {
+    "_props": {
+      "Grids": {
+        "639346cc1c8f182ad90c8973": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "66b5f247af44ca0014063c02": {
+    "_props": {
+      "Grids": {
+        "66b5f247af44ca0014063c04": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5e997f0b86f7741ac73993e2": {
+    "_props": {
+      "Grids": {
+        "5e997f0b86f7741ac73993e4": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "68947a8ce4bf255d1b0ca759": {
+    "_props": {
+      "Grids": {
+        "68947a8ce4bf255d1b0ca75b": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "68947ad3e4bf255d1b0ca75c": {
+    "_props": {
+      "Grids": {
+        "68947ad3e4bf255d1b0ca75e": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "66a9f98f3bd5a41b162030f4": {
+    "_props": {
+      "Grids": {
+        "66a9f98f3bd5a41b162030f6": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "61b9e1aaef9a1b5d6a79899a": {
+    "_props": {
+      "Grids": {
+        "61b9e1aaef9a1b5d6a79899c": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "68947ab5a733b1602007e2fe": {
+    "_props": {
+      "Grids": {
+        "68947ab5a733b1602007e300": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "67458730df3c1da90b0b052b": {
+    "_props": {
+      "Grids": {
+        "67458730df3c1da90b0b052d": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        },
+        "67613fd51aeee2a34b054756": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886f310f915f80e072689",
+                  "6ae886501311b703c409831b"
+                ]
+              }
+            }
+          }
+        },
+        "67613fd51aeee2a34b054757": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae886f310f915f80e072689",
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886501311b703c409831b"
+                ]
+              }
+            }
+          }
+        },
+        "67613fd51aeee2a34b054758": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886f310f915f80e072689",
+                  "6ae886501311b703c409831b"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "56e33680d2720be2748b4576": {
+    "_props": {
+      "Grids": {
+        "56e336afd2720be2748b4577": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "545cdae64bdc2d39198b4568": {
+    "_props": {
+      "Grids": {
+        "55d4a17a4bdc2d8b2f8b456d": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6ae88620c2a3e0fedd05b0d6",
+                  "6ae886501311b703c409831b",
+                  "6ae886c3e51158fc900c7f1d",
+                  "6ae886f310f915f80e072689"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "5c052cea86f7746b2101e8d8": {
+    "_props": {
+      "Grids": {
+        "5c052cea86f7746b2101e8da": {
+          "_props": {
+            "cellsV": 4
+          }
+        }
+      }
+    }
+  },
+  "6a7b44d6609e0bad000de84d": {
+    "_props": {
+      "ExaminedByDefault": false
+    }
+  },
+  "5aafbcd986f7745e590fff23": {
+    "_props": {
+      "Grids": {
+        "5aafbcd986f7745e590fff25": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6b1079cff4aa126ae405f8f4"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "6a997c025aec2a3abc08b152": {
+    "_props": {
+      "Grids": {
+        "6a997c025aec2a3abc08b153": {
+          "_props": {
+            "filters": {
+              "0": {
+                "ExcludedFilter": [
+                  "6b1079cff4aa126ae405f8f4"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "66bc98a01a47be227a5e956e": {
+    "_props": {
+      "Grids": {
+        "66bc98a01a47be227a5e9570": {
+          "_props": {
+            "cellsV": 16
+          }
+        }
+      }
+    }
+  },
+  "6a3bffbebc377285900b85cf": {
+    "_props": {
+      "CanSellOnRagfair": true
+    }
+  },
+  "69f9ebbcaae020b0db02f65d": {
+    "_props": {
+      "CanSellOnRagfair": true
+    }
+  },
+  "675a1c129422e1708e0e9baa": {
+    "_props": {
+      "RarityPvE": "Rare"
+    }
+  },
+  "699f0b877c23862b4b0ee19c": {
+    "_props": {
+      "ExaminedByDefault": false
+    }
+  },
+  "6ad9d46e5301ed3de9046687": {
+    "_props": {
+      "RarityPvE": "Superrare"
+    }
+  },
+  "6ad9cdece1f879d17605ca4c": {
+    "_props": {
+      "RarityPvE": "Superrare"
+    }
+  },
+  "67586b7e49c2fa592e0d8ed9": {
+    "_props": {
+      "RarityPvE": "Superrare"
+    }
+  },
+  "57372d1b2459776862260581": {
+    "_props": {
+      "CanSellOnRagfair": false
+    }
+  },
+  "69dd0de23dfe95d9e70b5ebb": {
+    "_props": {
+      "ExaminedByDefault": true
+    }
+  },
+  "6a55f339fe4be93a04090acc": {
+    "_props": {
+      "Personal": false,
+      "QuestItem": true
+    }
+  },
+  "5cc80f38e4a949001152b560": {
+    "_props": {
+      "Damage": 47,
+      "PenetrationPower": 42,
+      "ArmorDamage": 45,
+      "ammoShiftChance": 0,
+      "BallisticCoeficient": 0.2,
+      "BulletMassGram": 2
+    }
+  },
+  "5cc80f53e4a949000e1ea4f8": {
+    "_props": {
+      "Damage": 51,
+      "PenetrationPower": 38,
+      "ammoShiftChance": 0,
+      "BallisticCoeficient": 0.19,
+      "BulletMassGram": 2,
+      "AmmoTooltipClass": "ArmorPiercing"
+    }
+  },
+  "5cc86832d7f00c000d3a6e6c": {
+    "_props": {
+      "ammoShiftChance": 0,
+      "StackMaxRandom": 15,
+      "StackMinRandom": 2,
+      "MaxFragmentsCount": 5,
+      "MinFragmentsCount": 3
+    }
+  },
+  "5cc86840d7f00c002412c56c": {
+    "_props": {
+      "Damage": 78,
+      "PenetrationPower": 14,
+      "ArmorDamage": 12,
+      "ammoShiftChance": 0,
+      "FragmentationChance": 0.5,
+      "PenetrationChanceObstacle": 0.08,
+      "StackMaxRandom": 15,
+      "StackMinRandom": 2,
+      "LightBleedingDelta": 0.15,
+      "MalfFeedChance": 0.087,
+      "ammoAccr": 0
+    }
+  },
+  "5cc80f8fe4a949033b0224a2": {
+    "_props": {
+      "Damage": 64,
+      "PenetrationPower": 20,
+      "ammoShiftChance": 0,
+      "BallisticCoeficient": 0.18,
+      "BulletMassGram": 2.6,
+      "FragmentationChance": 0.6,
+      "AmmoTooltipClass": "Expansive"
+    }
+  },
+  "5efb0da7a29a85116f6ea05f": {
+    "_props": {
+      "PenetrationPower": 41,
+      "ArmorDamage": 67
+    }
+  },
+  "5cc80f79e4a949033c7343b2": {
+    "_props": {
+      "ammoShiftChance": 0,
+      "BallisticCoeficient": 0.15,
+      "BulletMassGram": 1.75
+    }
+  },
+  "5cc80f67e4a949035e43bbba": {
+    "_props": {
+      "Damage": 52,
+      "PenetrationPower": 24,
+      "ArmorDamage": 30,
+      "ammoShiftChance": 0,
+      "BallisticCoeficient": 0.3,
+      "BulletMassGram": 3.6,
+      "PenetrationChanceObstacle": 0.3
+    }
+  },
+  "5d3eb3b0a4b93615055e84d2": {
+    "_props": {
+      "defAmmo": "6b1fb529d53f2e7531055d06"
+    }
+  },
+  "5d67abc1a4b93614ec50137f": {
+    "_props": {
+      "defAmmo": "6b1fb529d53f2e7531055d06"
+    }
+  },
+  "5cc82d76e24e8d00134b4b83": {
+    "_props": {
+      "defAmmo": "6b1fb529d53f2e7531055d06"
+    }
+  },
+  "6a78b7f8c2016eb33e0027cd": {
+    "_props": {
+      "defAmmo": "6b1fb529d53f2e7531055d06"
+    }
+  },
+  "5a154d5cfcdbcb001a3b00da": {
+    "_props": {
+      "Weight": 1.275
+    }
+  },
+  "5ac8d6885acfc400180ae7b0": {
+    "_props": {
+      "Weight": 1.275
+    }
+  },
+  "5ac4c50d5acfc40019262e87": {
+    "_props": {
+      "Weight": 0.52
+    }
+  },
+  "5a16b672fcdbcb001912fa83": {
+    "_props": {
+      "Weight": 0.2
+    }
+  },
+  "5a16b7e1fcdbcb00165aa6c9": {
+    "_props": {
+      "Weight": 0.46,
+      "mousePenalty": -4
+    }
+  },
+  "5e00cdd986f7747473332240": {
+    "_props": {
+      "Weight": 0.55,
+      "mousePenalty": -4
+    }
+  },
+  "5e01f37686f774773c6f6c15": {
+    "_props": {
+      "Weight": 0.55,
+      "mousePenalty": -4
+    }
+  },
+  "5c178a942e22164bef5ceca3": {
+    "_props": {
+      "Weight": 0.39
+    }
+  },
+  "69caa20ff3190e7dfe0c197f": {
+    "_props": {
+      "Weight": 0.39
+    }
+  },
+  "69cbd3188eeaa243ed09710e": {
+    "_props": {
+      "Weight": 0.39
+    }
+  },
+  "69cbd33bc293038df7002951": {
+    "_props": {
+      "Weight": 0.39
+    }
+  },
+  "69cbd35600ebef208805cc04": {
+    "_props": {
+      "Weight": 0.39
+    }
+  },
+  "69cbd37c33d1df198600bfec": {
+    "_props": {
+      "Weight": 0.39
+    }
+  },
+  "5c1793902e221602b21d3de2": {
+    "_props": {
+      "Weight": 0.22
+    }
+  },
+  "69caa229512d14715e0fccdf": {
+    "_props": {
+      "Weight": 0.22
+    }
+  },
+  "5f60c076f2bcbb675b00dac2": {
+    "_props": {
+      "Weight": 0.31
+    }
+  },
+  "68a9b6c8d3a061d8b6058346": {
+    "_props": {
+      "Weight": 0.31
+    }
+  },
+  "5c0e66e2d174af02a96252f4": {
+    "_props": {
+      "Weight": 0.385
+    }
+  },
+  "5d6d3be5a4b9361bc73bc763": {
+    "_props": {
+      "Weight": 0.68
+    }
+  },
+  "6570a88c8f221f3b210353b7": {
+    "_props": {
+      "Weight": 0.64
+    }
+  },
+  "68a9c0ed6d47c49b700faaf9": {
+    "_props": {
+      "Weight": 0.64
+    }
+  },
+  "68a9bf7d9f4c45817b0d83b6": {
+    "_props": {
+      "Weight": 0.64
+    }
+  },
+  "5a16ba61fcdbcb098008728a": {
+    "_props": {
+      "Weight": 0.49
+    }
+  },
+  "5a16badafcdbcb001865f72d": {
+    "_props": {
+      "Weight": 0.21
+    }
+  },
+  "69cbd32a05c5beb41b0781b3": {
+    "_props": {
+      "Weight": 0.22
+    }
+  },
+  "69cbd346d0e5ec2c8a0429c2": {
+    "_props": {
+      "Weight": 0.22
+    }
+  },
+  "69cbd36d8eeaa243ed097112": {
+    "_props": {
+      "Weight": 0.22
+    }
+  },
+  "69cbd389c0c2364a330c6474": {
+    "_props": {
+      "Weight": 0.22
+    }
+  },
+  "693be056fd3a5c751e00de04": {
+    "_props": {
+      "Weight": 0.31
+    }
+  },
+  "68a9b73bd3a061d8b6058348": {
+    "_props": {
+      "Weight": 0.31
+    }
+  },
+  "61712eae6c780c1e710c9a1d": {
+    "_props": {
+      "Weight": 0.32
+    }
+  },
+  "6656560053eaaa7a23349c86": {
+    "_props": {
+      "StackMaxSize": 20
+    }
+  },
+  "5d235b4d86f7742e017bc88a": {
+    "_props": {
+      "StackMaxSize": 500
+    }
+  }
+}

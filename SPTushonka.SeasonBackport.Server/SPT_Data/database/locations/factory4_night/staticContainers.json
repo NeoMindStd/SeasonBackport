@@ -1,0 +1,230 @@
+{
+  "staticWeapons": [],
+  "staticContainers": [
+    {
+      "probability": 0.688,
+      "template": {
+        "Id": "container_EmptyScene_00000",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615031b6f2c0ca22b55",
+        "Items": [
+          {
+            "_id": "6a4dd615031b6f2c0ca22b55",
+            "_tpl": "6b211a3f5ae9fca8fd03d5bc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.681,
+      "template": {
+        "Id": "container_Factory_Rework_DesignStuff_00149",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6153ed404d74b988f82",
+        "Items": [
+          {
+            "_id": "6a4dd6153ed404d74b988f82",
+            "_tpl": "6b211a3f5ae9fca8fd03d5bc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.691,
+      "template": {
+        "Id": "container_Factory_Rework_DesignStuff_00150",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd615f0c7693060461af8",
+        "Items": [
+          {
+            "_id": "6a4dd615f0c7693060461af8",
+            "_tpl": "6b211a3f5ae9fca8fd03d5bc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.681,
+      "template": {
+        "Id": "container_Factory_Rework_DesignStuff_00151",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6158c10e571faf270e5",
+        "Items": [
+          {
+            "_id": "6a4dd6158c10e571faf270e5",
+            "_tpl": "6b211a3f5ae9fca8fd03d5bc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 0.694,
+      "template": {
+        "Id": "container_Factory_Rework_DesignStuff_00152",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6157a23b88a6788e8a6",
+        "Items": [
+          {
+            "_id": "6a4dd6157a23b88a6788e8a6",
+            "_tpl": "6b211a3f5ae9fca8fd03d5bc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Factory_Rework_Laboratory_00000",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6159ae2a3dc30542142",
+        "Items": [
+          {
+            "_id": "6a4dd6159ae2a3dc30542142",
+            "_tpl": "6b211a3f5ae9fca8fd03d5bc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "probability": 1,
+      "template": {
+        "Id": "container_Factory_Rework_Laboratory_00001",
+        "IsContainer": true,
+        "useGravity": false,
+        "randomRotation": false,
+        "Position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "Rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "IsAlwaysSpawn": false,
+        "IsGroupPosition": false,
+        "GroupPositions": [],
+        "Root": "6a4dd6158a8b1dd48e3dfc11",
+        "Items": [
+          {
+            "_id": "6a4dd6158a8b1dd48e3dfc11",
+            "_tpl": "6b211a3f5ae9fca8fd03d5bc",
+            "upd": {
+              "StackObjectsCount": 1
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "staticForced": []
+}

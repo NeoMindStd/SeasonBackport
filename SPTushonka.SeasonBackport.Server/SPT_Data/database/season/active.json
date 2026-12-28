@@ -1,0 +1,468 @@
+{
+  "season": {
+    "id": "6ae4930d8814ccf1cd045e5b",
+    "startTs": 1791204695,
+    "endTs": 1814346000,
+    "seasonalRewards": [
+      {
+        "id": "6b255c0cc4ab7f80c93278c0",
+        "seasonId": "6ae4930d8814ccf1cd045e5b",
+        "conditions": [
+          {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b255c0cc4ab7f80c93278c1",
+            "props": {
+              "index": 0,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "target": "6b13ebdbf644adbfe16e57c1",
+            "status": [
+              4
+            ],
+            "availableAfter": 0,
+            "dispersion": 0,
+            "isFinisher": false,
+            "conditionType": "Quest"
+          }
+        ],
+        "rewards": [
+          {
+            "unknown": false,
+            "availableInGameEditions": [],
+            "gameMode": [],
+            "illustrationConfig": {
+              "image": "",
+              "bigImage": "",
+              "isBigImage": false
+            },
+            "isHidden": false,
+            "isImportant": false,
+            "id": "6b255c0cc4ab7f80c93278c2",
+            "target": "381e42fbafe3d65456bfd1fd",
+            "value": 1,
+            "isEncoded": false,
+            "findInRaid": true,
+            "items": [
+              {
+                "_id": "381e42fbafe3d65456bfd1fd",
+                "_tpl": "6b040218f0ca0514be019121",
+                "upd": {
+                  "SpawnedInSession": true,
+                  "StackObjectsCount": 1
+                }
+              }
+            ],
+            "isDeliverByMail": true,
+            "type": "Item"
+          }
+        ],
+        "imageUrl": "/files/seasonal/S2_Untar_02_tag_432x432.png",
+        "bigImageUrl": "/files/seasonal/S2_Untar_02_tag_1792x1488.png",
+        "location": {
+          "x": 0,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      },
+      {
+        "id": "6b201042b523fe82cecbd580",
+        "seasonId": "6ae4930d8814ccf1cd045e5b",
+        "conditions": [
+          {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b201042b523fe82cecbd581",
+            "props": {
+              "index": 0,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "value": 15,
+            "compareMethod": ">=",
+            "conditionType": "Level"
+          },
+          {
+            "index": 1,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b201042b523fe82cecbd582",
+            "props": {
+              "index": 1,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "target": "6b13f16371f5d06a080fb627",
+            "status": [
+              4
+            ],
+            "availableAfter": 0,
+            "dispersion": 0,
+            "isFinisher": false,
+            "conditionType": "Quest"
+          }
+        ],
+        "rewards": [
+          {
+            "unknown": false,
+            "availableInGameEditions": [],
+            "gameMode": [
+              "arena"
+            ],
+            "illustrationConfig": {
+              "image": "",
+              "bigImage": "",
+              "isBigImage": false
+            },
+            "isHidden": false,
+            "isImportant": false,
+            "id": "6b201042b523fe82cecbd583",
+            "target": "e9c69f9c560c619d8a9b5a28",
+            "loyaltyLevel": 3,
+            "traderId": "5935c25fb3acc3127c3d8cd9",
+            "items": [
+              {
+                "_id": "e9c69f9c560c619d8a9b5a28",
+                "_tpl": "6ae886501311b703c409831b"
+              }
+            ],
+            "type": "AssortmentUnlock"
+          }
+        ],
+        "imageUrl": "/files/seasonal/S2_item_container_ammo2_432x432.png",
+        "bigImageUrl": "/files/seasonal/S2_item_container_ammo2_1792x1488.png",
+        "location": {
+          "x": 1,
+          "y": 0,
+          "w": 1,
+          "h": 1
+        }
+      },
+      {
+        "id": "6b201042b523fe82cecbd57c",
+        "seasonId": "6ae4930d8814ccf1cd045e5b",
+        "conditions": [
+          {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b201042b523fe82cecbd57d",
+            "props": {
+              "index": 0,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "value": 20,
+            "compareMethod": ">=",
+            "conditionType": "Level"
+          },
+          {
+            "index": 1,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b201042b523fe82cecbd57e",
+            "props": {
+              "index": 1,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "target": "6b14001f3b0cc59d6f029861",
+            "status": [
+              4
+            ],
+            "availableAfter": 0,
+            "dispersion": 0,
+            "isFinisher": false,
+            "conditionType": "Quest"
+          }
+        ],
+        "rewards": [
+          {
+            "unknown": false,
+            "availableInGameEditions": [],
+            "gameMode": [
+              "arena"
+            ],
+            "illustrationConfig": {
+              "image": "",
+              "bigImage": "",
+              "isBigImage": false
+            },
+            "isHidden": false,
+            "isImportant": false,
+            "id": "6b201042b523fe82cecbd57f",
+            "target": "2a7044f77195e39a23b741aa",
+            "loyaltyLevel": 2,
+            "traderId": "5935c25fb3acc3127c3d8cd9",
+            "items": [
+              {
+                "_id": "2a7044f77195e39a23b741aa",
+                "_tpl": "6ae88620c2a3e0fedd05b0d6"
+              }
+            ],
+            "type": "AssortmentUnlock"
+          }
+        ],
+        "imageUrl": "/files/seasonal/S2_item_container_meds2_880x432.png",
+        "bigImageUrl": "/files/seasonal/S2_item_container_meds2_1792x1488.png",
+        "location": {
+          "x": 2,
+          "y": 0,
+          "w": 2,
+          "h": 1
+        }
+      },
+      {
+        "id": "6b201042b523fe82cecbd584",
+        "seasonId": "6ae4930d8814ccf1cd045e5b",
+        "conditions": [
+          {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b201042b523fe82cecbd585",
+            "props": {
+              "index": 0,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "value": 25,
+            "compareMethod": ">=",
+            "conditionType": "Level"
+          },
+          {
+            "index": 1,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b201042b523fe82cecbd586",
+            "props": {
+              "index": 1,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "target": "6b140d01ac8a73e97bf9ba80",
+            "status": [
+              4
+            ],
+            "availableAfter": 0,
+            "dispersion": 0,
+            "isFinisher": false,
+            "conditionType": "Quest"
+          }
+        ],
+        "rewards": [
+          {
+            "unknown": false,
+            "availableInGameEditions": [],
+            "gameMode": [
+              "arena"
+            ],
+            "illustrationConfig": {
+              "image": "",
+              "bigImage": "",
+              "isBigImage": false
+            },
+            "isHidden": false,
+            "isImportant": false,
+            "id": "6b201042b523fe82cecbd587",
+            "target": "520cb2e507e66162d208ad84",
+            "loyaltyLevel": 3,
+            "traderId": "5935c25fb3acc3127c3d8cd9",
+            "items": [
+              {
+                "_id": "520cb2e507e66162d208ad84",
+                "_tpl": "6ae886f310f915f80e072689"
+              }
+            ],
+            "type": "AssortmentUnlock"
+          }
+        ],
+        "imageUrl": "/files/seasonal/S2_item_container_plates_case2_880x432.png",
+        "bigImageUrl": "/files/seasonal/S2_item_container_plates_case2_1792x1488.png",
+        "location": {
+          "x": 0,
+          "y": 1,
+          "w": 2,
+          "h": 1
+        }
+      },
+      {
+        "id": "6b201042b523fe82cecbd588",
+        "seasonId": "6ae4930d8814ccf1cd045e5b",
+        "conditions": [
+          {
+            "index": 0,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b201042b523fe82cecbd589",
+            "props": {
+              "index": 0,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "value": 30,
+            "compareMethod": ">=",
+            "conditionType": "Level"
+          },
+          {
+            "index": 1,
+            "dynamicLocale": false,
+            "visibilityConditions": [],
+            "globalQuestCounterId": "",
+            "parentId": "",
+            "dialogId": null,
+            "entryPoint": null,
+            "fromTraderId": null,
+            "id": "6b201042b523fe82cecbd58a",
+            "props": {
+              "index": 1,
+              "dynamicLocale": false,
+              "visibilityConditions": [],
+              "globalQuestCounterId": "",
+              "parentId": "",
+              "entryPoint": null,
+              "dialogId": null,
+              "fromTraderId": null
+            },
+            "questNoteId": null,
+            "target": "6b2bcf9f5376651af6bd605b",
+            "status": [
+              4
+            ],
+            "availableAfter": 0,
+            "dispersion": 0,
+            "isFinisher": false,
+            "conditionType": "Quest"
+          }
+        ],
+        "rewards": [
+          {
+            "unknown": false,
+            "availableInGameEditions": [],
+            "gameMode": [
+              "arena"
+            ],
+            "illustrationConfig": {
+              "image": "",
+              "bigImage": "",
+              "isBigImage": false
+            },
+            "isHidden": false,
+            "isImportant": false,
+            "id": "6b201042b523fe82cecbd58b",
+            "target": "10f807384f3bc7a0ac9a688c",
+            "loyaltyLevel": 4,
+            "traderId": "5935c25fb3acc3127c3d8cd9",
+            "items": [
+              {
+                "_id": "10f807384f3bc7a0ac9a688c",
+                "_tpl": "6ae886c3e51158fc900c7f1d"
+              }
+            ],
+            "type": "AssortmentUnlock"
+          }
+        ],
+        "imageUrl": "/files/seasonal/S2_item_container_magbox2_880x432.png",
+        "bigImageUrl": "/files/seasonal/S2_item_container_magbox2_1792x1488.png",
+        "location": {
+          "x": 2,
+          "y": 1,
+          "w": 2,
+          "h": 1
+        }
+      }
+    ]
+  }
+}

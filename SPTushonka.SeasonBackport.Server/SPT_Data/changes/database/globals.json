@@ -1,0 +1,1751 @@
+{
+  "config": {
+    "ArtilleryShelling": {
+      "ArtilleryMapsConfigs": {
+        "Interchange": {
+          "BeforeShellingSignalTime": 15,
+          "InitShellingTimer": 281,
+          "NewZonesForEachShelling": true,
+          "PauseBetweenShellings": {
+            "y": 1200
+          },
+          "PlanedShellingChance": 75,
+          "ShellingCount": 2,
+          "ShellingZones": {
+            "61": {
+              "BeforeShellingSignalTime": 15
+            },
+            "62": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 448,
+                "y": 27,
+                "z": 125
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 62,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "63": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 303,
+                "y": 19,
+                "z": -298
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 63,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "64": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 171,
+                "y": 21,
+                "z": 286
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 64,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "65": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 704,
+                "y": 20,
+                "z": -244
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 65,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "66": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 704,
+                "y": 20,
+                "z": -244
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 66,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            }
+          }
+        },
+        "Lighthouse": {
+          "BeforeShellingSignalTime": 15,
+          "Brigades": {
+            "3": null,
+            "1": {
+              "ArtilleryGuns": {
+                "0": {
+                  "Position": {
+                    "x": -218,
+                    "y": 22,
+                    "z": -1097
+                  }
+                },
+                "1": {
+                  "Position": {
+                    "x": -198,
+                    "y": 22,
+                    "z": -1097
+                  }
+                },
+                "2": {
+                  "Position": {
+                    "x": -178,
+                    "y": 22,
+                    "z": -1097
+                  }
+                }
+              }
+            },
+            "2": {
+              "ArtilleryGuns": {
+                "0": {
+                  "Position": {
+                    "x": -625,
+                    "y": 20,
+                    "z": 85
+                  }
+                },
+                "1": {
+                  "Position": {
+                    "x": -625,
+                    "y": 20,
+                    "z": 105
+                  }
+                },
+                "2": {
+                  "Position": {
+                    "x": -625,
+                    "y": 20,
+                    "z": 125
+                  }
+                }
+              }
+            }
+          },
+          "InitShellingTimer": 260,
+          "NewZonesForEachShelling": true,
+          "PauseBetweenShellings": {
+            "y": 1200
+          },
+          "PlanedShellingChance": 75,
+          "ShellingCount": 2,
+          "ShellingZones": {
+            "51": {
+              "BeforeShellingSignalTime": 15
+            },
+            "52": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": -55,
+                "y": 22,
+                "z": 415
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 52,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "53": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 72,
+                "y": 8,
+                "z": -195
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 53,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 10,
+                "y": 10,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 30,
+                "y": 37,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "54": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": -80,
+                "y": 1,
+                "z": -557
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 54,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "55": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": -530,
+                "y": 21,
+                "z": -198
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 55,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "56": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": -530,
+                "y": 21,
+                "z": -198
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 56,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            }
+          }
+        },
+        "RezervBase": {
+          "BeforeShellingSignalTime": 15,
+          "InitShellingTimer": 276,
+          "NewZonesForEachShelling": true,
+          "PauseBetweenShellings": {
+            "y": 1200
+          },
+          "PlanedShellingChance": 75,
+          "ShellingCount": 2,
+          "ShellingZones": {
+            "42": null,
+            "41": {
+              "BeforeShellingSignalTime": 15,
+              "IsActive": true,
+              "Points": {
+                "y": 9
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51
+              }
+            },
+            "43": {
+              "BeforeShellingSignalTime": 15,
+              "IsActive": true,
+              "Points": {
+                "x": 12,
+                "y": 12
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51
+              }
+            },
+            "44": {
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": -126,
+                "y": -6,
+                "z": 35
+              },
+              "Points": {
+                "x": 12,
+                "y": 12
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51
+              }
+            },
+            "45": {
+              "BeforeShellingSignalTime": 15
+            },
+            "46": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": -148,
+                "y": -4,
+                "z": -225
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 46,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 15,
+              "ShellingRounds": 6,
+              "ShotCount": 7,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "47": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 230,
+                "y": -28,
+                "z": 240
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 47,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 15,
+              "ShellingRounds": 6,
+              "ShotCount": 7,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            }
+          }
+        },
+        "Sandbox": {
+          "PlanedShellingChance": 100
+        },
+        "Sandbox_high": {
+          "PlanedShellingChance": 100
+        },
+        "Shoreline": {
+          "BeforeShellingSignalTime": 15,
+          "InitShellingTimer": 281,
+          "NewZonesForEachShelling": true,
+          "PauseBetweenShellings": {
+            "y": 1200
+          },
+          "PlanedShellingChance": 75,
+          "ShellingCount": 2,
+          "ShellingZones": {
+            "22": null,
+            "21": {
+              "BeforeShellingSignalTime": 15
+            },
+            "23": {
+              "BeforeShellingSignalTime": 15,
+              "GridStep": {
+                "x": 12,
+                "y": 12
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51
+              },
+              "ShotCount": 8
+            },
+            "24": {
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 371,
+                "y": -50,
+                "z": 122
+              },
+              "GridStep": {
+                "x": 12,
+                "y": 12
+              },
+              "IsActive": true,
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51
+              },
+              "ShotCount": 8
+            },
+            "25": {
+              "BeforeShellingSignalTime": 15
+            },
+            "26": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 600,
+                "y": -42,
+                "z": -405
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "ID": 26,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "27": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": -227,
+                "y": -40,
+                "z": -550
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 27,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 16,
+                "y": 10,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 50,
+                "y": 56,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 10,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            }
+          }
+        },
+        "TarkovStreets": {
+          "PlanedShellingChance": 100
+        },
+        "Terminal": {
+          "PlanedShellingChance": 100
+        },
+        "Woods": {
+          "BeforeShellingSignalTime": 15,
+          "Brigades": {
+            "2": {
+              "ArtilleryGuns": {
+                "0": {
+                  "Position": {
+                    "x": 885,
+                    "y": 1,
+                    "z": -38
+                  }
+                },
+                "1": {
+                  "Position": {
+                    "x": 865,
+                    "y": 1,
+                    "z": -58
+                  }
+                },
+                "2": {
+                  "Position": {
+                    "x": 845,
+                    "y": 1,
+                    "z": -78
+                  }
+                }
+              }
+            }
+          },
+          "InitShellingTimer": 250,
+          "NewZonesForEachShelling": true,
+          "PauseBetweenShellings": {
+            "y": 1200
+          },
+          "PlanedShellingChance": 75,
+          "ShellingCount": 2,
+          "ShellingZones": {
+            "31": null,
+            "33": null,
+            "34": null,
+            "32": {
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 238,
+                "z": -65
+              },
+              "IsActive": true,
+              "Points": {
+                "x": 14,
+                "y": 10
+              },
+              "PointsInShellings": {
+                "x": 42,
+                "y": 51
+              },
+              "ShotCount": 8
+            },
+            "35": {
+              "BeforeShellingSignalTime": 15,
+              "Points": {
+                "x": 15
+              },
+              "PointsInShellings": {
+                "x": 46,
+                "y": 54
+              },
+              "ShotCount": 9
+            },
+            "36": {
+              "BeforeShellingSignalTime": 15
+            },
+            "37": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 197,
+                "y": 22,
+                "z": -731
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 37,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 14,
+                "y": 14,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 60,
+                "y": 66,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 12,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "38": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": -61,
+                "y": 10,
+                "z": -921
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 38,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 14,
+                "y": 14,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 60,
+                "y": 66,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 12,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "39": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 675,
+                "y": -15,
+                "z": 434
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 39,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 14,
+                "y": 14,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 60,
+                "y": 66,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 12,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            }
+          }
+        },
+        "bigmap": {
+          "BeforeShellingSignalTime": 15,
+          "Brigades": {
+            "1": {
+              "ArtilleryGuns": {
+                "0": {
+                  "Position": {
+                    "x": 308,
+                    "y": -20,
+                    "z": 644
+                  }
+                },
+                "1": {
+                  "Position": {
+                    "x": 328,
+                    "y": -20,
+                    "z": 664
+                  }
+                },
+                "2": {
+                  "Position": {
+                    "x": 348,
+                    "y": -20,
+                    "z": 684
+                  }
+                }
+              }
+            }
+          },
+          "InitShellingTimer": 273,
+          "NewZonesForEachShelling": true,
+          "PauseBetweenShellings": {
+            "y": 1200
+          },
+          "PlanedShellingChance": 75,
+          "ShellingCount": 2,
+          "ShellingZones": {
+            "11": null,
+            "12": null,
+            "15": null,
+            "13": {
+              "BeforeShellingSignalTime": 15,
+              "Points": {
+                "x": 14
+              },
+              "PointsInShellings": {
+                "x": 42,
+                "y": 50
+              },
+              "ShotCount": 8
+            },
+            "14": {
+              "BeforeShellingSignalTime": 15,
+              "Points": {
+                "x": 12,
+                "y": 12
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51
+              },
+              "ShotCount": 8
+            },
+            "16": {
+              "BeforeShellingSignalTime": 15
+            },
+            "17": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 673,
+                "y": -6,
+                "z": 269
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 17,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            },
+            "18": {
+              "AlarmStages": [
+                {
+                  "Value": {
+                    "x": 12,
+                    "y": 0.75
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 20,
+                    "y": 1.5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 30,
+                    "y": 5
+                  }
+                },
+                {
+                  "Value": {
+                    "x": 40,
+                    "y": 10000
+                  }
+                }
+              ],
+              "BeforeShellingSignalTime": 15,
+              "Center": {
+                "x": 483,
+                "y": 2,
+                "z": -251
+              },
+              "ExplosionDistanceRange": {
+                "x": 1,
+                "y": 1.4,
+                "z": 0
+              },
+              "GridStep": {
+                "x": 13,
+                "y": 13,
+                "z": 0
+              },
+              "ID": 18,
+              "IsActive": true,
+              "PauseBetweenRounds": {
+                "x": 6,
+                "y": 10,
+                "z": 0
+              },
+              "PauseBetweenShots": {
+                "x": 0.4,
+                "y": 2,
+                "z": 0
+              },
+              "PointRadius": 15,
+              "Points": {
+                "x": 12,
+                "y": 12,
+                "z": 0
+              },
+              "PointsInShellings": {
+                "x": 43,
+                "y": 51,
+                "z": 0
+              },
+              "Rotate": 0,
+              "ShellingRounds": 6,
+              "ShotCount": 8,
+              "UseInCalledShelling": false,
+              "UsedInPlanedShelling": true
+            }
+          }
+        }
+      }
+    },
+    "BTRSettings": {
+      "MapsConfigs": {
+        "Woods": {
+          "pathsConfigurations": {
+            "RouteOne": {
+              "active": false
+            },
+            "RouteTho": {
+              "active": false
+            },
+            "RouteThree": {
+              "active": false
+            },
+            "RouteFour": {
+              "active": true
+            },
+            "RouteSeven": {
+              "active": false
+            }
+          }
+        }
+      }
+    },
+    "Health": {
+      "ProfileHealthSettings": {
+        "HealthFactorsSettings": {
+          "Temperature": {
+            "Minimum": 10
+          }
+        }
+      }
+    },
+    "ExtensionsSettings": {
+      "BattlePassUrl": "?pageId=6b2b7d8711f5afa06ec51faa"
+    }
+  }
+}

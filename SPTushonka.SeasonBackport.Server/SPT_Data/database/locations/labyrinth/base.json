@@ -1,0 +1,71 @@
+{
+  "Banners": [
+    {
+      "id": "67e3f71e445e18765a052687",
+      "pic": {
+        "path": "banners/banner_Labyrinth.jpg",
+        "rcid": "",
+        "file": "banner_Labyrinth.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "67e3f72fdb783364cd0a4b63",
+      "pic": {
+        "path": "banners/67eac0afef0822d52d09f6a5.jpg",
+        "rcid": "",
+        "file": "67eac0afef0822d52d09f6a5.jpg",
+        "type": "banners"
+      },
+      "sides": []
+    },
+    {
+      "id": "5805f617245977100b2c1f41",
+      "pic": {
+        "path": "banners/Banner_TGLabs.jpg",
+        "rcid": "",
+        "file": "Banner_TGLabs.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5464e0454bdc2d06708b4567",
+      "pic": {
+        "path": "banners/Banner_BEAR.jpg",
+        "rcid": "",
+        "file": "Banner_BEAR.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ],
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "6a31824878450ec91c0ea1ae",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f6c40bc141ae6e05f8",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a3182dc6cd8de21cf0a3a7d",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f95a386fe500765966",
+      "Value": 4
+    }
+  ]
+}

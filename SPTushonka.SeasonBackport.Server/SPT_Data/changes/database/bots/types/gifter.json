@@ -1,0 +1,34 @@
+{
+  "inventory": {
+    "items": {
+      "Backpack": {
+        "6b168ea25358b04f6e0bd0fe": 185,
+        "6b16b7a897c6caa1fa048774": 74,
+        "6b1755cc5bf00e4ac70ea5b3": 74,
+        "6adb386ecc69e2a2d50a94f9": 74,
+        "6adf68e383fff1ae2904848e": 74,
+        "6b210cd0377b2435ff05da08": 222,
+        "6b168e0a5358b04f6e0bd0f9": 37,
+        "6b168c5bb43390c36b0b18c7": 74,
+        "6aea19c4ecdbc7c6c109bce2": 37,
+        "6b168e58450fe2a5f4060098": 37,
+        "6b168cfa261207f73205a680": 37,
+        "6ae9b3584bec7b6085007306": 37,
+        "6af5eeed7e912a046d056b89": 37,
+        "6b168c6e8c81cc01f20c5918": 37,
+        "6ada2e0f673791873d02ff83": 37,
+        "6b1756739c83d303e4078996": 37,
+        "6b168c9c2a79bae6880d2ce7": 37,
+        "6b1755e9afc1d2fa500c50bc": 37,
+        "6ada2dc70d1305d1e0005878": 37,
+        "6b1754fa829cee5aa8069b86": 37,
+        "6b168e8b2a79bae6880d2cf1": 37
+      },
+      "SecuredContainer": {
+        "6b0cdc0f5d133494da009eac": 166,
+        "6b107659bb418733390b35a5": 749,
+        "6b1079cff4aa126ae405f8f4": 471
+      }
+    }
+  }
+}

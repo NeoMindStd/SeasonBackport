@@ -1,0 +1,518 @@
+{
+  "items": {
+    "6b09b9eedeec90b714009601": {
+      "upd": {
+        "BuyRestrictionMax": 150
+      }
+    },
+    "6b2fac03906cca7e4702ed28": {
+      "_id": "6b2fac03906cca7e4702ed28",
+      "_tpl": "57347d90245977448f7b7f65",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 19653,
+        "BuyRestrictionMax": 5,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac04906cca7e4702ed49": {
+      "_id": "6b2fac04906cca7e4702ed49",
+      "_tpl": "588892092459774ac91d4b11",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 3,
+        "BuyRestrictionCurrent": 0,
+        "StackObjectsCount": 40000
+      }
+    },
+    "6b2fac04906cca7e4702ed4a": {
+      "_id": "6b2fac04906cca7e4702ed4a",
+      "_tpl": "5888988e24597752fe43a6fa",
+      "parentId": "6b2fac04906cca7e4702ed49",
+      "slotId": "mod_magazine"
+    },
+    "6b2fac04906cca7e4702ed4b": {
+      "_id": "6b2fac04906cca7e4702ed4b",
+      "_tpl": "5888945a2459774bf43ba385",
+      "parentId": "6b2fac04906cca7e4702ed49",
+      "slotId": "mod_barrel"
+    },
+    "6b2fac04906cca7e4702ed4c": {
+      "_id": "6b2fac04906cca7e4702ed4c",
+      "_tpl": "58889c7324597754281f9439",
+      "parentId": "6b2fac04906cca7e4702ed4b",
+      "slotId": "mod_muzzle"
+    },
+    "6b2fac04906cca7e4702ed4d": {
+      "_id": "6b2fac04906cca7e4702ed4d",
+      "_tpl": "5888961624597754281f93f3",
+      "parentId": "6b2fac04906cca7e4702ed4b",
+      "slotId": "mod_bipod"
+    },
+    "6b2fac04906cca7e4702ed4e": {
+      "_id": "6b2fac04906cca7e4702ed4e",
+      "_tpl": "57c55f172459772d27602381",
+      "parentId": "6b2fac04906cca7e4702ed49",
+      "slotId": "mod_pistol_grip"
+    },
+    "6b2fac04906cca7e4702ed4f": {
+      "_id": "6b2fac04906cca7e4702ed4f",
+      "_tpl": "58889d0c2459775bc215d981",
+      "parentId": "6b2fac04906cca7e4702ed49",
+      "slotId": "mod_stock"
+    },
+    "6b2fac04906cca7e4702eda6": {
+      "_id": "6b2fac04906cca7e4702eda6",
+      "_tpl": "5a1ead28fcdbcb001912fa9f",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 40000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 4,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac05906cca7e4702edbf": {
+      "_id": "6b2fac05906cca7e4702edbf",
+      "_tpl": "58889c7324597754281f9439",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 40000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac05906cca7e4702ee08": {
+      "_id": "6b2fac05906cca7e4702ee08",
+      "_tpl": "5bffe7930db834001b734a39",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 40000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 1,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac05906cca7e4702ee0f": {
+      "_id": "6b2fac05906cca7e4702ee0f",
+      "_tpl": "5888945a2459774bf43ba385",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 40000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac06906cca7e4702ee36": {
+      "_id": "6b2fac06906cca7e4702ee36",
+      "_tpl": "5a7828548dc32e5a9c28b516",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 5,
+        "BuyRestrictionCurrent": 0,
+        "StackObjectsCount": 45000
+      }
+    },
+    "6b2fac06906cca7e4702ee37": {
+      "_id": "6b2fac06906cca7e4702ee37",
+      "_tpl": "5a787f7ac5856700177af660",
+      "parentId": "6b2fac06906cca7e4702ee36",
+      "slotId": "mod_barrel"
+    },
+    "6b2fac06906cca7e4702ee38": {
+      "_id": "6b2fac06906cca7e4702ee38",
+      "_tpl": "5a788089c5856700142fdd9c",
+      "parentId": "6b2fac06906cca7e4702ee36",
+      "slotId": "mod_handguard"
+    },
+    "6b2fac06906cca7e4702ee39": {
+      "_id": "6b2fac06906cca7e4702ee39",
+      "_tpl": "5a7882dcc5856700177af662",
+      "parentId": "6b2fac06906cca7e4702ee36",
+      "slotId": "mod_magazine"
+    },
+    "6b2fac06906cca7e4702ee3a": {
+      "_id": "6b2fac06906cca7e4702ee3a",
+      "_tpl": "5a7880d0c5856700142fdd9d",
+      "parentId": "6b2fac06906cca7e4702ee36",
+      "slotId": "mod_stock"
+    },
+    "6b2fac06906cca7e4702ee5c": {
+      "_id": "6b2fac06906cca7e4702ee5c",
+      "_tpl": "5a787ebcc5856700142fdd98",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 40000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 5,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac09906cca7e4702ef76": {
+      "_id": "6b2fac09906cca7e4702ef76",
+      "_tpl": "588892092459774ac91d4b11",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 3,
+        "BuyRestrictionCurrent": 0,
+        "StackObjectsCount": 40000
+      }
+    },
+    "6b2fac09906cca7e4702ef77": {
+      "_id": "6b2fac09906cca7e4702ef77",
+      "_tpl": "5888988e24597752fe43a6fa",
+      "parentId": "6b2fac09906cca7e4702ef76",
+      "slotId": "mod_magazine"
+    },
+    "6b2fac09906cca7e4702ef78": {
+      "_id": "6b2fac09906cca7e4702ef78",
+      "_tpl": "5888956924597752983e182d",
+      "parentId": "6b2fac09906cca7e4702ef76",
+      "slotId": "mod_barrel"
+    },
+    "6b2fac09906cca7e4702ef79": {
+      "_id": "6b2fac09906cca7e4702ef79",
+      "_tpl": "5888996c24597754281f9419",
+      "parentId": "6b2fac09906cca7e4702ef78",
+      "slotId": "mod_muzzle"
+    },
+    "6b2fac09906cca7e4702ef7a": {
+      "_id": "6b2fac09906cca7e4702ef7a",
+      "_tpl": "5888976c24597754281f93f5",
+      "parentId": "6b2fac09906cca7e4702ef78",
+      "slotId": "mod_handguard"
+    },
+    "6b2fac09906cca7e4702ef7b": {
+      "_id": "6b2fac09906cca7e4702ef7b",
+      "_tpl": "57c55f172459772d27602381",
+      "parentId": "6b2fac09906cca7e4702ef76",
+      "slotId": "mod_pistol_grip"
+    },
+    "6b2fac09906cca7e4702ef7c": {
+      "_id": "6b2fac09906cca7e4702ef7c",
+      "_tpl": "58889d0c2459775bc215d981",
+      "parentId": "6b2fac09906cca7e4702ef76",
+      "slotId": "mod_stock"
+    },
+    "6b2fac0d906cca7e4702f1a5": {
+      "_id": "6b2fac0d906cca7e4702f1a5",
+      "_tpl": "58889d0c2459775bc215d981",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 45000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac11906cca7e4702f2f7": {
+      "_id": "6b2fac11906cca7e4702f2f7",
+      "_tpl": "5888976c24597754281f93f5",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 45000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac11906cca7e4702f2fb": {
+      "_id": "6b2fac11906cca7e4702f2fb",
+      "_tpl": "5888988e24597752fe43a6fa",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 40000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 20,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac11906cca7e4702f302": {
+      "_id": "6b2fac11906cca7e4702f302",
+      "_tpl": "588892092459774ac91d4b11",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 5,
+        "BuyRestrictionCurrent": 0,
+        "StackObjectsCount": 40000
+      }
+    },
+    "6b2fac11906cca7e4702f303": {
+      "_id": "6b2fac11906cca7e4702f303",
+      "_tpl": "5888988e24597752fe43a6fa",
+      "parentId": "6b2fac11906cca7e4702f302",
+      "slotId": "mod_magazine"
+    },
+    "6b2fac11906cca7e4702f304": {
+      "_id": "6b2fac11906cca7e4702f304",
+      "_tpl": "5888956924597752983e182d",
+      "parentId": "6b2fac11906cca7e4702f302",
+      "slotId": "mod_barrel"
+    },
+    "6b2fac11906cca7e4702f305": {
+      "_id": "6b2fac11906cca7e4702f305",
+      "_tpl": "5888996c24597754281f9419",
+      "parentId": "6b2fac11906cca7e4702f304",
+      "slotId": "mod_muzzle"
+    },
+    "6b2fac11906cca7e4702f306": {
+      "_id": "6b2fac11906cca7e4702f306",
+      "_tpl": "5888976c24597754281f93f5",
+      "parentId": "6b2fac11906cca7e4702f304",
+      "slotId": "mod_handguard"
+    },
+    "6b2fac11906cca7e4702f307": {
+      "_id": "6b2fac11906cca7e4702f307",
+      "_tpl": "57c55f172459772d27602381",
+      "parentId": "6b2fac11906cca7e4702f302",
+      "slotId": "mod_pistol_grip"
+    },
+    "6b2fac11906cca7e4702f308": {
+      "_id": "6b2fac11906cca7e4702f308",
+      "_tpl": "58889d0c2459775bc215d981",
+      "parentId": "6b2fac11906cca7e4702f302",
+      "slotId": "mod_stock"
+    },
+    "6b2fac11906cca7e4702f30f": {
+      "_id": "6b2fac11906cca7e4702f30f",
+      "_tpl": "5888996c24597754281f9419",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 45000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac12906cca7e4702f316": {
+      "_id": "6b2fac12906cca7e4702f316",
+      "_tpl": "5888956924597752983e182d",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 45000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    },
+    "6b2fac12906cca7e4702f31d": {
+      "_id": "6b2fac12906cca7e4702f31d",
+      "_tpl": "560838c94bdc2d77798b4569",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "upd": {
+        "StackObjectsCount": 40000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 5,
+        "BuyRestrictionCurrent": 0
+      }
+    }
+  },
+  "barter_scheme": {
+    "6b2fac03906cca7e4702ed28": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 9915.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac04906cca7e4702ed49": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "68f2608301fb9de974058be6"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "61c18db6dfd64163ea78fbb4"
+        }
+      ]
+    ],
+    "6b2fac04906cca7e4702eda6": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 67.23,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b2fac05906cca7e4702edbf": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 6870.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac05906cca7e4702ee08": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "5bc9c1e2d4351e00367fbcf0"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "63a0b208f444d32d6f03ea1e"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "68f25faa22c8979ee308f4da"
+        }
+      ]
+    ],
+    "6b2fac05906cca7e4702ee0f": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 45421.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac06906cca7e4702ee36": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 317.0,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b2fac06906cca7e4702ee5c": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 79.56,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b2fac09906cca7e4702ef76": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "5bc9c377d4351e3bac12251b"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "5d6fc87386f77449db3db94e"
+        }
+      ]
+    ],
+    "6b2fac0d906cca7e4702f1a5": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 6092.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac11906cca7e4702f2f7": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 8213.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac11906cca7e4702f2fb": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 5886.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac11906cca7e4702f302": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 91512.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac11906cca7e4702f30f": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 5970.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac12906cca7e4702f316": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 49256.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ],
+    "6b2fac12906cca7e4702f31d": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 29.91,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ]
+  },
+  "loyal_level_items": {
+    "6b09b9e8deec90b7140093e9": 1,
+    "6b09b9e8deec90b71400940e": 1,
+    "6b2fac03906cca7e4702ed28": 1,
+    "6b2fac04906cca7e4702ed49": 4,
+    "6b2fac04906cca7e4702eda6": 1,
+    "6b2fac05906cca7e4702edbf": 4,
+    "6b2fac05906cca7e4702ee08": 3,
+    "6b2fac05906cca7e4702ee0f": 4,
+    "6b2fac06906cca7e4702ee36": 1,
+    "6b2fac06906cca7e4702ee5c": 2,
+    "6b2fac09906cca7e4702ef76": 3,
+    "6b2fac0d906cca7e4702f1a5": 4,
+    "6b2fac11906cca7e4702f2f7": 3,
+    "6b2fac11906cca7e4702f2fb": 2,
+    "6b2fac11906cca7e4702f302": 3,
+    "6b2fac11906cca7e4702f30f": 3,
+    "6b2fac12906cca7e4702f316": 3,
+    "6b2fac12906cca7e4702f31d": 2
+  }
+}

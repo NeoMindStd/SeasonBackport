@@ -1,0 +1,18 @@
+{
+  "difficultyVariants": {
+    "easy": {
+      "inventory": {
+        "items": {
+          "Backpack": {
+            "6afc4b8a53ea725edb0b2b55": 16,
+            "6b0804c822775665db0d254b": 16,
+            "6b21c12f0007f6e735049001": 16,
+            "6afc4d8453ea725edb0b2b5f": 33,
+            "6afc4c003ba317f73b0ef764": 16,
+            "6b254cd8fdfa4024ba02a2f2": 16
+          }
+        }
+      }
+    }
+  }
+}

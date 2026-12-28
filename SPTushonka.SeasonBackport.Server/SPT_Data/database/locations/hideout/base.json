@@ -1,0 +1,27 @@
+{
+  "Banners": [
+    {
+      "id": "5805f617245977100b2c1f41",
+      "pic": {
+        "path": "banners/Banner_TGLabs.jpg",
+        "rcid": "",
+        "file": "Banner_TGLabs.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5807be8924597742c603fa19",
+      "pic": {
+        "path": "banners/67e4046dbec96f5d8e09732a.jpg",
+        "rcid": "",
+        "file": "67e4046dbec96f5d8e09732a.jpg",
+        "type": "banners"
+      },
+      "sides": []
+    }
+  ]
+}

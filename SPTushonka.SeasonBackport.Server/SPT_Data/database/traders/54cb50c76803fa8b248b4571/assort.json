@@ -1,0 +1,31 @@
+{
+  "items": [
+    {
+      "_id": "6b2fac6c906cca7e470330ee",
+      "_tpl": "6b17560dafc1d2fa500c50bf",
+      "parentId": "hideout",
+      "slotId": "hideout",
+      "location": null,
+      "upd": {
+        "StackObjectsCount": 35000,
+        "UnlimitedCount": true,
+        "BuyRestrictionMax": 10,
+        "BuyRestrictionCurrent": 0
+      }
+    }
+  ],
+  "barter_scheme": {
+    "6b2fac6c906cca7e470330ee": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1373.0,
+          "_tpl": "5449016a4bdc2d6f028b456f"
+        }
+      ]
+    ]
+  },
+  "loyal_level_items": {
+    "6b2fac6c906cca7e470330ee": 3
+  }
+}

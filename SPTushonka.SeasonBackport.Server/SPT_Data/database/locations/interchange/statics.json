@@ -1,0 +1,198 @@
+{
+  "containersGroups": {
+    "LOOTABLE_group_01": {
+      "minContainers": 4,
+      "maxContainers": 9
+    },
+    "LOOTABLE_group_02": {
+      "minContainers": 1,
+      "maxContainers": 4
+    },
+    "LOOTABLE_group_03": {
+      "minContainers": 1,
+      "maxContainers": 3
+    },
+    "LOOTABLE_group_04": {
+      "minContainers": 1,
+      "maxContainers": 3
+    },
+    "LOOTABLE_group_05": {
+      "minContainers": 1,
+      "maxContainers": 4
+    },
+    "LOOTABLE_group_06": {
+      "minContainers": 1,
+      "maxContainers": 3
+    },
+    "LOOTABLE_group_07": {
+      "minContainers": 2,
+      "maxContainers": 4
+    },
+    "LOOTABLE_group_08": {
+      "minContainers": 0,
+      "maxContainers": 3
+    },
+    "OLI": {
+      "minContainers": 45,
+      "maxContainers": 52
+    }
+  },
+  "containers": {
+    "container_2nd_Season_AigulGalimova_TMP_00003": {
+      "groupId": "LOOTABLE_group_07"
+    },
+    "container_2nd_Season_AigulGalimova_TMP_00004": {
+      "groupId": "LOOTABLE_group_07"
+    },
+    "container_2nd_Season_AigulGalimova_TMP_00005": {
+      "groupId": "LOOTABLE_group_07"
+    },
+    "container_2nd_Season_AndreiNikolaev_TMP_00000": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_2nd_Season_AndreiNikolaev_TMP_00001": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_2nd_Season_AndreiNikolaev_TMP_00002": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_2nd_Season_AndreiNikolaev_TMP_00003": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_2nd_Season_AndreiNikolaev_TMP_00004": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_2nd_Season_AndreiNikolaev_TMP_00005": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_2nd_Season_AndreiNikolaev_TMP_00006": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_2nd_Season_AndreiNikolaev_TMP_00008": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00025": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_2nd_Season_Shopping_Mall_TMP_00002": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_2nd_Season_main_00010": {
+      "groupId": "LOOTABLE_group_04"
+    },
+    "container_2nd_Season_main_00021": {
+      "groupId": "LOOTABLE_group_06"
+    },
+    "container_2nd_Season_main_00022": {
+      "groupId": "LOOTABLE_group_05"
+    },
+    "container_2nd_Season_main_00024": {
+      "groupId": "LOOTABLE_group_06"
+    },
+    "container_2nd_Season_main_00025": {
+      "groupId": "LOOTABLE_group_06"
+    },
+    "container_2nd_Season_main_00026": {
+      "groupId": "LOOTABLE_group_05"
+    },
+    "container_2nd_Season_main_00027": {
+      "groupId": "LOOTABLE_group_05"
+    },
+    "container_2nd_Season_main_00028": {
+      "groupId": "LOOTABLE_group_05"
+    },
+    "container_EmptyScene_00001": {
+      "groupId": "OLI"
+    },
+    "container_ProfileEditor_00001": {
+      "groupId": "LOOTABLE_group_07"
+    },
+    "container_Shopping_Mall_2_00000": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_DesignStuff_00899": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_DesignStuff_00900": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_DesignStuff_00901": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_DesignStuff_00902": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_DesignStuff_00903": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_DesignStuff_00904": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_DesignStuff_00905": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_DesignStuff_00906": {
+      "groupId": "LOOTABLE_group_07"
+    },
+    "container_Shopping_Mall_DesignStuff_00907": {
+      "groupId": "LOOTABLE_group_04"
+    },
+    "container_Shopping_Mall_DesignStuff_00908": {
+      "groupId": "LOOTABLE_group_04"
+    },
+    "container_Shopping_Mall_DesignStuff_00911": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_Shopping_Mall_DesignStuff_00912": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_Shopping_Mall_DesignStuff_00913": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_Shopping_Mall_DesignStuff_00914": {
+      "groupId": "LOOTABLE_group_01"
+    },
+    "container_Shopping_Mall_DesignStuff_00915": {
+      "groupId": "LOOTABLE_group_03"
+    },
+    "container_Shopping_Mall_DesignStuff_00916": {
+      "groupId": "LOOTABLE_group_03"
+    },
+    "container_Shopping_Mall_DesignStuff_00918": {
+      "groupId": "LOOTABLE_group_02"
+    },
+    "container_Shopping_Mall_DesignStuff_00919": {
+      "groupId": "LOOTABLE_group_02"
+    },
+    "container_Shopping_Mall_DesignStuff_00920": {
+      "groupId": "LOOTABLE_group_02"
+    },
+    "container_Shopping_Mall_DesignStuff_00921": {
+      "groupId": "LOOTABLE_group_02"
+    },
+    "container_Shopping_Mall_DesignStuff_00922": {
+      "groupId": "LOOTABLE_group_02"
+    },
+    "container_Shopping_Mall_DesignStuff_00923": {
+      "groupId": "LOOTABLE_group_02"
+    },
+    "container_Shopping_Mall_DesignStuff_00924": {
+      "groupId": "LOOTABLE_group_02"
+    },
+    "container_Shopping_Mall_DesignStuff_00925": {
+      "groupId": "LOOTABLE_group_02"
+    },
+    "container_Shopping_Mall_DesignStuff_00926": {
+      "groupId": "OLI"
+    },
+    "container_Shopping_Mall_Scripts_00000": {
+      "groupId": "LOOTABLE_group_03"
+    },
+    "container_Shopping_Mall_Scripts_00001": {
+      "groupId": "LOOTABLE_group_08"
+    },
+    "container_Shopping_Mall_Scripts_00004": {
+      "groupId": "LOOTABLE_group_08"
+    }
+  }
+}

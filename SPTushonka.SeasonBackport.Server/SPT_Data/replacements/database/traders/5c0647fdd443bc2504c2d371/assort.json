@@ -1,0 +1,955 @@
+{
+  "barter_scheme": {
+    "6b09b9e8deec90b714009411": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 109.86,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9e9deec90b714009457": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "57347d3d245977448f7b7f61"
+        }
+      ]
+    ],
+    "6b09b9eddeec90b7140095c8": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 4.0,
+          "_tpl": "56742c284bdc2d98058b456d"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "5e2aef7986f7746d3f3c33f5"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b7140094e8": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 37.61,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9eadeec90b7140094cc": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 67.66,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9eadeec90b7140094d2": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 19.88,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9eadeec90b7140094c6": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 504.55,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ecdeec90b714009531": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 103.04,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b71400950e": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 27.06,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ecdeec90b71400952e": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 102.19,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b714009522": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 943.51,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b714009502": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "57505f6224597709a92585a9"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 3.0,
+          "_tpl": "5e2aef7986f7746d3f3c33f5"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "57347d3d245977448f7b7f61"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b71400950b": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 36.54,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b7140094f3": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 7.57,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b714009528": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 64.61,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b714009515": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "56742c2e4bdc2d95058b456d"
+        }
+      ]
+    ],
+    "6b09b9ebdeec90b71400951b": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 10.0,
+          "_tpl": "5672cb724bdc2dc2088b456b"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 9.0,
+          "_tpl": "57505f6224597709a92585a9"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "62a09ee4cf4a99369e262453"
+        }
+      ]
+    ],
+    "6b09b9ecdeec90b714009571": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 744.86,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ecdeec90b71400956f": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 17.73,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9eddeec90b7140095b7": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 3.0,
+          "_tpl": "5672cb724bdc2dc2088b456b"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "5e2aef7986f7746d3f3c33f5"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 4.0,
+          "_tpl": "590c5a7286f7747884343aea"
+        }
+      ]
+    ],
+    "6b09b9f9deec90b7140099de": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 669.11,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9efdeec90b714009691": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 12.0,
+          "_tpl": "5c12688486f77426843c7d32"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 12.0,
+          "_tpl": "57347d3d245977448f7b7f61"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 15.0,
+          "_tpl": "57347b8b24597737dd42e192"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 10.0,
+          "_tpl": "57505f6224597709a92585a9"
+        }
+      ]
+    ],
+    "6b09b9f2deec90b714009789": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "618aef6d0a5a59657e5f55ee"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "590a3efd86f77437d351a25b"
+        }
+      ]
+    ],
+    "6b09b9eedeec90b714009617": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 6924.33,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9eedeec90b7140095ea": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 10.0,
+          "_tpl": "590a3efd86f77437d351a25b"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 6.0,
+          "_tpl": "5c0fa877d174af02a012e1cf"
+        }
+      ]
+    ],
+    "6b09b9eedeec90b7140095e1": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 718.45,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9efdeec90b71400967b": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 4.0,
+          "_tpl": "590a373286f774287540368b"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "5bc9c377d4351e3bac12251b"
+        }
+      ]
+    ],
+    "6b09b9f8deec90b71400996a": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "6a3557f841667bc4bb00fea4"
+        }
+      ]
+    ],
+    "6b09b9f0deec90b7140096b0": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 15.0,
+          "_tpl": "59fafb5d86f774067a6f2084"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 10.0,
+          "_tpl": "5d1b317c86f7742523398392"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 15.0,
+          "_tpl": "590a373286f774287540368b"
+        }
+      ]
+    ],
+    "6b09b9f0deec90b71400969e": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 4.0,
+          "_tpl": "6389c6463485cf0eeb260715"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 10.0,
+          "_tpl": "5c0fa877d174af02a012e1cf"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "5d6fc78386f77449d825f9dc"
+        }
+      ]
+    ],
+    "6b09b9f0deec90b7140096d9": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 38.69,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9ecdeec90b714009565": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "68f25faa22c8979ee308f4da"
+        }
+      ]
+    ],
+    "6b09b9f1deec90b7140096f7": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 236.42,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f0deec90b7140096c8": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 51.05,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f4deec90b714009829": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 427.2,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9eddeec90b7140095c5": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 172.59,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f2deec90b714009769": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 3083.02,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9efdeec90b714009694": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 8.0,
+          "_tpl": "5bc9c377d4351e3bac12251b"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "5d6fc78386f77449d825f9dc"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 3.0,
+          "_tpl": "68f25faa22c8979ee308f4da"
+        }
+      ]
+    ],
+    "6b09b9efdeec90b714009697": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 96.72,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f3deec90b714009792": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 24.72,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f3deec90b7140097a0": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "590c5a7286f7747884343aea"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 3.0,
+          "_tpl": "5d6fc78386f77449d825f9dc"
+        }
+      ]
+    ],
+    "6b09b9f3deec90b7140097a6": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "59fafb5d86f774067a6f2084"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098eb": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 26.87,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f2deec90b71400975a": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "57505f6224597709a92585a9"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "5e2aef7986f7746d3f3c33f5"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "5e2af37686f774755a234b65"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "6389c6463485cf0eeb260715"
+        }
+      ]
+    ],
+    "6b09b9f4deec90b714009851": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 16.12,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f1deec90b71400972d": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "59fafb5d86f774067a6f2084"
+        }
+      ]
+    ],
+    "6b09b9f1deec90b714009733": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 87.26,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9eedeec90b7140095d8": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 12.0,
+          "_tpl": "5d1b317c86f7742523398392"
+        }
+      ]
+    ],
+    "6b09b9f1deec90b714009737": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "5672cb724bdc2dc2088b456b"
+        }
+      ]
+    ],
+    "6b09b9f5deec90b714009878": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 140.73,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f5deec90b714009893": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 70.93,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f3deec90b7140097bf": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 3.83,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f3deec90b7140097ad": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "59fb023c86f7746d0d4b423c"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "63a0b208f444d32d6f03ea1e"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 5.0,
+          "_tpl": "5672cb724bdc2dc2088b456b"
+        }
+      ]
+    ],
+    "6b09b9f2deec90b71400974a": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "56742c2e4bdc2d95058b456d"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "56742c284bdc2d98058b456d"
+        }
+      ]
+    ],
+    "6b09b9f1deec90b714009710": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 343.89,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f7deec90b71400990f": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 27.49,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f5deec90b714009899": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 9.0,
+          "_tpl": "590c5a7286f7747884343aea"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 3.0,
+          "_tpl": "5d6fc78386f77449d825f9dc"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 6.0,
+          "_tpl": "590c5a7286f7747884343aea"
+        }
+      ]
+    ],
+    "6b09b9f4deec90b71400983b": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 67.97,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f1deec90b71400971d": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 6.0,
+          "_tpl": "5d1b317c86f7742523398392"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098c7": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 10.0,
+          "_tpl": "5bc9c1e2d4351e00367fbcf0"
+        }
+      ]
+    ],
+    "6b09b9f5deec90b714009896": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 716.79,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f5deec90b71400989f": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 160.66,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f0deec90b7140096f1": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 145.08,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f0deec90b7140096ee": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 37.08,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f2deec90b71400977f": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 21.49,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f5deec90b714009875": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 13.97,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f5deec90b714009886": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 16.45,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f5deec90b71400987c": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 19.1,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098e5": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 8.6,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098e2": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 32.24,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098e8": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 86.51,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f3deec90b7140097a9": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 197.74,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f4deec90b71400984e": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 22.84,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098d4": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 22.57,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098d1": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 8.6,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098d7": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 8.21,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098bd": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "5672cb724bdc2dc2088b456b"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "5e2aef7986f7746d3f3c33f5"
+        },
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "5d6fc78386f77449d825f9dc"
+        }
+      ]
+    ],
+    "6b09b9f3deec90b7140097e8": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 5246.92,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f7deec90b714009901": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 15.58,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098fe": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 32.13,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098fb": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 38.54,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f4deec90b7140097fb": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 82.19,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f7deec90b71400994d": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 16.9,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f7deec90b71400994a": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "5bc9c1e2d4351e00367fbcf0"
+        }
+      ]
+    ],
+    "6b09b9f8deec90b71400995a": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 1.0,
+          "_tpl": "57347b8b24597737dd42e192"
+        }
+      ]
+    ],
+    "6b09b9f7deec90b714009928": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 24.24,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f7deec90b71400992b": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 30.89,
+          "_tpl": "5696686a4bdc2da3298b456a"
+        }
+      ]
+    ],
+    "6b09b9f6deec90b7140098f8": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2.0,
+          "_tpl": "56742c2e4bdc2d95058b456d"
+        }
+      ]
+    ],
+    "6abb73d09b94b75cb80570c3": [
+      [
+        {
+          "type": "ItemRequirement",
+          "count": 2474.25,
+          "_tpl": "569668774bdc2da2298b4568"
+        }
+      ]
+    ]
+  }
+}

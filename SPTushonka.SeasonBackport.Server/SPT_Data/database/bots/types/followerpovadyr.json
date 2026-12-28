@@ -1,0 +1,4514 @@
+{
+  "appearance": {
+    "body": {
+      "5d1f566d86f7744bcd13459a": 1
+    },
+    "feet": {
+      "5fb535cf1c69e5198e234126": 2018,
+      "5fb535bd1c69e5198e234125": 2009
+    },
+    "hands": {
+      "5cc2e68f14c02e28b47de290": 1
+    },
+    "head": {
+      "5fdb7571e4ed5b5ea251e529": 4020,
+      "5cc084dd14c02e000b0550a3": 4028,
+      "60a6aaad42fd2735e4589978": 4031
+    },
+    "voice": {
+      "6b17d14f8fc45ba6dc097e36": 1
+    }
+  },
+  "chances": {
+    "equipment": {
+      "Headwear": 0,
+      "Earpiece": 0,
+      "FaceCover": 100,
+      "ArmorVest": 87,
+      "Eyewear": 0,
+      "ArmBand": 0,
+      "TacticalVest": 100,
+      "Backpack": 0,
+      "FirstPrimaryWeapon": 100,
+      "SecondPrimaryWeapon": 0,
+      "Holster": 0,
+      "Scabbard": 100,
+      "Pockets": 100,
+      "SecuredContainer": 100
+    },
+    "weaponMods": {
+      "mod_magazine": 100,
+      "mod_stock": 80,
+      "mod_mount_000": 100,
+      "mod_mount_001": 74,
+      "mod_muzzle_001": 100,
+      "mod_tactical": 61,
+      "mod_scope": 92,
+      "mod_reciever": 100,
+      "mod_charge": 50,
+      "mod_mount_004": 0,
+      "mod_sight_rear": 95,
+      "mod_tactical_000": 66,
+      "mod_tactical_001": 33,
+      "mod_foregrip": 100,
+      "mod_stock_000": 100,
+      "mod_mount": 46,
+      "mod_muzzle": 84,
+      "mod_sight_front": 100,
+      "mod_tactical_002": 0
+    },
+    "equipmentMods": {
+      "front_plate": 100,
+      "back_plate": 100,
+      "left_side_plate": 39,
+      "right_side_plate": 39
+    }
+  },
+  "difficulty": {
+    "easy": {
+      "Aiming": {
+        "MAX_AIM_PRECICING": 2,
+        "BETTER_PRECICING_COEF": 0.9,
+        "RECALC_DIST": 0.7,
+        "RECALC_SQR_DIST": 0.48999998,
+        "COEF_FROM_COVER": 0.45,
+        "PANIC_COEF": 1.2,
+        "PANIC_ACCURATY_COEF": 1.2,
+        "HARD_AIM": 0.75,
+        "PANIC_TIME": 2,
+        "RECALC_MUST_TIME": 3,
+        "DAMAGE_PANIC_TIME": 15,
+        "DANGER_UP_POINT": 1.3,
+        "MAX_AIMING_UPGRADE_BY_TIME": 0.15,
+        "DAMAGE_TO_DISCARD_AIM_0_100": 33,
+        "MIN_TIME_DISCARD_AIM_SEC": 0,
+        "MAX_TIME_DISCARD_AIM_SEC": 0.2,
+        "XZ_COEF": 0.15,
+        "SHOOT_TO_CHANGE_PRIORITY": 5525,
+        "BOTTOM_COEF": 0.1,
+        "FIRST_CONTACT_ADD_SEC": 0.1,
+        "FIRST_CONTACT_ADD_CHANCE_100": 80,
+        "BASE_HIT_AFFECTION_DELAY_SEC": 0.57,
+        "BASE_HIT_AFFECTION_MIN_ANG": 3,
+        "BASE_HIT_AFFECTION_MAX_ANG": 6,
+        "BASE_SHIEF": 0.05,
+        "SCATTERING_HAVE_DAMAGE_COEF": 2,
+        "SCATTERING_DIST_MODIF": 0.6,
+        "SCATTERING_DIST_MODIF_CLOSE": 0.6,
+        "AIMING_TYPE": 4,
+        "DIST_TO_SHOOT_TO_CENTER": 3,
+        "DIST_TO_SHOOT_NO_OFFSET": 3,
+        "SHPERE_FRIENDY_FIRE_SIZE": 0.2,
+        "COEF_IF_MOVE": 1,
+        "TIME_COEF_IF_MOVE": 1.1,
+        "BOT_MOVE_IF_DELTA": 3.01,
+        "NEXT_SHOT_MISS_CHANCE_100": 100,
+        "NEXT_SHOT_MISS_Y_OFFSET": 1,
+        "ANYTIME_LIGHT_WHEN_AIM_100": -1,
+        "ANY_PART_SHOOT_TIME": 120,
+        "WEAPON_ROOT_OFFSET": 0.35,
+        "MIN_DAMAGE_TO_GET_HIT_AFFETS": 1,
+        "MAX_AIM_TIME": 0.5,
+        "OFFSET_RECAL_ANYWAY_TIME": 1,
+        "Y_TOP_OFFSET_COEF": 0.015,
+        "Y_BOTTOM_OFFSET_COEF": 0.015,
+        "MISS_FIRST_SOOTS": 0,
+        "MISS_ON_START": 0,
+        "CHANCE_DISCARD_AIM_SEC": 5
+      },
+      "Boss": {
+        "BOSS_DIST_TO_WARNING": 25,
+        "BOSS_DIST_TO_WARNING_SQRT": 625,
+        "BOSS_DIST_TO_WARNING_OUT": 30,
+        "BOSS_DIST_TO_WARNING_OUT_SQRT": 900,
+        "BOSS_DIST_TO_SHOOT": 7,
+        "BOSS_DIST_TO_SHOOT_SQRT": 49,
+        "CHANCE_TO_SEND_GRENADE_100": 100,
+        "MAX_DIST_COVER_BOSS": 65,
+        "MAX_DIST_COVER_BOSS_SQRT": 4225,
+        "MAX_DIST_DECIDER_TO_SEND": 35,
+        "MAX_DIST_DECIDER_TO_SEND_SQRT": 1225,
+        "TIME_AFTER_LOSE": 15,
+        "TIME_AFTER_LOSE_DELTA": 60,
+        "PERSONS_SEND": 2,
+        "DELTA_SEARCH_TIME": 18,
+        "COVER_TO_SEND": true,
+        "WAIT_NO_ATTACK_SAVAGE": 10,
+        "CHANCE_USE_RESERVE_PATROL_100": 30,
+        "EFFECT_PAINKILLER": true,
+        "KILLA_Y_DELTA_TO_BE_ENEMY_BOSS": 5,
+        "KILLA_DITANCE_TO_BE_ENEMY_BOSS": 45,
+        "KILLA_START_SEARCH_SEC": 40,
+        "KILLA_CONTUTION_TIME": 5,
+        "KILLA_CLOSE_ATTACK_DIST": 8,
+        "KILLA_MIDDLE_ATTACK_DIST": 22,
+        "KILLA_LARGE_ATTACK_DIST": 41,
+        "KILLA_SEARCH_METERS": 30,
+        "KILLA_DEF_DIST_SQRT": 225,
+        "KILLA_SEARCH_SEC_STOP_AFTER_COMING": 25,
+        "KILLA_DIST_TO_GO_TO_SUPPRESS": 6,
+        "KILLA_AFTER_GRENADE_SUPPRESS_DELAY": 2,
+        "KILLA_CLOSEATTACK_TIMES": 3,
+        "KILLA_CLOSEATTACK_DELAY": 10,
+        "KILLA_HOLD_DELAY": 5,
+        "KILLA_BULLET_TO_RELOAD": 15,
+        "SHALL_WARN": true,
+        "KILLA_ENEMIES_TO_ATTACK": 3,
+        "KILLA_ONE_IS_CLOSE": 30,
+        "KILLA_TRIGGER_DOWN_DELAY": 1,
+        "KILLA_WAIT_IN_COVER_COEF": 1,
+        "TAGILLA_Y_DELTA_TO_BE_ENEMY_BOSS": 4,
+        "TAGILLA_SECOND_ASSAULT_CHANCE": 125
+      },
+      "Change": {
+        "SMOKE_VISION_DIST": 15,
+        "SMOKE_GAIN_SIGHT": 1.6,
+        "SMOKE_SCATTERING": 1.6,
+        "SMOKE_PRECICING": 1.6,
+        "SMOKE_HEARING": 1,
+        "SMOKE_ACCURATY": 1.6,
+        "SMOKE_LAY_CHANCE": 1.6,
+        "FLASH_VISION_DIST": 0.05,
+        "FLASH_GAIN_SIGHT": 1.8,
+        "FLASH_SCATTERING": 1.6,
+        "FLASH_PRECICING": 1.6,
+        "FLASH_HEARING": 1,
+        "FLASH_ACCURATY": 1.6,
+        "FLASH_LAY_CHANCE": 1,
+        "STUN_HEARING": 0.01
+      },
+      "Core": {
+        "VisibleAngle": 160,
+        "VisibleDistance": 142,
+        "ScatteringPerMeter": 0.045,
+        "ScatteringClosePerMeter": 0.12,
+        "DamageCoeff": 1,
+        "HearingSense": 2.9,
+        "CanRun": true,
+        "CanGrenade": true,
+        "AimingType": "normal",
+        "PistolFireDistancePref": 35,
+        "ShotgunFireDistancePref": 50,
+        "RifleFireDistancePref": 100,
+        "AccuratySpeed": 2,
+        "WaitInCoverBetweenShotsSec": 0.2,
+        "EffectImmunity": [
+          "LightBleeding",
+          "HeavyBleeding",
+          "LLegDestroy",
+          "RLegDestroy"
+        ],
+        "GainSightCoef": 2.1,
+        "TILT_CHANCE": 111
+      },
+      "Cover": {
+        "RETURN_TO_ATTACK_AFTER_AMBUSH_MIN": 20,
+        "RETURN_TO_ATTACK_AFTER_AMBUSH_MAX": 50,
+        "SOUND_TO_GET_SPOTTED": 2,
+        "TIME_TO_MOVE_TO_COVER": 15,
+        "MAX_DIST_OF_COVER": 4,
+        "CHANGE_RUN_TO_COVER_SEC": 5,
+        "CHANGE_RUN_TO_COVER_SEC_GREANDE": 0.6,
+        "MIN_DIST_TO_ENEMY": 9,
+        "DIST_CANT_CHANGE_WAY": 5,
+        "DIST_CHECK_SFETY": 9,
+        "TIME_CHECK_SAFE": 2,
+        "HIDE_TO_COVER_TIME": 1.5,
+        "MAX_DIST_OF_COVER_SQR": 16,
+        "DIST_CANT_CHANGE_WAY_SQR": 25,
+        "SPOTTED_COVERS_RADIUS": 2.5,
+        "LOOK_LAST_ENEMY_POS_MOVING": 1.5,
+        "LOOK_TO_HIT_POINT_IF_LAST_ENEMY": 3,
+        "LOOK_LAST_ENEMY_POS_LOOKAROUND": 45,
+        "OFFSET_LOOK_ALONG_WALL_ANG": 20,
+        "SPOTTED_GRENADE_RADIUS": 16,
+        "MAX_SPOTTED_TIME_SEC": 55,
+        "WAIT_INT_COVER_FINDING_ENEMY": 2,
+        "CLOSE_DIST_POINT_SQRT": 4,
+        "DELTA_SEEN_FROM_COVE_LAST_POS": 15,
+        "MOVE_TO_COVER_WHEN_TARGET": false,
+        "RUN_COVER_IF_CAN_AND_NO_ENEMIES": false,
+        "SPOTTED_GRENADE_TIME": 7,
+        "DEPENDS_Y_DIST_TO_BOT": false,
+        "RUN_IF_FAR": 15,
+        "RUN_IF_FAR_SQRT": 225,
+        "STAY_IF_FAR": 25,
+        "STAY_IF_FAR_SQRT": 625,
+        "CHECK_COVER_ENEMY_LOOK": false,
+        "SHOOT_NEAR_TO_LEAVE": 2,
+        "SHOOT_NEAR_SEC_PERIOD": 0.5,
+        "HITS_TO_LEAVE_COVER": 1,
+        "HITS_TO_LEAVE_COVER_UNKNOWN": 1,
+        "DOG_FIGHT_AFTER_LEAVE": 4,
+        "NOT_LOOK_AT_WALL_IS_DANGER": true,
+        "MIN_DEFENCE_LEVEL": 5,
+        "GOOD_DIST_TO_POINT_COEF": 9999,
+        "ENEMY_DIST_TO_GO_OUT": 1,
+        "STATIONARY_WEAPON_NO_ENEMY_GETUP": 15,
+        "STATIONARY_WEAPON_MAX_DIST_TO_USE": 25,
+        "CAN_LAY_TO_COVER": false
+      },
+      "Grenade": {
+        "DELTA_NEXT_ATTEMPT_FROM_COVER": 5,
+        "DELTA_NEXT_ATTEMPT": 999,
+        "MIN_DIST_NOT_TO_THROW": 8,
+        "NEAR_DELTA_THROW_TIME_SEC": 2,
+        "MIN_THROW_GRENADE_DIST": 12,
+        "MIN_THROW_GRENADE_DIST_SQRT": 144,
+        "MIN_DIST_NOT_TO_THROW_SQR": 64,
+        "RUN_AWAY": 22,
+        "RUN_AWAY_SQR": 484,
+        "ADD_GRENADE_AS_DANGER": 65,
+        "ADD_GRENADE_AS_DANGER_SQR": 4225,
+        "CHANCE_TO_NOTIFY_ENEMY_GR_100": 100,
+        "GrenadePerMeter": 0.15,
+        "REQUEST_DIST_MUST_THROW_SQRT": 9,
+        "REQUEST_DIST_MUST_THROW": 3,
+        "BEWARE_TYPE": 2,
+        "SHOOT_TO_SMOKE_CHANCE_100": 50,
+        "CHANCE_RUN_FLASHED_100": 100,
+        "MAX_FLASHED_DIST_TO_SHOOT": 10,
+        "MAX_FLASHED_DIST_TO_SHOOT_SQRT": 100,
+        "FLASH_GRENADE_TIME_COEF": -0.25,
+        "SIZE_SPOTTED_COEF": 2,
+        "BE_ATTENTION_COEF": 4,
+        "TIME_SHOOT_TO_FLASH": 4,
+        "CLOSE_TO_SMOKE_TO_SHOOT": 10,
+        "CLOSE_TO_SMOKE_TO_SHOOT_SQRT": 100,
+        "CLOSE_TO_SMOKE_TIME_DELTA": 5,
+        "SMOKE_CHECK_DELTA": 1,
+        "DELTA_GRENADE_START_TIME": 0.01,
+        "AMBUSH_IF_SMOKE_IN_ZONE_100": 40,
+        "AMBUSH_IF_SMOKE_RETURN_TO_ATTACK_SEC": 30,
+        "NO_RUN_FROM_AI_GRENADES": true,
+        "MAX_THROW_POWER": 18.7,
+        "GrenadePrecision": 1e-06,
+        "GRENADE_PRECISION_PORTALS": 0.1,
+        "STOP_WHEN_THROW_GRENADE": true,
+        "WAIT_TIME_TURN_AWAY": 0.2,
+        "SMOKE_SUPPRESS_DELTA": 20,
+        "DAMAGE_GRENADE_SUPPRESS_DELTA": 8,
+        "STUN_SUPPRESS_DELTA": 9,
+        "CHEAT_START_GRENADE_PLACE": false,
+        "CAN_THROW_STRAIGHT_CONTACT": true,
+        "STRAIGHT_CONTACT_DELTA_SEC": -1,
+        "ANG_TYPE": 7,
+        "MIN_THROW_DIST_PERCENT_0_1": 0.7,
+        "DO_QUICK_THROW": false,
+        "THROW_GRENADE_TO_PORTALS": true
+      },
+      "Hearing": {
+        "BOT_CLOSE_PANIC_DIST": 1,
+        "CHANCE_TO_HEAR_SIMPLE_SOUND_0_1": 0.88,
+        "DISPERSION_COEF": 10,
+        "CLOSE_DIST": 26,
+        "FAR_DIST": 56,
+        "SOUND_DIR_DEEFREE": 30,
+        "DIST_PLACE_TO_FIND_POINT": 70,
+        "DEAD_BODY_SOUND_RAD": 30,
+        "LOOK_ONLY_DANGER": false,
+        "RESET_TIMER_DIST": 17,
+        "HEAR_DELAY_WHEN_PEACE": 0,
+        "HEAR_DELAY_WHEN_HAVE_SMT": 0,
+        "LOOK_ONLY_DANGER_DELTA": 9
+      },
+      "Lay": {
+        "CHECK_SHOOT_WHEN_LAYING": false,
+        "DELTA_LAY_CHECK": 2,
+        "DELTA_GETUP": 2.7,
+        "DELTA_AFTER_GETUP": 10,
+        "CLEAR_POINTS_OF_SCARE_SEC": 20,
+        "MAX_LAY_TIME": 35,
+        "DELTA_WANT_LAY_CHECL_SEC": 5,
+        "ATTACK_LAY_CHANCE": 25,
+        "DIST_TO_COVER_TO_LAY": 3.5,
+        "DIST_TO_COVER_TO_LAY_SQRT": 12.25,
+        "DIST_GRASS_TERRAIN_SQRT": 0.16000001,
+        "DIST_ENEMY_NULL_DANGER_LAY": 15,
+        "DIST_ENEMY_NULL_DANGER_LAY_SQRT": 225,
+        "DIST_ENEMY_GETUP_LAY": 10,
+        "DIST_ENEMY_GETUP_LAY_SQRT": 100,
+        "DIST_ENEMY_CAN_LAY": 15,
+        "DIST_ENEMY_CAN_LAY_SQRT": 225,
+        "LAY_AIM": 0.6,
+        "MIN_CAN_LAY_DIST_SQRT": 121,
+        "MIN_CAN_LAY_DIST": 11,
+        "MAX_CAN_LAY_DIST_SQRT": 40000,
+        "MAX_CAN_LAY_DIST": 200,
+        "LAY_CHANCE_DANGER": 40,
+        "DAMAGE_TIME_TO_GETUP": 3,
+        "CAN_LAY_AT_SHOOTFROMPLACE": false
+      },
+      "Look": {
+        "OLD_TIME_POINT": 11,
+        "WAIT_NEW_SENSOR": 2.1,
+        "WAIT_NEW__LOOK_SENSOR": 7.8,
+        "LOOK_AROUND_DELTA": 1.1,
+        "MAX_VISION_GRASS_METERS": 15,
+        "MAX_VISION_GRASS_METERS_FLARE": 0.001,
+        "LightOnVisionDistance": 40,
+        "FAR_DISTANCE": 160,
+        "FarDeltaTimeSec": 3,
+        "MIDDLE_DIST": 90,
+        "MiddleDeltaTimeSec": 1,
+        "CloseDeltaTimeSec": 0.1,
+        "POSIBLE_VISION_SPACE": 1.2,
+        "VISIBILITY_CHANGE_SPEED": 2,
+        "GOAL_TO_FULL_DISSAPEAR": 0.2,
+        "GOAL_TO_FULL_DISSAPEAR_GREEN": 1.5,
+        "GOAL_TO_FULL_DISSAPEAR_SHOOT": 0.03,
+        "BODY_DELTA_TIME_SEARCH_SEC": 1.7,
+        "COME_TO_BODY_DIST": 1.2,
+        "MARKSMAN_VISIBLE_DIST_COEF": 1.15,
+        "VISIBLE_DISNACE_WITH_LIGHT": 95,
+        "ENEMY_LIGHT_ADD": 43,
+        "ENEMY_LIGHT_START_DIST": 90,
+        "DIST_NOT_TO_IGNORE_WALL": 15,
+        "DIST_CHECK_WALL": 20,
+        "LOOK_LAST_POSENEMY_IF_NO_DANGER_SEC": 25,
+        "MIN_LOOK_AROUD_TIME": 20,
+        "LOOK_THROUGH_GRASS": false,
+        "NO_GREEN_DIST": 5,
+        "NO_GRASS_DIST": 5,
+        "FULL_SECTOR_VIEW": true,
+        "ATTCK_MOVING_LOOK_TO_ENEMY": 31,
+        "CAN_LOOK_TO_WALL": true,
+        "FULL_SECTOR_VIEW_DIST": 3,
+        "OPTIMIZE_TO_ONLY_BODY": true,
+        "LIGHT_ALWAYS_ON_CHANCE": 0.2
+      },
+      "Mind": {
+        "MIN_SHOOTS_TIME": 2,
+        "MAX_SHOOTS_TIME": 4,
+        "TIME_TO_RUN_TO_COVER_CAUSE_SHOOT_SEC": 15,
+        "DAMAGE_REDUCTION_TIME_SEC": 20,
+        "MIN_DAMAGE_SCARE": 20,
+        "CHANCE_TO_RUN_CAUSE_DAMAGE_0_100": 35,
+        "TIME_TO_FORGOR_ABOUT_ENEMY_SEC": 120,
+        "TIME_TO_FIND_ENEMY": 22,
+        "MAX_AGGRO_BOT_DIST": 100,
+        "HIT_POINT_DETECTION": 4,
+        "DANGER_POINT_CHOOSE_COEF": 1,
+        "SIMPLE_POINT_CHOOSE_COEF": 0.4,
+        "LASTSEEN_POINT_CHOOSE_COEF": 0.2,
+        "COVER_DIST_COEF": 1.5,
+        "DIST_TO_FOUND_SQRT": 400,
+        "DEFAULT_BEAR_BEHAVIOUR": "AlwaysEnemies",
+        "DEFAULT_USEC_BEHAVIOUR": "AlwaysEnemies",
+        "DEFAULT_SAVAGE_BEHAVIOUR": "Warn",
+        "FRIENDLY_BOT_TYPES": [
+          "blackDivision"
+        ],
+        "WARN_BOT_TYPES": [],
+        "ENEMY_BOT_TYPES": [
+          "assault",
+          "vsRF",
+          "vsRFSniper",
+          "assaultGroup"
+        ],
+        "REVENGE_BOT_TYPES": [],
+        "FOLLOWER_AND_BOSS_WARN_EQUAL_PRIORITY": true,
+        "MAX_AGGRO_BOT_DIST_SQR": 10000,
+        "DIST_TO_STOP_RUN_ENEMY": 15,
+        "ENEMY_LOOK_AT_ME_ANG": 15,
+        "MIN_START_AGGRESION_COEF": 1,
+        "MAX_START_AGGRESION_COEF": 3,
+        "BULLET_FEEL_DIST": 360,
+        "BULLET_FEEL_CLOSE_SDIST": 1,
+        "ATTACK_IMMEDIATLY_CHANCE_0_100": 40,
+        "CHANCE_FUCK_YOU_ON_CONTACT_100": 0.01,
+        "FRIEND_DEAD_AGR_LOW": -0.2,
+        "FRIEND_AGR_KILL": 0.2,
+        "LAST_ENEMY_LOOK_TO": 40,
+        "CAN_RECEIVE_PLAYER_REQUESTS_BEAR": false,
+        "CAN_RECEIVE_PLAYER_REQUESTS_USEC": false,
+        "CAN_RECEIVE_PLAYER_REQUESTS_SAVAGE": false,
+        "REVENGE_FOR_SAVAGE_PLAYERS": false,
+        "CAN_USE_MEDS": true,
+        "SUSPETION_POINT_CHANCE_ADD100": 0,
+        "AMBUSH_WHEN_UNDER_FIRE": true,
+        "AMBUSH_WHEN_UNDER_FIRE_TIME_RESIST": 60,
+        "ATTACK_ENEMY_IF_PROTECT_DELTA_LAST_TIME_SEEN": 1.5,
+        "HOLD_IF_PROTECT_DELTA_LAST_TIME_SEEN": 8.5,
+        "FIND_COVER_TO_GET_POSITION_WITH_SHOOT": 2,
+        "PROTECT_TIME_REAL": true,
+        "CHANCE_SHOOT_WHEN_WARN_PLAYER_100": 25,
+        "CAN_PANIC_IS_PROTECT": false,
+        "NO_RUN_AWAY_FOR_SAFE": true,
+        "PART_PERCENT_TO_HEAL": 0.65,
+        "PROTECT_DELTA_HEAL_SEC": 10,
+        "CAN_STAND_BY": false,
+        "CAN_THROW_REQUESTS": true,
+        "GROUP_ANY_PHRASE_DELAY": 5,
+        "GROUP_EXACTLY_PHRASE_DELAY": 20,
+        "DIST_TO_ENEMY_YO_CAN_HEAL": 30,
+        "CHANCE_TO_STAY_WHEN_WARN_PLAYER_100": 80,
+        "DOG_FIGHT_OUT": 6,
+        "DOG_FIGHT_IN": 3,
+        "SHOOT_INSTEAD_DOG_FIGHT": 9,
+        "PISTOL_SHOTGUN_AMBUSH_DIST": 30,
+        "STANDART_AMBUSH_DIST": 100,
+        "AI_POWER_COEF": 120,
+        "COVER_SECONDS_AFTER_LOSE_VISION": 10,
+        "COVER_SELF_ALWAYS_IF_DAMAGED": false,
+        "SEC_TO_MORE_DIST_TO_RUN": 10,
+        "HEAL_DELAY_SEC": 5,
+        "HIT_DELAY_WHEN_HAVE_SMT": -1,
+        "HIT_DELAY_WHEN_PEACE": -1,
+        "TALK_WITH_QUERY": true,
+        "MAX_DIST_TO_PERSUE_AXEMAN": 40,
+        "IGNORE_TRAP": true,
+        "CHANCE_TO_IGNORE_TRIPWIRE": 115,
+        "CHACE_TO_DEACTIVATE": 75,
+        "AGGRESSOR_LOYALTY_BONUS": 0,
+        "GO_TO_ENEMY_LOOK_ONLY_STRAIGHT": true,
+        "GO_TO_ENEMY_USE_TILT": true,
+        "LOST_PERIOD_AXE_TARGET": 9999,
+        "MAX_DIST_TO_PERSUE_AXEMAN_FORCE": 40,
+        "PRIORITY_FIGHT_UNDER_ARTILLERY": true,
+        "MAX_Y_DELTA_TO_CHOOSE_GOAL": 1.2
+      },
+      "Move": {
+        "BASE_ROTATE_SPEED": 270,
+        "REACH_DIST": 0.5,
+        "REACH_DIST_RUN": 0.8,
+        "START_SLOW_DIST": 1.5,
+        "BASESTART_SLOW_DIST": 1.1,
+        "SLOW_COEF": 7,
+        "DIST_TO_CAN_CHANGE_WAY": 8,
+        "DIST_TO_START_RAYCAST": 15,
+        "BASE_START_SERACH": 35,
+        "UPDATE_TIME_RECAL_WAY": 7,
+        "FAR_DIST": 4,
+        "FAR_DIST_SQR": 16,
+        "DIST_TO_CAN_CHANGE_WAY_SQR": 64,
+        "DIST_TO_START_RAYCAST_SQR": 225,
+        "BASE_SQRT_START_SERACH": 1225,
+        "Y_APPROXIMATION": 0.7,
+        "DELTA_LAST_SEEN_ENEMY": 20,
+        "REACH_DIST_COVER": 2,
+        "RUN_TO_COVER_MIN": 2,
+        "CHANCE_TO_RUN_IF_NO_AMMO_0_100": 100,
+        "RUN_IF_CANT_SHOOT": false,
+        "RUN_IF_GAOL_FAR_THEN": 10,
+        "SEC_TO_CHANGE_TO_RUN": 3,
+        "ETERNITY_STAMINA": true,
+        "DISABLE_LOCAL_AVOIDANCE": true
+      },
+      "Patrol": {
+        "LOOK_TIME_BASE": 12,
+        "RESERVE_TIME_STAY": 72,
+        "FRIEND_SEARCH_SEC": 12,
+        "TALK_DELAY": 1.1,
+        "MIN_TALK_DELAY": 35,
+        "TALK_DELAY_BIG": 45.1,
+        "CHANGE_WAY_TIME": 325.1,
+        "MIN_DIST_TO_CLOSE_TALK": 5,
+        "VISION_DIST_COEF_PEACE": 0.75,
+        "MIN_DIST_TO_CLOSE_TALK_SQR": 25,
+        "CHANCE_TO_CUT_WAY_0_100": -1,
+        "CUT_WAY_MIN_0_1": 0.4,
+        "CUT_WAY_MAX_0_1": 0.65,
+        "CHANCE_TO_CHANGE_WAY_0_100": 30,
+        "CHANCE_TO_SHOOT_DEADBODY": 52,
+        "SUSPETION_PLACE_LIFETIME": 7,
+        "RESERVE_OUT_TIME": 60,
+        "CLOSE_TO_SELECT_RESERV_WAY": 25,
+        "MAX_YDIST_TO_START_WARN_REQUEST_TO_REQUESTER": 5,
+        "CAN_LOOK_TO_DEADBODIES": false,
+        "SPRINT_BETWEEN_CACHED_POINTS": -1,
+        "CAN_WATCH_SECOND_WEAPON": false,
+        "CAN_GESTUS": false,
+        "CAN_CHECK_MAGAZINE": false,
+        "MAX_SPEED_ON_PATROL": 0.51,
+        "MIN_SPEED_ON_PATROL": 0.48
+      },
+      "Scattering": {
+        "MinScatter": 0.03,
+        "WorkingScatter": 0.15,
+        "MaxScatter": 0.4,
+        "SpeedUp": 0.3,
+        "SpeedUpAim": 1.4,
+        "SpeedDown": -0.3,
+        "ToSlowBotSpeed": 1.5,
+        "ToLowBotSpeed": 2.4,
+        "ToUpBotSpeed": 3.6,
+        "MovingSlowCoef": 1.5,
+        "ToLowBotAngularSpeed": 80,
+        "ToStopBotAngularSpeed": 40,
+        "FromShot": 0.001,
+        "TracerCoef": 1.3,
+        "HandDamageScatteringMinMax": 0.7,
+        "HandDamageAccuracySpeed": 1.3,
+        "BloodFall": 1.45,
+        "Caution": 0.3,
+        "ToCaution": 0.6,
+        "RecoilControlCoefShootDone": 0.0003,
+        "RecoilControlCoefShootDoneAuto": 0.00015,
+        "AMPLITUDE_FACTOR": 0.25,
+        "AMPLITUDE_SPEED": 0.1,
+        "DIST_FROM_OLD_POINT_TO_NOT_AIM": 15,
+        "DIST_FROM_OLD_POINT_TO_NOT_AIM_SQRT": 225,
+        "DIST_NOT_TO_SHOOT": 0.3,
+        "PoseChnageCoef": 0.1,
+        "LayFactor": 0.1,
+        "RecoilYCoef": 0.0005,
+        "RecoilYCoefSppedDown": -0.52,
+        "RecoilYMax": 1
+      },
+      "Shoot": {
+        "RECOIL_TIME_NORMALIZE": 1,
+        "RECOIL_PER_METER": 0.02,
+        "MAX_RECOIL_PER_METER": 0.04,
+        "HORIZONT_RECOIL_COEF": 0.04,
+        "WAIT_NEXT_SINGLE_SHOT": 0.2,
+        "WAIT_NEXT_SINGLE_SHOT_LONG_MAX": 3.3,
+        "WAIT_NEXT_SINGLE_SHOT_LONG_MIN": 0.4,
+        "MARKSMAN_DIST_SEK_COEF": 44,
+        "FINGER_HOLD_SINGLE_SHOT": 0.14,
+        "BASE_AUTOMATIC_TIME": 0.45,
+        "AUTOMATIC_FIRE_SCATTERING_COEF": 1.5,
+        "CHANCE_TO_CHANGE_TO_AUTOMATIC_FIRE_100": 100,
+        "FAR_DIST_ENEMY": 20,
+        "SHOOT_FROM_COVER": 4,
+        "FAR_DIST_ENEMY_SQR": 400,
+        "MAX_DIST_COEF": 1.35,
+        "RECOIL_DELTA_PRESS": 0.15,
+        "RUN_DIST_NO_AMMO": 25,
+        "RUN_DIST_NO_AMMO_SQRT": 625,
+        "CAN_SHOOTS_TIME_TO_AMBUSH": 993,
+        "NOT_TO_SEE_ENEMY_TO_WANT_RELOAD_PERCENT": 0.5,
+        "NOT_TO_SEE_ENEMY_TO_WANT_RELOAD_SEC": 2,
+        "RELOAD_PECNET_NO_ENEMY": 0.6,
+        "CHANCE_TO_CHANGE_WEAPON": -1,
+        "CHANCE_TO_CHANGE_WEAPON_WITH_HELMET": -1,
+        "LOW_DIST_TO_CHANGE_WEAPON": 6,
+        "FAR_DIST_TO_CHANGE_WEAPON": 30,
+        "SUPPRESS_BY_SHOOT_TIME": 6,
+        "SUPPRESS_TRIGGERS_DOWN": 3,
+        "VALIDATE_MALFUNCTION_CHANCE": 100,
+        "REPAIR_MALFUNCTION_IMMEDIATE_CHANCE": 25,
+        "DELAY_BEFORE_EXAMINE_MALFUNCTION": 0.5,
+        "DELAY_BEFORE_FIX_MALFUNCTION": 0.5,
+        "TRY_CHANGE_WEAPON_INSTEAD_RELOAD": false,
+        "NO_OFFSET_SHOOTING_FROM_PLAYER": true,
+        "MISS_ON_CRITICAL_DIST": 3,
+        "MISS_AFTER_SPRINT": false,
+        "MISS_TO_HEAD": false,
+        "MISS_ON_MOVE": false,
+        "MISS_ON_TRANSITION": false,
+        "MISS_ON_SAME_BOT": true,
+        "MISS_ON_SAME_GROUP": true
+      }
+    },
+    "normal": {
+      "Aiming": {
+        "MAX_AIM_PRECICING": 2,
+        "BETTER_PRECICING_COEF": 0.9,
+        "RECALC_DIST": 0.7,
+        "RECALC_SQR_DIST": 0.48999998,
+        "COEF_FROM_COVER": 0.45,
+        "PANIC_COEF": 1.2,
+        "PANIC_ACCURATY_COEF": 1.2,
+        "HARD_AIM": 0.75,
+        "PANIC_TIME": 2,
+        "RECALC_MUST_TIME": 3,
+        "DAMAGE_PANIC_TIME": 15,
+        "DANGER_UP_POINT": 1.3,
+        "MAX_AIMING_UPGRADE_BY_TIME": 0.15,
+        "DAMAGE_TO_DISCARD_AIM_0_100": 33,
+        "MIN_TIME_DISCARD_AIM_SEC": 0,
+        "MAX_TIME_DISCARD_AIM_SEC": 0.2,
+        "XZ_COEF": 0.15,
+        "SHOOT_TO_CHANGE_PRIORITY": 5525,
+        "BOTTOM_COEF": 0.1,
+        "FIRST_CONTACT_ADD_SEC": 0.1,
+        "FIRST_CONTACT_ADD_CHANCE_100": 80,
+        "BASE_HIT_AFFECTION_DELAY_SEC": 0.57,
+        "BASE_HIT_AFFECTION_MIN_ANG": 3,
+        "BASE_HIT_AFFECTION_MAX_ANG": 6,
+        "BASE_SHIEF": 0.05,
+        "SCATTERING_HAVE_DAMAGE_COEF": 2,
+        "SCATTERING_DIST_MODIF": 0.6,
+        "SCATTERING_DIST_MODIF_CLOSE": 0.6,
+        "AIMING_TYPE": 4,
+        "DIST_TO_SHOOT_TO_CENTER": 3,
+        "DIST_TO_SHOOT_NO_OFFSET": 3,
+        "SHPERE_FRIENDY_FIRE_SIZE": 0.2,
+        "COEF_IF_MOVE": 1,
+        "TIME_COEF_IF_MOVE": 1.1,
+        "BOT_MOVE_IF_DELTA": 3.01,
+        "NEXT_SHOT_MISS_CHANCE_100": 100,
+        "NEXT_SHOT_MISS_Y_OFFSET": 1,
+        "ANYTIME_LIGHT_WHEN_AIM_100": -1,
+        "ANY_PART_SHOOT_TIME": 120,
+        "WEAPON_ROOT_OFFSET": 0.35,
+        "MIN_DAMAGE_TO_GET_HIT_AFFETS": 1,
+        "MAX_AIM_TIME": 0.5,
+        "OFFSET_RECAL_ANYWAY_TIME": 1,
+        "Y_TOP_OFFSET_COEF": 0.015,
+        "Y_BOTTOM_OFFSET_COEF": 0.015,
+        "MISS_FIRST_SOOTS": 0,
+        "MISS_ON_START": 0,
+        "CHANCE_DISCARD_AIM_SEC": 5
+      },
+      "Boss": {
+        "BOSS_DIST_TO_WARNING": 25,
+        "BOSS_DIST_TO_WARNING_SQRT": 625,
+        "BOSS_DIST_TO_WARNING_OUT": 30,
+        "BOSS_DIST_TO_WARNING_OUT_SQRT": 900,
+        "BOSS_DIST_TO_SHOOT": 7,
+        "BOSS_DIST_TO_SHOOT_SQRT": 49,
+        "CHANCE_TO_SEND_GRENADE_100": 100,
+        "MAX_DIST_COVER_BOSS": 65,
+        "MAX_DIST_COVER_BOSS_SQRT": 4225,
+        "MAX_DIST_DECIDER_TO_SEND": 35,
+        "MAX_DIST_DECIDER_TO_SEND_SQRT": 1225,
+        "TIME_AFTER_LOSE": 15,
+        "TIME_AFTER_LOSE_DELTA": 60,
+        "PERSONS_SEND": 2,
+        "DELTA_SEARCH_TIME": 18,
+        "COVER_TO_SEND": true,
+        "WAIT_NO_ATTACK_SAVAGE": 10,
+        "CHANCE_USE_RESERVE_PATROL_100": 30,
+        "EFFECT_PAINKILLER": true,
+        "KILLA_Y_DELTA_TO_BE_ENEMY_BOSS": 5,
+        "KILLA_DITANCE_TO_BE_ENEMY_BOSS": 45,
+        "KILLA_START_SEARCH_SEC": 40,
+        "KILLA_CONTUTION_TIME": 5,
+        "KILLA_CLOSE_ATTACK_DIST": 8,
+        "KILLA_MIDDLE_ATTACK_DIST": 22,
+        "KILLA_LARGE_ATTACK_DIST": 41,
+        "KILLA_SEARCH_METERS": 30,
+        "KILLA_DEF_DIST_SQRT": 225,
+        "KILLA_SEARCH_SEC_STOP_AFTER_COMING": 25,
+        "KILLA_DIST_TO_GO_TO_SUPPRESS": 6,
+        "KILLA_AFTER_GRENADE_SUPPRESS_DELAY": 2,
+        "KILLA_CLOSEATTACK_TIMES": 3,
+        "KILLA_CLOSEATTACK_DELAY": 10,
+        "KILLA_HOLD_DELAY": 5,
+        "KILLA_BULLET_TO_RELOAD": 15,
+        "SHALL_WARN": true,
+        "KILLA_ENEMIES_TO_ATTACK": 3,
+        "KILLA_ONE_IS_CLOSE": 30,
+        "KILLA_TRIGGER_DOWN_DELAY": 1,
+        "KILLA_WAIT_IN_COVER_COEF": 1,
+        "TAGILLA_Y_DELTA_TO_BE_ENEMY_BOSS": 4,
+        "TAGILLA_SECOND_ASSAULT_CHANCE": 125
+      },
+      "Change": {
+        "SMOKE_VISION_DIST": 15,
+        "SMOKE_GAIN_SIGHT": 1.6,
+        "SMOKE_SCATTERING": 1.6,
+        "SMOKE_PRECICING": 1.6,
+        "SMOKE_HEARING": 1,
+        "SMOKE_ACCURATY": 1.6,
+        "SMOKE_LAY_CHANCE": 1.6,
+        "FLASH_VISION_DIST": 0.05,
+        "FLASH_GAIN_SIGHT": 1.8,
+        "FLASH_SCATTERING": 1.6,
+        "FLASH_PRECICING": 1.6,
+        "FLASH_HEARING": 1,
+        "FLASH_ACCURATY": 1.6,
+        "FLASH_LAY_CHANCE": 1,
+        "STUN_HEARING": 0.01
+      },
+      "Core": {
+        "VisibleAngle": 160,
+        "VisibleDistance": 142,
+        "ScatteringPerMeter": 0.045,
+        "ScatteringClosePerMeter": 0.12,
+        "DamageCoeff": 1,
+        "HearingSense": 2.9,
+        "CanRun": true,
+        "CanGrenade": true,
+        "AimingType": "normal",
+        "PistolFireDistancePref": 35,
+        "ShotgunFireDistancePref": 50,
+        "RifleFireDistancePref": 100,
+        "AccuratySpeed": 2,
+        "WaitInCoverBetweenShotsSec": 0.2,
+        "EffectImmunity": [
+          "LightBleeding",
+          "HeavyBleeding",
+          "LLegDestroy",
+          "RLegDestroy"
+        ],
+        "GainSightCoef": 2.1,
+        "TILT_CHANCE": 111
+      },
+      "Cover": {
+        "RETURN_TO_ATTACK_AFTER_AMBUSH_MIN": 20,
+        "RETURN_TO_ATTACK_AFTER_AMBUSH_MAX": 50,
+        "SOUND_TO_GET_SPOTTED": 2,
+        "TIME_TO_MOVE_TO_COVER": 15,
+        "MAX_DIST_OF_COVER": 4,
+        "CHANGE_RUN_TO_COVER_SEC": 5,
+        "CHANGE_RUN_TO_COVER_SEC_GREANDE": 0.6,
+        "MIN_DIST_TO_ENEMY": 9,
+        "DIST_CANT_CHANGE_WAY": 5,
+        "DIST_CHECK_SFETY": 9,
+        "TIME_CHECK_SAFE": 2,
+        "HIDE_TO_COVER_TIME": 1.5,
+        "MAX_DIST_OF_COVER_SQR": 16,
+        "DIST_CANT_CHANGE_WAY_SQR": 25,
+        "SPOTTED_COVERS_RADIUS": 2.5,
+        "LOOK_LAST_ENEMY_POS_MOVING": 1.5,
+        "LOOK_TO_HIT_POINT_IF_LAST_ENEMY": 3,
+        "LOOK_LAST_ENEMY_POS_LOOKAROUND": 45,
+        "OFFSET_LOOK_ALONG_WALL_ANG": 20,
+        "SPOTTED_GRENADE_RADIUS": 16,
+        "MAX_SPOTTED_TIME_SEC": 55,
+        "WAIT_INT_COVER_FINDING_ENEMY": 2,
+        "CLOSE_DIST_POINT_SQRT": 4,
+        "DELTA_SEEN_FROM_COVE_LAST_POS": 15,
+        "MOVE_TO_COVER_WHEN_TARGET": false,
+        "RUN_COVER_IF_CAN_AND_NO_ENEMIES": false,
+        "SPOTTED_GRENADE_TIME": 7,
+        "DEPENDS_Y_DIST_TO_BOT": false,
+        "RUN_IF_FAR": 15,
+        "RUN_IF_FAR_SQRT": 225,
+        "STAY_IF_FAR": 25,
+        "STAY_IF_FAR_SQRT": 625,
+        "CHECK_COVER_ENEMY_LOOK": false,
+        "SHOOT_NEAR_TO_LEAVE": 2,
+        "SHOOT_NEAR_SEC_PERIOD": 0.5,
+        "HITS_TO_LEAVE_COVER": 1,
+        "HITS_TO_LEAVE_COVER_UNKNOWN": 1,
+        "DOG_FIGHT_AFTER_LEAVE": 4,
+        "NOT_LOOK_AT_WALL_IS_DANGER": true,
+        "MIN_DEFENCE_LEVEL": 5,
+        "GOOD_DIST_TO_POINT_COEF": 9999,
+        "ENEMY_DIST_TO_GO_OUT": 1,
+        "STATIONARY_WEAPON_NO_ENEMY_GETUP": 15,
+        "STATIONARY_WEAPON_MAX_DIST_TO_USE": 25,
+        "CAN_LAY_TO_COVER": false
+      },
+      "Grenade": {
+        "DELTA_NEXT_ATTEMPT_FROM_COVER": 5,
+        "DELTA_NEXT_ATTEMPT": 999,
+        "MIN_DIST_NOT_TO_THROW": 8,
+        "NEAR_DELTA_THROW_TIME_SEC": 2,
+        "MIN_THROW_GRENADE_DIST": 12,
+        "MIN_THROW_GRENADE_DIST_SQRT": 144,
+        "MIN_DIST_NOT_TO_THROW_SQR": 64,
+        "RUN_AWAY": 22,
+        "RUN_AWAY_SQR": 484,
+        "ADD_GRENADE_AS_DANGER": 65,
+        "ADD_GRENADE_AS_DANGER_SQR": 4225,
+        "CHANCE_TO_NOTIFY_ENEMY_GR_100": 100,
+        "GrenadePerMeter": 0.15,
+        "REQUEST_DIST_MUST_THROW_SQRT": 9,
+        "REQUEST_DIST_MUST_THROW": 3,
+        "BEWARE_TYPE": 2,
+        "SHOOT_TO_SMOKE_CHANCE_100": 50,
+        "CHANCE_RUN_FLASHED_100": 100,
+        "MAX_FLASHED_DIST_TO_SHOOT": 10,
+        "MAX_FLASHED_DIST_TO_SHOOT_SQRT": 100,
+        "FLASH_GRENADE_TIME_COEF": -0.25,
+        "SIZE_SPOTTED_COEF": 2,
+        "BE_ATTENTION_COEF": 4,
+        "TIME_SHOOT_TO_FLASH": 4,
+        "CLOSE_TO_SMOKE_TO_SHOOT": 10,
+        "CLOSE_TO_SMOKE_TO_SHOOT_SQRT": 100,
+        "CLOSE_TO_SMOKE_TIME_DELTA": 5,
+        "SMOKE_CHECK_DELTA": 1,
+        "DELTA_GRENADE_START_TIME": 0.01,
+        "AMBUSH_IF_SMOKE_IN_ZONE_100": 40,
+        "AMBUSH_IF_SMOKE_RETURN_TO_ATTACK_SEC": 30,
+        "NO_RUN_FROM_AI_GRENADES": true,
+        "MAX_THROW_POWER": 18.7,
+        "GrenadePrecision": 1e-06,
+        "GRENADE_PRECISION_PORTALS": 0.1,
+        "STOP_WHEN_THROW_GRENADE": true,
+        "WAIT_TIME_TURN_AWAY": 0.2,
+        "SMOKE_SUPPRESS_DELTA": 20,
+        "DAMAGE_GRENADE_SUPPRESS_DELTA": 8,
+        "STUN_SUPPRESS_DELTA": 9,
+        "CHEAT_START_GRENADE_PLACE": false,
+        "CAN_THROW_STRAIGHT_CONTACT": true,
+        "STRAIGHT_CONTACT_DELTA_SEC": -1,
+        "ANG_TYPE": 7,
+        "MIN_THROW_DIST_PERCENT_0_1": 0.7,
+        "DO_QUICK_THROW": false,
+        "THROW_GRENADE_TO_PORTALS": true
+      },
+      "Hearing": {
+        "BOT_CLOSE_PANIC_DIST": 1,
+        "CHANCE_TO_HEAR_SIMPLE_SOUND_0_1": 0.88,
+        "DISPERSION_COEF": 10,
+        "CLOSE_DIST": 26,
+        "FAR_DIST": 56,
+        "SOUND_DIR_DEEFREE": 30,
+        "DIST_PLACE_TO_FIND_POINT": 70,
+        "DEAD_BODY_SOUND_RAD": 30,
+        "LOOK_ONLY_DANGER": false,
+        "RESET_TIMER_DIST": 17,
+        "HEAR_DELAY_WHEN_PEACE": 0,
+        "HEAR_DELAY_WHEN_HAVE_SMT": 0,
+        "LOOK_ONLY_DANGER_DELTA": 9
+      },
+      "Lay": {
+        "CHECK_SHOOT_WHEN_LAYING": false,
+        "DELTA_LAY_CHECK": 2,
+        "DELTA_GETUP": 2.7,
+        "DELTA_AFTER_GETUP": 10,
+        "CLEAR_POINTS_OF_SCARE_SEC": 20,
+        "MAX_LAY_TIME": 35,
+        "DELTA_WANT_LAY_CHECL_SEC": 5,
+        "ATTACK_LAY_CHANCE": 25,
+        "DIST_TO_COVER_TO_LAY": 3.5,
+        "DIST_TO_COVER_TO_LAY_SQRT": 12.25,
+        "DIST_GRASS_TERRAIN_SQRT": 0.16000001,
+        "DIST_ENEMY_NULL_DANGER_LAY": 15,
+        "DIST_ENEMY_NULL_DANGER_LAY_SQRT": 225,
+        "DIST_ENEMY_GETUP_LAY": 10,
+        "DIST_ENEMY_GETUP_LAY_SQRT": 100,
+        "DIST_ENEMY_CAN_LAY": 15,
+        "DIST_ENEMY_CAN_LAY_SQRT": 225,
+        "LAY_AIM": 0.6,
+        "MIN_CAN_LAY_DIST_SQRT": 121,
+        "MIN_CAN_LAY_DIST": 11,
+        "MAX_CAN_LAY_DIST_SQRT": 40000,
+        "MAX_CAN_LAY_DIST": 200,
+        "LAY_CHANCE_DANGER": 40,
+        "DAMAGE_TIME_TO_GETUP": 3,
+        "CAN_LAY_AT_SHOOTFROMPLACE": false
+      },
+      "Look": {
+        "OLD_TIME_POINT": 11,
+        "WAIT_NEW_SENSOR": 2.1,
+        "WAIT_NEW__LOOK_SENSOR": 7.8,
+        "LOOK_AROUND_DELTA": 1.1,
+        "MAX_VISION_GRASS_METERS": 15,
+        "MAX_VISION_GRASS_METERS_FLARE": 0.001,
+        "LightOnVisionDistance": 40,
+        "FAR_DISTANCE": 160,
+        "FarDeltaTimeSec": 3,
+        "MIDDLE_DIST": 90,
+        "MiddleDeltaTimeSec": 1,
+        "CloseDeltaTimeSec": 0.1,
+        "POSIBLE_VISION_SPACE": 1.2,
+        "VISIBILITY_CHANGE_SPEED": 2,
+        "GOAL_TO_FULL_DISSAPEAR": 0.2,
+        "GOAL_TO_FULL_DISSAPEAR_GREEN": 1.5,
+        "GOAL_TO_FULL_DISSAPEAR_SHOOT": 0.03,
+        "BODY_DELTA_TIME_SEARCH_SEC": 1.7,
+        "COME_TO_BODY_DIST": 1.2,
+        "MARKSMAN_VISIBLE_DIST_COEF": 1.15,
+        "VISIBLE_DISNACE_WITH_LIGHT": 95,
+        "ENEMY_LIGHT_ADD": 43,
+        "ENEMY_LIGHT_START_DIST": 90,
+        "DIST_NOT_TO_IGNORE_WALL": 15,
+        "DIST_CHECK_WALL": 20,
+        "LOOK_LAST_POSENEMY_IF_NO_DANGER_SEC": 25,
+        "MIN_LOOK_AROUD_TIME": 20,
+        "LOOK_THROUGH_GRASS": false,
+        "NO_GREEN_DIST": 5,
+        "NO_GRASS_DIST": 5,
+        "FULL_SECTOR_VIEW": true,
+        "ATTCK_MOVING_LOOK_TO_ENEMY": 31,
+        "CAN_LOOK_TO_WALL": true,
+        "FULL_SECTOR_VIEW_DIST": 3,
+        "OPTIMIZE_TO_ONLY_BODY": true,
+        "LIGHT_ALWAYS_ON_CHANCE": 0.2
+      },
+      "Mind": {
+        "MIN_SHOOTS_TIME": 2,
+        "MAX_SHOOTS_TIME": 4,
+        "TIME_TO_RUN_TO_COVER_CAUSE_SHOOT_SEC": 15,
+        "DAMAGE_REDUCTION_TIME_SEC": 20,
+        "MIN_DAMAGE_SCARE": 20,
+        "CHANCE_TO_RUN_CAUSE_DAMAGE_0_100": 35,
+        "TIME_TO_FORGOR_ABOUT_ENEMY_SEC": 120,
+        "TIME_TO_FIND_ENEMY": 22,
+        "MAX_AGGRO_BOT_DIST": 100,
+        "HIT_POINT_DETECTION": 4,
+        "DANGER_POINT_CHOOSE_COEF": 1,
+        "SIMPLE_POINT_CHOOSE_COEF": 0.4,
+        "LASTSEEN_POINT_CHOOSE_COEF": 0.2,
+        "COVER_DIST_COEF": 1.5,
+        "DIST_TO_FOUND_SQRT": 400,
+        "DEFAULT_BEAR_BEHAVIOUR": "AlwaysEnemies",
+        "DEFAULT_USEC_BEHAVIOUR": "AlwaysEnemies",
+        "DEFAULT_SAVAGE_BEHAVIOUR": "Warn",
+        "FRIENDLY_BOT_TYPES": [
+          "blackDivision"
+        ],
+        "WARN_BOT_TYPES": [],
+        "ENEMY_BOT_TYPES": [
+          "assault",
+          "vsRF",
+          "vsRFSniper",
+          "assaultGroup"
+        ],
+        "REVENGE_BOT_TYPES": [],
+        "FOLLOWER_AND_BOSS_WARN_EQUAL_PRIORITY": true,
+        "MAX_AGGRO_BOT_DIST_SQR": 10000,
+        "DIST_TO_STOP_RUN_ENEMY": 15,
+        "ENEMY_LOOK_AT_ME_ANG": 15,
+        "MIN_START_AGGRESION_COEF": 1,
+        "MAX_START_AGGRESION_COEF": 3,
+        "BULLET_FEEL_DIST": 360,
+        "BULLET_FEEL_CLOSE_SDIST": 1,
+        "ATTACK_IMMEDIATLY_CHANCE_0_100": 40,
+        "CHANCE_FUCK_YOU_ON_CONTACT_100": 0.01,
+        "FRIEND_DEAD_AGR_LOW": -0.2,
+        "FRIEND_AGR_KILL": 0.2,
+        "LAST_ENEMY_LOOK_TO": 40,
+        "CAN_RECEIVE_PLAYER_REQUESTS_BEAR": false,
+        "CAN_RECEIVE_PLAYER_REQUESTS_USEC": false,
+        "CAN_RECEIVE_PLAYER_REQUESTS_SAVAGE": false,
+        "REVENGE_FOR_SAVAGE_PLAYERS": false,
+        "CAN_USE_MEDS": true,
+        "SUSPETION_POINT_CHANCE_ADD100": 0,
+        "AMBUSH_WHEN_UNDER_FIRE": true,
+        "AMBUSH_WHEN_UNDER_FIRE_TIME_RESIST": 60,
+        "ATTACK_ENEMY_IF_PROTECT_DELTA_LAST_TIME_SEEN": 1.5,
+        "HOLD_IF_PROTECT_DELTA_LAST_TIME_SEEN": 8.5,
+        "FIND_COVER_TO_GET_POSITION_WITH_SHOOT": 2,
+        "PROTECT_TIME_REAL": true,
+        "CHANCE_SHOOT_WHEN_WARN_PLAYER_100": 25,
+        "CAN_PANIC_IS_PROTECT": false,
+        "NO_RUN_AWAY_FOR_SAFE": true,
+        "PART_PERCENT_TO_HEAL": 0.65,
+        "PROTECT_DELTA_HEAL_SEC": 10,
+        "CAN_STAND_BY": false,
+        "CAN_THROW_REQUESTS": true,
+        "GROUP_ANY_PHRASE_DELAY": 5,
+        "GROUP_EXACTLY_PHRASE_DELAY": 20,
+        "DIST_TO_ENEMY_YO_CAN_HEAL": 30,
+        "CHANCE_TO_STAY_WHEN_WARN_PLAYER_100": 80,
+        "DOG_FIGHT_OUT": 6,
+        "DOG_FIGHT_IN": 3,
+        "SHOOT_INSTEAD_DOG_FIGHT": 9,
+        "PISTOL_SHOTGUN_AMBUSH_DIST": 30,
+        "STANDART_AMBUSH_DIST": 100,
+        "AI_POWER_COEF": 120,
+        "COVER_SECONDS_AFTER_LOSE_VISION": 10,
+        "COVER_SELF_ALWAYS_IF_DAMAGED": false,
+        "SEC_TO_MORE_DIST_TO_RUN": 10,
+        "HEAL_DELAY_SEC": 5,
+        "HIT_DELAY_WHEN_HAVE_SMT": -1,
+        "HIT_DELAY_WHEN_PEACE": -1,
+        "TALK_WITH_QUERY": true,
+        "MAX_DIST_TO_PERSUE_AXEMAN": 40,
+        "IGNORE_TRAP": true,
+        "CHANCE_TO_IGNORE_TRIPWIRE": 115,
+        "CHACE_TO_DEACTIVATE": 75,
+        "AGGRESSOR_LOYALTY_BONUS": 0,
+        "GO_TO_ENEMY_LOOK_ONLY_STRAIGHT": true,
+        "GO_TO_ENEMY_USE_TILT": true,
+        "LOST_PERIOD_AXE_TARGET": 9999,
+        "MAX_DIST_TO_PERSUE_AXEMAN_FORCE": 40,
+        "PRIORITY_FIGHT_UNDER_ARTILLERY": true,
+        "MAX_Y_DELTA_TO_CHOOSE_GOAL": 1.2
+      },
+      "Move": {
+        "BASE_ROTATE_SPEED": 270,
+        "REACH_DIST": 0.5,
+        "REACH_DIST_RUN": 0.8,
+        "START_SLOW_DIST": 1.5,
+        "BASESTART_SLOW_DIST": 1.1,
+        "SLOW_COEF": 7,
+        "DIST_TO_CAN_CHANGE_WAY": 8,
+        "DIST_TO_START_RAYCAST": 15,
+        "BASE_START_SERACH": 35,
+        "UPDATE_TIME_RECAL_WAY": 7,
+        "FAR_DIST": 4,
+        "FAR_DIST_SQR": 16,
+        "DIST_TO_CAN_CHANGE_WAY_SQR": 64,
+        "DIST_TO_START_RAYCAST_SQR": 225,
+        "BASE_SQRT_START_SERACH": 1225,
+        "Y_APPROXIMATION": 0.7,
+        "DELTA_LAST_SEEN_ENEMY": 20,
+        "REACH_DIST_COVER": 2,
+        "RUN_TO_COVER_MIN": 2,
+        "CHANCE_TO_RUN_IF_NO_AMMO_0_100": 100,
+        "RUN_IF_CANT_SHOOT": false,
+        "RUN_IF_GAOL_FAR_THEN": 10,
+        "SEC_TO_CHANGE_TO_RUN": 3,
+        "ETERNITY_STAMINA": true,
+        "DISABLE_LOCAL_AVOIDANCE": true
+      },
+      "Patrol": {
+        "LOOK_TIME_BASE": 12,
+        "RESERVE_TIME_STAY": 72,
+        "FRIEND_SEARCH_SEC": 12,
+        "TALK_DELAY": 1.1,
+        "MIN_TALK_DELAY": 35,
+        "TALK_DELAY_BIG": 45.1,
+        "CHANGE_WAY_TIME": 325.1,
+        "MIN_DIST_TO_CLOSE_TALK": 5,
+        "VISION_DIST_COEF_PEACE": 0.75,
+        "MIN_DIST_TO_CLOSE_TALK_SQR": 25,
+        "CHANCE_TO_CUT_WAY_0_100": -1,
+        "CUT_WAY_MIN_0_1": 0.4,
+        "CUT_WAY_MAX_0_1": 0.65,
+        "CHANCE_TO_CHANGE_WAY_0_100": 30,
+        "CHANCE_TO_SHOOT_DEADBODY": 52,
+        "SUSPETION_PLACE_LIFETIME": 7,
+        "RESERVE_OUT_TIME": 60,
+        "CLOSE_TO_SELECT_RESERV_WAY": 25,
+        "MAX_YDIST_TO_START_WARN_REQUEST_TO_REQUESTER": 5,
+        "CAN_LOOK_TO_DEADBODIES": false,
+        "SPRINT_BETWEEN_CACHED_POINTS": -1,
+        "CAN_WATCH_SECOND_WEAPON": false,
+        "CAN_GESTUS": false,
+        "CAN_CHECK_MAGAZINE": false,
+        "MAX_SPEED_ON_PATROL": 0.51,
+        "MIN_SPEED_ON_PATROL": 0.48
+      },
+      "Scattering": {
+        "MinScatter": 0.03,
+        "WorkingScatter": 0.15,
+        "MaxScatter": 0.4,
+        "SpeedUp": 0.3,
+        "SpeedUpAim": 1.4,
+        "SpeedDown": -0.3,
+        "ToSlowBotSpeed": 1.5,
+        "ToLowBotSpeed": 2.4,
+        "ToUpBotSpeed": 3.6,
+        "MovingSlowCoef": 1.5,
+        "ToLowBotAngularSpeed": 80,
+        "ToStopBotAngularSpeed": 40,
+        "FromShot": 0.001,
+        "TracerCoef": 1.3,
+        "HandDamageScatteringMinMax": 0.7,
+        "HandDamageAccuracySpeed": 1.3,
+        "BloodFall": 1.45,
+        "Caution": 0.3,
+        "ToCaution": 0.6,
+        "RecoilControlCoefShootDone": 0.0003,
+        "RecoilControlCoefShootDoneAuto": 0.00015,
+        "AMPLITUDE_FACTOR": 0.25,
+        "AMPLITUDE_SPEED": 0.1,
+        "DIST_FROM_OLD_POINT_TO_NOT_AIM": 15,
+        "DIST_FROM_OLD_POINT_TO_NOT_AIM_SQRT": 225,
+        "DIST_NOT_TO_SHOOT": 0.3,
+        "PoseChnageCoef": 0.1,
+        "LayFactor": 0.1,
+        "RecoilYCoef": 0.0005,
+        "RecoilYCoefSppedDown": -0.52,
+        "RecoilYMax": 1
+      },
+      "Shoot": {
+        "RECOIL_TIME_NORMALIZE": 1,
+        "RECOIL_PER_METER": 0.02,
+        "MAX_RECOIL_PER_METER": 0.04,
+        "HORIZONT_RECOIL_COEF": 0.04,
+        "WAIT_NEXT_SINGLE_SHOT": 0.2,
+        "WAIT_NEXT_SINGLE_SHOT_LONG_MAX": 3.3,
+        "WAIT_NEXT_SINGLE_SHOT_LONG_MIN": 0.4,
+        "MARKSMAN_DIST_SEK_COEF": 44,
+        "FINGER_HOLD_SINGLE_SHOT": 0.14,
+        "BASE_AUTOMATIC_TIME": 0.45,
+        "AUTOMATIC_FIRE_SCATTERING_COEF": 1.5,
+        "CHANCE_TO_CHANGE_TO_AUTOMATIC_FIRE_100": 100,
+        "FAR_DIST_ENEMY": 20,
+        "SHOOT_FROM_COVER": 4,
+        "FAR_DIST_ENEMY_SQR": 400,
+        "MAX_DIST_COEF": 1.35,
+        "RECOIL_DELTA_PRESS": 0.15,
+        "RUN_DIST_NO_AMMO": 25,
+        "RUN_DIST_NO_AMMO_SQRT": 625,
+        "CAN_SHOOTS_TIME_TO_AMBUSH": 993,
+        "NOT_TO_SEE_ENEMY_TO_WANT_RELOAD_PERCENT": 0.5,
+        "NOT_TO_SEE_ENEMY_TO_WANT_RELOAD_SEC": 2,
+        "RELOAD_PECNET_NO_ENEMY": 0.6,
+        "CHANCE_TO_CHANGE_WEAPON": -1,
+        "CHANCE_TO_CHANGE_WEAPON_WITH_HELMET": -1,
+        "LOW_DIST_TO_CHANGE_WEAPON": 6,
+        "FAR_DIST_TO_CHANGE_WEAPON": 30,
+        "SUPPRESS_BY_SHOOT_TIME": 6,
+        "SUPPRESS_TRIGGERS_DOWN": 3,
+        "VALIDATE_MALFUNCTION_CHANCE": 100,
+        "REPAIR_MALFUNCTION_IMMEDIATE_CHANCE": 25,
+        "DELAY_BEFORE_EXAMINE_MALFUNCTION": 0.5,
+        "DELAY_BEFORE_FIX_MALFUNCTION": 0.5,
+        "TRY_CHANGE_WEAPON_INSTEAD_RELOAD": false,
+        "NO_OFFSET_SHOOTING_FROM_PLAYER": true,
+        "MISS_ON_CRITICAL_DIST": 3,
+        "MISS_AFTER_SPRINT": false,
+        "MISS_TO_HEAD": false,
+        "MISS_ON_MOVE": false,
+        "MISS_ON_TRANSITION": false,
+        "MISS_ON_SAME_BOT": true,
+        "MISS_ON_SAME_GROUP": true
+      }
+    },
+    "hard": {
+      "Aiming": {
+        "MAX_AIM_PRECICING": 2,
+        "BETTER_PRECICING_COEF": 0.9,
+        "RECALC_DIST": 0.7,
+        "RECALC_SQR_DIST": 0.48999998,
+        "COEF_FROM_COVER": 0.45,
+        "PANIC_COEF": 1.2,
+        "PANIC_ACCURATY_COEF": 1.2,
+        "HARD_AIM": 0.75,
+        "PANIC_TIME": 2,
+        "RECALC_MUST_TIME": 3,
+        "DAMAGE_PANIC_TIME": 15,
+        "DANGER_UP_POINT": 1.3,
+        "MAX_AIMING_UPGRADE_BY_TIME": 0.15,
+        "DAMAGE_TO_DISCARD_AIM_0_100": 33,
+        "MIN_TIME_DISCARD_AIM_SEC": 0,
+        "MAX_TIME_DISCARD_AIM_SEC": 0.2,
+        "XZ_COEF": 0.15,
+        "SHOOT_TO_CHANGE_PRIORITY": 5525,
+        "BOTTOM_COEF": 0.1,
+        "FIRST_CONTACT_ADD_SEC": 0.1,
+        "FIRST_CONTACT_ADD_CHANCE_100": 80,
+        "BASE_HIT_AFFECTION_DELAY_SEC": 0.57,
+        "BASE_HIT_AFFECTION_MIN_ANG": 3,
+        "BASE_HIT_AFFECTION_MAX_ANG": 6,
+        "BASE_SHIEF": 0.05,
+        "SCATTERING_HAVE_DAMAGE_COEF": 2,
+        "SCATTERING_DIST_MODIF": 0.6,
+        "SCATTERING_DIST_MODIF_CLOSE": 0.6,
+        "AIMING_TYPE": 4,
+        "DIST_TO_SHOOT_TO_CENTER": 3,
+        "DIST_TO_SHOOT_NO_OFFSET": 3,
+        "SHPERE_FRIENDY_FIRE_SIZE": 0.2,
+        "COEF_IF_MOVE": 1,
+        "TIME_COEF_IF_MOVE": 1.1,
+        "BOT_MOVE_IF_DELTA": 3.01,
+        "NEXT_SHOT_MISS_CHANCE_100": 100,
+        "NEXT_SHOT_MISS_Y_OFFSET": 1,
+        "ANYTIME_LIGHT_WHEN_AIM_100": -1,
+        "ANY_PART_SHOOT_TIME": 120,
+        "WEAPON_ROOT_OFFSET": 0.35,
+        "MIN_DAMAGE_TO_GET_HIT_AFFETS": 1,
+        "MAX_AIM_TIME": 0.5,
+        "OFFSET_RECAL_ANYWAY_TIME": 1,
+        "Y_TOP_OFFSET_COEF": 0.015,
+        "Y_BOTTOM_OFFSET_COEF": 0.015,
+        "MISS_FIRST_SOOTS": 0,
+        "MISS_ON_START": 0,
+        "CHANCE_DISCARD_AIM_SEC": 5
+      },
+      "Boss": {
+        "BOSS_DIST_TO_WARNING": 25,
+        "BOSS_DIST_TO_WARNING_SQRT": 625,
+        "BOSS_DIST_TO_WARNING_OUT": 30,
+        "BOSS_DIST_TO_WARNING_OUT_SQRT": 900,
+        "BOSS_DIST_TO_SHOOT": 7,
+        "BOSS_DIST_TO_SHOOT_SQRT": 49,
+        "CHANCE_TO_SEND_GRENADE_100": 100,
+        "MAX_DIST_COVER_BOSS": 65,
+        "MAX_DIST_COVER_BOSS_SQRT": 4225,
+        "MAX_DIST_DECIDER_TO_SEND": 35,
+        "MAX_DIST_DECIDER_TO_SEND_SQRT": 1225,
+        "TIME_AFTER_LOSE": 15,
+        "TIME_AFTER_LOSE_DELTA": 60,
+        "PERSONS_SEND": 2,
+        "DELTA_SEARCH_TIME": 18,
+        "COVER_TO_SEND": true,
+        "WAIT_NO_ATTACK_SAVAGE": 10,
+        "CHANCE_USE_RESERVE_PATROL_100": 30,
+        "EFFECT_PAINKILLER": true,
+        "KILLA_Y_DELTA_TO_BE_ENEMY_BOSS": 5,
+        "KILLA_DITANCE_TO_BE_ENEMY_BOSS": 45,
+        "KILLA_START_SEARCH_SEC": 40,
+        "KILLA_CONTUTION_TIME": 5,
+        "KILLA_CLOSE_ATTACK_DIST": 8,
+        "KILLA_MIDDLE_ATTACK_DIST": 22,
+        "KILLA_LARGE_ATTACK_DIST": 41,
+        "KILLA_SEARCH_METERS": 30,
+        "KILLA_DEF_DIST_SQRT": 225,
+        "KILLA_SEARCH_SEC_STOP_AFTER_COMING": 25,
+        "KILLA_DIST_TO_GO_TO_SUPPRESS": 6,
+        "KILLA_AFTER_GRENADE_SUPPRESS_DELAY": 2,
+        "KILLA_CLOSEATTACK_TIMES": 3,
+        "KILLA_CLOSEATTACK_DELAY": 10,
+        "KILLA_HOLD_DELAY": 5,
+        "KILLA_BULLET_TO_RELOAD": 15,
+        "SHALL_WARN": true,
+        "KILLA_ENEMIES_TO_ATTACK": 3,
+        "KILLA_ONE_IS_CLOSE": 30,
+        "KILLA_TRIGGER_DOWN_DELAY": 1,
+        "KILLA_WAIT_IN_COVER_COEF": 1,
+        "TAGILLA_Y_DELTA_TO_BE_ENEMY_BOSS": 4,
+        "TAGILLA_SECOND_ASSAULT_CHANCE": 125
+      },
+      "Change": {
+        "SMOKE_VISION_DIST": 15,
+        "SMOKE_GAIN_SIGHT": 1.6,
+        "SMOKE_SCATTERING": 1.6,
+        "SMOKE_PRECICING": 1.6,
+        "SMOKE_HEARING": 1,
+        "SMOKE_ACCURATY": 1.6,
+        "SMOKE_LAY_CHANCE": 1.6,
+        "FLASH_VISION_DIST": 0.05,
+        "FLASH_GAIN_SIGHT": 1.8,
+        "FLASH_SCATTERING": 1.6,
+        "FLASH_PRECICING": 1.6,
+        "FLASH_HEARING": 1,
+        "FLASH_ACCURATY": 1.6,
+        "FLASH_LAY_CHANCE": 1,
+        "STUN_HEARING": 0.01
+      },
+      "Core": {
+        "VisibleAngle": 160,
+        "VisibleDistance": 142,
+        "ScatteringPerMeter": 0.045,
+        "ScatteringClosePerMeter": 0.12,
+        "DamageCoeff": 1,
+        "HearingSense": 2.9,
+        "CanRun": true,
+        "CanGrenade": true,
+        "AimingType": "normal",
+        "PistolFireDistancePref": 35,
+        "ShotgunFireDistancePref": 50,
+        "RifleFireDistancePref": 100,
+        "AccuratySpeed": 2,
+        "WaitInCoverBetweenShotsSec": 0.2,
+        "EffectImmunity": [
+          "LightBleeding",
+          "HeavyBleeding",
+          "LLegDestroy",
+          "RLegDestroy"
+        ],
+        "GainSightCoef": 2.1,
+        "TILT_CHANCE": 111
+      },
+      "Cover": {
+        "RETURN_TO_ATTACK_AFTER_AMBUSH_MIN": 20,
+        "RETURN_TO_ATTACK_AFTER_AMBUSH_MAX": 50,
+        "SOUND_TO_GET_SPOTTED": 2,
+        "TIME_TO_MOVE_TO_COVER": 15,
+        "MAX_DIST_OF_COVER": 4,
+        "CHANGE_RUN_TO_COVER_SEC": 5,
+        "CHANGE_RUN_TO_COVER_SEC_GREANDE": 0.6,
+        "MIN_DIST_TO_ENEMY": 9,
+        "DIST_CANT_CHANGE_WAY": 5,
+        "DIST_CHECK_SFETY": 9,
+        "TIME_CHECK_SAFE": 2,
+        "HIDE_TO_COVER_TIME": 1.5,
+        "MAX_DIST_OF_COVER_SQR": 16,
+        "DIST_CANT_CHANGE_WAY_SQR": 25,
+        "SPOTTED_COVERS_RADIUS": 2.5,
+        "LOOK_LAST_ENEMY_POS_MOVING": 1.5,
+        "LOOK_TO_HIT_POINT_IF_LAST_ENEMY": 3,
+        "LOOK_LAST_ENEMY_POS_LOOKAROUND": 45,
+        "OFFSET_LOOK_ALONG_WALL_ANG": 20,
+        "SPOTTED_GRENADE_RADIUS": 16,
+        "MAX_SPOTTED_TIME_SEC": 55,
+        "WAIT_INT_COVER_FINDING_ENEMY": 2,
+        "CLOSE_DIST_POINT_SQRT": 4,
+        "DELTA_SEEN_FROM_COVE_LAST_POS": 15,
+        "MOVE_TO_COVER_WHEN_TARGET": false,
+        "RUN_COVER_IF_CAN_AND_NO_ENEMIES": false,
+        "SPOTTED_GRENADE_TIME": 7,
+        "DEPENDS_Y_DIST_TO_BOT": false,
+        "RUN_IF_FAR": 15,
+        "RUN_IF_FAR_SQRT": 225,
+        "STAY_IF_FAR": 25,
+        "STAY_IF_FAR_SQRT": 625,
+        "CHECK_COVER_ENEMY_LOOK": false,
+        "SHOOT_NEAR_TO_LEAVE": 2,
+        "SHOOT_NEAR_SEC_PERIOD": 0.5,
+        "HITS_TO_LEAVE_COVER": 1,
+        "HITS_TO_LEAVE_COVER_UNKNOWN": 1,
+        "DOG_FIGHT_AFTER_LEAVE": 4,
+        "NOT_LOOK_AT_WALL_IS_DANGER": true,
+        "MIN_DEFENCE_LEVEL": 5,
+        "GOOD_DIST_TO_POINT_COEF": 9999,
+        "ENEMY_DIST_TO_GO_OUT": 1,
+        "STATIONARY_WEAPON_NO_ENEMY_GETUP": 15,
+        "STATIONARY_WEAPON_MAX_DIST_TO_USE": 25,
+        "CAN_LAY_TO_COVER": false
+      },
+      "Grenade": {
+        "DELTA_NEXT_ATTEMPT_FROM_COVER": 5,
+        "DELTA_NEXT_ATTEMPT": 999,
+        "MIN_DIST_NOT_TO_THROW": 8,
+        "NEAR_DELTA_THROW_TIME_SEC": 2,
+        "MIN_THROW_GRENADE_DIST": 12,
+        "MIN_THROW_GRENADE_DIST_SQRT": 144,
+        "MIN_DIST_NOT_TO_THROW_SQR": 64,
+        "RUN_AWAY": 22,
+        "RUN_AWAY_SQR": 484,
+        "ADD_GRENADE_AS_DANGER": 65,
+        "ADD_GRENADE_AS_DANGER_SQR": 4225,
+        "CHANCE_TO_NOTIFY_ENEMY_GR_100": 100,
+        "GrenadePerMeter": 0.15,
+        "REQUEST_DIST_MUST_THROW_SQRT": 9,
+        "REQUEST_DIST_MUST_THROW": 3,
+        "BEWARE_TYPE": 2,
+        "SHOOT_TO_SMOKE_CHANCE_100": 50,
+        "CHANCE_RUN_FLASHED_100": 100,
+        "MAX_FLASHED_DIST_TO_SHOOT": 10,
+        "MAX_FLASHED_DIST_TO_SHOOT_SQRT": 100,
+        "FLASH_GRENADE_TIME_COEF": -0.25,
+        "SIZE_SPOTTED_COEF": 2,
+        "BE_ATTENTION_COEF": 4,
+        "TIME_SHOOT_TO_FLASH": 4,
+        "CLOSE_TO_SMOKE_TO_SHOOT": 10,
+        "CLOSE_TO_SMOKE_TO_SHOOT_SQRT": 100,
+        "CLOSE_TO_SMOKE_TIME_DELTA": 5,
+        "SMOKE_CHECK_DELTA": 1,
+        "DELTA_GRENADE_START_TIME": 0.01,
+        "AMBUSH_IF_SMOKE_IN_ZONE_100": 40,
+        "AMBUSH_IF_SMOKE_RETURN_TO_ATTACK_SEC": 30,
+        "NO_RUN_FROM_AI_GRENADES": true,
+        "MAX_THROW_POWER": 18.7,
+        "GrenadePrecision": 1e-06,
+        "GRENADE_PRECISION_PORTALS": 0.1,
+        "STOP_WHEN_THROW_GRENADE": true,
+        "WAIT_TIME_TURN_AWAY": 0.2,
+        "SMOKE_SUPPRESS_DELTA": 20,
+        "DAMAGE_GRENADE_SUPPRESS_DELTA": 8,
+        "STUN_SUPPRESS_DELTA": 9,
+        "CHEAT_START_GRENADE_PLACE": false,
+        "CAN_THROW_STRAIGHT_CONTACT": true,
+        "STRAIGHT_CONTACT_DELTA_SEC": -1,
+        "ANG_TYPE": 7,
+        "MIN_THROW_DIST_PERCENT_0_1": 0.7,
+        "DO_QUICK_THROW": false,
+        "THROW_GRENADE_TO_PORTALS": true
+      },
+      "Hearing": {
+        "BOT_CLOSE_PANIC_DIST": 1,
+        "CHANCE_TO_HEAR_SIMPLE_SOUND_0_1": 0.88,
+        "DISPERSION_COEF": 10,
+        "CLOSE_DIST": 26,
+        "FAR_DIST": 56,
+        "SOUND_DIR_DEEFREE": 30,
+        "DIST_PLACE_TO_FIND_POINT": 70,
+        "DEAD_BODY_SOUND_RAD": 30,
+        "LOOK_ONLY_DANGER": false,
+        "RESET_TIMER_DIST": 17,
+        "HEAR_DELAY_WHEN_PEACE": 0,
+        "HEAR_DELAY_WHEN_HAVE_SMT": 0,
+        "LOOK_ONLY_DANGER_DELTA": 9
+      },
+      "Lay": {
+        "CHECK_SHOOT_WHEN_LAYING": false,
+        "DELTA_LAY_CHECK": 2,
+        "DELTA_GETUP": 2.7,
+        "DELTA_AFTER_GETUP": 10,
+        "CLEAR_POINTS_OF_SCARE_SEC": 20,
+        "MAX_LAY_TIME": 35,
+        "DELTA_WANT_LAY_CHECL_SEC": 5,
+        "ATTACK_LAY_CHANCE": 25,
+        "DIST_TO_COVER_TO_LAY": 3.5,
+        "DIST_TO_COVER_TO_LAY_SQRT": 12.25,
+        "DIST_GRASS_TERRAIN_SQRT": 0.16000001,
+        "DIST_ENEMY_NULL_DANGER_LAY": 15,
+        "DIST_ENEMY_NULL_DANGER_LAY_SQRT": 225,
+        "DIST_ENEMY_GETUP_LAY": 10,
+        "DIST_ENEMY_GETUP_LAY_SQRT": 100,
+        "DIST_ENEMY_CAN_LAY": 15,
+        "DIST_ENEMY_CAN_LAY_SQRT": 225,
+        "LAY_AIM": 0.6,
+        "MIN_CAN_LAY_DIST_SQRT": 121,
+        "MIN_CAN_LAY_DIST": 11,
+        "MAX_CAN_LAY_DIST_SQRT": 40000,
+        "MAX_CAN_LAY_DIST": 200,
+        "LAY_CHANCE_DANGER": 40,
+        "DAMAGE_TIME_TO_GETUP": 3,
+        "CAN_LAY_AT_SHOOTFROMPLACE": false
+      },
+      "Look": {
+        "OLD_TIME_POINT": 11,
+        "WAIT_NEW_SENSOR": 2.1,
+        "WAIT_NEW__LOOK_SENSOR": 7.8,
+        "LOOK_AROUND_DELTA": 1.1,
+        "MAX_VISION_GRASS_METERS": 15,
+        "MAX_VISION_GRASS_METERS_FLARE": 0.001,
+        "LightOnVisionDistance": 40,
+        "FAR_DISTANCE": 160,
+        "FarDeltaTimeSec": 3,
+        "MIDDLE_DIST": 90,
+        "MiddleDeltaTimeSec": 1,
+        "CloseDeltaTimeSec": 0.1,
+        "POSIBLE_VISION_SPACE": 1.2,
+        "VISIBILITY_CHANGE_SPEED": 2,
+        "GOAL_TO_FULL_DISSAPEAR": 0.2,
+        "GOAL_TO_FULL_DISSAPEAR_GREEN": 1.5,
+        "GOAL_TO_FULL_DISSAPEAR_SHOOT": 0.03,
+        "BODY_DELTA_TIME_SEARCH_SEC": 1.7,
+        "COME_TO_BODY_DIST": 1.2,
+        "MARKSMAN_VISIBLE_DIST_COEF": 1.15,
+        "VISIBLE_DISNACE_WITH_LIGHT": 95,
+        "ENEMY_LIGHT_ADD": 43,
+        "ENEMY_LIGHT_START_DIST": 90,
+        "DIST_NOT_TO_IGNORE_WALL": 15,
+        "DIST_CHECK_WALL": 20,
+        "LOOK_LAST_POSENEMY_IF_NO_DANGER_SEC": 25,
+        "MIN_LOOK_AROUD_TIME": 20,
+        "LOOK_THROUGH_GRASS": false,
+        "NO_GREEN_DIST": 5,
+        "NO_GRASS_DIST": 5,
+        "FULL_SECTOR_VIEW": true,
+        "ATTCK_MOVING_LOOK_TO_ENEMY": 31,
+        "CAN_LOOK_TO_WALL": true,
+        "FULL_SECTOR_VIEW_DIST": 3,
+        "OPTIMIZE_TO_ONLY_BODY": true,
+        "LIGHT_ALWAYS_ON_CHANCE": 0.2
+      },
+      "Mind": {
+        "MIN_SHOOTS_TIME": 2,
+        "MAX_SHOOTS_TIME": 4,
+        "TIME_TO_RUN_TO_COVER_CAUSE_SHOOT_SEC": 15,
+        "DAMAGE_REDUCTION_TIME_SEC": 20,
+        "MIN_DAMAGE_SCARE": 20,
+        "CHANCE_TO_RUN_CAUSE_DAMAGE_0_100": 35,
+        "TIME_TO_FORGOR_ABOUT_ENEMY_SEC": 120,
+        "TIME_TO_FIND_ENEMY": 22,
+        "MAX_AGGRO_BOT_DIST": 100,
+        "HIT_POINT_DETECTION": 4,
+        "DANGER_POINT_CHOOSE_COEF": 1,
+        "SIMPLE_POINT_CHOOSE_COEF": 0.4,
+        "LASTSEEN_POINT_CHOOSE_COEF": 0.2,
+        "COVER_DIST_COEF": 1.5,
+        "DIST_TO_FOUND_SQRT": 400,
+        "DEFAULT_BEAR_BEHAVIOUR": "AlwaysEnemies",
+        "DEFAULT_USEC_BEHAVIOUR": "AlwaysEnemies",
+        "DEFAULT_SAVAGE_BEHAVIOUR": "Warn",
+        "FRIENDLY_BOT_TYPES": [
+          "blackDivision"
+        ],
+        "WARN_BOT_TYPES": [],
+        "ENEMY_BOT_TYPES": [
+          "assault",
+          "vsRF",
+          "vsRFSniper",
+          "assaultGroup"
+        ],
+        "REVENGE_BOT_TYPES": [],
+        "FOLLOWER_AND_BOSS_WARN_EQUAL_PRIORITY": true,
+        "MAX_AGGRO_BOT_DIST_SQR": 10000,
+        "DIST_TO_STOP_RUN_ENEMY": 15,
+        "ENEMY_LOOK_AT_ME_ANG": 15,
+        "MIN_START_AGGRESION_COEF": 1,
+        "MAX_START_AGGRESION_COEF": 3,
+        "BULLET_FEEL_DIST": 360,
+        "BULLET_FEEL_CLOSE_SDIST": 1,
+        "ATTACK_IMMEDIATLY_CHANCE_0_100": 40,
+        "CHANCE_FUCK_YOU_ON_CONTACT_100": 0.01,
+        "FRIEND_DEAD_AGR_LOW": -0.2,
+        "FRIEND_AGR_KILL": 0.2,
+        "LAST_ENEMY_LOOK_TO": 40,
+        "CAN_RECEIVE_PLAYER_REQUESTS_BEAR": false,
+        "CAN_RECEIVE_PLAYER_REQUESTS_USEC": false,
+        "CAN_RECEIVE_PLAYER_REQUESTS_SAVAGE": false,
+        "REVENGE_FOR_SAVAGE_PLAYERS": false,
+        "CAN_USE_MEDS": true,
+        "SUSPETION_POINT_CHANCE_ADD100": 0,
+        "AMBUSH_WHEN_UNDER_FIRE": true,
+        "AMBUSH_WHEN_UNDER_FIRE_TIME_RESIST": 60,
+        "ATTACK_ENEMY_IF_PROTECT_DELTA_LAST_TIME_SEEN": 1.5,
+        "HOLD_IF_PROTECT_DELTA_LAST_TIME_SEEN": 8.5,
+        "FIND_COVER_TO_GET_POSITION_WITH_SHOOT": 2,
+        "PROTECT_TIME_REAL": true,
+        "CHANCE_SHOOT_WHEN_WARN_PLAYER_100": 25,
+        "CAN_PANIC_IS_PROTECT": false,
+        "NO_RUN_AWAY_FOR_SAFE": true,
+        "PART_PERCENT_TO_HEAL": 0.65,
+        "PROTECT_DELTA_HEAL_SEC": 10,
+        "CAN_STAND_BY": false,
+        "CAN_THROW_REQUESTS": true,
+        "GROUP_ANY_PHRASE_DELAY": 5,
+        "GROUP_EXACTLY_PHRASE_DELAY": 20,
+        "DIST_TO_ENEMY_YO_CAN_HEAL": 30,
+        "CHANCE_TO_STAY_WHEN_WARN_PLAYER_100": 80,
+        "DOG_FIGHT_OUT": 6,
+        "DOG_FIGHT_IN": 3,
+        "SHOOT_INSTEAD_DOG_FIGHT": 9,
+        "PISTOL_SHOTGUN_AMBUSH_DIST": 30,
+        "STANDART_AMBUSH_DIST": 100,
+        "AI_POWER_COEF": 120,
+        "COVER_SECONDS_AFTER_LOSE_VISION": 10,
+        "COVER_SELF_ALWAYS_IF_DAMAGED": false,
+        "SEC_TO_MORE_DIST_TO_RUN": 10,
+        "HEAL_DELAY_SEC": 5,
+        "HIT_DELAY_WHEN_HAVE_SMT": -1,
+        "HIT_DELAY_WHEN_PEACE": -1,
+        "TALK_WITH_QUERY": true,
+        "MAX_DIST_TO_PERSUE_AXEMAN": 40,
+        "IGNORE_TRAP": true,
+        "CHANCE_TO_IGNORE_TRIPWIRE": 115,
+        "CHACE_TO_DEACTIVATE": 75,
+        "AGGRESSOR_LOYALTY_BONUS": 0,
+        "GO_TO_ENEMY_LOOK_ONLY_STRAIGHT": true,
+        "GO_TO_ENEMY_USE_TILT": true,
+        "LOST_PERIOD_AXE_TARGET": 9999,
+        "MAX_DIST_TO_PERSUE_AXEMAN_FORCE": 40,
+        "PRIORITY_FIGHT_UNDER_ARTILLERY": true,
+        "MAX_Y_DELTA_TO_CHOOSE_GOAL": 1.2
+      },
+      "Move": {
+        "BASE_ROTATE_SPEED": 270,
+        "REACH_DIST": 0.5,
+        "REACH_DIST_RUN": 0.8,
+        "START_SLOW_DIST": 1.5,
+        "BASESTART_SLOW_DIST": 1.1,
+        "SLOW_COEF": 7,
+        "DIST_TO_CAN_CHANGE_WAY": 8,
+        "DIST_TO_START_RAYCAST": 15,
+        "BASE_START_SERACH": 35,
+        "UPDATE_TIME_RECAL_WAY": 7,
+        "FAR_DIST": 4,
+        "FAR_DIST_SQR": 16,
+        "DIST_TO_CAN_CHANGE_WAY_SQR": 64,
+        "DIST_TO_START_RAYCAST_SQR": 225,
+        "BASE_SQRT_START_SERACH": 1225,
+        "Y_APPROXIMATION": 0.7,
+        "DELTA_LAST_SEEN_ENEMY": 20,
+        "REACH_DIST_COVER": 2,
+        "RUN_TO_COVER_MIN": 2,
+        "CHANCE_TO_RUN_IF_NO_AMMO_0_100": 100,
+        "RUN_IF_CANT_SHOOT": false,
+        "RUN_IF_GAOL_FAR_THEN": 10,
+        "SEC_TO_CHANGE_TO_RUN": 3,
+        "ETERNITY_STAMINA": true,
+        "DISABLE_LOCAL_AVOIDANCE": true
+      },
+      "Patrol": {
+        "LOOK_TIME_BASE": 12,
+        "RESERVE_TIME_STAY": 72,
+        "FRIEND_SEARCH_SEC": 12,
+        "TALK_DELAY": 1.1,
+        "MIN_TALK_DELAY": 35,
+        "TALK_DELAY_BIG": 45.1,
+        "CHANGE_WAY_TIME": 325.1,
+        "MIN_DIST_TO_CLOSE_TALK": 5,
+        "VISION_DIST_COEF_PEACE": 0.75,
+        "MIN_DIST_TO_CLOSE_TALK_SQR": 25,
+        "CHANCE_TO_CUT_WAY_0_100": -1,
+        "CUT_WAY_MIN_0_1": 0.4,
+        "CUT_WAY_MAX_0_1": 0.65,
+        "CHANCE_TO_CHANGE_WAY_0_100": 30,
+        "CHANCE_TO_SHOOT_DEADBODY": 52,
+        "SUSPETION_PLACE_LIFETIME": 7,
+        "RESERVE_OUT_TIME": 60,
+        "CLOSE_TO_SELECT_RESERV_WAY": 25,
+        "MAX_YDIST_TO_START_WARN_REQUEST_TO_REQUESTER": 5,
+        "CAN_LOOK_TO_DEADBODIES": false,
+        "SPRINT_BETWEEN_CACHED_POINTS": -1,
+        "CAN_WATCH_SECOND_WEAPON": false,
+        "CAN_GESTUS": false,
+        "CAN_CHECK_MAGAZINE": false,
+        "MAX_SPEED_ON_PATROL": 0.51,
+        "MIN_SPEED_ON_PATROL": 0.48
+      },
+      "Scattering": {
+        "MinScatter": 0.03,
+        "WorkingScatter": 0.15,
+        "MaxScatter": 0.4,
+        "SpeedUp": 0.3,
+        "SpeedUpAim": 1.4,
+        "SpeedDown": -0.3,
+        "ToSlowBotSpeed": 1.5,
+        "ToLowBotSpeed": 2.4,
+        "ToUpBotSpeed": 3.6,
+        "MovingSlowCoef": 1.5,
+        "ToLowBotAngularSpeed": 80,
+        "ToStopBotAngularSpeed": 40,
+        "FromShot": 0.001,
+        "TracerCoef": 1.3,
+        "HandDamageScatteringMinMax": 0.7,
+        "HandDamageAccuracySpeed": 1.3,
+        "BloodFall": 1.45,
+        "Caution": 0.3,
+        "ToCaution": 0.6,
+        "RecoilControlCoefShootDone": 0.0003,
+        "RecoilControlCoefShootDoneAuto": 0.00015,
+        "AMPLITUDE_FACTOR": 0.25,
+        "AMPLITUDE_SPEED": 0.1,
+        "DIST_FROM_OLD_POINT_TO_NOT_AIM": 15,
+        "DIST_FROM_OLD_POINT_TO_NOT_AIM_SQRT": 225,
+        "DIST_NOT_TO_SHOOT": 0.3,
+        "PoseChnageCoef": 0.1,
+        "LayFactor": 0.1,
+        "RecoilYCoef": 0.0005,
+        "RecoilYCoefSppedDown": -0.52,
+        "RecoilYMax": 1
+      },
+      "Shoot": {
+        "RECOIL_TIME_NORMALIZE": 1,
+        "RECOIL_PER_METER": 0.02,
+        "MAX_RECOIL_PER_METER": 0.04,
+        "HORIZONT_RECOIL_COEF": 0.04,
+        "WAIT_NEXT_SINGLE_SHOT": 0.2,
+        "WAIT_NEXT_SINGLE_SHOT_LONG_MAX": 3.3,
+        "WAIT_NEXT_SINGLE_SHOT_LONG_MIN": 0.4,
+        "MARKSMAN_DIST_SEK_COEF": 44,
+        "FINGER_HOLD_SINGLE_SHOT": 0.14,
+        "BASE_AUTOMATIC_TIME": 0.45,
+        "AUTOMATIC_FIRE_SCATTERING_COEF": 1.5,
+        "CHANCE_TO_CHANGE_TO_AUTOMATIC_FIRE_100": 100,
+        "FAR_DIST_ENEMY": 20,
+        "SHOOT_FROM_COVER": 4,
+        "FAR_DIST_ENEMY_SQR": 400,
+        "MAX_DIST_COEF": 1.35,
+        "RECOIL_DELTA_PRESS": 0.15,
+        "RUN_DIST_NO_AMMO": 25,
+        "RUN_DIST_NO_AMMO_SQRT": 625,
+        "CAN_SHOOTS_TIME_TO_AMBUSH": 993,
+        "NOT_TO_SEE_ENEMY_TO_WANT_RELOAD_PERCENT": 0.5,
+        "NOT_TO_SEE_ENEMY_TO_WANT_RELOAD_SEC": 2,
+        "RELOAD_PECNET_NO_ENEMY": 0.6,
+        "CHANCE_TO_CHANGE_WEAPON": -1,
+        "CHANCE_TO_CHANGE_WEAPON_WITH_HELMET": -1,
+        "LOW_DIST_TO_CHANGE_WEAPON": 6,
+        "FAR_DIST_TO_CHANGE_WEAPON": 30,
+        "SUPPRESS_BY_SHOOT_TIME": 6,
+        "SUPPRESS_TRIGGERS_DOWN": 3,
+        "VALIDATE_MALFUNCTION_CHANCE": 100,
+        "REPAIR_MALFUNCTION_IMMEDIATE_CHANCE": 25,
+        "DELAY_BEFORE_EXAMINE_MALFUNCTION": 0.5,
+        "DELAY_BEFORE_FIX_MALFUNCTION": 0.5,
+        "TRY_CHANGE_WEAPON_INSTEAD_RELOAD": false,
+        "NO_OFFSET_SHOOTING_FROM_PLAYER": true,
+        "MISS_ON_CRITICAL_DIST": 3,
+        "MISS_AFTER_SPRINT": false,
+        "MISS_TO_HEAD": false,
+        "MISS_ON_MOVE": false,
+        "MISS_ON_TRANSITION": false,
+        "MISS_ON_SAME_BOT": true,
+        "MISS_ON_SAME_GROUP": true
+      }
+    },
+    "impossible": {
+      "Aiming": {
+        "MAX_AIM_PRECICING": 2,
+        "BETTER_PRECICING_COEF": 0.9,
+        "RECALC_DIST": 0.7,
+        "RECALC_SQR_DIST": 0.48999998,
+        "COEF_FROM_COVER": 0.45,
+        "PANIC_COEF": 1.2,
+        "PANIC_ACCURATY_COEF": 1.2,
+        "HARD_AIM": 0.75,
+        "PANIC_TIME": 2,
+        "RECALC_MUST_TIME": 3,
+        "DAMAGE_PANIC_TIME": 15,
+        "DANGER_UP_POINT": 1.3,
+        "MAX_AIMING_UPGRADE_BY_TIME": 0.15,
+        "DAMAGE_TO_DISCARD_AIM_0_100": 33,
+        "MIN_TIME_DISCARD_AIM_SEC": 0,
+        "MAX_TIME_DISCARD_AIM_SEC": 0.2,
+        "XZ_COEF": 0.15,
+        "SHOOT_TO_CHANGE_PRIORITY": 5525,
+        "BOTTOM_COEF": 0.1,
+        "FIRST_CONTACT_ADD_SEC": 0.1,
+        "FIRST_CONTACT_ADD_CHANCE_100": 80,
+        "BASE_HIT_AFFECTION_DELAY_SEC": 0.57,
+        "BASE_HIT_AFFECTION_MIN_ANG": 3,
+        "BASE_HIT_AFFECTION_MAX_ANG": 6,
+        "BASE_SHIEF": 0.05,
+        "SCATTERING_HAVE_DAMAGE_COEF": 2,
+        "SCATTERING_DIST_MODIF": 0.6,
+        "SCATTERING_DIST_MODIF_CLOSE": 0.6,
+        "AIMING_TYPE": 4,
+        "DIST_TO_SHOOT_TO_CENTER": 3,
+        "DIST_TO_SHOOT_NO_OFFSET": 3,
+        "SHPERE_FRIENDY_FIRE_SIZE": 0.2,
+        "COEF_IF_MOVE": 1,
+        "TIME_COEF_IF_MOVE": 1.1,
+        "BOT_MOVE_IF_DELTA": 3.01,
+        "NEXT_SHOT_MISS_CHANCE_100": 100,
+        "NEXT_SHOT_MISS_Y_OFFSET": 1,
+        "ANYTIME_LIGHT_WHEN_AIM_100": -1,
+        "ANY_PART_SHOOT_TIME": 120,
+        "WEAPON_ROOT_OFFSET": 0.35,
+        "MIN_DAMAGE_TO_GET_HIT_AFFETS": 1,
+        "MAX_AIM_TIME": 0.5,
+        "OFFSET_RECAL_ANYWAY_TIME": 1,
+        "Y_TOP_OFFSET_COEF": 0.015,
+        "Y_BOTTOM_OFFSET_COEF": 0.015,
+        "MISS_FIRST_SOOTS": 0,
+        "MISS_ON_START": 0,
+        "CHANCE_DISCARD_AIM_SEC": 5
+      },
+      "Boss": {
+        "BOSS_DIST_TO_WARNING": 25,
+        "BOSS_DIST_TO_WARNING_SQRT": 625,
+        "BOSS_DIST_TO_WARNING_OUT": 30,
+        "BOSS_DIST_TO_WARNING_OUT_SQRT": 900,
+        "BOSS_DIST_TO_SHOOT": 7,
+        "BOSS_DIST_TO_SHOOT_SQRT": 49,
+        "CHANCE_TO_SEND_GRENADE_100": 100,
+        "MAX_DIST_COVER_BOSS": 65,
+        "MAX_DIST_COVER_BOSS_SQRT": 4225,
+        "MAX_DIST_DECIDER_TO_SEND": 35,
+        "MAX_DIST_DECIDER_TO_SEND_SQRT": 1225,
+        "TIME_AFTER_LOSE": 15,
+        "TIME_AFTER_LOSE_DELTA": 60,
+        "PERSONS_SEND": 2,
+        "DELTA_SEARCH_TIME": 18,
+        "COVER_TO_SEND": true,
+        "WAIT_NO_ATTACK_SAVAGE": 10,
+        "CHANCE_USE_RESERVE_PATROL_100": 30,
+        "EFFECT_PAINKILLER": true,
+        "KILLA_Y_DELTA_TO_BE_ENEMY_BOSS": 5,
+        "KILLA_DITANCE_TO_BE_ENEMY_BOSS": 45,
+        "KILLA_START_SEARCH_SEC": 40,
+        "KILLA_CONTUTION_TIME": 5,
+        "KILLA_CLOSE_ATTACK_DIST": 8,
+        "KILLA_MIDDLE_ATTACK_DIST": 22,
+        "KILLA_LARGE_ATTACK_DIST": 41,
+        "KILLA_SEARCH_METERS": 30,
+        "KILLA_DEF_DIST_SQRT": 225,
+        "KILLA_SEARCH_SEC_STOP_AFTER_COMING": 25,
+        "KILLA_DIST_TO_GO_TO_SUPPRESS": 6,
+        "KILLA_AFTER_GRENADE_SUPPRESS_DELAY": 2,
+        "KILLA_CLOSEATTACK_TIMES": 3,
+        "KILLA_CLOSEATTACK_DELAY": 10,
+        "KILLA_HOLD_DELAY": 5,
+        "KILLA_BULLET_TO_RELOAD": 15,
+        "SHALL_WARN": true,
+        "KILLA_ENEMIES_TO_ATTACK": 3,
+        "KILLA_ONE_IS_CLOSE": 30,
+        "KILLA_TRIGGER_DOWN_DELAY": 1,
+        "KILLA_WAIT_IN_COVER_COEF": 1,
+        "TAGILLA_Y_DELTA_TO_BE_ENEMY_BOSS": 4,
+        "TAGILLA_SECOND_ASSAULT_CHANCE": 125
+      },
+      "Change": {
+        "SMOKE_VISION_DIST": 15,
+        "SMOKE_GAIN_SIGHT": 1.6,
+        "SMOKE_SCATTERING": 1.6,
+        "SMOKE_PRECICING": 1.6,
+        "SMOKE_HEARING": 1,
+        "SMOKE_ACCURATY": 1.6,
+        "SMOKE_LAY_CHANCE": 1.6,
+        "FLASH_VISION_DIST": 0.05,
+        "FLASH_GAIN_SIGHT": 1.8,
+        "FLASH_SCATTERING": 1.6,
+        "FLASH_PRECICING": 1.6,
+        "FLASH_HEARING": 1,
+        "FLASH_ACCURATY": 1.6,
+        "FLASH_LAY_CHANCE": 1,
+        "STUN_HEARING": 0.01
+      },
+      "Core": {
+        "VisibleAngle": 160,
+        "VisibleDistance": 142,
+        "ScatteringPerMeter": 0.045,
+        "ScatteringClosePerMeter": 0.12,
+        "DamageCoeff": 1,
+        "HearingSense": 2.9,
+        "CanRun": true,
+        "CanGrenade": true,
+        "AimingType": "normal",
+        "PistolFireDistancePref": 35,
+        "ShotgunFireDistancePref": 50,
+        "RifleFireDistancePref": 100,
+        "AccuratySpeed": 2,
+        "WaitInCoverBetweenShotsSec": 0.2,
+        "EffectImmunity": [
+          "LightBleeding",
+          "HeavyBleeding",
+          "LLegDestroy",
+          "RLegDestroy"
+        ],
+        "GainSightCoef": 2.1,
+        "TILT_CHANCE": 111
+      },
+      "Cover": {
+        "RETURN_TO_ATTACK_AFTER_AMBUSH_MIN": 20,
+        "RETURN_TO_ATTACK_AFTER_AMBUSH_MAX": 50,
+        "SOUND_TO_GET_SPOTTED": 2,
+        "TIME_TO_MOVE_TO_COVER": 15,
+        "MAX_DIST_OF_COVER": 4,
+        "CHANGE_RUN_TO_COVER_SEC": 5,
+        "CHANGE_RUN_TO_COVER_SEC_GREANDE": 0.6,
+        "MIN_DIST_TO_ENEMY": 9,
+        "DIST_CANT_CHANGE_WAY": 5,
+        "DIST_CHECK_SFETY": 9,
+        "TIME_CHECK_SAFE": 2,
+        "HIDE_TO_COVER_TIME": 1.5,
+        "MAX_DIST_OF_COVER_SQR": 16,
+        "DIST_CANT_CHANGE_WAY_SQR": 25,
+        "SPOTTED_COVERS_RADIUS": 2.5,
+        "LOOK_LAST_ENEMY_POS_MOVING": 1.5,
+        "LOOK_TO_HIT_POINT_IF_LAST_ENEMY": 3,
+        "LOOK_LAST_ENEMY_POS_LOOKAROUND": 45,
+        "OFFSET_LOOK_ALONG_WALL_ANG": 20,
+        "SPOTTED_GRENADE_RADIUS": 16,
+        "MAX_SPOTTED_TIME_SEC": 55,
+        "WAIT_INT_COVER_FINDING_ENEMY": 2,
+        "CLOSE_DIST_POINT_SQRT": 4,
+        "DELTA_SEEN_FROM_COVE_LAST_POS": 15,
+        "MOVE_TO_COVER_WHEN_TARGET": false,
+        "RUN_COVER_IF_CAN_AND_NO_ENEMIES": false,
+        "SPOTTED_GRENADE_TIME": 7,
+        "DEPENDS_Y_DIST_TO_BOT": false,
+        "RUN_IF_FAR": 15,
+        "RUN_IF_FAR_SQRT": 225,
+        "STAY_IF_FAR": 25,
+        "STAY_IF_FAR_SQRT": 625,
+        "CHECK_COVER_ENEMY_LOOK": false,
+        "SHOOT_NEAR_TO_LEAVE": 2,
+        "SHOOT_NEAR_SEC_PERIOD": 0.5,
+        "HITS_TO_LEAVE_COVER": 1,
+        "HITS_TO_LEAVE_COVER_UNKNOWN": 1,
+        "DOG_FIGHT_AFTER_LEAVE": 4,
+        "NOT_LOOK_AT_WALL_IS_DANGER": true,
+        "MIN_DEFENCE_LEVEL": 5,
+        "GOOD_DIST_TO_POINT_COEF": 9999,
+        "ENEMY_DIST_TO_GO_OUT": 1,
+        "STATIONARY_WEAPON_NO_ENEMY_GETUP": 15,
+        "STATIONARY_WEAPON_MAX_DIST_TO_USE": 25,
+        "CAN_LAY_TO_COVER": false
+      },
+      "Grenade": {
+        "DELTA_NEXT_ATTEMPT_FROM_COVER": 5,
+        "DELTA_NEXT_ATTEMPT": 999,
+        "MIN_DIST_NOT_TO_THROW": 8,
+        "NEAR_DELTA_THROW_TIME_SEC": 2,
+        "MIN_THROW_GRENADE_DIST": 12,
+        "MIN_THROW_GRENADE_DIST_SQRT": 144,
+        "MIN_DIST_NOT_TO_THROW_SQR": 64,
+        "RUN_AWAY": 22,
+        "RUN_AWAY_SQR": 484,
+        "ADD_GRENADE_AS_DANGER": 65,
+        "ADD_GRENADE_AS_DANGER_SQR": 4225,
+        "CHANCE_TO_NOTIFY_ENEMY_GR_100": 100,
+        "GrenadePerMeter": 0.15,
+        "REQUEST_DIST_MUST_THROW_SQRT": 9,
+        "REQUEST_DIST_MUST_THROW": 3,
+        "BEWARE_TYPE": 2,
+        "SHOOT_TO_SMOKE_CHANCE_100": 50,
+        "CHANCE_RUN_FLASHED_100": 100,
+        "MAX_FLASHED_DIST_TO_SHOOT": 10,
+        "MAX_FLASHED_DIST_TO_SHOOT_SQRT": 100,
+        "FLASH_GRENADE_TIME_COEF": -0.25,
+        "SIZE_SPOTTED_COEF": 2,
+        "BE_ATTENTION_COEF": 4,
+        "TIME_SHOOT_TO_FLASH": 4,
+        "CLOSE_TO_SMOKE_TO_SHOOT": 10,
+        "CLOSE_TO_SMOKE_TO_SHOOT_SQRT": 100,
+        "CLOSE_TO_SMOKE_TIME_DELTA": 5,
+        "SMOKE_CHECK_DELTA": 1,
+        "DELTA_GRENADE_START_TIME": 0.01,
+        "AMBUSH_IF_SMOKE_IN_ZONE_100": 40,
+        "AMBUSH_IF_SMOKE_RETURN_TO_ATTACK_SEC": 30,
+        "NO_RUN_FROM_AI_GRENADES": true,
+        "MAX_THROW_POWER": 18.7,
+        "GrenadePrecision": 1e-06,
+        "GRENADE_PRECISION_PORTALS": 0.1,
+        "STOP_WHEN_THROW_GRENADE": true,
+        "WAIT_TIME_TURN_AWAY": 0.2,
+        "SMOKE_SUPPRESS_DELTA": 20,
+        "DAMAGE_GRENADE_SUPPRESS_DELTA": 8,
+        "STUN_SUPPRESS_DELTA": 9,
+        "CHEAT_START_GRENADE_PLACE": false,
+        "CAN_THROW_STRAIGHT_CONTACT": true,
+        "STRAIGHT_CONTACT_DELTA_SEC": -1,
+        "ANG_TYPE": 7,
+        "MIN_THROW_DIST_PERCENT_0_1": 0.7,
+        "DO_QUICK_THROW": false,
+        "THROW_GRENADE_TO_PORTALS": true
+      },
+      "Hearing": {
+        "BOT_CLOSE_PANIC_DIST": 1,
+        "CHANCE_TO_HEAR_SIMPLE_SOUND_0_1": 0.88,
+        "DISPERSION_COEF": 10,
+        "CLOSE_DIST": 26,
+        "FAR_DIST": 56,
+        "SOUND_DIR_DEEFREE": 30,
+        "DIST_PLACE_TO_FIND_POINT": 70,
+        "DEAD_BODY_SOUND_RAD": 30,
+        "LOOK_ONLY_DANGER": false,
+        "RESET_TIMER_DIST": 17,
+        "HEAR_DELAY_WHEN_PEACE": 0,
+        "HEAR_DELAY_WHEN_HAVE_SMT": 0,
+        "LOOK_ONLY_DANGER_DELTA": 9
+      },
+      "Lay": {
+        "CHECK_SHOOT_WHEN_LAYING": false,
+        "DELTA_LAY_CHECK": 2,
+        "DELTA_GETUP": 2.7,
+        "DELTA_AFTER_GETUP": 10,
+        "CLEAR_POINTS_OF_SCARE_SEC": 20,
+        "MAX_LAY_TIME": 35,
+        "DELTA_WANT_LAY_CHECL_SEC": 5,
+        "ATTACK_LAY_CHANCE": 25,
+        "DIST_TO_COVER_TO_LAY": 3.5,
+        "DIST_TO_COVER_TO_LAY_SQRT": 12.25,
+        "DIST_GRASS_TERRAIN_SQRT": 0.16000001,
+        "DIST_ENEMY_NULL_DANGER_LAY": 15,
+        "DIST_ENEMY_NULL_DANGER_LAY_SQRT": 225,
+        "DIST_ENEMY_GETUP_LAY": 10,
+        "DIST_ENEMY_GETUP_LAY_SQRT": 100,
+        "DIST_ENEMY_CAN_LAY": 15,
+        "DIST_ENEMY_CAN_LAY_SQRT": 225,
+        "LAY_AIM": 0.6,
+        "MIN_CAN_LAY_DIST_SQRT": 121,
+        "MIN_CAN_LAY_DIST": 11,
+        "MAX_CAN_LAY_DIST_SQRT": 40000,
+        "MAX_CAN_LAY_DIST": 200,
+        "LAY_CHANCE_DANGER": 40,
+        "DAMAGE_TIME_TO_GETUP": 3,
+        "CAN_LAY_AT_SHOOTFROMPLACE": false
+      },
+      "Look": {
+        "OLD_TIME_POINT": 11,
+        "WAIT_NEW_SENSOR": 2.1,
+        "WAIT_NEW__LOOK_SENSOR": 7.8,
+        "LOOK_AROUND_DELTA": 1.1,
+        "MAX_VISION_GRASS_METERS": 15,
+        "MAX_VISION_GRASS_METERS_FLARE": 0.001,
+        "LightOnVisionDistance": 40,
+        "FAR_DISTANCE": 160,
+        "FarDeltaTimeSec": 3,
+        "MIDDLE_DIST": 90,
+        "MiddleDeltaTimeSec": 1,
+        "CloseDeltaTimeSec": 0.1,
+        "POSIBLE_VISION_SPACE": 1.2,
+        "VISIBILITY_CHANGE_SPEED": 2,
+        "GOAL_TO_FULL_DISSAPEAR": 0.2,
+        "GOAL_TO_FULL_DISSAPEAR_GREEN": 1.5,
+        "GOAL_TO_FULL_DISSAPEAR_SHOOT": 0.03,
+        "BODY_DELTA_TIME_SEARCH_SEC": 1.7,
+        "COME_TO_BODY_DIST": 1.2,
+        "MARKSMAN_VISIBLE_DIST_COEF": 1.15,
+        "VISIBLE_DISNACE_WITH_LIGHT": 95,
+        "ENEMY_LIGHT_ADD": 43,
+        "ENEMY_LIGHT_START_DIST": 90,
+        "DIST_NOT_TO_IGNORE_WALL": 15,
+        "DIST_CHECK_WALL": 20,
+        "LOOK_LAST_POSENEMY_IF_NO_DANGER_SEC": 25,
+        "MIN_LOOK_AROUD_TIME": 20,
+        "LOOK_THROUGH_GRASS": false,
+        "NO_GREEN_DIST": 5,
+        "NO_GRASS_DIST": 5,
+        "FULL_SECTOR_VIEW": true,
+        "ATTCK_MOVING_LOOK_TO_ENEMY": 31,
+        "CAN_LOOK_TO_WALL": true,
+        "FULL_SECTOR_VIEW_DIST": 3,
+        "OPTIMIZE_TO_ONLY_BODY": true,
+        "LIGHT_ALWAYS_ON_CHANCE": 0.2
+      },
+      "Mind": {
+        "MIN_SHOOTS_TIME": 2,
+        "MAX_SHOOTS_TIME": 4,
+        "TIME_TO_RUN_TO_COVER_CAUSE_SHOOT_SEC": 15,
+        "DAMAGE_REDUCTION_TIME_SEC": 20,
+        "MIN_DAMAGE_SCARE": 20,
+        "CHANCE_TO_RUN_CAUSE_DAMAGE_0_100": 35,
+        "TIME_TO_FORGOR_ABOUT_ENEMY_SEC": 120,
+        "TIME_TO_FIND_ENEMY": 22,
+        "MAX_AGGRO_BOT_DIST": 100,
+        "HIT_POINT_DETECTION": 4,
+        "DANGER_POINT_CHOOSE_COEF": 1,
+        "SIMPLE_POINT_CHOOSE_COEF": 0.4,
+        "LASTSEEN_POINT_CHOOSE_COEF": 0.2,
+        "COVER_DIST_COEF": 1.5,
+        "DIST_TO_FOUND_SQRT": 400,
+        "DEFAULT_BEAR_BEHAVIOUR": "AlwaysEnemies",
+        "DEFAULT_USEC_BEHAVIOUR": "AlwaysEnemies",
+        "DEFAULT_SAVAGE_BEHAVIOUR": "Warn",
+        "FRIENDLY_BOT_TYPES": [
+          "blackDivision"
+        ],
+        "WARN_BOT_TYPES": [],
+        "ENEMY_BOT_TYPES": [
+          "assault",
+          "vsRF",
+          "vsRFSniper",
+          "assaultGroup"
+        ],
+        "REVENGE_BOT_TYPES": [],
+        "FOLLOWER_AND_BOSS_WARN_EQUAL_PRIORITY": true,
+        "MAX_AGGRO_BOT_DIST_SQR": 10000,
+        "DIST_TO_STOP_RUN_ENEMY": 15,
+        "ENEMY_LOOK_AT_ME_ANG": 15,
+        "MIN_START_AGGRESION_COEF": 1,
+        "MAX_START_AGGRESION_COEF": 3,
+        "BULLET_FEEL_DIST": 360,
+        "BULLET_FEEL_CLOSE_SDIST": 1,
+        "ATTACK_IMMEDIATLY_CHANCE_0_100": 40,
+        "CHANCE_FUCK_YOU_ON_CONTACT_100": 0.01,
+        "FRIEND_DEAD_AGR_LOW": -0.2,
+        "FRIEND_AGR_KILL": 0.2,
+        "LAST_ENEMY_LOOK_TO": 40,
+        "CAN_RECEIVE_PLAYER_REQUESTS_BEAR": false,
+        "CAN_RECEIVE_PLAYER_REQUESTS_USEC": false,
+        "CAN_RECEIVE_PLAYER_REQUESTS_SAVAGE": false,
+        "REVENGE_FOR_SAVAGE_PLAYERS": false,
+        "CAN_USE_MEDS": true,
+        "SUSPETION_POINT_CHANCE_ADD100": 0,
+        "AMBUSH_WHEN_UNDER_FIRE": true,
+        "AMBUSH_WHEN_UNDER_FIRE_TIME_RESIST": 60,
+        "ATTACK_ENEMY_IF_PROTECT_DELTA_LAST_TIME_SEEN": 1.5,
+        "HOLD_IF_PROTECT_DELTA_LAST_TIME_SEEN": 8.5,
+        "FIND_COVER_TO_GET_POSITION_WITH_SHOOT": 2,
+        "PROTECT_TIME_REAL": true,
+        "CHANCE_SHOOT_WHEN_WARN_PLAYER_100": 25,
+        "CAN_PANIC_IS_PROTECT": false,
+        "NO_RUN_AWAY_FOR_SAFE": true,
+        "PART_PERCENT_TO_HEAL": 0.65,
+        "PROTECT_DELTA_HEAL_SEC": 10,
+        "CAN_STAND_BY": false,
+        "CAN_THROW_REQUESTS": true,
+        "GROUP_ANY_PHRASE_DELAY": 5,
+        "GROUP_EXACTLY_PHRASE_DELAY": 20,
+        "DIST_TO_ENEMY_YO_CAN_HEAL": 30,
+        "CHANCE_TO_STAY_WHEN_WARN_PLAYER_100": 80,
+        "DOG_FIGHT_OUT": 6,
+        "DOG_FIGHT_IN": 3,
+        "SHOOT_INSTEAD_DOG_FIGHT": 9,
+        "PISTOL_SHOTGUN_AMBUSH_DIST": 30,
+        "STANDART_AMBUSH_DIST": 100,
+        "AI_POWER_COEF": 120,
+        "COVER_SECONDS_AFTER_LOSE_VISION": 10,
+        "COVER_SELF_ALWAYS_IF_DAMAGED": false,
+        "SEC_TO_MORE_DIST_TO_RUN": 10,
+        "HEAL_DELAY_SEC": 5,
+        "HIT_DELAY_WHEN_HAVE_SMT": -1,
+        "HIT_DELAY_WHEN_PEACE": -1,
+        "TALK_WITH_QUERY": true,
+        "MAX_DIST_TO_PERSUE_AXEMAN": 40,
+        "IGNORE_TRAP": true,
+        "CHANCE_TO_IGNORE_TRIPWIRE": 115,
+        "CHACE_TO_DEACTIVATE": 75,
+        "AGGRESSOR_LOYALTY_BONUS": 0,
+        "GO_TO_ENEMY_LOOK_ONLY_STRAIGHT": true,
+        "GO_TO_ENEMY_USE_TILT": true,
+        "LOST_PERIOD_AXE_TARGET": 9999,
+        "MAX_DIST_TO_PERSUE_AXEMAN_FORCE": 40,
+        "PRIORITY_FIGHT_UNDER_ARTILLERY": true,
+        "MAX_Y_DELTA_TO_CHOOSE_GOAL": 1.2
+      },
+      "Move": {
+        "BASE_ROTATE_SPEED": 270,
+        "REACH_DIST": 0.5,
+        "REACH_DIST_RUN": 0.8,
+        "START_SLOW_DIST": 1.5,
+        "BASESTART_SLOW_DIST": 1.1,
+        "SLOW_COEF": 7,
+        "DIST_TO_CAN_CHANGE_WAY": 8,
+        "DIST_TO_START_RAYCAST": 15,
+        "BASE_START_SERACH": 35,
+        "UPDATE_TIME_RECAL_WAY": 7,
+        "FAR_DIST": 4,
+        "FAR_DIST_SQR": 16,
+        "DIST_TO_CAN_CHANGE_WAY_SQR": 64,
+        "DIST_TO_START_RAYCAST_SQR": 225,
+        "BASE_SQRT_START_SERACH": 1225,
+        "Y_APPROXIMATION": 0.7,
+        "DELTA_LAST_SEEN_ENEMY": 20,
+        "REACH_DIST_COVER": 2,
+        "RUN_TO_COVER_MIN": 2,
+        "CHANCE_TO_RUN_IF_NO_AMMO_0_100": 100,
+        "RUN_IF_CANT_SHOOT": false,
+        "RUN_IF_GAOL_FAR_THEN": 10,
+        "SEC_TO_CHANGE_TO_RUN": 3,
+        "ETERNITY_STAMINA": true,
+        "DISABLE_LOCAL_AVOIDANCE": true
+      },
+      "Patrol": {
+        "LOOK_TIME_BASE": 12,
+        "RESERVE_TIME_STAY": 72,
+        "FRIEND_SEARCH_SEC": 12,
+        "TALK_DELAY": 1.1,
+        "MIN_TALK_DELAY": 35,
+        "TALK_DELAY_BIG": 45.1,
+        "CHANGE_WAY_TIME": 325.1,
+        "MIN_DIST_TO_CLOSE_TALK": 5,
+        "VISION_DIST_COEF_PEACE": 0.75,
+        "MIN_DIST_TO_CLOSE_TALK_SQR": 25,
+        "CHANCE_TO_CUT_WAY_0_100": -1,
+        "CUT_WAY_MIN_0_1": 0.4,
+        "CUT_WAY_MAX_0_1": 0.65,
+        "CHANCE_TO_CHANGE_WAY_0_100": 30,
+        "CHANCE_TO_SHOOT_DEADBODY": 52,
+        "SUSPETION_PLACE_LIFETIME": 7,
+        "RESERVE_OUT_TIME": 60,
+        "CLOSE_TO_SELECT_RESERV_WAY": 25,
+        "MAX_YDIST_TO_START_WARN_REQUEST_TO_REQUESTER": 5,
+        "CAN_LOOK_TO_DEADBODIES": false,
+        "SPRINT_BETWEEN_CACHED_POINTS": -1,
+        "CAN_WATCH_SECOND_WEAPON": false,
+        "CAN_GESTUS": false,
+        "CAN_CHECK_MAGAZINE": false,
+        "MAX_SPEED_ON_PATROL": 0.51,
+        "MIN_SPEED_ON_PATROL": 0.48
+      },
+      "Scattering": {
+        "MinScatter": 0.03,
+        "WorkingScatter": 0.15,
+        "MaxScatter": 0.4,
+        "SpeedUp": 0.3,
+        "SpeedUpAim": 1.4,
+        "SpeedDown": -0.3,
+        "ToSlowBotSpeed": 1.5,
+        "ToLowBotSpeed": 2.4,
+        "ToUpBotSpeed": 3.6,
+        "MovingSlowCoef": 1.5,
+        "ToLowBotAngularSpeed": 80,
+        "ToStopBotAngularSpeed": 40,
+        "FromShot": 0.001,
+        "TracerCoef": 1.3,
+        "HandDamageScatteringMinMax": 0.7,
+        "HandDamageAccuracySpeed": 1.3,
+        "BloodFall": 1.45,
+        "Caution": 0.3,
+        "ToCaution": 0.6,
+        "RecoilControlCoefShootDone": 0.0003,
+        "RecoilControlCoefShootDoneAuto": 0.00015,
+        "AMPLITUDE_FACTOR": 0.25,
+        "AMPLITUDE_SPEED": 0.1,
+        "DIST_FROM_OLD_POINT_TO_NOT_AIM": 15,
+        "DIST_FROM_OLD_POINT_TO_NOT_AIM_SQRT": 225,
+        "DIST_NOT_TO_SHOOT": 0.3,
+        "PoseChnageCoef": 0.1,
+        "LayFactor": 0.1,
+        "RecoilYCoef": 0.0005,
+        "RecoilYCoefSppedDown": -0.52,
+        "RecoilYMax": 1
+      },
+      "Shoot": {
+        "RECOIL_TIME_NORMALIZE": 1,
+        "RECOIL_PER_METER": 0.02,
+        "MAX_RECOIL_PER_METER": 0.04,
+        "HORIZONT_RECOIL_COEF": 0.04,
+        "WAIT_NEXT_SINGLE_SHOT": 0.2,
+        "WAIT_NEXT_SINGLE_SHOT_LONG_MAX": 3.3,
+        "WAIT_NEXT_SINGLE_SHOT_LONG_MIN": 0.4,
+        "MARKSMAN_DIST_SEK_COEF": 44,
+        "FINGER_HOLD_SINGLE_SHOT": 0.14,
+        "BASE_AUTOMATIC_TIME": 0.45,
+        "AUTOMATIC_FIRE_SCATTERING_COEF": 1.5,
+        "CHANCE_TO_CHANGE_TO_AUTOMATIC_FIRE_100": 100,
+        "FAR_DIST_ENEMY": 20,
+        "SHOOT_FROM_COVER": 4,
+        "FAR_DIST_ENEMY_SQR": 400,
+        "MAX_DIST_COEF": 1.35,
+        "RECOIL_DELTA_PRESS": 0.15,
+        "RUN_DIST_NO_AMMO": 25,
+        "RUN_DIST_NO_AMMO_SQRT": 625,
+        "CAN_SHOOTS_TIME_TO_AMBUSH": 993,
+        "NOT_TO_SEE_ENEMY_TO_WANT_RELOAD_PERCENT": 0.5,
+        "NOT_TO_SEE_ENEMY_TO_WANT_RELOAD_SEC": 2,
+        "RELOAD_PECNET_NO_ENEMY": 0.6,
+        "CHANCE_TO_CHANGE_WEAPON": -1,
+        "CHANCE_TO_CHANGE_WEAPON_WITH_HELMET": -1,
+        "LOW_DIST_TO_CHANGE_WEAPON": 6,
+        "FAR_DIST_TO_CHANGE_WEAPON": 30,
+        "SUPPRESS_BY_SHOOT_TIME": 6,
+        "SUPPRESS_TRIGGERS_DOWN": 3,
+        "VALIDATE_MALFUNCTION_CHANCE": 100,
+        "REPAIR_MALFUNCTION_IMMEDIATE_CHANCE": 25,
+        "DELAY_BEFORE_EXAMINE_MALFUNCTION": 0.5,
+        "DELAY_BEFORE_FIX_MALFUNCTION": 0.5,
+        "TRY_CHANGE_WEAPON_INSTEAD_RELOAD": false,
+        "NO_OFFSET_SHOOTING_FROM_PLAYER": true,
+        "MISS_ON_CRITICAL_DIST": 3,
+        "MISS_AFTER_SPRINT": false,
+        "MISS_TO_HEAD": false,
+        "MISS_ON_MOVE": false,
+        "MISS_ON_TRANSITION": false,
+        "MISS_ON_SAME_BOT": true,
+        "MISS_ON_SAME_GROUP": true
+      }
+    }
+  },
+  "experience": {
+    "aggressorBonus": {
+      "normal": 0
+    },
+    "level": {
+      "max": 1,
+      "min": 0
+    },
+    "reward": {
+      "normal": {
+        "max": 300,
+        "min": 300
+      }
+    },
+    "standingForKill": {
+      "normal": 0
+    },
+    "useSimpleAnimator": false
+  },
+  "firstName": [
+    "Дурман",
+    "Шорох",
+    "Буран",
+    "Полоз",
+    "Зов",
+    "Фитиль",
+    "Туман",
+    "Гул",
+    "Полынь",
+    "Шип",
+    "Коршун",
+    "Аспид",
+    "Мрак",
+    "Волколак",
+    "Скорпион",
+    "Мгла",
+    "Топь",
+    "Саван",
+    "Коготь",
+    "Багор",
+    "Гнус",
+    "Беглец",
+    "Иней",
+    "Силок",
+    "Бездна",
+    "Отшельник",
+    "Клещ",
+    "Мираж",
+    "Склеп",
+    "Изгой",
+    "Капкан",
+    "Погост",
+    "Лунь",
+    "Морок",
+    "Удав",
+    "Гарпун",
+    "Гарь",
+    "Шрам",
+    "Ворон",
+    "Варан",
+    "Манок",
+    "Мор",
+    "Разлом",
+    "Штиль",
+    "Кремень",
+    "Сумрак",
+    "Скверна",
+    "Стужа",
+    "Стилет",
+    "Пульс",
+    "Эхо",
+    "Овод",
+    "Бирюк",
+    "Курган",
+    "Прах",
+    "Палач",
+    "Клык",
+    "Тень",
+    "Шёпот",
+    "Сыч",
+    "Могильщик",
+    "Леший",
+    "Аркан",
+    "Блик",
+    "Филин",
+    "Зола",
+    "Упырь",
+    "Гиена",
+    "Жнец",
+    "Пепел",
+    "Оскал",
+    "Крюк",
+    "Шершень",
+    "Кистень",
+    "Петля",
+    "Скиталец",
+    "Омут",
+    "Тлен",
+    "Жало",
+    "Каракурт"
+  ],
+  "generation": {
+    "items": {
+      "grenades": {
+        "weights": {
+          "2": 120816
+        },
+        "whitelist": {}
+      },
+      "healing": {
+        "weights": {
+          "0": 12028,
+          "1": 108788
+        },
+        "whitelist": {}
+      },
+      "drugs": {
+        "weights": {
+          "0": 120816
+        },
+        "whitelist": {}
+      },
+      "food": {
+        "weights": {
+          "0": 120816
+        },
+        "whitelist": {}
+      },
+      "drink": {
+        "weights": {
+          "0": 120816
+        },
+        "whitelist": {}
+      },
+      "currency": {
+        "weights": {
+          "0": 120816
+        },
+        "whitelist": {}
+      },
+      "stims": {
+        "weights": {
+          "0": 17900,
+          "1": 78029,
+          "2": 24887
+        },
+        "whitelist": {}
+      },
+      "backpackLoot": {
+        "weights": {
+          "0": 120816
+        },
+        "whitelist": {}
+      },
+      "pocketLoot": {
+        "weights": {
+          "0": 14414,
+          "1": 106402
+        },
+        "whitelist": {}
+      },
+      "vestLoot": {
+        "weights": {
+          "0": 120816
+        },
+        "whitelist": {}
+      },
+      "magazines": {
+        "weights": {
+          "2": 120816
+        },
+        "whitelist": {}
+      },
+      "specialItems": {
+        "weights": {
+          "0": 1,
+          "1": 0
+        },
+        "whitelist": {}
+      },
+      "secureLoot": {
+        "weights": {
+          "3": 120816
+        },
+        "whitelist": {}
+      },
+      "secureAmmoStacks": {
+        "FirstPrimaryWeapon": {
+          "weights": {
+            "10": 120816
+          },
+          "whitelist": {}
+        },
+        "66992b349950f5f4cd06029f": {
+          "weights": {
+            "10": 16862
+          },
+          "whitelist": {}
+        },
+        "66ffa9b66e19cc902401c5e8": {
+          "weights": {
+            "10": 16895
+          },
+          "whitelist": {}
+        },
+        "57c44b372459772d2b39b8ce": {
+          "weights": {
+            "10": 16779
+          },
+          "whitelist": {}
+        },
+        "5ba26383d4351e00334c93d9": {
+          "weights": {
+            "10": 16866
+          },
+          "whitelist": {}
+        },
+        "5926bb2186f7744b1c6c6e60": {
+          "weights": {
+            "10": 16914
+          },
+          "whitelist": {}
+        },
+        "59984ab886f7743e98271174": {
+          "weights": {
+            "10": 16710
+          },
+          "whitelist": {}
+        },
+        "5de7bd7bfd6b4e6e2276dc25": {
+          "weights": {
+            "10": 2956
+          },
+          "whitelist": {}
+        },
+        "5cc82d76e24e8d00134b4b83": {
+          "weights": {
+            "10": 16834
+          },
+          "whitelist": {}
+        }
+      },
+      "chamberedRounds": {
+        "FirstPrimaryWeapon": {
+          "weights": {
+            "0": 120816
+          },
+          "whitelist": {}
+        }
+      },
+      "placement": {
+        "FirstPrimaryWeapon": {
+          "TacticalVest": 241632
+        },
+        "grenades": {
+          "Pockets": 241632
+        },
+        "healing": {
+          "TacticalVest": 108788
+        },
+        "stims": {
+          "TacticalVest": 127803
+        }
+      }
+    }
+  },
+  "health": {
+    "BodyParts": [
+      {
+        "Chest": {
+          "max": 130,
+          "min": 130
+        },
+        "Head": {
+          "max": 45,
+          "min": 45
+        },
+        "LeftArm": {
+          "max": 90,
+          "min": 90
+        },
+        "LeftLeg": {
+          "max": 100,
+          "min": 100
+        },
+        "RightArm": {
+          "max": 90,
+          "min": 90
+        },
+        "RightLeg": {
+          "max": 100,
+          "min": 100
+        },
+        "Stomach": {
+          "max": 110,
+          "min": 110
+        }
+      }
+    ],
+    "Energy": {
+      "max": 100,
+      "min": 100
+    },
+    "Hydration": {
+      "max": 100,
+      "min": 100
+    },
+    "Temperature": {
+      "max": 40,
+      "min": 36
+    }
+  },
+  "inventory": {
+    "equipment": {
+      "Headwear": {},
+      "Earpiece": {},
+      "FaceCover": {
+        "572b7fa524597762b747ce82": 1
+      },
+      "ArmorVest": {
+        "609e8540d5c319764c2bc2e9": 6404,
+        "5f5f41476bdad616ad46d631": 4221
+      },
+      "Eyewear": {},
+      "ArmBand": {},
+      "TacticalVest": {
+        "69d37050705756116e0a9037": 7871,
+        "5ca20abf86f77418567a43f2": 3626,
+        "603648ff5a45383c122086ac": 3062
+      },
+      "Backpack": {},
+      "FirstPrimaryWeapon": {
+        "66992b349950f5f4cd06029f": 8430,
+        "66ffa9b66e19cc902401c5e8": 8445,
+        "57c44b372459772d2b39b8ce": 8385,
+        "5ba26383d4351e00334c93d9": 8430,
+        "5926bb2186f7744b1c6c6e60": 8455,
+        "59984ab886f7743e98271174": 8355,
+        "5de7bd7bfd6b4e6e2276dc25": 1478,
+        "5cc82d76e24e8d00134b4b83": 8415
+      },
+      "SecondPrimaryWeapon": {},
+      "Holster": {},
+      "Scabbard": {
+        "54491bb74bdc2d09088b4567": 58850,
+        "63920105a83e15700a00f168": 1513
+      },
+      "Pockets": {
+        "5af99e9186f7747c447120b8": 1
+      },
+      "SecuredContainer": {
+        "5c0a794586f77461c458f892": 1
+      }
+    },
+    "Ammo": {
+      "Caliber9x19PARA": {
+        "5c925fa22e221601da359b7b": 1
+      },
+      "Caliber12g": {
+        "5d6e6911a4b9361bd5780d52": 1
+      },
+      "Caliber9x39": {
+        "61962d879bb3d20b0946d385": 186,
+        "5c0d668f86f7747ccb7f13b2": 65
+      },
+      "Caliber46x30": {
+        "5ba2678ad4351e44f824b344": 1
+      },
+      "Caliber57x28": {
+        "5cc80f38e4a949001152b560": 1
+      }
+    },
+    "items": {
+      "Backpack": {},
+      "Pockets": {
+        "5e340dcdcb6d5863cc5e5efb": 10000,
+        "57347baf24597738002c6178": 1985,
+        "5734779624597737e04bf329": 5035,
+        "590a3efd86f77437d351a25b": 2040,
+        "5c05308086f7746b2101e90b": 186,
+        "590a3c0a86f774385a33c450": 4300,
+        "59e36c6f86f774176c10a2a7": 3735,
+        "5d1b304286f774253763a528": 1972,
+        "5d0377ce86f774186372f689": 1197,
+        "5734781f24597737e04bf32a": 4671,
+        "5909e99886f7740c983b9984": 5111,
+        "5d1c774f86f7746d6620f8db": 2430,
+        "5c06782b86f77426df5407d2": 6381,
+        "57347cd0245977445a2d6ff1": 4548,
+        "590a391c86f774385a33c404": 2335,
+        "56742c324bdc2d150f8b456d": 2924,
+        "590a3b0486f7743954552bdb": 3311,
+        "5d1b313086f77425227d1678": 4964,
+        "573477e124597737dd42e191": 2394,
+        "5c06779c86f77426e00dd782": 6332,
+        "5c1265fc86f7743f896a21c2": 1927,
+        "5d1b392c86f77425243e98fe": 6254,
+        "5d1b2ffd86f77425243e8d17": 2878,
+        "590a386e86f77429692b27ab": 3949,
+        "5d0376a486f7747d8050965c": 1613,
+        "5d03784a86f774203e7e0c4d": 2561,
+        "590a3cd386f77436f20848cb": 5628,
+        "57347ca924597744596b4e71": 398,
+        "5d0378d486f77420421a5ff4": 2417,
+        "590a3d9c86f774385926e510": 2414,
+        "5d1b309586f77425227d1676": 3217,
+        "5672cb724bdc2dc2088b456b": 2575,
+        "5d0375ff86f774186372f685": 1227,
+        "6389c70ca33d8c4cdf4932c6": 1171,
+        "69bb424e99f3fda8f107247d": 817,
+        "5c05300686f7746dce784e5d": 181,
+        "5c052f6886f7746b1e3db148": 194,
+        "5c052fb986f7746b2101e909": 201,
+        "69bb4203f94327bc0f0230cd": 765,
+        "5c12620d86f7743f8b198b72": 162,
+        "6389c7f115805221fb410466": 1,
+        "6389c7750ef44505c87f5996": 1
+      },
+      "SecuredContainer": {
+        "5c0e534186f7747fa1419867": 2584,
+        "5c925fa22e221601da359b7b": 12320,
+        "5d6e6911a4b9361bd5780d52": 4652,
+        "61962d879bb3d20b0946d385": 3400,
+        "5ba2678ad4351e44f824b344": 4543,
+        "5cc80f38e4a949001152b560": 4603,
+        "5c0d668f86f7747ccb7f13b2": 1150
+      },
+      "SpecialLoot": {},
+      "TacticalVest": {
+        "66992725ae08c5c29e0c4f9a": 5456,
+        "5e8488fa988a8701445df1e4": 10000,
+        "637b612fb7afa97bfc3d7005": 10000,
+        "66ffaab91f7492c901027bb8": 5308,
+        "637b6251104668754b72f8f9": 4974,
+        "65118f531b90b4fc77015083": 5434,
+        "5ba26586d4351e44f824b340": 5372,
+        "5926c3b286f774640d189b6b": 5512,
+        "599860ac86f77436b225ed1a": 5450,
+        "5de8eac42a78646d96665d91": 933,
+        "5cc70093e4a949033c734312": 5426
+      }
+    },
+    "mods": {
+      "66992b349950f5f4cd06029f": {
+        "mod_barrel": [
+          "6698c89bfbc8142e60024b0e"
+        ],
+        "mod_handguard": [
+          "66993149558c59581e03c028"
+        ],
+        "mod_pistol_grip": [
+          "669946c157df3e2b4e0a0dc5"
+        ],
+        "mod_stock": [
+          "66992f4db9f31ddda10dd1c8"
+        ],
+        "mod_mount_000": [
+          "6698c90829e062525d0ad8ad"
+        ],
+        "mod_magazine": [
+          "66992725ae08c5c29e0c4f9a"
+        ]
+      },
+      "6698c89bfbc8142e60024b0e": {
+        "mod_muzzle_000": [
+          "6698c9ba29e062525d0ad8b1"
+        ],
+        "mod_muzzle_001": [
+          "5a9fb739a2750c003215717f"
+        ]
+      },
+      "66993149558c59581e03c028": {
+        "mod_mount_000": [
+          "6698c8f4710a4525fe0e9e57"
+        ],
+        "mod_mount_001": [
+          "6698c8f4710a4525fe0e9e57"
+        ]
+      },
+      "6698c8f4710a4525fe0e9e57": {
+        "mod_tactical": [
+          "560d657b4bdc2da74d8b4572"
+        ]
+      },
+      "66992f4db9f31ddda10dd1c8": {
+        "mod_stock": [
+          "5fbcc437d724d907e2077d5c"
+        ]
+      },
+      "6698c90829e062525d0ad8ad": {
+        "mod_scope": [
+          "5a33b652c4a28232996e407c"
+        ]
+      },
+      "5a33b652c4a28232996e407c": {
+        "mod_scope": [
+          "5a32aa8bc4a2826c6e06d737"
+        ]
+      },
+      "609e8540d5c319764c2bc2e9": {
+        "Front_plate": [
+          "656f9fa0498d1b7e3e071d98"
+        ],
+        "Back_plate": [
+          "656f9fa0498d1b7e3e071d98"
+        ],
+        "Soft_armor_front": [
+          "6572e5221b5bc1185508c24f"
+        ],
+        "Soft_armor_back": [
+          "6572e52f73c0eabb700109a0"
+        ],
+        "Soft_armor_left": [
+          "6572e53c73c0eabb700109a4"
+        ],
+        "soft_armor_right": [
+          "6572e54873c0eabb700109a8"
+        ]
+      },
+      "66ffa9b66e19cc902401c5e8": {
+        "mod_stock": [
+          "66ffac9e316b08f6840a73e6"
+        ],
+        "mod_barrel": [
+          "66ffac601f7492c901027bbb"
+        ],
+        "mod_magazine": [
+          "66ffaab91f7492c901027bb8"
+        ]
+      },
+      "57c44b372459772d2b39b8ce": {
+        "mod_muzzle": [
+          "57c44dd02459772d2e0ae249"
+        ],
+        "mod_reciever": [
+          "57c44f4f2459772d2c627113"
+        ],
+        "mod_pistol_grip": [
+          "5a69a2ed8dc32e000d46d1f1"
+        ],
+        "mod_handguard": [
+          "6565bb7eb4b12a56eb04b084"
+        ],
+        "mod_charge": [
+          "6130ca3fd92c473c77020dbd"
+        ],
+        "mod_mount_000": [
+          "5dff8db859400025ea5150d4"
+        ],
+        "mod_magazine": [
+          "65118f531b90b4fc77015083"
+        ]
+      },
+      "57c44dd02459772d2e0ae249": {
+        "mod_sight_rear": [
+          "57c44e7b2459772d28133248"
+        ],
+        "mod_mount_000": [
+          "59eb7ebe86f7740b373438ce"
+        ]
+      },
+      "59eb7ebe86f7740b373438ce": {
+        "mod_tactical_000": [
+          "560d657b4bdc2da74d8b4572"
+        ],
+        "mod_foregrip": [
+          "5b057b4f5acfc4771e1bd3e9"
+        ]
+      },
+      "5a69a2ed8dc32e000d46d1f1": {
+        "mod_stock_000": [
+          "5bfe86df0db834001b734685"
+        ]
+      },
+      "5dff8db859400025ea5150d4": {
+        "mod_scope": [
+          "57ac965c24597706be5f975c"
+        ]
+      },
+      "5ba26383d4351e00334c93d9": {
+        "mod_stock": [
+          "5bcf0213d4351e0085327c17"
+        ],
+        "mod_muzzle": [
+          "5ba26acdd4351e003562908e"
+        ],
+        "mod_sight_front": [
+          "5ba26b01d4351e0085325a51"
+        ],
+        "mod_sight_rear": [
+          "5ba26b17d4351e00367f9bdd"
+        ],
+        "mod_scope": [
+          "616584766ef05c2ce828ef57"
+        ],
+        "mod_tactical_001": [
+          "560d657b4bdc2da74d8b4572"
+        ],
+        "mod_magazine": [
+          "5ba26586d4351e44f824b340"
+        ]
+      },
+      "616584766ef05c2ce828ef57": {
+        "mod_scope": [
+          "5c7d560b2e22160bc12c6139"
+        ]
+      },
+      "5c7d560b2e22160bc12c6139": {
+        "mod_scope": [
+          "61659f79d92c473c770213ee"
+        ]
+      },
+      "5926bb2186f7744b1c6c6e60": {
+        "mod_reciever": [
+          "5926c0df86f77462f647f764"
+        ],
+        "mod_charge": [
+          "5926c32286f774616e42de99"
+        ],
+        "mod_magazine": [
+          "5926c3b286f774640d189b6b"
+        ]
+      },
+      "5926c0df86f77462f647f764": {
+        "mod_handguard": [
+          "5d19cd96d7ad1a4a992c9f52"
+        ],
+        "mod_sight_rear": [
+          "5926d2be86f774134d668e4e"
+        ],
+        "mod_stock": [
+          "5926d40686f7740f152b6b7e"
+        ],
+        "mod_muzzle": [
+          "5c0000c00db834001a6697fc"
+        ],
+        "mod_mount": [
+          "5926dad986f7741f82604363"
+        ]
+      },
+      "5d19cd96d7ad1a4a992c9f52": {
+        "mod_foregrip": [
+          "5c791e872e2216001219c40a"
+        ],
+        "mod_tactical_000": [
+          "560d657b4bdc2da74d8b4572"
+        ]
+      },
+      "5c0000c00db834001a6697fc": {
+        "mod_muzzle": [
+          "5c6165902e22160010261b28"
+        ]
+      },
+      "5926dad986f7741f82604363": {
+        "mod_scope": [
+          "5b31163c5acfc400153b71cb"
+        ]
+      },
+      "5b31163c5acfc400153b71cb": {
+        "mod_scope": [
+          "5b3116595acfc40019476364"
+        ]
+      },
+      "5f5f41476bdad616ad46d631": {
+        "Front_plate": [
+          "656f664200d62bcd2e024077"
+        ],
+        "Back_plate": [
+          "657b2797c3dbcb01d60c35ea"
+        ],
+        "Left_side_plate": [
+          "654a4f8bc721968a4404ef18"
+        ],
+        "Right_side_plate": [
+          "654a4f8bc721968a4404ef18"
+        ],
+        "Soft_armor_front": [
+          "65731b46cea9255e2102360a"
+        ],
+        "Soft_armor_back": [
+          "65731b4fcea9255e2102360e"
+        ],
+        "Soft_armor_left": [
+          "65731b576e709cddd001ec3f"
+        ],
+        "soft_armor_right": [
+          "65731b60ff6dc44a7d068c4a"
+        ],
+        "Collar": [
+          "65731b666e709cddd001ec43"
+        ],
+        "Groin": [
+          "65731b716e709cddd001ec47"
+        ],
+        "Groin_back": [
+          "65731b6b6042b0f210020ef6"
+        ]
+      },
+      "59984ab886f7743e98271174": {
+        "mod_pistol_grip": [
+          "651580dc71a4f10aec4b6056"
+        ],
+        "mod_stock": [
+          "599851db86f77467372f0a18"
+        ],
+        "mod_muzzle": [
+          "5998597786f77414ea6da093"
+        ],
+        "mod_reciever": [
+          "59985a6c86f77414ec448d17"
+        ],
+        "mod_sight_rear": [
+          "599860e986f7743bb57573a6"
+        ],
+        "mod_gas_block": [
+          "59ccd11386f77428f24a488f"
+        ],
+        "mod_magazine": [
+          "599860ac86f77436b225ed1a"
+        ]
+      },
+      "599851db86f77467372f0a18": {
+        "mod_stock": [
+          "6494094948796d891603e59f"
+        ]
+      },
+      "59985a6c86f77414ec448d17": {
+        "mod_scope": [
+          "58d39d3d86f77445bb794ae7"
+        ]
+      },
+      "58d39d3d86f77445bb794ae7": {
+        "mod_scope": [
+          "61657230d92c473c770213d7"
+        ]
+      },
+      "59ccd11386f77428f24a488f": {
+        "mod_handguard": [
+          "5d1b198cd7ad1a604869ad72"
+        ]
+      },
+      "5d1b198cd7ad1a604869ad72": {
+        "mod_foregrip": [
+          "665d5d9e338229cfd6078da1"
+        ],
+        "mod_mount_001": [
+          "669a6a4a525be1d2d004b8eb"
+        ]
+      },
+      "669a6a4a525be1d2d004b8eb": {
+        "mod_tactical": [
+          "560d657b4bdc2da74d8b4572"
+        ]
+      },
+      "5de7bd7bfd6b4e6e2276dc25": {
+        "mod_reciever": [
+          "5de8e67c4a9f347bc92edbd7"
+        ],
+        "mod_charge": [
+          "5de922d4b11454561e39239f"
+        ],
+        "mod_muzzle": [
+          "5de8f237bbaf010b10528a70"
+        ],
+        "mod_stock": [
+          "5de910da8b6c4240ba2651b5"
+        ],
+        "mod_foregrip": [
+          "5de8fbad2fbe23140d3ee9c4"
+        ],
+        "mod_magazine": [
+          "5de8eac42a78646d96665d91"
+        ]
+      },
+      "5de8e67c4a9f347bc92edbd7": {
+        "mod_scope": [
+          "5c064c400db834001d23f468"
+        ]
+      },
+      "5c064c400db834001d23f468": {
+        "mod_scope": [
+          "58d39d3d86f77445bb794ae7"
+        ]
+      },
+      "5de8f237bbaf010b10528a70": {
+        "mod_tactical": [
+          "560d657b4bdc2da74d8b4572"
+        ],
+        "mod_muzzle": [
+          "5de8f2d5b74cd90030650c72"
+        ]
+      },
+      "5cc82d76e24e8d00134b4b83": {
+        "mod_stock": [
+          "5cc700b9e4a949000f0f0f25"
+        ],
+        "mod_reciever": [
+          "5cc700ede4a949033c734315"
+        ],
+        "mod_barrel": [
+          "5cc701aae4a949000e1ea45c"
+        ],
+        "mod_charge": [
+          "5cc6ea85e4a949000e1ea3c3"
+        ],
+        "mod_magazine": [
+          "5cc70093e4a949033c734312"
+        ]
+      },
+      "5cc700b9e4a949000f0f0f25": {
+        "mod_stock_000": [
+          "5cc700d4e4a949000f0f0f28"
+        ]
+      },
+      "5cc700ede4a949033c734315": {
+        "mod_mount_000": [
+          "5cc7012ae4a949001252b43e"
+        ],
+        "mod_mount_001": [
+          "5cc7012ae4a949001252b43e"
+        ],
+        "mod_scope": [
+          "58491f3324597764bc48fa02"
+        ]
+      },
+      "5cc7012ae4a949001252b43e": {
+        "mod_tactical": [
+          "560d657b4bdc2da74d8b4572"
+        ]
+      },
+      "5cc701aae4a949000e1ea45c": {
+        "mod_muzzle": [
+          "5cc82796e24e8d000f5859a8"
+        ]
+      },
+      "5cc82796e24e8d000f5859a8": {
+        "mod_muzzle": [
+          "5cebec00d7f00c065c53522a"
+        ]
+      }
+    },
+    "weaponBuilds": {
+      "57c44b372459772d2b39b8ce": [
+        {
+          "weight": 16779,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a3213",
+              "_tpl": "57c44b372459772d2b39b8ce"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a321e",
+              "_tpl": "6130ca3fd92c473c77020dbd",
+              "parentId": "6b3000c13d01808a4f0a3213",
+              "slotId": "mod_charge"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a321d",
+              "_tpl": "6565bb7eb4b12a56eb04b084",
+              "parentId": "6b3000c13d01808a4f0a3213",
+              "slotId": "mod_handguard"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3221",
+              "_tpl": "65118f531b90b4fc77015083",
+              "parentId": "6b3000c13d01808a4f0a3213",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a321f",
+              "_tpl": "5dff8db859400025ea5150d4",
+              "parentId": "6b3000c13d01808a4f0a3213",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3220",
+              "_tpl": "57ac965c24597706be5f975c",
+              "parentId": "6b3000c13d01808a4f0a321f",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3214",
+              "_tpl": "57c44dd02459772d2e0ae249",
+              "parentId": "6b3000c13d01808a4f0a3213",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3216",
+              "_tpl": "59eb7ebe86f7740b373438ce",
+              "parentId": "6b3000c13d01808a4f0a3214",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3218",
+              "_tpl": "5b057b4f5acfc4771e1bd3e9",
+              "parentId": "6b3000c13d01808a4f0a3216",
+              "slotId": "mod_foregrip"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3217",
+              "_tpl": "560d657b4bdc2da74d8b4572",
+              "parentId": "6b3000c13d01808a4f0a3216",
+              "slotId": "mod_tactical_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3215",
+              "_tpl": "57c44e7b2459772d28133248",
+              "parentId": "6b3000c13d01808a4f0a3214",
+              "slotId": "mod_sight_rear"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a321b",
+              "_tpl": "5a69a2ed8dc32e000d46d1f1",
+              "parentId": "6b3000c13d01808a4f0a3213",
+              "slotId": "mod_pistol_grip"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a321c",
+              "_tpl": "5bfe86df0db834001b734685",
+              "parentId": "6b3000c13d01808a4f0a321b",
+              "slotId": "mod_stock_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3219",
+              "_tpl": "57c44f4f2459772d2c627113",
+              "parentId": "6b3000c13d01808a4f0a3213",
+              "slotId": "mod_reciever"
+            }
+          ]
+        }
+      ],
+      "5926bb2186f7744b1c6c6e60": [
+        {
+          "weight": 16914,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a333c",
+              "_tpl": "5926bb2186f7744b1c6c6e60"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3349",
+              "_tpl": "5926c32286f774616e42de99",
+              "parentId": "6b3000c13d01808a4f0a333c",
+              "slotId": "mod_charge"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a334a",
+              "_tpl": "5926c3b286f774640d189b6b",
+              "parentId": "6b3000c13d01808a4f0a333c",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a333e",
+              "_tpl": "5926c0df86f77462f647f764",
+              "parentId": "6b3000c13d01808a4f0a333c",
+              "slotId": "mod_reciever"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a333f",
+              "_tpl": "5d19cd96d7ad1a4a992c9f52",
+              "parentId": "6b3000c13d01808a4f0a333e",
+              "slotId": "mod_handguard"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3340",
+              "_tpl": "5c791e872e2216001219c40a",
+              "parentId": "6b3000c13d01808a4f0a333f",
+              "slotId": "mod_foregrip"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3341",
+              "_tpl": "560d657b4bdc2da74d8b4572",
+              "parentId": "6b3000c13d01808a4f0a333f",
+              "slotId": "mod_tactical_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3346",
+              "_tpl": "5926dad986f7741f82604363",
+              "parentId": "6b3000c13d01808a4f0a333e",
+              "slotId": "mod_mount"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3347",
+              "_tpl": "5b31163c5acfc400153b71cb",
+              "parentId": "6b3000c13d01808a4f0a3346",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3348",
+              "_tpl": "5b3116595acfc40019476364",
+              "parentId": "6b3000c13d01808a4f0a3347",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3344",
+              "_tpl": "5c0000c00db834001a6697fc",
+              "parentId": "6b3000c13d01808a4f0a333e",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3345",
+              "_tpl": "5c6165902e22160010261b28",
+              "parentId": "6b3000c13d01808a4f0a3344",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3342",
+              "_tpl": "5926d2be86f774134d668e4e",
+              "parentId": "6b3000c13d01808a4f0a333e",
+              "slotId": "mod_sight_rear"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3343",
+              "_tpl": "5926d40686f7740f152b6b7e",
+              "parentId": "6b3000c13d01808a4f0a333e",
+              "slotId": "mod_stock"
+            }
+          ]
+        }
+      ],
+      "59984ab886f7743e98271174": [
+        {
+          "weight": 16710,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a337a",
+              "_tpl": "59984ab886f7743e98271174"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3384",
+              "_tpl": "59ccd11386f77428f24a488f",
+              "parentId": "6b3000c13d01808a4f0a337a",
+              "slotId": "mod_gas_block"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3385",
+              "_tpl": "5d1b198cd7ad1a604869ad72",
+              "parentId": "6b3000c13d01808a4f0a3384",
+              "slotId": "mod_handguard"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3386",
+              "_tpl": "665d5d9e338229cfd6078da1",
+              "parentId": "6b3000c13d01808a4f0a3385",
+              "slotId": "mod_foregrip"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3387",
+              "_tpl": "669a6a4a525be1d2d004b8eb",
+              "parentId": "6b3000c13d01808a4f0a3385",
+              "slotId": "mod_mount_001"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3388",
+              "_tpl": "560d657b4bdc2da74d8b4572",
+              "parentId": "6b3000c13d01808a4f0a3387",
+              "slotId": "mod_tactical"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3389",
+              "_tpl": "599860ac86f77436b225ed1a",
+              "parentId": "6b3000c13d01808a4f0a337a",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a337f",
+              "_tpl": "5998597786f77414ea6da093",
+              "parentId": "6b3000c13d01808a4f0a337a",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a337b",
+              "_tpl": "651580dc71a4f10aec4b6056",
+              "parentId": "6b3000c13d01808a4f0a337a",
+              "slotId": "mod_pistol_grip"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3380",
+              "_tpl": "59985a6c86f77414ec448d17",
+              "parentId": "6b3000c13d01808a4f0a337a",
+              "slotId": "mod_reciever"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3381",
+              "_tpl": "58d39d3d86f77445bb794ae7",
+              "parentId": "6b3000c13d01808a4f0a3380",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3382",
+              "_tpl": "61657230d92c473c770213d7",
+              "parentId": "6b3000c13d01808a4f0a3381",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3383",
+              "_tpl": "599860e986f7743bb57573a6",
+              "parentId": "6b3000c13d01808a4f0a337a",
+              "slotId": "mod_sight_rear"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a337c",
+              "_tpl": "599851db86f77467372f0a18",
+              "parentId": "6b3000c13d01808a4f0a337a",
+              "slotId": "mod_stock"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a337d",
+              "_tpl": "6494094948796d891603e59f",
+              "parentId": "6b3000c13d01808a4f0a337c",
+              "slotId": "mod_stock"
+            }
+          ]
+        }
+      ],
+      "5ba26383d4351e00334c93d9": [
+        {
+          "weight": 16866,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a32a7",
+              "_tpl": "5ba26383d4351e00334c93d9"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32b1",
+              "_tpl": "5ba26586d4351e44f824b340",
+              "parentId": "6b3000c13d01808a4f0a32a7",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32aa",
+              "_tpl": "5ba26acdd4351e003562908e",
+              "parentId": "6b3000c13d01808a4f0a32a7",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32ad",
+              "_tpl": "616584766ef05c2ce828ef57",
+              "parentId": "6b3000c13d01808a4f0a32a7",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32ae",
+              "_tpl": "5c7d560b2e22160bc12c6139",
+              "parentId": "6b3000c13d01808a4f0a32ad",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32af",
+              "_tpl": "61659f79d92c473c770213ee",
+              "parentId": "6b3000c13d01808a4f0a32ae",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32ab",
+              "_tpl": "5ba26b01d4351e0085325a51",
+              "parentId": "6b3000c13d01808a4f0a32a7",
+              "slotId": "mod_sight_front"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32ac",
+              "_tpl": "5ba26b17d4351e00367f9bdd",
+              "parentId": "6b3000c13d01808a4f0a32a7",
+              "slotId": "mod_sight_rear"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32a8",
+              "_tpl": "5bcf0213d4351e0085327c17",
+              "parentId": "6b3000c13d01808a4f0a32a7",
+              "slotId": "mod_stock"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a32b0",
+              "_tpl": "560d657b4bdc2da74d8b4572",
+              "parentId": "6b3000c13d01808a4f0a32a7",
+              "slotId": "mod_tactical_001"
+            }
+          ]
+        }
+      ],
+      "5cc82d76e24e8d00134b4b83": [
+        {
+          "weight": 16834,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a3631",
+              "_tpl": "5cc82d76e24e8d00134b4b83"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3639",
+              "_tpl": "5cc701aae4a949000e1ea45c",
+              "parentId": "6b3000c13d01808a4f0a3631",
+              "slotId": "mod_barrel"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a363a",
+              "_tpl": "5cc82796e24e8d000f5859a8",
+              "parentId": "6b3000c13d01808a4f0a3639",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a363b",
+              "_tpl": "5cebec00d7f00c065c53522a",
+              "parentId": "6b3000c13d01808a4f0a363a",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a363c",
+              "_tpl": "5cc6ea85e4a949000e1ea3c3",
+              "parentId": "6b3000c13d01808a4f0a3631",
+              "slotId": "mod_charge"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a363e",
+              "_tpl": "5cc70093e4a949033c734312",
+              "parentId": "6b3000c13d01808a4f0a3631",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3634",
+              "_tpl": "5cc700ede4a949033c734315",
+              "parentId": "6b3000c13d01808a4f0a3631",
+              "slotId": "mod_reciever"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3635",
+              "_tpl": "5cc7012ae4a949001252b43e",
+              "parentId": "6b3000c13d01808a4f0a3634",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3636",
+              "_tpl": "560d657b4bdc2da74d8b4572",
+              "parentId": "6b3000c13d01808a4f0a3635",
+              "slotId": "mod_tactical"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3637",
+              "_tpl": "5cc7012ae4a949001252b43e",
+              "parentId": "6b3000c13d01808a4f0a3634",
+              "slotId": "mod_mount_001"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3638",
+              "_tpl": "58491f3324597764bc48fa02",
+              "parentId": "6b3000c13d01808a4f0a3634",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3632",
+              "_tpl": "5cc700b9e4a949000f0f0f25",
+              "parentId": "6b3000c13d01808a4f0a3631",
+              "slotId": "mod_stock"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3633",
+              "_tpl": "5cc700d4e4a949000f0f0f28",
+              "parentId": "6b3000c13d01808a4f0a3632",
+              "slotId": "mod_stock_000"
+            }
+          ]
+        }
+      ],
+      "5de7bd7bfd6b4e6e2276dc25": [
+        {
+          "weight": 2956,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a3582",
+              "_tpl": "5de7bd7bfd6b4e6e2276dc25"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3587",
+              "_tpl": "5de922d4b11454561e39239f",
+              "parentId": "6b3000c13d01808a4f0a3582",
+              "slotId": "mod_charge"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a358d",
+              "_tpl": "5de8fbad2fbe23140d3ee9c4",
+              "parentId": "6b3000c13d01808a4f0a3582",
+              "slotId": "mod_foregrip"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a358e",
+              "_tpl": "5de8eac42a78646d96665d91",
+              "parentId": "6b3000c13d01808a4f0a3582",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3589",
+              "_tpl": "5de8f237bbaf010b10528a70",
+              "parentId": "6b3000c13d01808a4f0a3582",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a358b",
+              "_tpl": "5de8f2d5b74cd90030650c72",
+              "parentId": "6b3000c13d01808a4f0a3589",
+              "slotId": "mod_muzzle"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a358a",
+              "_tpl": "560d657b4bdc2da74d8b4572",
+              "parentId": "6b3000c13d01808a4f0a3589",
+              "slotId": "mod_tactical"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3583",
+              "_tpl": "5de8e67c4a9f347bc92edbd7",
+              "parentId": "6b3000c13d01808a4f0a3582",
+              "slotId": "mod_reciever"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3584",
+              "_tpl": "5c064c400db834001d23f468",
+              "parentId": "6b3000c13d01808a4f0a3583",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3585",
+              "_tpl": "58d39d3d86f77445bb794ae7",
+              "parentId": "6b3000c13d01808a4f0a3584",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3586",
+              "_tpl": "61657230d92c473c770213d7",
+              "parentId": "6b3000c13d01808a4f0a3585",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a358c",
+              "_tpl": "5de910da8b6c4240ba2651b5",
+              "parentId": "6b3000c13d01808a4f0a3582",
+              "slotId": "mod_stock"
+            }
+          ]
+        }
+      ],
+      "66992b349950f5f4cd06029f": [
+        {
+          "weight": 16862,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a31aa",
+              "_tpl": "66992b349950f5f4cd06029f"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31ac",
+              "_tpl": "6698c89bfbc8142e60024b0e",
+              "parentId": "6b3000c13d01808a4f0a31aa",
+              "slotId": "mod_barrel"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31ad",
+              "_tpl": "6698c9ba29e062525d0ad8b1",
+              "parentId": "6b3000c13d01808a4f0a31ac",
+              "slotId": "mod_muzzle_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31ae",
+              "_tpl": "5a9fb739a2750c003215717f",
+              "parentId": "6b3000c13d01808a4f0a31ac",
+              "slotId": "mod_muzzle_001"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31af",
+              "_tpl": "66993149558c59581e03c028",
+              "parentId": "6b3000c13d01808a4f0a31aa",
+              "slotId": "mod_handguard"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b0",
+              "_tpl": "6698c8f4710a4525fe0e9e57",
+              "parentId": "6b3000c13d01808a4f0a31af",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b1",
+              "_tpl": "560d657b4bdc2da74d8b4572",
+              "parentId": "6b3000c13d01808a4f0a31b0",
+              "slotId": "mod_tactical"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b2",
+              "_tpl": "6698c8f4710a4525fe0e9e57",
+              "parentId": "6b3000c13d01808a4f0a31af",
+              "slotId": "mod_mount_001"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b9",
+              "_tpl": "66992725ae08c5c29e0c4f9a",
+              "parentId": "6b3000c13d01808a4f0a31aa",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b6",
+              "_tpl": "6698c90829e062525d0ad8ad",
+              "parentId": "6b3000c13d01808a4f0a31aa",
+              "slotId": "mod_mount_000"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b7",
+              "_tpl": "5a33b652c4a28232996e407c",
+              "parentId": "6b3000c13d01808a4f0a31b6",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b8",
+              "_tpl": "5a32aa8bc4a2826c6e06d737",
+              "parentId": "6b3000c13d01808a4f0a31b7",
+              "slotId": "mod_scope"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b3",
+              "_tpl": "669946c157df3e2b4e0a0dc5",
+              "parentId": "6b3000c13d01808a4f0a31aa",
+              "slotId": "mod_pistol_grip"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b4",
+              "_tpl": "66992f4db9f31ddda10dd1c8",
+              "parentId": "6b3000c13d01808a4f0a31aa",
+              "slotId": "mod_stock"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31b5",
+              "_tpl": "5fbcc437d724d907e2077d5c",
+              "parentId": "6b3000c13d01808a4f0a31b4",
+              "slotId": "mod_stock"
+            }
+          ]
+        }
+      ],
+      "66ffa9b66e19cc902401c5e8": [
+        {
+          "weight": 16895,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a31e3",
+              "_tpl": "66ffa9b66e19cc902401c5e8"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31e7",
+              "_tpl": "66ffac601f7492c901027bbb",
+              "parentId": "6b3000c13d01808a4f0a31e3",
+              "slotId": "mod_barrel"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31e8",
+              "_tpl": "66ffaab91f7492c901027bb8",
+              "parentId": "6b3000c13d01808a4f0a31e3",
+              "slotId": "mod_magazine"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31e4",
+              "_tpl": "66ffac9e316b08f6840a73e6",
+              "parentId": "6b3000c13d01808a4f0a31e3",
+              "slotId": "mod_stock"
+            }
+          ]
+        }
+      ]
+    },
+    "equipmentBuilds": {
+      "5f5f41476bdad616ad46d631": [
+        {
+          "weight": 42216,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a3350",
+              "_tpl": "5f5f41476bdad616ad46d631"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3352",
+              "_tpl": "657b2797c3dbcb01d60c35ea",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Back_plate"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3359",
+              "_tpl": "65731b666e709cddd001ec43",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Collar"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3351",
+              "_tpl": "656f664200d62bcd2e024077",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Front_plate"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a335a",
+              "_tpl": "65731b716e709cddd001ec47",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Groin"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a335b",
+              "_tpl": "65731b6b6042b0f210020ef6",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Groin_back"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3353",
+              "_tpl": "654a4f8bc721968a4404ef18",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Left_side_plate"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3354",
+              "_tpl": "654a4f8bc721968a4404ef18",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Right_side_plate"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3356",
+              "_tpl": "65731b4fcea9255e2102360e",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Soft_armor_back"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3355",
+              "_tpl": "65731b46cea9255e2102360a",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Soft_armor_front"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3357",
+              "_tpl": "65731b576e709cddd001ec3f",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "Soft_armor_left"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a3358",
+              "_tpl": "65731b60ff6dc44a7d068c4a",
+              "parentId": "6b3000c13d01808a4f0a3350",
+              "slotId": "soft_armor_right"
+            }
+          ]
+        }
+      ],
+      "609e8540d5c319764c2bc2e9": [
+        {
+          "weight": 64040,
+          "items": [
+            {
+              "_id": "6b3000c13d01808a4f0a31bf",
+              "_tpl": "609e8540d5c319764c2bc2e9"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31c1",
+              "_tpl": "656f9fa0498d1b7e3e071d98",
+              "parentId": "6b3000c13d01808a4f0a31bf",
+              "slotId": "Back_plate"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31c0",
+              "_tpl": "656f9fa0498d1b7e3e071d98",
+              "parentId": "6b3000c13d01808a4f0a31bf",
+              "slotId": "Front_plate"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31c3",
+              "_tpl": "6572e52f73c0eabb700109a0",
+              "parentId": "6b3000c13d01808a4f0a31bf",
+              "slotId": "Soft_armor_back"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31c2",
+              "_tpl": "6572e5221b5bc1185508c24f",
+              "parentId": "6b3000c13d01808a4f0a31bf",
+              "slotId": "Soft_armor_front"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31c4",
+              "_tpl": "6572e53c73c0eabb700109a4",
+              "parentId": "6b3000c13d01808a4f0a31bf",
+              "slotId": "Soft_armor_left"
+            },
+            {
+              "_id": "6b3000c13d01808a4f0a31c5",
+              "_tpl": "6572e54873c0eabb700109a8",
+              "parentId": "6b3000c13d01808a4f0a31bf",
+              "slotId": "soft_armor_right"
+            }
+          ]
+        }
+      ]
+    },
+    "modWeights": {
+      "66992b349950f5f4cd06029f": {
+        "mod_magazine": {
+          "empty": 0,
+          "items": {
+            "66992725ae08c5c29e0c4f9a": 16862
+          }
+        },
+        "mod_barrel": {
+          "empty": 0,
+          "items": {
+            "6698c89bfbc8142e60024b0e": 16862
+          }
+        },
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "66992f4db9f31ddda10dd1c8": 16862
+          }
+        },
+        "mod_mount_000": {
+          "empty": 0,
+          "items": {
+            "6698c90829e062525d0ad8ad": 16862
+          }
+        },
+        "mod_mount_001": {
+          "empty": 16862,
+          "items": {}
+        },
+        "mod_handguard": {
+          "empty": 0,
+          "items": {
+            "66993149558c59581e03c028": 16862
+          }
+        },
+        "mod_pistol_grip": {
+          "empty": 0,
+          "items": {
+            "669946c157df3e2b4e0a0dc5": 16862
+          }
+        }
+      },
+      "6698c89bfbc8142e60024b0e": {
+        "mod_muzzle_001": {
+          "empty": 0,
+          "items": {
+            "5a9fb739a2750c003215717f": 16862
+          }
+        },
+        "mod_muzzle_000": {
+          "empty": 0,
+          "items": {
+            "6698c9ba29e062525d0ad8b1": 16862
+          }
+        }
+      },
+      "66993149558c59581e03c028": {
+        "mod_mount_000": {
+          "empty": 0,
+          "items": {
+            "6698c8f4710a4525fe0e9e57": 16862
+          }
+        },
+        "mod_mount_001": {
+          "empty": 0,
+          "items": {
+            "6698c8f4710a4525fe0e9e57": 16862
+          }
+        }
+      },
+      "6698c8f4710a4525fe0e9e57": {
+        "mod_tactical": {
+          "empty": 16862,
+          "items": {
+            "560d657b4bdc2da74d8b4572": 16862
+          }
+        }
+      },
+      "6698c90829e062525d0ad8ad": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "5a33b652c4a28232996e407c": 16862
+          }
+        }
+      },
+      "5a33b652c4a28232996e407c": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "5a32aa8bc4a2826c6e06d737": 16862
+          }
+        }
+      },
+      "66992f4db9f31ddda10dd1c8": {
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "5fbcc437d724d907e2077d5c": 16862
+          }
+        }
+      },
+      "66ffa9b66e19cc902401c5e8": {
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "66ffac9e316b08f6840a73e6": 16895
+          }
+        },
+        "mod_magazine": {
+          "empty": 0,
+          "items": {
+            "66ffaab91f7492c901027bb8": 16895
+          }
+        },
+        "mod_barrel": {
+          "empty": 0,
+          "items": {
+            "66ffac601f7492c901027bbb": 16895
+          }
+        }
+      },
+      "57c44b372459772d2b39b8ce": {
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "57c44dd02459772d2e0ae249": 16779
+          }
+        },
+        "mod_reciever": {
+          "empty": 0,
+          "items": {
+            "57c44f4f2459772d2c627113": 16779
+          }
+        },
+        "mod_magazine": {
+          "empty": 0,
+          "items": {
+            "65118f531b90b4fc77015083": 16779
+          }
+        },
+        "mod_pistol_grip": {
+          "empty": 0,
+          "items": {
+            "5a69a2ed8dc32e000d46d1f1": 16779
+          }
+        },
+        "mod_stock": {
+          "empty": 16779,
+          "items": {}
+        },
+        "mod_charge": {
+          "empty": 0,
+          "items": {
+            "6130ca3fd92c473c77020dbd": 16779
+          }
+        },
+        "mod_mount_004": {
+          "empty": 16779,
+          "items": {}
+        },
+        "mod_mount_000": {
+          "empty": 0,
+          "items": {
+            "5dff8db859400025ea5150d4": 16779
+          }
+        },
+        "mod_handguard": {
+          "empty": 0,
+          "items": {
+            "6565bb7eb4b12a56eb04b084": 16779
+          }
+        }
+      },
+      "5dff8db859400025ea5150d4": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "57ac965c24597706be5f975c": 16779
+          }
+        }
+      },
+      "57ac965c24597706be5f975c": {
+        "mod_mount": {
+          "empty": 16779,
+          "items": {}
+        }
+      },
+      "57c44dd02459772d2e0ae249": {
+        "mod_sight_rear": {
+          "empty": 0,
+          "items": {
+            "57c44e7b2459772d28133248": 16779
+          }
+        },
+        "mod_mount_000": {
+          "empty": 0,
+          "items": {
+            "59eb7ebe86f7740b373438ce": 16779
+          }
+        }
+      },
+      "59eb7ebe86f7740b373438ce": {
+        "mod_tactical_000": {
+          "empty": 0,
+          "items": {
+            "560d657b4bdc2da74d8b4572": 16779
+          }
+        },
+        "mod_tactical_001": {
+          "empty": 16779,
+          "items": {}
+        },
+        "mod_foregrip": {
+          "empty": 0,
+          "items": {
+            "5b057b4f5acfc4771e1bd3e9": 16779
+          }
+        }
+      },
+      "5a69a2ed8dc32e000d46d1f1": {
+        "mod_stock_000": {
+          "empty": 0,
+          "items": {
+            "5bfe86df0db834001b734685": 16779
+          }
+        }
+      },
+      "5ba26383d4351e00334c93d9": {
+        "mod_magazine": {
+          "empty": 0,
+          "items": {
+            "5ba26586d4351e44f824b340": 16866
+          }
+        },
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "5ba26acdd4351e003562908e": 16866
+          }
+        },
+        "mod_sight_front": {
+          "empty": 0,
+          "items": {
+            "5ba26b01d4351e0085325a51": 16866
+          }
+        },
+        "mod_sight_rear": {
+          "empty": 0,
+          "items": {
+            "5ba26b17d4351e00367f9bdd": 16866
+          }
+        },
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "616584766ef05c2ce828ef57": 16866
+          }
+        },
+        "mod_tactical_000": {
+          "empty": 16866,
+          "items": {}
+        },
+        "mod_tactical_001": {
+          "empty": 0,
+          "items": {
+            "560d657b4bdc2da74d8b4572": 16866
+          }
+        },
+        "mod_tactical_002": {
+          "empty": 16866,
+          "items": {}
+        },
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "5bcf0213d4351e0085327c17": 16866
+          }
+        }
+      },
+      "5ba26acdd4351e003562908e": {
+        "mod_muzzle": {
+          "empty": 16866,
+          "items": {}
+        }
+      },
+      "616584766ef05c2ce828ef57": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "5c7d560b2e22160bc12c6139": 16866
+          }
+        }
+      },
+      "5c7d560b2e22160bc12c6139": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "61659f79d92c473c770213ee": 16866
+          }
+        }
+      },
+      "5926bb2186f7744b1c6c6e60": {
+        "mod_magazine": {
+          "empty": 0,
+          "items": {
+            "5926c3b286f774640d189b6b": 16914
+          }
+        },
+        "mod_reciever": {
+          "empty": 0,
+          "items": {
+            "5926c0df86f77462f647f764": 16914
+          }
+        },
+        "mod_charge": {
+          "empty": 0,
+          "items": {
+            "5926c32286f774616e42de99": 16914
+          }
+        }
+      },
+      "5926c0df86f77462f647f764": {
+        "mod_handguard": {
+          "empty": 0,
+          "items": {
+            "5d19cd96d7ad1a4a992c9f52": 16914
+          }
+        },
+        "mod_sight_rear": {
+          "empty": 0,
+          "items": {
+            "5926d2be86f774134d668e4e": 16914
+          }
+        },
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "5926d40686f7740f152b6b7e": 16914
+          }
+        },
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "5c0000c00db834001a6697fc": 16914
+          }
+        },
+        "mod_mount": {
+          "empty": 0,
+          "items": {
+            "5926dad986f7741f82604363": 16914
+          }
+        }
+      },
+      "5d19cd96d7ad1a4a992c9f52": {
+        "mod_foregrip": {
+          "empty": 0,
+          "items": {
+            "5c791e872e2216001219c40a": 16914
+          }
+        },
+        "mod_tactical_000": {
+          "empty": 0,
+          "items": {
+            "560d657b4bdc2da74d8b4572": 16914
+          }
+        },
+        "mod_tactical_001": {
+          "empty": 16914,
+          "items": {}
+        }
+      },
+      "5926dad986f7741f82604363": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "5b31163c5acfc400153b71cb": 16914
+          }
+        }
+      },
+      "5b31163c5acfc400153b71cb": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "5b3116595acfc40019476364": 16914
+          }
+        }
+      },
+      "5c0000c00db834001a6697fc": {
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "5c6165902e22160010261b28": 16914
+          }
+        }
+      },
+      "59984ab886f7743e98271174": {
+        "mod_pistol_grip": {
+          "empty": 0,
+          "items": {
+            "651580dc71a4f10aec4b6056": 16710
+          }
+        },
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "599851db86f77467372f0a18": 16710
+          }
+        },
+        "mod_charge": {
+          "empty": 16710,
+          "items": {}
+        },
+        "mod_magazine": {
+          "empty": 0,
+          "items": {
+            "599860ac86f77436b225ed1a": 16710
+          }
+        },
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "5998597786f77414ea6da093": 16710
+          }
+        },
+        "mod_reciever": {
+          "empty": 0,
+          "items": {
+            "59985a6c86f77414ec448d17": 16710
+          }
+        },
+        "mod_sight_rear": {
+          "empty": 0,
+          "items": {
+            "599860e986f7743bb57573a6": 16710
+          }
+        },
+        "mod_scope": {
+          "empty": 16710,
+          "items": {}
+        },
+        "mod_gas_block": {
+          "empty": 0,
+          "items": {
+            "59ccd11386f77428f24a488f": 16710
+          }
+        }
+      },
+      "59ccd11386f77428f24a488f": {
+        "mod_handguard": {
+          "empty": 0,
+          "items": {
+            "5d1b198cd7ad1a604869ad72": 16710
+          }
+        }
+      },
+      "5d1b198cd7ad1a604869ad72": {
+        "mod_foregrip": {
+          "empty": 0,
+          "items": {
+            "665d5d9e338229cfd6078da1": 16710
+          }
+        },
+        "mod_mount_001": {
+          "empty": 0,
+          "items": {
+            "669a6a4a525be1d2d004b8eb": 16710
+          }
+        }
+      },
+      "669a6a4a525be1d2d004b8eb": {
+        "mod_tactical": {
+          "empty": 0,
+          "items": {
+            "560d657b4bdc2da74d8b4572": 16710
+          }
+        }
+      },
+      "59985a6c86f77414ec448d17": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "58d39d3d86f77445bb794ae7": 16710
+          }
+        }
+      },
+      "58d39d3d86f77445bb794ae7": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "61657230d92c473c770213d7": 19666
+          }
+        }
+      },
+      "599851db86f77467372f0a18": {
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "6494094948796d891603e59f": 16710
+          }
+        }
+      },
+      "5de7bd7bfd6b4e6e2276dc25": {
+        "mod_magazine": {
+          "empty": 0,
+          "items": {
+            "5de8eac42a78646d96665d91": 2956
+          }
+        },
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "5de8f237bbaf010b10528a70": 2956
+          }
+        },
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "5de910da8b6c4240ba2651b5": 2956
+          }
+        },
+        "mod_foregrip": {
+          "empty": 0,
+          "items": {
+            "5de8fbad2fbe23140d3ee9c4": 2956
+          }
+        },
+        "mod_reciever": {
+          "empty": 0,
+          "items": {
+            "5de8e67c4a9f347bc92edbd7": 2956
+          }
+        },
+        "mod_charge": {
+          "empty": 0,
+          "items": {
+            "5de922d4b11454561e39239f": 2956
+          }
+        }
+      },
+      "5de8f237bbaf010b10528a70": {
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "5de8f2d5b74cd90030650c72": 2956
+          }
+        },
+        "mod_tactical": {
+          "empty": 0,
+          "items": {
+            "560d657b4bdc2da74d8b4572": 2956
+          }
+        }
+      },
+      "5de8e67c4a9f347bc92edbd7": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "5c064c400db834001d23f468": 2956
+          }
+        },
+        "mod_sight_rear": {
+          "empty": 2956,
+          "items": {}
+        },
+        "mod_mount": {
+          "empty": 2956,
+          "items": {}
+        }
+      },
+      "5c064c400db834001d23f468": {
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "58d39d3d86f77445bb794ae7": 2956
+          }
+        }
+      },
+      "5cc82d76e24e8d00134b4b83": {
+        "mod_magazine": {
+          "empty": 0,
+          "items": {
+            "5cc70093e4a949033c734312": 16834
+          }
+        },
+        "mod_stock": {
+          "empty": 0,
+          "items": {
+            "5cc700b9e4a949000f0f0f25": 16834
+          }
+        },
+        "mod_reciever": {
+          "empty": 0,
+          "items": {
+            "5cc700ede4a949033c734315": 16834
+          }
+        },
+        "mod_barrel": {
+          "empty": 0,
+          "items": {
+            "5cc701aae4a949000e1ea45c": 16834
+          }
+        },
+        "mod_charge": {
+          "empty": 0,
+          "items": {
+            "5cc6ea85e4a949000e1ea3c3": 16834
+          }
+        }
+      },
+      "5cc701aae4a949000e1ea45c": {
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "5cc82796e24e8d000f5859a8": 16834
+          }
+        }
+      },
+      "5cc82796e24e8d000f5859a8": {
+        "mod_muzzle": {
+          "empty": 0,
+          "items": {
+            "5cebec00d7f00c065c53522a": 16834
+          }
+        }
+      },
+      "5cc700ede4a949033c734315": {
+        "mod_mount_000": {
+          "empty": 0,
+          "items": {
+            "5cc7012ae4a949001252b43e": 16834
+          }
+        },
+        "mod_mount_001": {
+          "empty": 0,
+          "items": {
+            "5cc7012ae4a949001252b43e": 16834
+          }
+        },
+        "mod_scope": {
+          "empty": 0,
+          "items": {
+            "58491f3324597764bc48fa02": 16834
+          }
+        }
+      },
+      "5cc7012ae4a949001252b43e": {
+        "mod_tactical": {
+          "empty": 16834,
+          "items": {
+            "560d657b4bdc2da74d8b4572": 16834
+          }
+        }
+      },
+      "5cc700b9e4a949000f0f0f25": {
+        "mod_stock_000": {
+          "empty": 0,
+          "items": {
+            "5cc700d4e4a949000f0f0f28": 16834
+          }
+        }
+      }
+    }
+  },
+  "lastName": [],
+  "skills": {
+    "Common": {
+      "Assault": {
+        "max": 5100,
+        "min": 5100
+      },
+      "BotSound": {
+        "max": 3000,
+        "min": 3000
+      },
+      "Endurance": {
+        "max": 5100,
+        "min": 5100
+      },
+      "Health": {
+        "max": 5100,
+        "min": 5100
+      },
+      "Immunity": {
+        "max": 5100,
+        "min": 5100
+      },
+      "Metabolism": {
+        "max": 5100,
+        "min": 5100
+      },
+      "SMG": {
+        "max": 5100,
+        "min": 5100
+      },
+      "Strength": {
+        "max": 5100,
+        "min": 5100
+      },
+      "Throwing": {
+        "max": 2500,
+        "min": 2500
+      },
+      "Vitality": {
+        "max": 5100,
+        "min": 5100
+      }
+    }
+  }
+}

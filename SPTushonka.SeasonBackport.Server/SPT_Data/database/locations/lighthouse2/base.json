@@ -1,0 +1,108 @@
+{
+  "Banners": [
+    {
+      "id": "67d1ac1a2fb6a5d11b09d6f8",
+      "pic": {
+        "path": "banners/Banner_Lighthouse_NEW.jpg",
+        "rcid": "",
+        "file": "Banner_Lighthouse_NEW.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b23f457b2f08bf05d0425c4",
+      "pic": {
+        "path": "banners/Banner_UNTAR_Mission.jpg",
+        "rcid": "",
+        "file": "Banner_UNTAR_Mission.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a609ac4f58fcc8978057b75",
+      "pic": {
+        "path": "banners/banner_scav_dontshutovich.jpg",
+        "rcid": "",
+        "file": "banner_scav_dontshutovich.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "6a609acf5cc248b1670be7aa",
+      "pic": {
+        "path": "banners/6a60a0c7d6e55302580ed970.jpg",
+        "rcid": "",
+        "file": "6a60a0c7d6e55302580ed970.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "5464e0404bdc2d2a708b4567",
+      "pic": {
+        "path": "banners/Banner_USEC.jpg",
+        "rcid": "usec",
+        "file": "Banner_USEC.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1ae99550a36bcbe4070f67",
+      "pic": {
+        "path": "banners/banner_Goons.jpg",
+        "rcid": "",
+        "file": "banner_Goons.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1ae9ce79c2e0214200a4ce",
+      "pic": {
+        "path": "banners/Banner_Rogues.jpg",
+        "rcid": "",
+        "file": "Banner_Rogues.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "64c0ad6af99768b777048f4e",
+      "pic": {
+        "path": "banners/Banner_Emissaries.jpg",
+        "rcid": "",
+        "file": "Banner_Emissaries.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ]
+}

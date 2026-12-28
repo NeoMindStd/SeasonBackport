@@ -1,0 +1,98 @@
+{
+  "Banners": [
+    {
+      "id": "6a0af619a152ae5646008b68",
+      "pic": {
+        "path": "banners/banner_IceBreaker.jpg",
+        "rcid": "",
+        "file": "banner_IceBreaker.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5807bfe124597742a92e0a4c",
+      "pic": {
+        "path": "banners/Banner_TarkovCity.jpg",
+        "rcid": "",
+        "file": "Banner_TarkovCity.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1ae99550a36bcbe4070f67",
+      "pic": {
+        "path": "banners/banner_Goons.jpg",
+        "rcid": "",
+        "file": "banner_Goons.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5803a58524597710ca36fcb2",
+      "pic": {
+        "path": "banners/Banner_Terragroup.jpg",
+        "rcid": "",
+        "file": "Banner_Terragroup.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a0af633921cc16e0f0055ef",
+      "pic": {
+        "path": "banners/banner_wedge.jpg",
+        "rcid": "",
+        "file": "banner_wedge.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ],
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "6a317b9692cfdcddcb02a58e",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f459cabf487f9259ad",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a31828557705071410ca00e",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f7493dd60fdd6aec84",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a3182dc6cd8de21cf0a3a7d",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f95a386fe500765966",
+      "Value": 4
+    }
+  ],
+  "FixedLocationWeatherSettings": {
+    "TimeHour": 22
+  }
+}

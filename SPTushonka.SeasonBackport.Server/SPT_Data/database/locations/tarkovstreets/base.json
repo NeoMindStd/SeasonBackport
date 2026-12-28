@@ -1,0 +1,382 @@
+{
+  "Banners": [
+    {
+      "id": "67d1acbf5df2d64de808e1d8",
+      "pic": {
+        "path": "banners/Banner_Streets_NEW.jpg",
+        "rcid": "",
+        "file": "Banner_Streets_NEW.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b23f457b2f08bf05d0425c4",
+      "pic": {
+        "path": "banners/Banner_UNTAR_Mission.jpg",
+        "rcid": "",
+        "file": "Banner_UNTAR_Mission.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a609ac4f58fcc8978057b75",
+      "pic": {
+        "path": "banners/banner_scav_dontshutovich.jpg",
+        "rcid": "",
+        "file": "banner_scav_dontshutovich.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "6a609acf5cc248b1670be7aa",
+      "pic": {
+        "path": "banners/6a60a0c7d6e55302580ed970.jpg",
+        "rcid": "",
+        "file": "6a60a0c7d6e55302580ed970.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "5807bfe124597742a92e0a4c",
+      "pic": {
+        "path": "banners/Banner_TarkovCity.jpg",
+        "rcid": "",
+        "file": "Banner_TarkovCity.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1aeaa250a36bcbe4070f69",
+      "pic": {
+        "path": "banners/banner_kollontay.jpg",
+        "rcid": "",
+        "file": "banner_kollontay.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5803a58524597710ca36fcb2",
+      "pic": {
+        "path": "banners/Banner_Terragroup.jpg",
+        "rcid": "",
+        "file": "Banner_Terragroup.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1aeac779c2e0214200a4d2",
+      "pic": {
+        "path": "banners/banner_Kaban.jpg",
+        "rcid": "",
+        "file": "banner_Kaban.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "GpsDefaultExit": true,
+      "Name": "E1"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "E2"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "E3"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "E4"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "E5"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "E7"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "E8"
+    }
+  ],
+  "GpsAvailable": true,
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "6a31807f17005505b70d5827",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f3179ad57c2e08dc67",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a3182b72fd891345e047eef",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f80d6d8715ffecbd7d",
+      "Value": 4
+    },
+    {
+      "TemplateId": "634959225289190e5e773b3b",
+      "Value": 6
+    }
+  ],
+  "scavExits": [
+    {
+      "Name": "scav_e2",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "scav_e3",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "scav_e4",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "scav_e5",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "scav_e7",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "scav_e8",
+      "ExfiltrationTime": 8
+    }
+  ],
+  "SpawnPointParams": [
+    {
+      "Id": "205c1c16-f3d6-4504-a1f0-5916e08fe58b",
+      "Position": {
+        "x": 240.205,
+        "y": -2.703,
+        "z": -58.583
+      },
+      "Rotation": 334.2873
+    },
+    {
+      "Id": "287a00e5-afa8-4255-991d-598e2cc0f455",
+      "Position": {
+        "x": 244.481,
+        "y": -2.629,
+        "z": -65.264
+      },
+      "Rotation": 281.952545
+    },
+    {
+      "Id": "3563d32b-aae5-4f04-a95d-36d8455b42f0",
+      "Position": {
+        "x": 240.315,
+        "y": -2.542,
+        "z": -63.384
+      },
+      "Rotation": 339.288666
+    },
+    {
+      "Id": "4e6a55b9-afc8-43a5-8829-a975360bdd1d",
+      "Position": {
+        "x": 244.391,
+        "y": -2.688,
+        "z": -59.003
+      },
+      "Rotation": 319.743866
+    },
+    {
+      "Id": "523ddb61-fa1c-460d-be68-4f7638f6d80d",
+      "Position": {
+        "x": 200.76001,
+        "y": -4.48,
+        "z": 46.86
+      },
+      "Rotation": 239.9212
+    },
+    {
+      "Id": "789e2418-ed73-40b7-be6c-e3ed899e1a40",
+      "Position": {
+        "x": 197.66,
+        "y": -4.48,
+        "z": 48.86
+      },
+      "Rotation": 349.7138
+    },
+    {
+      "Id": "84983058-e647-4955-a40a-1efe6c6b959b",
+      "Position": {
+        "x": 198.55,
+        "y": -4.48,
+        "z": 42.35
+      },
+      "Rotation": 210.847244
+    },
+    {
+      "Id": "8f1d72e8-8dee-4a6b-b86c-412a0cca080c",
+      "Position": {
+        "x": 244.45,
+        "y": -2.552,
+        "z": -62.875
+      },
+      "Rotation": 289.690552
+    },
+    {
+      "Id": "cad9bb25-086f-42e2-bad8-8b03d1446b27",
+      "Position": {
+        "x": 38.1000061,
+        "y": -0.106750488,
+        "z": -47.3000031
+      },
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "cf94127f-36e9-4222-80fe-21168a27bee1",
+      "Position": {
+        "x": 200.89,
+        "y": -4.771,
+        "z": 43.351
+      },
+      "Rotation": 234.736084
+    },
+    {
+      "Id": "fc8c0d11-fecf-4e65-9b95-ec8afe78073d",
+      "Position": {
+        "x": 200.74,
+        "y": -4.48,
+        "z": 48.32
+      },
+      "Rotation": 305.6492
+    },
+    {
+      "Id": "55982457-63e0-42f3-abd0-33005748688d",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "6492643f-4ffd-4be7-bf20-0a867d464261",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "72a76d7e-73f9-4656-b02e-c6ee5244819a",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "745084e5-6a00-43c3-806e-ec7170b54727",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "7eeeb458-015c-4f06-82d1-a7d8c446f7e5",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "ac4f34b0-cfff-4395-b85e-7483fbb69ada",
+      "Categories": [
+        "Player",
+        "Bot",
+        "BotPmc"
+      ]
+    },
+    {
+      "Id": "b0515249-469a-422d-bdfe-21c2b198a66e",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "b8f77c1f-4806-48e2-b805-d3b4aa3cea0f",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "bb402c6b-7a82-4c91-a30e-b3704e405bf2",
+      "Categories": [
+        "Player",
+        "Bot",
+        "BotPmc"
+      ]
+    },
+    {
+      "Id": "c14f7db2-cb0e-4cf1-96d8-8b1d7cc5f857",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "d0162228-a062-4bf0-b498-9ef43040e47a",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "f14e676e-2c6f-4612-b0b9-67db6bf00b5c",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "fe119408-f97a-4cc9-bacb-ceb52ddd0e1a",
+      "Categories": [
+        "All"
+      ]
+    },
+    {
+      "Id": "903d326a-3a39-41ad-b958-f97f832137ef",
+      "Categories": []
+    },
+    {
+      "Id": "f64343b3-ee41-4407-829c-eb8d45aff4a5",
+      "Position": {
+        "x": -105.041,
+        "y": 2.24704123,
+        "z": 267.061
+      }
+    }
+  ]
+}

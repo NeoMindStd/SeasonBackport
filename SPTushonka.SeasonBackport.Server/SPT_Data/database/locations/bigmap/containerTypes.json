@@ -1,0 +1,70 @@
+{
+  "6b211a4928c48ece81007a4a": {
+    "containers": [
+      "container_Custom_Slava_Shesterov_TEMP_00000",
+      "container_custom_DesignStuff_00418"
+    ],
+    "loot": {
+      "itemcountDistribution": [
+        {
+          "count": 3,
+          "relativeProbability": 1448
+        },
+        {
+          "count": 2,
+          "relativeProbability": 1436
+        }
+      ],
+      "itemDistribution": [
+        {
+          "tpl": "5c06779c86f77426e00dd782",
+          "relativeProbability": 1188
+        },
+        {
+          "tpl": "5c06782b86f77426df5407d2",
+          "relativeProbability": 1129
+        },
+        {
+          "tpl": "5734779624597737e04bf329",
+          "relativeProbability": 948
+        },
+        {
+          "tpl": "590a386e86f77429692b27ab",
+          "relativeProbability": 814
+        },
+        {
+          "tpl": "59e36c6f86f774176c10a2a7",
+          "relativeProbability": 753
+        },
+        {
+          "tpl": "590a3b0486f7743954552bdb",
+          "relativeProbability": 642
+        },
+        {
+          "tpl": "573477e124597737dd42e191",
+          "relativeProbability": 508
+        },
+        {
+          "tpl": "57347baf24597738002c6178",
+          "relativeProbability": 402
+        },
+        {
+          "tpl": "57347c2e24597744902c94a1",
+          "relativeProbability": 385
+        },
+        {
+          "tpl": "6389c70ca33d8c4cdf4932c6",
+          "relativeProbability": 208
+        },
+        {
+          "tpl": "590c392f86f77444754deb29",
+          "relativeProbability": 155
+        },
+        {
+          "tpl": "57347ca924597744596b4e71",
+          "relativeProbability": 84
+        }
+      ]
+    }
+  }
+}

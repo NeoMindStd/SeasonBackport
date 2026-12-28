@@ -1,0 +1,742 @@
+{
+  "Banners": [
+    {
+      "id": "67d1ac995df2d64de808e1d6",
+      "pic": {
+        "path": "banners/Banner_Shoreline_NEW.jpg",
+        "rcid": "",
+        "file": "Banner_Shoreline_NEW.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b23f457b2f08bf05d0425c4",
+      "pic": {
+        "path": "banners/Banner_UNTAR_Mission.jpg",
+        "rcid": "",
+        "file": "Banner_UNTAR_Mission.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6a609ac4f58fcc8978057b75",
+      "pic": {
+        "path": "banners/banner_scav_dontshutovich.jpg",
+        "rcid": "",
+        "file": "banner_scav_dontshutovich.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "6a609acf5cc248b1670be7aa",
+      "pic": {
+        "path": "banners/6a60a0c7d6e55302580ed970.jpg",
+        "rcid": "",
+        "file": "6a60a0c7d6e55302580ed970.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Savage"
+      ]
+    },
+    {
+      "id": "6b1aea45853359b7d304ac55",
+      "pic": {
+        "path": "banners/banner_Sanitar.jpg",
+        "rcid": "",
+        "file": "banner_Sanitar.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Savage",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1aea6c853359b7d304ac57",
+      "pic": {
+        "path": "banners/Banner_UNTARConrtol.jpg",
+        "rcid": "",
+        "file": "Banner_UNTARConrtol.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "5464e0404bdc2d2a708b4567",
+      "pic": {
+        "path": "banners/Banner_USEC.jpg",
+        "rcid": "usec",
+        "file": "Banner_USEC.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    },
+    {
+      "id": "6b1ae99550a36bcbe4070f67",
+      "pic": {
+        "path": "banners/banner_Goons.jpg",
+        "rcid": "",
+        "file": "banner_Goons.jpg",
+        "type": "banners"
+      },
+      "sides": [
+        "Bear",
+        "Usec"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "GpsDefaultExit": true,
+      "Name": "Tunnel"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "Road to Customs"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "Lighthouse_pass"
+    },
+    {
+      "GpsDefaultExit": true,
+      "Name": "Road_at_railbridge"
+    },
+    {
+      "Name": "CCP Temporary",
+      "Chance": 0,
+      "ChancePVE": 0
+    }
+  ],
+  "GpsAvailable": true,
+  "maxItemCountInLocation": [
+    {
+      "TemplateId": "6a31828557705071410ca00e",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7f7493dd60fdd6aec84",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6a31830dde69ceafd805afa0",
+      "Value": 4
+    },
+    {
+      "TemplateId": "6aede7fa93dc8cb89cdfb5df",
+      "Value": 4
+    },
+    {
+      "TemplateId": "634959225289190e5e773b3b",
+      "Value": 6
+    }
+  ],
+  "scavExits": [
+    {
+      "Name": "Adm Basement",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Lighthouse",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "RWing Gym Entrance",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Scav Road to Customs",
+      "ExfiltrationTime": 8
+    },
+    {
+      "Name": "Wrecked Road",
+      "ExfiltrationTime": 8
+    }
+  ],
+  "SpawnPointParams": [
+    {
+      "Id": "153e740f-bdd1-4bd7-8a6c-668b14616343",
+      "Position": {
+        "x": -754.777649,
+        "y": -36.6330032,
+        "z": -59.4461823
+      }
+    },
+    {
+      "Id": "3ee49369-fb26-4f65-b6cf-375e504030f7",
+      "Position": {
+        "x": -77.98,
+        "y": -21.840004,
+        "z": -5.180008
+      }
+    },
+    {
+      "Id": "47f2d197-7e3e-49b6-803b-66fea4a4f34e",
+      "Position": {
+        "x": -755.462,
+        "y": -36.1100044,
+        "z": -62.8390045
+      }
+    },
+    {
+      "Id": "58a5c474-0e2f-4f65-98d0-50106e504300",
+      "Position": {
+        "x": -754.2819,
+        "y": -36.432003,
+        "z": -55.79799
+      }
+    },
+    {
+      "Id": "76571cd1-87c1-4ae9-b017-a2f4b19d07ef",
+      "Position": {
+        "x": -248.911774,
+        "y": -40.5663719,
+        "z": 158.4745
+      }
+    },
+    {
+      "Id": "e0dfb1f3-189b-4da7-bf05-8e68e4346f13",
+      "Position": {
+        "x": -755.334656,
+        "y": -36.458004,
+        "z": -61.1702728
+      }
+    },
+    {
+      "Id": "f451a986-9344-43f7-a6cd-4c2c25993bd6",
+      "Position": {
+        "x": -754.05,
+        "y": -36.63,
+        "z": -53.9299774
+      }
+    },
+    {
+      "Id": "26f8e427-2000-4f5c-892c-52a8e69f51eb",
+      "Categories": [
+        "All"
+      ],
+      "Position": {
+        "x": -443.9,
+        "y": -25.94923,
+        "z": 259.87
+      }
+    },
+    {
+      "Id": "5791fd93-148c-44ba-8633-9a4aa1994517",
+      "Categories": [
+        "All"
+      ],
+      "Position": {
+        "x": -490.86,
+        "y": -24.19052,
+        "z": 203.33
+      }
+    },
+    {
+      "Id": "8ca96253-3964-4902-9376-3db362b3afb8",
+      "Categories": [
+        "Player",
+        "Bot",
+        "Boss"
+      ],
+      "Position": {
+        "x": -581.519958,
+        "y": -43.5726547,
+        "z": 109.78
+      }
+    },
+    {
+      "Id": "97347d1c-2a33-4cb1-b3ce-be038717b039",
+      "Categories": [
+        "Player",
+        "Bot",
+        "Boss"
+      ],
+      "Position": {
+        "x": -443.47998,
+        "y": -25.2950649,
+        "z": 248.040009
+      }
+    },
+    {
+      "Id": "b3bf02f9-1afc-40d2-b42a-51e44bac5b02",
+      "Categories": [
+        "Player",
+        "Bot",
+        "Boss"
+      ],
+      "Position": {
+        "x": -451.626526,
+        "y": -25.68213,
+        "z": 286.029572
+      }
+    },
+    {
+      "Id": "cce2ec8b-ffeb-4e31-aab5-9877eff6d9e0",
+      "Categories": [
+        "Player",
+        "Bot",
+        "Boss"
+      ]
+    },
+    {
+      "Id": "eb72ace9-d167-4b82-a7f7-25d9ca0842e5",
+      "Categories": [
+        "Player",
+        "Bot",
+        "Boss"
+      ],
+      "Position": {
+        "x": -574.95,
+        "y": -44.0148354,
+        "z": 129.459991
+      }
+    },
+    {
+      "Id": "0494275d-6697-46a9-958f-3b84d6b90b73",
+      "Position": {
+        "x": -960.73,
+        "y": -60.121,
+        "z": 389.47998
+      }
+    },
+    {
+      "Id": "0c2577b9-b858-4a4a-94ca-085214380c6b",
+      "Position": {
+        "x": -218.890015,
+        "y": -55.62097,
+        "z": 379.015839
+      }
+    },
+    {
+      "Id": "152dddab-b383-4ef3-9382-174a72f07520",
+      "Position": {
+        "x": 128.37,
+        "y": -48.4617729,
+        "z": 76.78
+      }
+    },
+    {
+      "Id": "157759e1-62c7-4fed-8f43-dd3ebb7b513f",
+      "Position": {
+        "x": -665.5697,
+        "y": -53.92895,
+        "z": 420.347137
+      }
+    },
+    {
+      "Id": "17784b9e-0739-4f4a-8c30-bc67d2b3b9f9",
+      "Position": {
+        "x": 160.559982,
+        "y": -48.31837,
+        "z": 62.09999
+      }
+    },
+    {
+      "Id": "1ef0363d-b270-419e-a856-b9ffbbc9be1b",
+      "Position": {
+        "x": -749.709961,
+        "y": -37.70036,
+        "z": -50.6799927
+      }
+    },
+    {
+      "Id": "22770c1b-0fb4-4ebc-9ad3-ec32199b90c1",
+      "Position": {
+        "x": 373.22,
+        "y": -54.0636559,
+        "z": 75.93002
+      }
+    },
+    {
+      "Id": "2697f950-f50a-4415-9d9c-fbe6a0c513d4",
+      "Position": {
+        "x": 237.069992,
+        "y": -52.9192467,
+        "z": 213.76
+      }
+    },
+    {
+      "Id": "2e8791bf-e487-46fe-850a-cbd7fdf9927d",
+      "Position": {
+        "x": 199.670013,
+        "y": -64.4361343,
+        "z": 436.79
+      }
+    },
+    {
+      "Id": "313ee699-a7a8-4309-b966-f7394b703a48",
+      "Position": {
+        "x": 458.95,
+        "y": -54.55928,
+        "z": 159.47
+      }
+    },
+    {
+      "Id": "322b13f1-44cf-4cd0-9526-e801aaebf159",
+      "Position": {
+        "x": -87.8699951,
+        "y": -42.4615669,
+        "z": 272.28
+      }
+    },
+    {
+      "Id": "32b6cd8a-db46-4233-80c9-72e2df458ef9",
+      "Position": {
+        "x": 328.860016,
+        "y": -64.784996,
+        "z": 326.53
+      }
+    },
+    {
+      "Id": "44519fb0-c030-47bd-9b6c-a0a25ade2d72",
+      "Position": {
+        "x": 459.89,
+        "y": -54.5702972,
+        "z": 92.4900055
+      }
+    },
+    {
+      "Id": "447a9e10-ee20-44f3-a53d-3f014abd6141",
+      "Position": {
+        "x": -527.13,
+        "y": -27.0664253,
+        "z": 287.35
+      }
+    },
+    {
+      "Id": "47834eac-75e6-45e2-abf9-6137690e4204",
+      "Position": {
+        "x": -96.84,
+        "y": -41.0083733,
+        "z": 211.62999
+      }
+    },
+    {
+      "Id": "4a74786b-9279-4786-a50e-2cb25c91eb32",
+      "Position": {
+        "x": 446.610016,
+        "y": -48.4901428,
+        "z": 235.079987
+      }
+    },
+    {
+      "Id": "4b3448ca-4869-463a-aafb-f622fe5f4cc5",
+      "Position": {
+        "x": 363.04,
+        "y": -59.3901672,
+        "z": 265.47
+      }
+    },
+    {
+      "Id": "5f243b47-bf34-4496-b466-c025fc5e43a7",
+      "Position": {
+        "x": -105.990021,
+        "y": -39.707325,
+        "z": 244.969986
+      }
+    },
+    {
+      "Id": "69e7a3d8-53e1-4345-a597-9e3033d7187a",
+      "Position": {
+        "x": -100.12,
+        "y": -22.3004417,
+        "z": 10.7100067
+      }
+    },
+    {
+      "Id": "76fd9554-2d17-44c6-ac5f-ebf9f1ac28a8",
+      "Position": {
+        "x": 122.47,
+        "y": -48.44421,
+        "z": 92.81999
+      }
+    },
+    {
+      "Id": "7cb96632-b870-42a5-baee-85dc6f6bd9d1",
+      "Position": {
+        "x": -197.609985,
+        "y": -5.14499569,
+        "z": -169.939987
+      }
+    },
+    {
+      "Id": "8033489f-3abf-43d9-b8e8-8d778de4fa03",
+      "Position": {
+        "x": -581.0,
+        "y": -59.47676,
+        "z": 499.800018
+      }
+    },
+    {
+      "Id": "8166e543-52ce-4ecc-84da-25423101c314",
+      "Position": {
+        "x": 357.550018,
+        "y": -59.61853,
+        "z": 328.87
+      }
+    },
+    {
+      "Id": "886e5f4b-58c4-4459-93ff-9b27ac808979",
+      "Position": {
+        "x": -694.6,
+        "y": -59.5773163,
+        "z": 471.7
+      }
+    },
+    {
+      "Id": "8ae4f712-71bd-476c-9c76-a7c28c198a55",
+      "Position": {
+        "x": 212.299988,
+        "y": -64.9709,
+        "z": 443.23
+      }
+    },
+    {
+      "Id": "90b2509c-e273-4237-8979-e0794e637876",
+      "Position": {
+        "x": -897.18,
+        "y": -48.67831,
+        "z": 44.3399963
+      }
+    },
+    {
+      "Id": "91dc7d2a-7528-429e-84a5-488049ad1916",
+      "Position": {
+        "x": -947.28,
+        "y": -58.97848,
+        "z": 392.63
+      }
+    },
+    {
+      "Id": "93583e6f-2db7-4ceb-9361-1da688d0c3f0",
+      "Position": {
+        "x": -217.805542,
+        "y": -40.99632,
+        "z": 166.41391
+      }
+    },
+    {
+      "Id": "9583d43a-c165-46bd-9b72-49239dbf5cec",
+      "Position": {
+        "x": -689.077,
+        "y": -51.1518822,
+        "z": 403.95
+      }
+    },
+    {
+      "Id": "99601b07-da4e-4c93-9ad1-3d9668effe12",
+      "Position": {
+        "x": -753.81,
+        "y": -40.6952324,
+        "z": 120.44
+      }
+    },
+    {
+      "Id": "9a047ca5-e950-4d7f-b9f3-69c49ec32494",
+      "Position": {
+        "x": -788.9,
+        "y": -40.07307,
+        "z": 40.3099976
+      }
+    },
+    {
+      "Id": "9ccdd21d-e6de-400b-a79e-9ada904a7046",
+      "Position": {
+        "x": -663.53,
+        "y": -59.62643,
+        "z": 496.900024
+      }
+    },
+    {
+      "Id": "9cfbe6a2-10d9-461d-8b55-9f0faeb7bae6",
+      "Position": {
+        "x": -697.6,
+        "y": -59.6183434,
+        "z": 497.7
+      }
+    },
+    {
+      "Id": "a76b0399-a195-4371-a5ea-404e94bbf905",
+      "Position": {
+        "x": -988.300049,
+        "y": -60.34754,
+        "z": 374.97998
+      }
+    },
+    {
+      "Id": "abbd4717-ac6b-4f78-8407-f15eb6c57deb",
+      "Position": {
+        "x": 374.68,
+        "y": -59.73198,
+        "z": 314.669983
+      }
+    },
+    {
+      "Id": "b17f8790-f0e1-4f13-a176-c71de0eae2a4",
+      "Position": {
+        "x": -143.63,
+        "y": -21.7666473,
+        "z": -21.1499939
+      }
+    },
+    {
+      "Id": "b5409c62-4228-4c65-8ec0-a61771399f98",
+      "Position": {
+        "x": -254.633,
+        "y": -45.58424,
+        "z": 218.166992
+      }
+    },
+    {
+      "Id": "c02905ac-28cf-4fb1-8ea2-0201af09eb09",
+      "Position": {
+        "x": -215.5632,
+        "y": -55.7626877,
+        "z": 407.585815
+      }
+    },
+    {
+      "Id": "c1744816-fc9f-437c-894d-c1dadd949474",
+      "Position": {
+        "x": 203.769989,
+        "y": -64.41619,
+        "z": 441.370026
+      }
+    },
+    {
+      "Id": "d68a6692-b9e8-46c9-8e65-adf2fa21658c",
+      "Position": {
+        "x": 233.999985,
+        "y": -56.12309,
+        "z": 146.799988
+      }
+    },
+    {
+      "Id": "e09b253a-5aad-4c49-bdef-fe4c58cbc9f4",
+      "Position": {
+        "x": -984.410034,
+        "y": -60.25637,
+        "z": 376.13
+      }
+    },
+    {
+      "Id": "e2100446-7bb5-466c-a4d4-ecb38178bacc",
+      "Position": {
+        "x": 293.57,
+        "y": -63.3585739,
+        "z": 327.62
+      }
+    },
+    {
+      "Id": "e357e66f-fdb5-4e63-909e-93db6e92fa4d",
+      "Position": {
+        "x": -284.300018,
+        "y": -34.4213257,
+        "z": 195.3
+      }
+    },
+    {
+      "Id": "e6160f09-b1ab-4293-bcf8-83ca673db537",
+      "Position": {
+        "x": -844.5,
+        "y": -46.3710861,
+        "z": 59.5
+      }
+    },
+    {
+      "Id": "e8ff06aa-c85e-4021-a963-ecab13079666",
+      "Position": {
+        "x": -909.329,
+        "y": -58.442646,
+        "z": 257.208984
+      }
+    },
+    {
+      "Id": "ecce6c0f-acab-4e54-9c9d-22db670dc4ad",
+      "Position": {
+        "x": -944.3009,
+        "y": -58.8730469,
+        "z": 398.997742
+      }
+    },
+    {
+      "Id": "ecd2c8ac-6a4f-463a-9a29-a064f49af434",
+      "Position": {
+        "x": 233.48999,
+        "y": -56.1480141,
+        "z": 139.94
+      }
+    },
+    {
+      "Id": "eff0b392-b2f9-4f90-88c7-5d32563eef7e",
+      "Position": {
+        "x": -638.28,
+        "y": -59.30698,
+        "z": 423.48
+      }
+    },
+    {
+      "Id": "f277a1a4-c75e-4083-9b58-84f4c04ea33d",
+      "Position": {
+        "x": 459.38,
+        "y": -54.6349945,
+        "z": 181.860016
+      }
+    }
+  ],
+  "AddedSpawnPointParams": [
+    {
+      "BotZoneName": "ZoneSanatorium1",
+      "Categories": [
+        "Player",
+        "Bot",
+        "Boss"
+      ],
+      "ColliderParams": {
+        "_parent": "SpawnSphereParams",
+        "_props": {
+          "Center": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "Radius": 15
+        }
+      },
+      "CorePointId": 9,
+      "DelayToCanSpawnSec": 4.0,
+      "Id": "339e20c2-1b10-4330-ab1e-6e5efe16da2a",
+      "Infiltration": "",
+      "Position": {
+        "x": -237.43399,
+        "y": -0.769996643,
+        "z": -135.287
+      },
+      "Rotation": 19.4150581,
+      "Sides": [
+        "Savage"
+      ]
+    }
+  ]
+}

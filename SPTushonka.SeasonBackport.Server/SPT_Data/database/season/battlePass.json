@@ -1,0 +1,2299 @@
+{
+  "battlePasses": [
+    {
+      "id": "6ae36cee900903a740f5b95b",
+      "status": "active",
+      "exchangeRate": 5,
+      "itemExchangeSettings": {
+        "requiredDocuments": 10,
+        "image": "/files/battle-pass/S2_BD_Container_216x216.png",
+        "itemId": "6b20005ec865c046c9fc8c92"
+      },
+      "pages": [
+        {
+          "prevPageItemsRequirement": 0,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d8cf",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8d1",
+                  "target": "6b0fdf9a0d1e3861ca633ba4",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95c": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Dogtag_UN_1_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Dogtag_UN_1_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8d2",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8d4",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95d": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8d5",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8d7",
+                  "target": "f956cce98725c749419aeaff",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": true,
+                  "items": [
+                    {
+                      "_id": "f956cce98725c749419aeaff",
+                      "_tpl": "6b0401f73f58d399500f8493",
+                      "upd": {
+                        "SpawnedInSession": true,
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Untar_01_tag_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Untar_01_tag_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8d8",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8da",
+                  "target": "4bd3d0b7d6e68a44078fc68c",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": false,
+                  "items": [
+                    {
+                      "_id": "4bd3d0b7d6e68a44078fc68c",
+                      "_tpl": "6b20005ec865c046c9fc8c92",
+                      "upd": {
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95f": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_BD_Container_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_BD_Container_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8db",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8dd",
+                  "target": "6b070faeb635c7e99c0ecc2e",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b960": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Hideout_UNTAR-Ceiling_880x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Hideout_UNTAR-Ceiling_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 2,
+                "w": 2,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 4,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d8de",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8e3",
+                  "target": "6b0edadf0d848dfe790c0213",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 4,
+                "6ae36cee900903a740f5b95f": 2,
+                "6ae36cee900903a740f5b960": 2,
+                "6ae36cee900903a740f5b963": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_TOP_Canadian_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_TOP_Canadian_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 1,
+                "h": 2
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8e4",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8e8",
+                  "target": "6b0812ebb130ecfcb50333b7",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95d": 2,
+                "6ae36cee900903a740f5b962": 2,
+                "6ae36cee900903a740f5b961": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_TargetGuy_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_TargetGuy_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8e9",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8ed",
+                  "target": "177df86a6d0eab994395ab2b",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": true,
+                  "items": [
+                    {
+                      "_id": "177df86a6d0eab994395ab2b",
+                      "_tpl": "6b040151288249de14023529",
+                      "upd": {
+                        "SpawnedInSession": true,
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 2,
+                "6ae36cee900903a740f5b95c": 2,
+                "6ae36cee900903a740f5b963": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Flyers_Trio_tag_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Flyers_Trio_tag_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8ee",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8f2",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b961": 2,
+                "6ae36cee900903a740f5b95d": 1,
+                "6ae36cee900903a740f5b95f": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8f3",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8f7",
+                  "target": "5de2160e3ca58814f0f1a4b5",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": false,
+                  "items": [
+                    {
+                      "_id": "5de2160e3ca58814f0f1a4b5",
+                      "_tpl": "6b20005ec865c046c9fc8c92",
+                      "upd": {
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b962": 2,
+                "6ae36cee900903a740f5b963": 1,
+                "6ae36cee900903a740f5b95d": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_BD_Container_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_BD_Container_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 4,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d8f8",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d8fd",
+                  "target": "6b070ffba5cd6a65950b0724",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b961": 4,
+                "6ae36cee900903a740f5b963": 3,
+                "6ae36cee900903a740f5b95c": 2,
+                "6ae36cee900903a740f5b95d": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Hideout_UNTAR-Floor_880x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Hideout_UNTAR-Floor_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 2,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d8fe",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d902",
+                  "target": "6b0edac2ddac4a0e3e03037f",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 2,
+                "6ae36cee900903a740f5b95f": 2,
+                "6ae36cee900903a740f5b963": 3
+              },
+              "imageUrl": "/files/battle-pass/S2_PANTS_Canadian_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_PANTS_Canadian_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 1,
+                "w": 1,
+                "h": 2
+              }
+            },
+            {
+              "id": "6b27aa19d46d2a8dd964c5b2",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b27aa19d46d2a8dd964c5b1",
+                  "target": "6b279ece6e2bce8ad90f2b29",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b960": 2,
+                "6ae36cee900903a740f5b95d": 2,
+                "6ae36cee900903a740f5b95e": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Mannequins_Mask_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Mannequins_Mask_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d903",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d906",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b963": 3,
+                "6ae36cee900903a740f5b960": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 2,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d907",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d90d",
+                  "target": "54191fa29862d6029c1d4964",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": true,
+                  "items": [
+                    {
+                      "_id": "54191fa29862d6029c1d4964",
+                      "_tpl": "6b175639d1cefe4369096f03",
+                      "upd": {
+                        "SpawnedInSession": true,
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95c": 3,
+                "6ae36cee900903a740f5b963": 2,
+                "6ae36cee900903a740f5b960": 2,
+                "6ae36cee900903a740f5b95d": 2,
+                "6ae36cee900903a740f5b961": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Knife_Wildsteer-Wing_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_Knife_Wildsteer-Wing_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 1,
+                "h": 2
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d90e",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d913",
+                  "target": "6b0fdf9a0d1e3861ca633ba7",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95f": 4,
+                "6ae36cee900903a740f5b95c": 1,
+                "6ae36cee900903a740f5b95d": 1,
+                "6ae36cee900903a740f5b961": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Dogtag_UN_2_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Dogtag_UN_2_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d914",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d918",
+                  "target": "916157df95efa3bc834e0f5c",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": true,
+                  "items": [
+                    {
+                      "_id": "916157df95efa3bc834e0f5c",
+                      "_tpl": "6b0401b127ce56db5b00e053",
+                      "upd": {
+                        "SpawnedInSession": true,
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 3,
+                "6ae36cee900903a740f5b95c": 2,
+                "6ae36cee900903a740f5b961": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Flyers_EoL_Sacrifice_tag_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Flyers_EoL_Sacrifice_tag_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d919",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d91d",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b960": 3,
+                "6ae36cee900903a740f5b963": 2,
+                "6ae36cee900903a740f5b95e": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d91e",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d922",
+                  "target": "675daf4a3bf861054293bc2d",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": false,
+                  "items": [
+                    {
+                      "_id": "675daf4a3bf861054293bc2d",
+                      "_tpl": "6b20005ec865c046c9fc8c92",
+                      "upd": {
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95d": 2,
+                "6ae36cee900903a740f5b962": 2,
+                "6ae36cee900903a740f5b960": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_BD_Container_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_BD_Container_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 4,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d923",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d928",
+                  "target": "6b05737b079e3572810044c2",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 6,
+                "6ae36cee900903a740f5b963": 4,
+                "6ae36cee900903a740f5b962": 3,
+                "6ae36cee900903a740f5b960": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_TOP_Veteran_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_TOP_Veteran_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 1,
+                "h": 2
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d929",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d92e",
+                  "target": "6b08117cedf796158f0d41f4",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b962": 4,
+                "6ae36cee900903a740f5b95f": 3,
+                "6ae36cee900903a740f5b95d": 3,
+                "6ae36cee900903a740f5b963": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_TargetHeart_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_TargetHeart_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d92f",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d934",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95c": 6,
+                "6ae36cee900903a740f5b95e": 2,
+                "6ae36cee900903a740f5b95d": 2,
+                "6ae36cee900903a740f5b961": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d935",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d939",
+                  "target": "e0975492df2585de9b4baa86",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": false,
+                  "items": [
+                    {
+                      "_id": "e0975492df2585de9b4baa86",
+                      "_tpl": "6b20005ec865c046c9fc8c92",
+                      "upd": {
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95d": 2,
+                "6ae36cee900903a740f5b962": 2,
+                "6ae36cee900903a740f5b95e": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_BD_Container_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_BD_Container_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2250c588a2b954f7f16405",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2250c588a2b954f7f16406",
+                  "target": "66c7fa5161f12fb529796b18",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": true,
+                  "items": [
+                    {
+                      "_id": "66c7fa5161f12fb529796b18",
+                      "_tpl": "6b224d374527311f79d8a0b3",
+                      "upd": {
+                        "SpawnedInSession": true,
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 2,
+                "6ae36cee900903a740f5b960": 2,
+                "6ae36cee900903a740f5b95d": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Den_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Den_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 3,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d93a",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d93f",
+                  "target": "6af2dee06ccbb3857105b317",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b960": 7,
+                "6ae36cee900903a740f5b95c": 3,
+                "6ae36cee900903a740f5b95f": 3,
+                "6ae36cee900903a740f5b963": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Head_Pliskin_A_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_Head_Pliskin_A_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 1,
+                "h": 2
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d940",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d945",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95c": 5,
+                "6ae36cee900903a740f5b95d": 3,
+                "6ae36cee900903a740f5b961": 3,
+                "6ae36cee900903a740f5b95e": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d946",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d94a",
+                  "target": "31bcb7ba35c16d4e2ca71cd7",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": false,
+                  "items": [
+                    {
+                      "_id": "31bcb7ba35c16d4e2ca71cd7",
+                      "_tpl": "6b20005ec865c046c9fc8c92",
+                      "upd": {
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95c": 5,
+                "6ae36cee900903a740f5b95e": 3,
+                "6ae36cee900903a740f5b961": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_BD_Container_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_BD_Container_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b255dafff0272388824bd4a",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b255dafff0272388824bd49",
+                  "target": "769584639d2030b159024976",
+                  "loyaltyLevel": 3,
+                  "traderId": "5a7c2eca46aef81a7ca2145d",
+                  "items": [
+                    {
+                      "_id": "769584639d2030b159024976",
+                      "_tpl": "6ae9b09047721861e7031565",
+                      "upd": {
+                        "Repairable": {
+                          "Durability": 100,
+                          "MaxDurability": 100
+                        }
+                      }
+                    },
+                    {
+                      "_id": "4bf0222c07805d2a0ad2a95e",
+                      "_tpl": "61840bedd92c473c77021635",
+                      "parentId": "769584639d2030b159024976",
+                      "slotId": "mod_magazine"
+                    },
+                    {
+                      "_id": "39780232fd8228ee9d91069d",
+                      "_tpl": "6b17ea2d829cee5aa8069bb0",
+                      "parentId": "769584639d2030b159024976",
+                      "slotId": "mod_reciever"
+                    },
+                    {
+                      "_id": "b209154dbdc5878d5bd718cf",
+                      "_tpl": "6ae9b395b78a889b6a09e4fa",
+                      "parentId": "39780232fd8228ee9d91069d",
+                      "slotId": "mod_bipod"
+                    },
+                    {
+                      "_id": "5de8e272b93e147fbe7837d5",
+                      "_tpl": "58d2664f86f7747fec5834f6",
+                      "parentId": "39780232fd8228ee9d91069d",
+                      "slotId": "mod_scope"
+                    },
+                    {
+                      "_id": "9e81719472d5833152691de7",
+                      "_tpl": "58d268fc86f774111273f8c2",
+                      "parentId": "5de8e272b93e147fbe7837d5",
+                      "slotId": "mod_scope"
+                    },
+                    {
+                      "_id": "562493b41c3157a69221b464",
+                      "_tpl": "6ae9b384d72a0b881d0da859",
+                      "parentId": "769584639d2030b159024976",
+                      "slotId": "mod_stock"
+                    },
+                    {
+                      "_id": "1f8e8247dfdb32e16604de40",
+                      "_tpl": "6ae9b3584bec7b6085007306",
+                      "parentId": "769584639d2030b159024976",
+                      "slotId": "mod_barrel"
+                    },
+                    {
+                      "_id": "db3ac4fe520231c8568db57d",
+                      "_tpl": "6b17565fee50e98bc80d8bc5",
+                      "parentId": "1f8e8247dfdb32e16604de40",
+                      "slotId": "mod_muzzle"
+                    },
+                    {
+                      "_id": "c16ecb8cd403068db16cdcb4",
+                      "_tpl": "6b1756739c83d303e4078996",
+                      "parentId": "db3ac4fe520231c8568db57d",
+                      "slotId": "mod_muzzle_000"
+                    },
+                    {
+                      "_id": "7ecd16a2867812d805651944",
+                      "_tpl": "6aea19c4ecdbc7c6c109bce2",
+                      "parentId": "769584639d2030b159024976",
+                      "slotId": "mod_mount"
+                    },
+                    {
+                      "_id": "06f8a95b587bb5e7136e86c7",
+                      "_tpl": "588226d124597767ad33f787",
+                      "parentId": "7ecd16a2867812d805651944",
+                      "slotId": "mod_foregrip"
+                    },
+                    {
+                      "_id": "f793e8a0960efa8bc7add6b1",
+                      "_tpl": "689c8981bce76ccfbf01862f",
+                      "parentId": "7ecd16a2867812d805651944",
+                      "slotId": "mod_tactical_001"
+                    },
+                    {
+                      "_id": "af607af2e5a092649efe4c1a",
+                      "_tpl": "689c887cd18a3665b8045743",
+                      "parentId": "f793e8a0960efa8bc7add6b1",
+                      "slotId": "mod_tactical"
+                    }
+                  ],
+                  "type": "AssortmentUnlock"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95c": 6,
+                "6ae36cee900903a740f5b960": 3,
+                "6ae36cee900903a740f5b962": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Weapon_FAMAS_880x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Weapon_FAMAS_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 2,
+                "w": 2,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 2,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d94b",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d950",
+                  "target": "6b0fdf9a0d1e3861ca633baa",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b960": 6,
+                "6ae36cee900903a740f5b95d": 3,
+                "6ae36cee900903a740f5b963": 2,
+                "6ae36cee900903a740f5b961": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Dogtag_UN_3_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Dogtag_UN_3_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d951",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d956",
+                  "target": "6b057336307a9a75940ba00c",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b963": 7,
+                "6ae36cee900903a740f5b95c": 4,
+                "6ae36cee900903a740f5b95d": 4,
+                "6ae36cee900903a740f5b960": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_PANTS_Veteran_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_PANTS_Veteran_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 0,
+                "w": 1,
+                "h": 2
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d957",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d95b",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 2,
+                "6ae36cee900903a740f5b960": 2,
+                "6ae36cee900903a740f5b962": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d95c",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d960",
+                  "target": "d46a859a60a97d2677164a73",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": false,
+                  "items": [
+                    {
+                      "_id": "d46a859a60a97d2677164a73",
+                      "_tpl": "6b20005ec865c046c9fc8c92",
+                      "upd": {
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b960": 3,
+                "6ae36cee900903a740f5b962": 2,
+                "6ae36cee900903a740f5b95d": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_BD_Container_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_BD_Container_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2250c588a2b954f7f1640a",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2250c588a2b954f7f1640b",
+                  "target": "b3b7f8cc639498938c8fa914",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": true,
+                  "items": [
+                    {
+                      "_id": "b3b7f8cc639498938c8fa914",
+                      "_tpl": "6b224d374527311f79d8a0b4",
+                      "upd": {
+                        "SpawnedInSession": true,
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b961": 3,
+                "6ae36cee900903a740f5b95e": 2,
+                "6ae36cee900903a740f5b960": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Pliskin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Pliskin_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 3,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d961",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d967",
+                  "target": "6b1bb10a6d1f80000a0d583e",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b963": 6,
+                "6ae36cee900903a740f5b95d": 4,
+                "6ae36cee900903a740f5b95f": 4,
+                "6ae36cee900903a740f5b961": 2,
+                "6ae36cee900903a740f5b960": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Menu_Cut_880x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Menu_Cut_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 2,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2677175a8d4268ed830c47",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2677175a8d4268ed830c46",
+                  "target": "989c3b532a6c16daaa0c6515",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": true,
+                  "items": [
+                    {
+                      "_id": "989c3b532a6c16daaa0c6515",
+                      "_tpl": "6b256de4f6f3c604c6088dcf",
+                      "upd": {
+                        "SpawnedInSession": true,
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95d": 2,
+                "6ae36cee900903a740f5b95e": 2,
+                "6ae36cee900903a740f5b95c": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Dogtag_UN_5_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Dogtag_UN_5_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d968",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d96d",
+                  "target": "6b081299b5ee1d1cd20b319e",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b962": 4,
+                "6ae36cee900903a740f5b95c": 4,
+                "6ae36cee900903a740f5b95f": 2,
+                "6ae36cee900903a740f5b960": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_TargetHostage_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_TargetHostage_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d96e",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d972",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b960": 5,
+                "6ae36cee900903a740f5b95c": 2,
+                "6ae36cee900903a740f5b95e": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d973",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d977",
+                  "target": "046477b2f8962cbe19a457ad",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": false,
+                  "items": [
+                    {
+                      "_id": "046477b2f8962cbe19a457ad",
+                      "_tpl": "6b20005ec865c046c9fc8c92",
+                      "upd": {
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 3,
+                "6ae36cee900903a740f5b95f": 2,
+                "6ae36cee900903a740f5b961": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_BD_Container_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_BD_Container_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 3,
+          "rewards": [
+            {
+              "id": "6b27aa19d46d2a8dd964c5b7",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b27aa19d46d2a8dd964c5b6",
+                  "target": "6b279f8a42c5f04e3f01adca",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b961": 3,
+                "6ae36cee900903a740f5b960": 3,
+                "6ae36cee900903a740f5b963": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Mannequins_Will_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Mannequins_Will_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b255fa33ab759d9a4d753ff",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2aa27b35e1f0492c603332",
+                  "target": "b41a152f1001358524d1bdf6",
+                  "loyaltyLevel": 3,
+                  "traderId": "5ac3b934156ae10c4430e83c",
+                  "items": [
+                    {
+                      "_id": "b41a152f1001358524d1bdf6",
+                      "_tpl": "6afc3ffc581a8ea8a30ce648"
+                    },
+                    {
+                      "_id": "df223b58e0ca2ec38cdd73f1",
+                      "_tpl": "68a5ec952295a9739b032dd8",
+                      "parentId": "b41a152f1001358524d1bdf6",
+                      "slotId": "Soft_armor_front"
+                    },
+                    {
+                      "_id": "2898879d5240f5bae7399ed5",
+                      "_tpl": "68a5ec3731f944d6be0efd64",
+                      "parentId": "b41a152f1001358524d1bdf6",
+                      "slotId": "Soft_armor_back"
+                    }
+                  ],
+                  "type": "AssortmentUnlock"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95f": 3,
+                "6ae36cee900903a740f5b95e": 3,
+                "6ae36cee900903a740f5b963": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_EQ_CR_FCPC_Black_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_EQ_CR_FCPC_Black_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 0,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d978",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d97e",
+                  "target": "6b07102365069c457d0dab15",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b963": 6,
+                "6ae36cee900903a740f5b95d": 5,
+                "6ae36cee900903a740f5b960": 5,
+                "6ae36cee900903a740f5b962": 2,
+                "6ae36cee900903a740f5b95c": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Hideout_UNTAR-Wall_880x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Hideout_UNTAR-Wall_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 1,
+                "w": 2,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d97f",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d985",
+                  "value": 50,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95f": 6,
+                "6ae36cee900903a740f5b960": 5,
+                "6ae36cee900903a740f5b95d": 5,
+                "6ae36cee900903a740f5b961": 2,
+                "6ae36cee900903a740f5b95e": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d986",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d98b",
+                  "target": "773c6be9639ab06a3bb41edb",
+                  "value": 1,
+                  "isEncoded": false,
+                  "findInRaid": false,
+                  "items": [
+                    {
+                      "_id": "773c6be9639ab06a3bb41edb",
+                      "_tpl": "6b20005ec865c046c9fc8c92",
+                      "upd": {
+                        "StackObjectsCount": 1
+                      }
+                    }
+                  ],
+                  "isDeliverByMail": true,
+                  "type": "Item"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95d": 5,
+                "6ae36cee900903a740f5b962": 4,
+                "6ae36cee900903a740f5b960": 2,
+                "6ae36cee900903a740f5b95e": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_BD_Container_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_BD_Container_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 2,
+          "rewards": [
+            {
+              "id": "6b2014f963d255668225d98c",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d992",
+                  "target": "6b0710462a1296b24701a748",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b960": 5,
+                "6ae36cee900903a740f5b95c": 5,
+                "6ae36cee900903a740f5b961": 3,
+                "6ae36cee900903a740f5b95f": 3,
+                "6ae36cee900903a740f5b95e": 3
+              },
+              "imageUrl": "/files/battle-pass/S2_Hideout_UNTAR-Wall_Abandoned_880x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Hideout_UNTAR-Wall_Abandoned_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 2,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d993",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d999",
+                  "target": "6af2de39dc167f42720d72ae",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95c": 7,
+                "6ae36cee900903a740f5b95d": 5,
+                "6ae36cee900903a740f5b962": 3,
+                "6ae36cee900903a740f5b961": 3,
+                "6ae36cee900903a740f5b95e": 3
+              },
+              "imageUrl": "/files/battle-pass/S2_Head_Den_A_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_Head_Den_A_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 1,
+                "w": 1,
+                "h": 2
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d99a",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d99f",
+                  "target": "6b0fdf9a0d1e3861ca633bad",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95e": 5,
+                "6ae36cee900903a740f5b95d": 5,
+                "6ae36cee900903a740f5b961": 3,
+                "6ae36cee900903a740f5b95c": 3
+              },
+              "imageUrl": "/files/battle-pass/S2_Dogtag_UN_4_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Dogtag_UN_4_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d9a0",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "regular",
+                    "pve",
+                    "pvp-season"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d9a5",
+                  "value": 100,
+                  "type": "Tarcoin"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b962": 4,
+                "6ae36cee900903a740f5b963": 3,
+                "6ae36cee900903a740f5b95c": 2,
+                "6ae36cee900903a740f5b95d": 2
+              },
+              "imageUrl": "/files/battle-pass/S2_Tarcoin_432x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Tarcoin_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 2,
+                "w": 1,
+                "h": 1
+              }
+            }
+          ]
+        },
+        {
+          "prevPageItemsRequirement": 3,
+          "rewards": [
+            {
+              "id": "6b255dafff0272388824bd4f",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b255dafff0272388824bd4e",
+                  "target": "1854e9489ac6622cb8aac286",
+                  "loyaltyLevel": 3,
+                  "traderId": "5a7c2eca46aef81a7ca2145d",
+                  "items": [
+                    {
+                      "_id": "1854e9489ac6622cb8aac286",
+                      "_tpl": "6ad60d6077a60172bf07a135",
+                      "upd": {
+                        "Repairable": {
+                          "Durability": 100,
+                          "MaxDurability": 100
+                        }
+                      }
+                    },
+                    {
+                      "_id": "d8e8d1f937d6bf25766ce8e8",
+                      "_tpl": "6ad7940b149a0bb47002598c",
+                      "parentId": "1854e9489ac6622cb8aac286",
+                      "slotId": "mod_pistol_grip"
+                    },
+                    {
+                      "_id": "e8c67403cfcd99aeeddbdc8c",
+                      "_tpl": "6ad793ef3daba1113e04832c",
+                      "parentId": "1854e9489ac6622cb8aac286",
+                      "slotId": "mod_magazine"
+                    },
+                    {
+                      "_id": "eb878b4508838134b4cfa076",
+                      "_tpl": "6ad61299e735958c950ae648",
+                      "parentId": "1854e9489ac6622cb8aac286",
+                      "slotId": "mod_reciever"
+                    },
+                    {
+                      "_id": "9e1c2f5d6ab07e9a4b3bde5a",
+                      "_tpl": "6adb37471066eb06fd020859",
+                      "parentId": "eb878b4508838134b4cfa076",
+                      "slotId": "mod_handguard"
+                    },
+                    {
+                      "_id": "7463056216c4ee567b8403e2",
+                      "_tpl": "6adb386ecc69e2a2d50a94f9",
+                      "parentId": "9e1c2f5d6ab07e9a4b3bde5a",
+                      "slotId": "mod_foregrip"
+                    },
+                    {
+                      "_id": "3527fa8b6abb23e47c426261",
+                      "_tpl": "59fc48e086f77463b1118392",
+                      "parentId": "7463056216c4ee567b8403e2",
+                      "slotId": "mod_foregrip"
+                    },
+                    {
+                      "_id": "33b21bc0ae137445e54be03e",
+                      "_tpl": "6ad79eb5c30239f4be07c8ee",
+                      "parentId": "eb878b4508838134b4cfa076",
+                      "slotId": "mod_sight_rear"
+                    },
+                    {
+                      "_id": "d3afa74eb0b2b3c0993be01e",
+                      "_tpl": "6ad79ed53daba1113e048330",
+                      "parentId": "eb878b4508838134b4cfa076",
+                      "slotId": "mod_stock"
+                    },
+                    {
+                      "_id": "54b48197fa261a46126c242b",
+                      "_tpl": "6ada2e0f673791873d02ff83",
+                      "parentId": "d3afa74eb0b2b3c0993be01e",
+                      "slotId": "mod_stock"
+                    },
+                    {
+                      "_id": "3d370c91b20cdf63f592da1d",
+                      "_tpl": "6adb43191ccc29b48e0bad8a",
+                      "parentId": "54b48197fa261a46126c242b",
+                      "slotId": "mod_stock_000"
+                    },
+                    {
+                      "_id": "c7b5e551f463e269249e01ae",
+                      "_tpl": "6adb434e0e217d1b0509593e",
+                      "parentId": "3d370c91b20cdf63f592da1d",
+                      "slotId": "mod_stock"
+                    },
+                    {
+                      "_id": "518231552e875702c428a663",
+                      "_tpl": "6adb436c1066eb06fd02085f",
+                      "parentId": "54b48197fa261a46126c242b",
+                      "slotId": "mod_stock_001"
+                    },
+                    {
+                      "_id": "31fe1ce45047f58929af0c98",
+                      "_tpl": "6ad9f5180d1305d1e0005860",
+                      "parentId": "eb878b4508838134b4cfa076",
+                      "slotId": "mod_muzzle"
+                    },
+                    {
+                      "_id": "dc31dd721a7a3ce405948320",
+                      "_tpl": "6adf526454eb39f2900eab36",
+                      "parentId": "eb878b4508838134b4cfa076",
+                      "slotId": "mod_mount"
+                    },
+                    {
+                      "_id": "6864b7383af9241e6035f944",
+                      "_tpl": "5c07dd120db834001c39092d",
+                      "parentId": "dc31dd721a7a3ce405948320",
+                      "slotId": "mod_scope"
+                    },
+                    {
+                      "_id": "9f8351cfe162a80c173acfa9",
+                      "_tpl": "6ad62055b129e7a68209ceb9",
+                      "parentId": "1854e9489ac6622cb8aac286",
+                      "slotId": "mod_charge"
+                    }
+                  ],
+                  "type": "AssortmentUnlock"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95c": 6,
+                "6ae36cee900903a740f5b962": 5,
+                "6ae36cee900903a740f5b95d": 5,
+                "6ae36cee900903a740f5b963": 4,
+                "6ae36cee900903a740f5b961": 3
+              },
+              "imageUrl": "/files/battle-pass/S2_Weapon_G3_880x432.png",
+              "bigImageUrl": "/files/battle-pass/S2_Weapon_G3_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 0,
+                "w": 2,
+                "h": 1
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d9a6",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d9ac",
+                  "target": "6af2defadc167f42720d72b4",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b963": 7,
+                "6ae36cee900903a740f5b95e": 6,
+                "6ae36cee900903a740f5b95c": 6,
+                "6ae36cee900903a740f5b95f": 5,
+                "6ae36cee900903a740f5b95d": 5
+              },
+              "imageUrl": "/files/battle-pass/S2_Head_Pliskin_B_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_Head_Pliskin_B_1792x1488.png",
+              "location": {
+                "x": 0,
+                "y": 1,
+                "w": 1,
+                "h": 2
+              }
+            },
+            {
+              "id": "6b2014f963d255668225d9ad",
+              "rewards": [
+                {
+                  "unknown": false,
+                  "availableInGameEditions": [],
+                  "gameMode": [
+                    "arena"
+                  ],
+                  "illustrationConfig": {
+                    "image": "",
+                    "bigImage": "",
+                    "isBigImage": false
+                  },
+                  "isHidden": false,
+                  "isImportant": false,
+                  "id": "6b2014f963d255668225d9b5",
+                  "target": "6af2de984ee75a859d0fd21b",
+                  "type": "CustomizationDirect"
+                }
+              ],
+              "cost": {
+                "6ae36cee900903a740f5b95d": 6,
+                "6ae36cee900903a740f5b961": 5,
+                "6ae36cee900903a740f5b95f": 5,
+                "6ae36cee900903a740f5b963": 4,
+                "6ae36cee900903a740f5b95c": 3,
+                "6ae36cee900903a740f5b962": 1,
+                "6ae36cee900903a740f5b95e": 1
+              },
+              "imageUrl": "/files/battle-pass/S2_Head_Den_B_432x880.png",
+              "bigImageUrl": "/files/battle-pass/S2_Head_Den_B_1792x1488.png",
+              "location": {
+                "x": 1,
+                "y": 1,
+                "w": 1,
+                "h": 2
+              }
+            }
+          ]
+        }
+      ],
+      "documents": [
+        {
+          "id": "6ae36cee900903a740f5b95c",
+          "imageUrl": "/files/documents/6a5f4f074187fd0cf20c3d80.png",
+          "unavailableImageUrl": "/files/documents/6a5f4f02e8ab40ef3d0ba7fa.png",
+          "itemId": "6aede7f3179ad57c2e08dc67"
+        },
+        {
+          "id": "6ae36cee900903a740f5b95d",
+          "imageUrl": "/files/documents/6a5f4f40e748ef9ba90e6b80.png",
+          "unavailableImageUrl": "/files/documents/6a5f4f338acc148b2208bb50.png",
+          "itemId": "6aede7f459cabf487f9259ad"
+        },
+        {
+          "id": "6ae36cee900903a740f5b95e",
+          "imageUrl": "/files/documents/6a5f4f561846e4697506c266.png",
+          "unavailableImageUrl": "/files/documents/6a5f4f468acc148b2208bb51.png",
+          "itemId": "6aede7f52510c33996f99bd6"
+        },
+        {
+          "id": "6ae36cee900903a740f5b95f",
+          "imageUrl": "/files/documents/6a5f4f751846e4697506c267.png",
+          "unavailableImageUrl": "/files/documents/6a5f4f6c6a6a362af303acae.png",
+          "itemId": "6aede7f6c40bc141ae6e05f8"
+        },
+        {
+          "id": "6ae36cee900903a740f5b960",
+          "imageUrl": "/files/documents/6a5f4f7fe748ef9ba90e6b82.png",
+          "unavailableImageUrl": "/files/documents/6a5f4f7b1aa62b661c025709.png",
+          "itemId": "6aede7f7493dd60fdd6aec84"
+        },
+        {
+          "id": "6ae36cee900903a740f5b961",
+          "imageUrl": "/files/documents/6a5f4f8883a7b9f6210b257c.png",
+          "unavailableImageUrl": "/files/documents/6a5f4f836a6a362af303acaf.png",
+          "itemId": "6aede7f80d6d8715ffecbd7d"
+        },
+        {
+          "id": "6ae36cee900903a740f5b962",
+          "imageUrl": "/files/documents/6a5f4f1e1aa62b661c025707.png",
+          "unavailableImageUrl": "/files/documents/6a5f4f0fe8ab40ef3d0ba7fb.png",
+          "itemId": "6aede7f95a386fe500765966"
+        },
+        {
+          "id": "6ae36cee900903a740f5b963",
+          "imageUrl": "/files/documents/6a5f4f2e6a6a362af303acac.png",
+          "unavailableImageUrl": "/files/documents/6a5f4f294e7788903c0b013e.png",
+          "itemId": "6aede7fa93dc8cb89cdfb5df"
+        }
+      ],
+      "documentLimits": {
+        "resetHours": 23,
+        "limitsByGameMode": [
+          {
+            "gameMode": "regular",
+            "totalLimit": 10
+          },
+          {
+            "gameMode": "pve",
+            "totalLimit": 10
+          },
+          {
+            "gameMode": "pvp-season",
+            "totalLimit": 25
+          }
+        ]
+      }
+    }
+  ]
+}

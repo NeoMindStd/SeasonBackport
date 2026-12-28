@@ -1,0 +1,45 @@
+{
+  "loyaltyLevels": {
+    "0": {
+      "buy_price_coef": 56
+    },
+    "1": {
+      "buy_price_coef": 54
+    },
+    "2": {
+      "buy_price_coef": 52
+    },
+    "3": {
+      "buy_price_coef": 50
+    }
+  },
+  "items_buy": {
+    "id_list": [
+      "6b107659bb418733390b35a5"
+    ],
+    "category": [
+      "57864c8c245977548867e7f1",
+      "57864c322459775490116fbf"
+    ]
+  },
+  "items_buy_prohibited": {
+    "id_list": [
+      "6b1ee1fec5f32a044908fe95",
+      "6b1eecc5891b90f78e02ba69",
+      "6b256de4f6f3c604c6088dcf",
+      "6b20005ec865c046c9fc8c92"
+    ]
+  },
+  "items_sell": {
+    "1": {
+      "id_list": [
+        "57513fcc24597720a31c09a6"
+      ]
+    },
+    "3": {
+      "id_list": [
+        "5d02778e86f774203e7dedbe"
+      ]
+    }
+  }
+}

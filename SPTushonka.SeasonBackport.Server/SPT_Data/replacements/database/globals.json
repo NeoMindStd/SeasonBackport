@@ -1,0 +1,100 @@
+{
+  "ItemPresets": {
+    "657fa7c0e65c0122b70ffdb0": {
+      "_name": "Helmet Ops Core Fast XP Black Standart",
+      "_parent": "6b286ad479a4e6428501bd5c",
+      "_items": [
+        {
+          "_id": "6b286ad479a4e6428501bd5c",
+          "_tpl": "5a154d5cfcdbcb001a3b00da"
+        },
+        {
+          "_id": "6b286ad479a4e6428501bd5d",
+          "_tpl": "657f8ec5f4c82973640b234c",
+          "parentId": "6b286ad479a4e6428501bd5c",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286ad479a4e6428501bd5e",
+          "_tpl": "657f8f10f4c82973640b2350",
+          "parentId": "6b286ad479a4e6428501bd5c",
+          "slotId": "Helmet_back"
+        }
+      ]
+    },
+    "657fa7f1e9433140ad0baf9d": {
+      "_name": "Helmet Ops Core XP tan Standart",
+      "_parent": "6b286aa749edeb25100be31f",
+      "_items": [
+        {
+          "_id": "6b286aa749edeb25100be31f",
+          "_tpl": "5ac8d6885acfc400180ae7b0"
+        },
+        {
+          "_id": "6b286aa749edeb25100be320",
+          "_tpl": "657f8ec5f4c82973640b234c",
+          "parentId": "6b286aa749edeb25100be31f",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b286aa749edeb25100be321",
+          "_tpl": "657f8f10f4c82973640b2350",
+          "parentId": "6b286aa749edeb25100be31f",
+          "slotId": "Helmet_back"
+        }
+      ]
+    },
+    "6a858c8ef3f0b0c5e6002733": {
+      "_name": "DevTac Ronin Green Plastic standart",
+      "_parent": "6b1046b0ebd93428cc0842e5",
+      "_items": [
+        {
+          "_id": "6b1046b0ebd93428cc0842e5",
+          "_tpl": "6a8462325494d3719f000824"
+        },
+        {
+          "_id": "6b1046b0ebd93428cc0842e6",
+          "_tpl": "66bdc2ea8cbd597c9c2f9360",
+          "parentId": "6b1046b0ebd93428cc0842e5",
+          "slotId": "Helmet_top"
+        },
+        {
+          "_id": "6b1046b0ebd93428cc0842e7",
+          "_tpl": "66bdc2e25f17154509115d1e",
+          "parentId": "6b1046b0ebd93428cc0842e5",
+          "slotId": "Helmet_back"
+        },
+        {
+          "_id": "6b1046b0ebd93428cc0842e8",
+          "_tpl": "66bdc2d051aa8c345646d03f",
+          "parentId": "6b1046b0ebd93428cc0842e5",
+          "slotId": "helmet_eyes"
+        },
+        {
+          "_id": "6b1046b0ebd93428cc0842e9",
+          "_tpl": "66bdc2d9408f1e66eb4fd957",
+          "parentId": "6b1046b0ebd93428cc0842e5",
+          "slotId": "helmet_jaw"
+        },
+        {
+          "_id": "6b1046b0ebd93428cc0842ea",
+          "_tpl": "66bdc2c90b603c26902b2018",
+          "parentId": "6b1046b0ebd93428cc0842e5",
+          "slotId": "Helmet_ears"
+        },
+        {
+          "_id": "6b1046b0ebd93428cc0842eb",
+          "_tpl": "6a845cd5a5d91e080c06b6e1",
+          "parentId": "6b1046b0ebd93428cc0842e5",
+          "slotId": "mod_equipment_000"
+        },
+        {
+          "_id": "6b1046b0ebd93428cc0842ec",
+          "_tpl": "6a845d4013c5fb027c0768b2",
+          "parentId": "6b1046b0ebd93428cc0842e5",
+          "slotId": "mod_equipment_001"
+        }
+      ]
+    }
+  }
+}

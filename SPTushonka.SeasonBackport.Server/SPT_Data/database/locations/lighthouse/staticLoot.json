@@ -1,0 +1,974 @@
+{
+  "6b2115cec78c3dbfcb01e3ef": {
+    "itemcountDistribution": [
+      {
+        "count": 3,
+        "relativeProbability": 444
+      },
+      {
+        "count": 2,
+        "relativeProbability": 429
+      },
+      {
+        "count": 1,
+        "relativeProbability": 421
+      },
+      {
+        "count": 4,
+        "relativeProbability": 418
+      }
+    ],
+    "itemDistribution": [
+      {
+        "tpl": "573476d324597737da2adc13",
+        "relativeProbability": 104
+      },
+      {
+        "tpl": "5d1b3a5d86f774252167ba22",
+        "relativeProbability": 79
+      },
+      {
+        "tpl": "573476f124597737e04bf328",
+        "relativeProbability": 72
+      },
+      {
+        "tpl": "656df4fec921ad01000481a2",
+        "relativeProbability": 71
+      },
+      {
+        "tpl": "5c13cd2486f774072c757944",
+        "relativeProbability": 70
+      },
+      {
+        "tpl": "5df8a72c86f77412640e2e83",
+        "relativeProbability": 67
+      },
+      {
+        "tpl": "5734770f24597738025ee254",
+        "relativeProbability": 65
+      },
+      {
+        "tpl": "5c13cef886f774072e618e82",
+        "relativeProbability": 64
+      },
+      {
+        "tpl": "5751487e245977207e26a315",
+        "relativeProbability": 59
+      },
+      {
+        "tpl": "619cc01e0a7c3a1a2731940c",
+        "relativeProbability": 57
+      },
+      {
+        "tpl": "590c5d4b86f774784e1b9c45",
+        "relativeProbability": 56
+      },
+      {
+        "tpl": "5df8a6a186f77412640e2e80",
+        "relativeProbability": 55
+      },
+      {
+        "tpl": "5909e99886f7740c983b9984",
+        "relativeProbability": 53
+      },
+      {
+        "tpl": "57347c93245977448d35f6e3",
+        "relativeProbability": 53
+      },
+      {
+        "tpl": "57347d692459774491567cf1",
+        "relativeProbability": 48
+      },
+      {
+        "tpl": "590c311186f77424d1667482",
+        "relativeProbability": 47
+      },
+      {
+        "tpl": "544fb6cc4bdc2d34748b456e",
+        "relativeProbability": 46
+      },
+      {
+        "tpl": "57505f6224597709a92585a9",
+        "relativeProbability": 46
+      },
+      {
+        "tpl": "57347d8724597744596b4e76",
+        "relativeProbability": 46
+      },
+      {
+        "tpl": "5d1b3f2d86f774253763b735",
+        "relativeProbability": 46
+      },
+      {
+        "tpl": "57347d7224597744596b4e72",
+        "relativeProbability": 45
+      },
+      {
+        "tpl": "57347d90245977448f7b7f65",
+        "relativeProbability": 44
+      },
+      {
+        "tpl": "57347da92459774491567cf5",
+        "relativeProbability": 43
+      },
+      {
+        "tpl": "62a0a098de7ac8199358053b",
+        "relativeProbability": 43
+      },
+      {
+        "tpl": "5df8a77486f77412672a1e3f",
+        "relativeProbability": 41
+      },
+      {
+        "tpl": "69774bb0a247161ff1068335",
+        "relativeProbability": 41
+      },
+      {
+        "tpl": "590c2c9c86f774245b1f03f2",
+        "relativeProbability": 40
+      },
+      {
+        "tpl": "59e3577886f774176a362503",
+        "relativeProbability": 36
+      },
+      {
+        "tpl": "5aa2a7e8e5b5b00016327c16",
+        "relativeProbability": 36
+      },
+      {
+        "tpl": "572b7fa124597762b472f9d2",
+        "relativeProbability": 36
+      },
+      {
+        "tpl": "5bc9be8fd4351e00334cae6e",
+        "relativeProbability": 35
+      },
+      {
+        "tpl": "62a0a043cf4a99369e2624a5",
+        "relativeProbability": 35
+      },
+      {
+        "tpl": "57347d3d245977448f7b7f61",
+        "relativeProbability": 34
+      },
+      {
+        "tpl": "572b7d8524597762b472f9d1",
+        "relativeProbability": 34
+      },
+      {
+        "tpl": "66b5f693acff495a294927e3",
+        "relativeProbability": 33
+      },
+      {
+        "tpl": "5b4335ba86f7744d2837a264",
+        "relativeProbability": 32
+      },
+      {
+        "tpl": "590c5f0d86f77413997acfab",
+        "relativeProbability": 32
+      },
+      {
+        "tpl": "57347d9c245977448b40fa85",
+        "relativeProbability": 32
+      },
+      {
+        "tpl": "5448ff904bdc2d6f028b456e",
+        "relativeProbability": 32
+      },
+      {
+        "tpl": "67586b7e49c2fa592e0d8ed9",
+        "relativeProbability": 32
+      },
+      {
+        "tpl": "590c645c86f77412b01304d9",
+        "relativeProbability": 31
+      },
+      {
+        "tpl": "5aa2ba46e5b5b000137b758d",
+        "relativeProbability": 31
+      },
+      {
+        "tpl": "590c2e1186f77425357b6124",
+        "relativeProbability": 31
+      },
+      {
+        "tpl": "572b7f1624597762ae139822",
+        "relativeProbability": 30
+      },
+      {
+        "tpl": "5d1c819a86f774771b0acd6c",
+        "relativeProbability": 30
+      },
+      {
+        "tpl": "56742c324bdc2d150f8b456d",
+        "relativeProbability": 29
+      },
+      {
+        "tpl": "5aa2ba71e5b5b000137b758f",
+        "relativeProbability": 29
+      },
+      {
+        "tpl": "5af0484c86f7740f02001f7f",
+        "relativeProbability": 29
+      },
+      {
+        "tpl": "5645bcc04bdc2d363b8b4572",
+        "relativeProbability": 28
+      },
+      {
+        "tpl": "5aa2b87de5b5b00016327c25",
+        "relativeProbability": 28
+      },
+      {
+        "tpl": "5c12688486f77426843c7d32",
+        "relativeProbability": 27
+      },
+      {
+        "tpl": "65815f0e647e3d7246384e14",
+        "relativeProbability": 27
+      },
+      {
+        "tpl": "590c651286f7741e566b6461",
+        "relativeProbability": 27
+      },
+      {
+        "tpl": "66b5f68de98be930d701c00e",
+        "relativeProbability": 26
+      },
+      {
+        "tpl": "59e7708286f7742cbd762753",
+        "relativeProbability": 25
+      },
+      {
+        "tpl": "5b43271c5acfc432ff4dce65",
+        "relativeProbability": 25
+      },
+      {
+        "tpl": "59e770f986f7742cbe3164ef",
+        "relativeProbability": 24
+      },
+      {
+        "tpl": "57347d5f245977448b40fa81",
+        "relativeProbability": 24
+      },
+      {
+        "tpl": "573474f924597738002c6174",
+        "relativeProbability": 24
+      },
+      {
+        "tpl": "5e54f6af86f7742199090bf3",
+        "relativeProbability": 24
+      },
+      {
+        "tpl": "5a43957686f7742a2c2f11b0",
+        "relativeProbability": 24
+      },
+      {
+        "tpl": "5c165d832e2216398b5a7e36",
+        "relativeProbability": 23
+      },
+      {
+        "tpl": "5b4327aa5acfc400175496e0",
+        "relativeProbability": 23
+      },
+      {
+        "tpl": "590c621186f774138d11ea29",
+        "relativeProbability": 23
+      },
+      {
+        "tpl": "5b432b965acfc47a8774094e",
+        "relativeProbability": 23
+      },
+      {
+        "tpl": "573478bc24597738002c6175",
+        "relativeProbability": 22
+      },
+      {
+        "tpl": "5a16bb52fcdbcb001a3b00dc",
+        "relativeProbability": 22
+      },
+      {
+        "tpl": "5673de654bdc2d180f8b456d",
+        "relativeProbability": 21
+      },
+      {
+        "tpl": "5e4d34ca86f774264f758330",
+        "relativeProbability": 21
+      },
+      {
+        "tpl": "69c163b17c7040819b086502",
+        "relativeProbability": 21
+      },
+      {
+        "tpl": "590c2b4386f77425357b6123",
+        "relativeProbability": 21
+      },
+      {
+        "tpl": "5aa2b89be5b5b0001569311f",
+        "relativeProbability": 21
+      },
+      {
+        "tpl": "5aa2ba19e5b5b00014028f4e",
+        "relativeProbability": 20
+      },
+      {
+        "tpl": "557ff21e4bdc2d89578b4586",
+        "relativeProbability": 20
+      },
+      {
+        "tpl": "5ab8f20c86f7745cdb629fb2",
+        "relativeProbability": 20
+      },
+      {
+        "tpl": "5b40e61f5acfc4001a599bec",
+        "relativeProbability": 19
+      },
+      {
+        "tpl": "5b4326435acfc433000ed01d",
+        "relativeProbability": 19
+      },
+      {
+        "tpl": "6937f02dfd6488bb27024839",
+        "relativeProbability": 19
+      },
+      {
+        "tpl": "5d4041f086f7743cac3f22a7",
+        "relativeProbability": 19
+      },
+      {
+        "tpl": "5b4325355acfc40019478126",
+        "relativeProbability": 19
+      },
+      {
+        "tpl": "5bc9c29cd4351e003562b8a3",
+        "relativeProbability": 19
+      },
+      {
+        "tpl": "60361a7497633951dc245eb4",
+        "relativeProbability": 18
+      },
+      {
+        "tpl": "6389c6c7dbfd5e4b95197e68",
+        "relativeProbability": 18
+      },
+      {
+        "tpl": "6a5615d8a166c11ce900e1a6",
+        "relativeProbability": 18
+      },
+      {
+        "tpl": "60363c0c92ec1c31037959f5",
+        "relativeProbability": 17
+      },
+      {
+        "tpl": "675ac888803644528007b3f6",
+        "relativeProbability": 17
+      },
+      {
+        "tpl": "590c639286f774151567fa95",
+        "relativeProbability": 17
+      },
+      {
+        "tpl": "6033fa48ffd42c541047f728",
+        "relativeProbability": 17
+      },
+      {
+        "tpl": "5734773724597737fd047c14",
+        "relativeProbability": 17
+      },
+      {
+        "tpl": "6937ed118715e9fd1b0f286d",
+        "relativeProbability": 17
+      },
+      {
+        "tpl": "60b52e5bc7d8103275739d67",
+        "relativeProbability": 16
+      },
+      {
+        "tpl": "590c2d8786f774245b1f03f3",
+        "relativeProbability": 16
+      },
+      {
+        "tpl": "5b432b2f5acfc4771e1c6622",
+        "relativeProbability": 16
+      },
+      {
+        "tpl": "572b7fa524597762b747ce82",
+        "relativeProbability": 16
+      },
+      {
+        "tpl": "61c18db6dfd64163ea78fbb4",
+        "relativeProbability": 16
+      },
+      {
+        "tpl": "5f60e7788adaa7100c3adb49",
+        "relativeProbability": 16
+      },
+      {
+        "tpl": "5d6d2ef3a4b93618084f58bd",
+        "relativeProbability": 16
+      },
+      {
+        "tpl": "6a8316e7608278aaac018b5b",
+        "relativeProbability": 16
+      },
+      {
+        "tpl": "5d1b317c86f7742523398392",
+        "relativeProbability": 15
+      },
+      {
+        "tpl": "5a43943586f77416ad2f06e2",
+        "relativeProbability": 15
+      },
+      {
+        "tpl": "5b432be65acfc433000ed01f",
+        "relativeProbability": 15
+      },
+      {
+        "tpl": "60b0f7057897d47c5b04ab94",
+        "relativeProbability": 15
+      },
+      {
+        "tpl": "5d1b31ce86f7742523398394",
+        "relativeProbability": 15
+      },
+      {
+        "tpl": "5d5fca1ea4b93635fd598c07",
+        "relativeProbability": 15
+      },
+      {
+        "tpl": "6afc4f9065e3a0910e0a0442",
+        "relativeProbability": 15
+      },
+      {
+        "tpl": "5aa2b8d7e5b5b00014028f4a",
+        "relativeProbability": 14
+      },
+      {
+        "tpl": "5d40419286f774318526545f",
+        "relativeProbability": 14
+      },
+      {
+        "tpl": "5d6d2e22a4b9361bd5780d05",
+        "relativeProbability": 14
+      },
+      {
+        "tpl": "59e3647686f774176a362507",
+        "relativeProbability": 14
+      },
+      {
+        "tpl": "59e770b986f7742cbd762754",
+        "relativeProbability": 14
+      },
+      {
+        "tpl": "61c18d83b00456371a66814b",
+        "relativeProbability": 14
+      },
+      {
+        "tpl": "60361b0b5a45383c122086a1",
+        "relativeProbability": 14
+      },
+      {
+        "tpl": "5aa2b986e5b5b00014028f4c",
+        "relativeProbability": 13
+      },
+      {
+        "tpl": "60361b5a9a15b10d96792291",
+        "relativeProbability": 13
+      },
+      {
+        "tpl": "5ab8f4ff86f77431c60d91ba",
+        "relativeProbability": 13
+      },
+      {
+        "tpl": "603409c80ca681766b6a0fb2",
+        "relativeProbability": 13
+      },
+      {
+        "tpl": "62a09cb7a04c0c5c6e0a84f8",
+        "relativeProbability": 13
+      },
+      {
+        "tpl": "5c1a1cc52e221602b3136e3d",
+        "relativeProbability": 13
+      },
+      {
+        "tpl": "59e7715586f7742ee5789605",
+        "relativeProbability": 13
+      },
+      {
+        "tpl": "59e3639286f7741777737013",
+        "relativeProbability": 13
+      },
+      {
+        "tpl": "5bd071d786f7747e707b93a3",
+        "relativeProbability": 12
+      },
+      {
+        "tpl": "5bc9bc53d4351e00367fbcee",
+        "relativeProbability": 12
+      },
+      {
+        "tpl": "5d40425986f7743185265461",
+        "relativeProbability": 12
+      },
+      {
+        "tpl": "5bc9b156d4351e00367fbce9",
+        "relativeProbability": 12
+      },
+      {
+        "tpl": "66b5f6985891c84aab75ca76",
+        "relativeProbability": 12
+      },
+      {
+        "tpl": "66b5f6a28ca68c6461709ed8",
+        "relativeProbability": 12
+      },
+      {
+        "tpl": "5d96141523f0ea1b7f2aacab",
+        "relativeProbability": 12
+      },
+      {
+        "tpl": "5e54f76986f7740366043752",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "5e54f62086f774219b0f1937",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "590c37d286f77443be3d7827",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "59e3658a86f7741776641ac4",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "66b5f69ea7f72d197e70bcdb",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "5f745ee30acaeb0d490d8c5b",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "61bf83814088ec1a363d7097",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "66b37f114410565a8f6789e2",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "5bd06f5d86f77427101ad47c",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "60391afc25aff57af81f7085",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "5d235a5986f77443f6329bc6",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "6040de02647ad86262233012",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "5b4329075acfc400153b78ff",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "62a0a0bb621468534a797ad5",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "62a09dd4621468534a797ac7",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "5b432c305acfc40019478128",
+        "relativeProbability": 11
+      },
+      {
+        "tpl": "62a09e73af34e73a266d932a",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "6a8316cb0ccd0eb28d02f264",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "619cbfeb6b8a1b37a54eebfa",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "6937edb912d456a817083e82",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "62a08f4c4f842e1bd12d9d62",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "62a0a16d0b9d3c46de5b6e97",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "5c0d32fcd174af02a1659c75",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "6a4ce086b5644e9f0a08d08a",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "619cbfccbedcde2f5b3f7bdd",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "603619720ca681766b6a0fc4",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "5bd0716d86f774171822ef4b",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "5b432b6c5acfc4001a599bf0",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "5fd8d28367cb5e077335170f",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "69f9d547b98cc4120608692a",
+        "relativeProbability": 10
+      },
+      {
+        "tpl": "5d63d33b86f7746ea9275524",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "62a09ec84f842e1bd12da3f2",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "590c392f86f77444754deb29",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "59faf7ca86f7740dbe19f6c2",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "590de71386f774347051a052",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "5e54f79686f7744022011103",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "5ab8f85d86f7745cd93a1cf5",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "5ab8f39486f7745cd93a1cca",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "603618feffd42c541047f771",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "5b432f3d5acfc4704b4a1dfb",
+        "relativeProbability": 9
+      },
+      {
+        "tpl": "5f60e6403b85f6263c14558c",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "5bd073a586f7747e6f135799",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "62a091170b9d3c46de5b6cf2",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "5c066ef40db834001966a595",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "5b40e5e25acfc4001a599bea",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "5aa2b9aee5b5b00015693121",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "5c12613b86f7743bbe2c3f76",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "5af04b6486f774195a3ebb49",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "590de7e986f7741b096e5f32",
+        "relativeProbability": 8
+      },
+      {
+        "tpl": "618aef6d0a5a59657e5f55ee",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "5d4042a986f7743185265463",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "62a0a124de7ac81993580542",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "69f9d60b5de6674f08060f2a",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "5bc9c049d4351e44f824d360",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "62a09e08de7ac81993580532",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "5bc9c377d4351e3bac12251b",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "62a09cfe4f842e1bd12da3e4",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "66b37ea4c5d72b0277488439",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "5bc9b9ecd4351e3bac122519",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "5f60cd6cf2bcbb675b00dac6",
+        "relativeProbability": 7
+      },
+      {
+        "tpl": "5aa2b9ede5b5b000137b758b",
+        "relativeProbability": 6
+      },
+      {
+        "tpl": "5bc9bdb8d4351e003562b8a1",
+        "relativeProbability": 6
+      },
+      {
+        "tpl": "61bf7c024770ee6f9c6b8b53",
+        "relativeProbability": 6
+      },
+      {
+        "tpl": "5aa2b923e5b5b000137b7589",
+        "relativeProbability": 6
+      },
+      {
+        "tpl": "66b37eb4acff495a29492407",
+        "relativeProbability": 6
+      },
+      {
+        "tpl": "62a09e974f842e1bd12da3f0",
+        "relativeProbability": 6
+      },
+      {
+        "tpl": "62a61c988ec41a51b34758d5",
+        "relativeProbability": 6
+      },
+      {
+        "tpl": "5a16b9fffcdbcb0176308b34",
+        "relativeProbability": 6
+      },
+      {
+        "tpl": "635a758bfefc88a93f021b8a",
+        "relativeProbability": 5
+      },
+      {
+        "tpl": "628e4e576d783146b124c64d",
+        "relativeProbability": 5
+      },
+      {
+        "tpl": "60bf74184a63fc79b60c57f6",
+        "relativeProbability": 5
+      },
+      {
+        "tpl": "6571bde39837cc51b800c212",
+        "relativeProbability": 5
+      },
+      {
+        "tpl": "5c1a1e3f2e221602b66cc4c2",
+        "relativeProbability": 5
+      },
+      {
+        "tpl": "5f60e784f2bcbb675b00dac7",
+        "relativeProbability": 5
+      },
+      {
+        "tpl": "69398e94ca94fd2877039504",
+        "relativeProbability": 5
+      },
+      {
+        "tpl": "60b0f988c4449e4cb624c1da",
+        "relativeProbability": 4
+      },
+      {
+        "tpl": "5734758f24597738025ee253",
+        "relativeProbability": 4
+      },
+      {
+        "tpl": "6176a48d732a664031271438",
+        "relativeProbability": 3
+      },
+      {
+        "tpl": "62a09e410b9d3c46de5b6e78",
+        "relativeProbability": 3
+      },
+      {
+        "tpl": "6a3532423ec9d7082a05d430",
+        "relativeProbability": 3
+      },
+      {
+        "tpl": "5c1267ee86f77416ec610f72",
+        "relativeProbability": 3
+      },
+      {
+        "tpl": "5bd073c986f7747f627e796c",
+        "relativeProbability": 2
+      },
+      {
+        "tpl": "68f26124b84c6e1f8a09cfff",
+        "relativeProbability": 2
+      },
+      {
+        "tpl": "6a35322b81d315afe1018ef3",
+        "relativeProbability": 2
+      },
+      {
+        "tpl": "68f25faa22c8979ee308f4da",
+        "relativeProbability": 2
+      },
+      {
+        "tpl": "5bc9b720d4351e450201234b",
+        "relativeProbability": 2
+      },
+      {
+        "tpl": "657089638db3adca1009f4ca",
+        "relativeProbability": 2
+      },
+      {
+        "tpl": "655c663a6689c676ce57af85",
+        "relativeProbability": 2
+      },
+      {
+        "tpl": "655c673673a43e23e857aebd",
+        "relativeProbability": 1
+      },
+      {
+        "tpl": "6176a40f0b8c0312ac75a3d3",
+        "relativeProbability": 1
+      },
+      {
+        "tpl": "59faff1d86f7746c51718c9c",
+        "relativeProbability": 1
+      },
+      {
+        "tpl": "6ad9cf0b5394c084310cac90",
+        "relativeProbability": 1
+      },
+      {
+        "tpl": "5f9949d869e2777a0e779ba5",
+        "relativeProbability": 1
+      },
+      {
+        "tpl": "655c67782a1356436041c9c5",
+        "relativeProbability": 1
+      },
+      {
+        "tpl": "6389c8fb46b54c634724d847",
+        "relativeProbability": 1
+      },
+      {
+        "tpl": "6570aead4d84f81fd002a033",
+        "relativeProbability": 1
+      }
+    ]
+  },
+  "6b211a3f5ae9fca8fd03d5bc": {
+    "itemcountDistribution": [
+      {
+        "count": 1,
+        "relativeProbability": 868
+      },
+      {
+        "count": 2,
+        "relativeProbability": 844
+      }
+    ],
+    "itemDistribution": [
+      {
+        "tpl": "5c06782b86f77426df5407d2",
+        "relativeProbability": 417
+      },
+      {
+        "tpl": "5c06779c86f77426e00dd782",
+        "relativeProbability": 356
+      },
+      {
+        "tpl": "5734779624597737e04bf329",
+        "relativeProbability": 341
+      },
+      {
+        "tpl": "5734781f24597737e04bf32a",
+        "relativeProbability": 281
+      },
+      {
+        "tpl": "590a386e86f77429692b27ab",
+        "relativeProbability": 262
+      },
+      {
+        "tpl": "59e36c6f86f774176c10a2a7",
+        "relativeProbability": 220
+      },
+      {
+        "tpl": "590a3b0486f7743954552bdb",
+        "relativeProbability": 185
+      },
+      {
+        "tpl": "573477e124597737dd42e191",
+        "relativeProbability": 160
+      },
+      {
+        "tpl": "57347c2e24597744902c94a1",
+        "relativeProbability": 129
+      },
+      {
+        "tpl": "57347baf24597738002c6178",
+        "relativeProbability": 128
+      },
+      {
+        "tpl": "6389c70ca33d8c4cdf4932c6",
+        "relativeProbability": 77
+      }
+    ]
+  }
+}

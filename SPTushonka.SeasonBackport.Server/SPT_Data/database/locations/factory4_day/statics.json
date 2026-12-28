@@ -1,0 +1,26 @@
+{
+  "containersGroups": {},
+  "containers": {
+    "container_EmptyScene_00000": {
+      "groupId": "bad_sportN1_2_factory"
+    },
+    "container_Factory_Rework_DesignStuff_00149": {
+      "groupId": "bad_sportN1_2_factory"
+    },
+    "container_Factory_Rework_DesignStuff_00150": {
+      "groupId": "bad_sportN1_2_factory"
+    },
+    "container_Factory_Rework_DesignStuff_00151": {
+      "groupId": "bad_sportN1_2_factory"
+    },
+    "container_Factory_Rework_DesignStuff_00152": {
+      "groupId": "bad_sportN1_2_factory"
+    },
+    "container_Factory_Rework_Laboratory_00000": {
+      "groupId": ""
+    },
+    "container_Factory_Rework_Laboratory_00001": {
+      "groupId": ""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "inventory": {
+    "Ammo": {
+      "Caliber57x28": {
+        "6b1fb529d53f2e7531055d06": 145,
+        "5cc80f8fe4a949033b0224a2": 145
+      }
+    },
+    "items": {
+      "SecuredContainer": {
+        "6b1fb529d53f2e7531055d06": 2900,
+        "5cc80f8fe4a949033b0224a2": 2900
+      }
+    }
+  }
+}

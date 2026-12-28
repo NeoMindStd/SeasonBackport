@@ -1,0 +1,1165 @@
+{
+  "containersGroups": {
+    "eol_lootable_helix_group1": {
+      "minContainers": 10,
+      "maxContainers": 19
+    },
+    "eol_lootable_med_group1": {
+      "minContainers": 12,
+      "maxContainers": 21
+    },
+    "eol_lootable_living_group1": {
+      "minContainers": 7,
+      "maxContainers": 13
+    },
+    "eol_lootable_depot_group1": {
+      "minContainers": 10,
+      "maxContainers": 15
+    },
+    "eol_lootable_terr_group1": {
+      "minContainers": 27,
+      "maxContainers": 38
+    },
+    "eol_lootable_group2": {
+      "minContainers": 13,
+      "maxContainers": 24
+    },
+    "eol_lootable_group1": {
+      "minContainers": 4,
+      "maxContainers": 7
+    }
+  },
+  "containers": {
+    "container_EOL_Medical_floor_00000": {
+      "groupId": ""
+    },
+    "container_EOL_Terragroup_Floor_00000": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00012": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00009": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00010": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00012": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00011": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00033": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00019": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00020": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00018": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00017": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00015": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00014": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00012": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00013": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00022": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00008": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00007": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00005": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00006": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00046": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00047": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00045": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00044": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Petrov_Temp_00001": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00000": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00002": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00003": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00052": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "Lootable_00002": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00025": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00026": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00028": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00027": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00076": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00026": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00044": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00062": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00023": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00024": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00022": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00021": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00009": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00020": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_Themed Palette_00000": {
+      "groupId": ""
+    },
+    "container_Laboratory_DesignStuff_00121": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_Laboratory_DesignStuff_00122": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_Laboratory_DesignStuff_00124": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_Laboratory_DesignStuff_00123": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00046": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00004": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00003": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00001": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00002": {
+      "groupId": ""
+    },
+    "Lootable_00001": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Scripts_00011": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00010": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00008": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00009": {
+      "groupId": ""
+    },
+    "Lootable_00007": {
+      "groupId": "eol_lootable_group2"
+    },
+    "Lootable_00008": {
+      "groupId": "eol_lootable_group2"
+    },
+    "Lootable_00006": {
+      "groupId": "eol_lootable_group2"
+    },
+    "Lootable_00005": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Safonov_Temp_00031": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00032": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00030": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00029": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00055": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_Factory_Eugene_Temp_00002": {
+      "groupId": "eol_lootable_group2"
+    },
+    "Lootable_00009": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00040": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00041": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00043": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00042": {
+      "groupId": ""
+    },
+    "Lootable_00000": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00013": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00014": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00016": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00015": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00031": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00032": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00030": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00029": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00036": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EndOfLine_Albert_Temp_00000": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00018": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00080": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00107": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00035": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00054": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00037": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00077": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_Test_for_export_00000": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00008": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00025": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00021": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00070": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00024": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00074": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00104": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00064": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00165": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00123": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00048": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00019": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00056": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00095": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00174": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00003": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00063": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00041": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00110": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00097": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00101": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00164": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00094": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00083": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00170": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00140": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00043": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00202": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00193": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_Labyrinth_DesignMain_00012": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00013": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00079": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00190": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00029": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00005": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00191": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00195": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00092": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00052": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00016": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00205": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Petrov_Temp_00004": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00112": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00049": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00188": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00181": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00203": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00183": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00194": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00020": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_DesignStuff_00001": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00008": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00039": {
+      "groupId": ""
+    },
+    "container_Labyrinth_DesignMain_00000": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00182": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00186": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00124": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00198": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00187": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00017": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00168": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EndOfLine_Albert_Temp_00001": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00192": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00053": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00185": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_DesignStuff_00009": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Petrov_Temp_00006": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00091": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00035": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EOL_Loot_00199": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00102": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00116": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00034": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00033": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00027": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00015": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00189": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00006": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00106": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00011": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00141": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00200": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00000": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00201": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00010": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00197": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EOL_Loot_00068": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00196": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00038": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EOL_Loot_00184": {
+      "groupId": "eol_lootable_depot_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00012": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00042": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00031": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00021": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00073": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00204": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00027": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00032": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EOL_DesignStuff_00005": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00078": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00007": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00025": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "Lootable_00004": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00011": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00071": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00060": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "Lootable_00010": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00088": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00133": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00144": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00148": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00065": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00089": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00167": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00066": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00000": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EOL_Loot_00081": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00160": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "00012": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EOL_Loot_00135": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00090": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00136": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00149": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_DesignStuff_00030": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00014": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00014": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00031": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00143": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00159": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_DesignStuff_00023": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00007": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00002": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00006": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00128": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00082": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_Sandbox_Design_Stuff_00462": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00172": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00150": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00034": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00010": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00000": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00037": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00038": {
+      "groupId": ""
+    },
+    "container_EndOfLine_Safonov_Temp_00033": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00016": {
+      "groupId": ""
+    },
+    "container_EOL_Scripts_00017": {
+      "groupId": ""
+    },
+    "container_ProfileEditor_00001": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00004": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00005": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00096": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00111": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00108": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00103": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00109": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00045": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00115": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00028": {
+      "groupId": "eol_lootable_group2"
+    },
+    "n1": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00051": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00030": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00026": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Petrov_Temp_00023": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00049": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00130": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00152": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_DesignStuff_00039": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00036": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00037": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00038": {
+      "groupId": ""
+    },
+    "container_EmptyScene_00001": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00047": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00040": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00048": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00173": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00035": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00036": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00007": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00027": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_DesignStuff_00020": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00084": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00039": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00017": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00050": {
+      "groupId": ""
+    },
+    "container_Test_for_export_00001": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00018": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00016": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00057": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00019": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00016": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00067": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EndOfLine_Safonov_Temp_00051": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00022": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00038": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00008": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00021": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00013": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00061": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00028": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00105": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00072": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00058": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_DesignStuff_00015": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00075": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_DesignStuff_00024": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00023": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00069": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00034": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00017": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00113": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_DesignStuff_00002": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00010": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_DesignStuff_00011": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00127": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00169": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00018": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00142": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00156": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00022": {
+      "groupId": "eol_lootable_group2"
+    },
+    "Lootable_00003": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00131": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00138": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00114": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00024": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_DesignStuff_00029": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00126": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00013": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Underground_depot_01_00000": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00162": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00014": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_Factory_Rework_DesignStuff_00046": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00161": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_DesignStuff_00003": {
+      "groupId": "eol_lootable_group1"
+    },
+    "container_EOL_DesignStuff_00033": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00125": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00028": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00093": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_DesignStuff_00012": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00001": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00147": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00154": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00158": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_DesignStuff_00032": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00171": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EndOfLine_Petrov_Temp_00019": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00122": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00139": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_DesignStuff_00034": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00157": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00145": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00085": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_DesignStuff_00035": {
+      "groupId": ""
+    },
+    "container_EOL_Loot_00086": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00098": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00163": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00151": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00134": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00129": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00146": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00155": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00004": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00050": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00087": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00137": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00132": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_DesignStuff_00026": {
+      "groupId": "eol_lootable_living_group1"
+    },
+    "container_EOL_Loot_00100": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00166": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_Labyrinth_DesignStuff_00001": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EndOfLine_Safonov_Temp_00053": {
+      "groupId": "eol_lootable_group2"
+    },
+    "container_EOL_Loot_00099": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_Loot_00059": {
+      "groupId": "eol_lootable_terr_group1"
+    },
+    "container_EOL_Loot_00153": {
+      "groupId": "eol_lootable_helix_group1"
+    },
+    "container_EOL_Loot_00117": {
+      "groupId": "eol_lootable_med_group1"
+    },
+    "container_EOL_DesignStuff_00048": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00041": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00042": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00040": {
+      "groupId": ""
+    },
+    "container_EmptyScene_00000": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00046": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00043": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00044": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00045": {
+      "groupId": ""
+    },
+    "container_EOL_DesignStuff_00047": {
+      "groupId": ""
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "containersGroups": {
+    "LOOTABLE_(pvp/pve)": {
+      "minContainers": 19,
+      "maxContainers": 27
+    },
+    "PMC_SHOOTOUT_02": {
+      "minContainers": 0,
+      "maxContainers": 1
+    }
+  },
+  "containers": {
+    "container_2nd_Season_EvgeniySimonov_TMP_00000": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00001": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00002": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_NikitaEgorenkov_TMP_00003": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_main_00000": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_main_00001": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_main_00002": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_main_00003": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_main_00004": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_main_00005": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_2nd_Season_main_00006": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_EmptyScene_00001": {
+      "groupId": ""
+    },
+    "season_container_ProfileEditor_00001": {
+      "groupId": "PMC_SHOOTOUT_02"
+    },
+    "container_woods_design_stuff_00331": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00332": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00333": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00334": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00335": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00336": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00337": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00338": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00339": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00340": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00341": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00342": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00343": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00344": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00345": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00346": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00347": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00348": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00349": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00350": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00351": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00352": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00353": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00354": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00355": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00356": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00357": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00358": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00359": {
+      "groupId": "LOOTABLE_(pvp/pve)"
+    },
+    "container_woods_design_stuff_00361": {
+      "groupId": ""
+    },
+    "container_woods_design_stuff_00362": {
+      "groupId": ""
+    },
+    "container_woods_design_stuff_00363": {
+      "groupId": ""
+    }
+  }
+}

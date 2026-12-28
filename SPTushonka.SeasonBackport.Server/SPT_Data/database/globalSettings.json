@@ -1,0 +1,21 @@
+{
+  "Airdrop": {
+    "AllowedLocationIds": [],
+    "AutoDropEnabled": true,
+    "CooldownSeconds": 0,
+    "FlareEnabled": true,
+    "MinPlayers": 0
+  },
+  "ExtensionsSettings": {
+    "BatlePassesURLParts": [
+      {
+        "BattlePassID": "6a27da69f3610ccfe5e71ab5",
+        "URLPart": "?pageId=6a58a39c902e6f31dad7ae3f"
+      },
+      {
+        "BattlePassID": "6ae36cee900903a740f5b95b",
+        "URLPart": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "recipes": {
+    "5e0756095a20a05b76027357": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a6a186f77412640e2e80",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "67586c61a0c49554ed0bb4a8",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        }
+      ],
+      "productionTime": 2100.0,
+      "locked": true
+    },
+    "5e0755b97f8ea74cc332bf78": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a6a186f77412640e2e80",
+          "count": 3,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        },
+        {
+          "templateId": "5df8a77486f77412672a1e3f",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "67586c61a0c49554ed0bb4a8",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        }
+      ],
+      "productionTime": 3150.0,
+      "locked": true
+    },
+    "5fe338e364adb27bb90594be": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        },
+        {
+          "templateId": "5df8a77486f77412672a1e3f",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "6937ed118715e9fd1b0f286d",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        }
+      ],
+      "productionTime": 1100.0,
+      "locked": true
+    },
+    "61b9d9deef9a1b5d6a798986": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "6937ed118715e9fd1b0f286d",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        }
+      ],
+      "productionTime": 1900.0
+    },
+    "6589756f5c4f0642a502d54d": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a6a186f77412640e2e80",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a77486f77412672a1e3f",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "67586c61a0c49554ed0bb4a8",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        }
+      ],
+      "productionTime": 1150.0,
+      "locked": true
+    },
+    "658976555aa97f488d096ca7": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 3,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a77486f77412672a1e3f",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "67586c61a0c49554ed0bb4a8",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        }
+      ],
+      "productionTime": 2400.0,
+      "locked": true
+    },
+    "693addffbf53dfaae20dfde9": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a6a186f77412640e2e80",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        }
+      ],
+      "productionTime": 300.0
+    },
+    "5e0758f99694354c4d2bfd47": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a77486f77412672a1e3f",
+          "count": 3,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "67586c61a0c49554ed0bb4a8",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        }
+      ],
+      "productionTime": 2750.0,
+      "locked": true
+    },
+    "61b9da93e7304721fe66ab53": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a77486f77412672a1e3f",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        },
+        {
+          "templateId": "6937ed118715e9fd1b0f286d",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        }
+      ],
+      "productionTime": 2400.0,
+      "locked": true
+    },
+    "61b9da6a66f37641c8240014": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a6a186f77412640e2e80",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "6937ed118715e9fd1b0f286d",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        }
+      ],
+      "productionTime": 3400.0,
+      "locked": true
+    },
+    "5e0759e73c392e0367260488": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a72c86f77412640e2e83",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a6a186f77412640e2e80",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "67586c61a0c49554ed0bb4a8",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        }
+      ],
+      "productionTime": 1950.0,
+      "locked": true
+    },
+    "61b9da10695bdc188002db3a": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a6a186f77412640e2e80",
+          "count": 3,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "templateId": "5df8a77486f77412672a1e3f",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        }
+      ],
+      "productionTime": 2500.0,
+      "locked": true
+    },
+    "5fe3394e8a67d12f5f24c8e0": {
+      "requirements": [
+        {
+          "areaType": 21,
+          "requiredLevel": 1,
+          "type": "Area"
+        },
+        {
+          "templateId": "5df8a6a186f77412640e2e80",
+          "count": 2,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        },
+        {
+          "type": "QuestComplete"
+        },
+        {
+          "templateId": "6937ed118715e9fd1b0f286d",
+          "count": 1,
+          "isFunctional": false,
+          "isEncoded": false,
+          "isSpawnedInSession": false,
+          "type": "Item"
+        }
+      ],
+      "productionTime": 1400.0,
+      "locked": true
+    },
+    "61c4f862324588369162ac8c": {
+      "locked": true
+    },
+    "5fe337e6c646836c3b6fc985": {
+      "locked": true
+    },
+    "658975e25c4f0642a502d54e": {
+      "locked": true
+    },
+    "5e075ac73c392e0367260489": {
+      "locked": true
+    }
+  }
+}
