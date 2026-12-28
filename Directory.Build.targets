@@ -1,0 +1,16 @@
+<Project>
+    <Target Name="GenerateBuildInfo" BeforeTargets="BeforeCompile">
+        <PropertyGroup>
+            <BuildInfoFile>$(IntermediateOutputPath)BuildInfo.g.cs</BuildInfoFile>
+        </PropertyGroup>
+        <WriteLinesToFile
+            File="$(BuildInfoFile)"
+            Lines="namespace SPTushonka.SeasonBackport%3B;internal static class BuildInfo;{;public const string Version = &quot;$(Version)&quot;%3B;public const string SptVersion = &quot;$(SptVersion)&quot;%3B;}"
+            Overwrite="true"
+            WriteOnlyWhenDifferent="true"
+        />
+        <ItemGroup>
+            <Compile Include="$(BuildInfoFile)" />
+        </ItemGroup>
+    </Target>
+</Project>

@@ -15,7 +15,7 @@
       IncludeAssets="compile;analyzers"
       PrivateAssets="all"
     />
-    <PackageReference Include="SPTushonka.Modules" Version="5.0.1" IncludeAssets="compile" PrivateAssets="all" />
+    <PackageReference Include="SPTushonka.Modules" Version="$(SptVersion)" IncludeAssets="compile" PrivateAssets="all" />
   </ItemGroup>
   <ItemGroup>
     <None Remove="PluginFiles/**/*" />

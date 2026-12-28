@@ -15,7 +15,7 @@
       IncludeAssets="compile;analyzers"
       PrivateAssets="all"
     />
-    <PackageReference Include="SPTushonka.Modules" Version="5.0.1" IncludeAssets="compile" PrivateAssets="all" />
+    <PackageReference Include="SPTushonka.Modules" Version="$(SptVersion)" IncludeAssets="compile" PrivateAssets="all" />
     <ProjectReference Include="../SPTushonka.SeasonBackport.Client/SPTushonka.SeasonBackport.Client.csproj" Private="false" />
     <Reference Include="Fika.Core" HintPath="$(FikaCorePath)" Private="false" />
   </ItemGroup>

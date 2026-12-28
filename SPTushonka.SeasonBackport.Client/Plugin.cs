@@ -73,7 +73,7 @@ namespace SPTushonka.SeasonBackport;
 public class Plugin : BasePlugin
 {
     public const string Id = "com.sptushonka.seasonbackport.client";
-    public const string Version = "0.1.0";
+    public const string Version = BuildInfo.Version;
 
     public override void Load()
     {

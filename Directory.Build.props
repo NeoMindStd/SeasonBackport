@@ -1,0 +1,7 @@
+<Project>
+    <PropertyGroup>
+        <SptVersion>5.0.1</SptVersion>
+        <!-- Local default. CI sets it from the release tag -->
+        <Version>0.1.0</Version>
+    </PropertyGroup>
+</Project>

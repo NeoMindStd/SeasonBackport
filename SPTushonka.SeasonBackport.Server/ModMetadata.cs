@@ -10,8 +10,8 @@ public sealed class ModMetadata : IModMetadata
     public string Name { get; init; } = "SPTushonka Season Backport";
     public string Author { get; init; } = "ArchangelWTF";
     public List<string>? Contributors { get; init; }
-    public Version Version { get; init; } = new("0.1.0");
-    public Range SptVersion { get; init; } = new("~5.0.1");
+    public Version Version { get; init; } = new(BuildInfo.Version);
+    public Range SptVersion { get; init; } = new($"~{BuildInfo.SptVersion}");
     public bool HasPrepatcher { get; init; }
     public List<string>? Incompatibilities { get; init; }
     public Dictionary<string, Range>? ModDependencies { get; init; }
