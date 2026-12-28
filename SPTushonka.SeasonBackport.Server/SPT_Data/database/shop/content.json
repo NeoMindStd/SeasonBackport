@@ -169,6 +169,19 @@
       "parentId": null,
       "selectedIconUrl": "/files/shop/6a392ae0afc97cb59a0d5c4b.png",
       "soundTheme": null
+    },
+    {
+      "iconUrl": "/files/shop/EFT_ExpansionsHub_Navigation_Subcategory_Icon_BattlePassUntarControl_Idle.png",
+      "id": "6b2b7daf5c7bef0ab7587c0a",
+      "labels": [
+        "NEW"
+      ],
+      "nameKey": "menu.6b2b7daf5c7bef0ab7587c0a.name",
+      "order": 1,
+      "pageId": "6b2b7d8711f5afa06ec51faa",
+      "parentId": "6a63626830639f94292e2817",
+      "selectedIconUrl": "/files/shop/EFT_ExpansionsHub_Navigation_Subcategory_Icon_BattlePassUntarControl_Selected.png",
+      "soundTheme": null
     }
   ],
   "pages": [
@@ -632,6 +645,44 @@
       "id": "6b22b4e07c0db73b6d6d7799",
       "blocks": [
         {
+          "additionalSubtitleKey": "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel",
+          "aspectRatio": "2:1",
+          "countable": false,
+          "images": [
+            "/files/shop/USEC_WARRIOR_Bundle_510x1050.webp"
+          ],
+          "itemsCount": 2,
+          "nameKey": "bundle.6b22a5f4cb3d624a878485d4.name",
+          "offerId": "6b22a5f4cb3d624a878485d4",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/USEC_WARRIOR_Bundle_2130x1050.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6b22a5f4cb3d624a878485d4.subtitle",
+          "tags": [
+            "NEW"
+          ],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": ""
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        },
+        {
           "additionalSubtitleKey": "bundle.6b22ac9fb6e2a4bda7847b39.additionalSubtitle",
           "additionalSubtitleLabelKey": "bundle.6b22ac9fb6e2a4bda7847b39.additionalSubtitleLabel",
           "aspectRatio": "2:1",
@@ -653,6 +704,44 @@
             "EFT"
           ],
           "subtitleKey": "bundle.6b22ac9fb6e2a4bda7847b39.subtitle",
+          "tags": [
+            "NEW"
+          ],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": ""
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel",
+          "aspectRatio": "2:1",
+          "countable": false,
+          "images": [
+            "/files/shop/BEAR_WARRIOR_Bundle_510x1050.webp"
+          ],
+          "itemsCount": 2,
+          "nameKey": "bundle.6b22a8f51d2f749b18c4416a.name",
+          "offerId": "6b22a8f51d2f749b18c4416a",
+          "position": {
+            "x": 2,
+            "y": 0
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/BEAR_WARRIOR_Bundle_2130x1050.webp",
+          "scope": [
+            "ARENA",
+            "EFT"
+          ],
+          "subtitleKey": "bundle.6b22a8f51d2f749b18c4416a.subtitle",
           "tags": [
             "NEW"
           ],
@@ -2995,7 +3084,7 @@
           "offerId": "69c2548bd7a14394405fd605",
           "position": {
             "x": 1,
-            "y": 9
+            "y": 13
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c7f6ee72eb3f0d093f13.webp",
@@ -3031,7 +3120,7 @@
           "offerId": "69c2541ac4a68806b8e4bf28",
           "position": {
             "x": 1,
-            "y": 7
+            "y": 11
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c75c0bc40a22f30e0e01.webp",
@@ -3040,7 +3129,9 @@
             "ARENA"
           ],
           "subtitleKey": "offer.69c2541ac4a68806b8e4bf28.subtitle",
-          "tags": [],
+          "tags": [
+            "HOT"
+          ],
           "type": "OFFER",
           "widgetSettings": {
             "payPro": {
@@ -3067,7 +3158,7 @@
           "offerId": "69c4051e2b4f6bb24a1b3b6b",
           "position": {
             "x": 3,
-            "y": 9
+            "y": 13
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15bc378e6a1426b80644e6.webp",
@@ -3103,7 +3194,7 @@
           "offerId": "69c404016f75657a8bc0bf83",
           "position": {
             "x": 3,
-            "y": 7
+            "y": 11
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15bfdcde88c3270a013629.webp",
@@ -3112,7 +3203,9 @@
             "ARENA"
           ],
           "subtitleKey": "offer.69c404016f75657a8bc0bf83.subtitle",
-          "tags": [],
+          "tags": [
+            "HOT"
+          ],
           "type": "OFFER",
           "widgetSettings": {
             "payPro": {
@@ -3139,7 +3232,7 @@
           "offerId": "69c25544086a1b958b5794ed",
           "position": {
             "x": 0,
-            "y": 9
+            "y": 13
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c26712a8f302b60483d6.webp",
@@ -3175,7 +3268,7 @@
           "offerId": "69c2624d3d11477454c55ede",
           "position": {
             "x": 0,
-            "y": 8
+            "y": 12
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15bf02db1231cce803fd55.webp",
@@ -3211,7 +3304,7 @@
           "offerId": "69c4054f9fa30a824bc5e993",
           "position": {
             "x": 2,
-            "y": 9
+            "y": 13
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c06f12a8f302b60483d1.webp",
@@ -3247,7 +3340,7 @@
           "offerId": "69c405bd081e28a87ea91658",
           "position": {
             "x": 2,
-            "y": 8
+            "y": 12
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15bcc7df0b32c7d30022ac.webp",
@@ -3283,7 +3376,7 @@
           "offerId": "6a1c881d181291080a9ee938",
           "position": {
             "x": 1,
-            "y": 8
+            "y": 12
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a170d84525bed1943038f5f.webp",
@@ -3319,7 +3412,7 @@
           "offerId": "69c2537379cbeea931debce5",
           "position": {
             "x": 1,
-            "y": 6
+            "y": 10
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c3a912a8f302b60483d9.webp",
@@ -3328,7 +3421,9 @@
             "ARENA"
           ],
           "subtitleKey": "offer.69c2537379cbeea931debce5.subtitle",
-          "tags": [],
+          "tags": [
+            "HOT"
+          ],
           "type": "OFFER",
           "widgetSettings": {
             "payPro": {
@@ -3355,7 +3450,7 @@
           "offerId": "6a1c98c8d071efd187acbe8e",
           "position": {
             "x": 3,
-            "y": 8
+            "y": 12
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a171600ecfc8a64e508329f.webp",
@@ -3391,7 +3486,7 @@
           "offerId": "69c403a8ac98f91bd502a884",
           "position": {
             "x": 2,
-            "y": 6
+            "y": 10
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15b7bcdf0b32c7d30022a5.webp",
@@ -3400,7 +3495,9 @@
             "ARENA"
           ],
           "subtitleKey": "offer.69c403a8ac98f91bd502a884.subtitle",
-          "tags": [],
+          "tags": [
+            "HOT"
+          ],
           "type": "OFFER",
           "widgetSettings": {
             "payPro": {
@@ -3427,7 +3524,7 @@
           "offerId": "69c253c38e385e82a3a48be0",
           "position": {
             "x": 0,
-            "y": 6
+            "y": 10
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c58ddb1231cce803fd66.webp",
@@ -3436,7 +3533,9 @@
             "ARENA"
           ],
           "subtitleKey": "offer.69c253c38e385e82a3a48be0.subtitle",
-          "tags": [],
+          "tags": [
+            "HOT"
+          ],
           "type": "OFFER",
           "widgetSettings": {
             "payPro": {
@@ -3453,17 +3552,17 @@
         {
           "additionalSubtitleKey": "offer.69c255762549e4e06efd1e94.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c255762549e4e06efd1e94.additionalSubtitleLabel",
-          "aspectRatio": "1:1",
+          "aspectRatio": "2:2",
           "countable": false,
           "images": [
-            "/files/shop/69e8a6f95618408faa0a8077.webp"
+            "/files/shop/Pants_Urban-Responder_Bundle_1050x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c255762549e4e06efd1e94.name",
           "offerId": "69c255762549e4e06efd1e94",
           "position": {
             "x": 0,
-            "y": 5
+            "y": 8
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/69e8b04953d51ab54301c9ae.webp",
@@ -3499,7 +3598,7 @@
           "offerId": "69c403d5f86185a8c589ccb6",
           "position": {
             "x": 3,
-            "y": 6
+            "y": 10
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15bd45db1231cce803fd51.webp",
@@ -3508,7 +3607,9 @@
             "ARENA"
           ],
           "subtitleKey": "offer.69c403d5f86185a8c589ccb6.subtitle",
-          "tags": [],
+          "tags": [
+            "HOT"
+          ],
           "type": "OFFER",
           "widgetSettings": {
             "payPro": {
@@ -3525,17 +3626,17 @@
         {
           "additionalSubtitleKey": "offer.69c4058c4893c6d48fb4a09c.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c4058c4893c6d48fb4a09c.additionalSubtitleLabel",
-          "aspectRatio": "1:1",
+          "aspectRatio": "2:2",
           "countable": false,
           "images": [
-            "/files/shop/6a15b904cab5f5d8f2030253.webp"
+            "/files/shop/Pants_G99_Bundle_1050x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c4058c4893c6d48fb4a09c.name",
           "offerId": "69c4058c4893c6d48fb4a09c",
           "position": {
             "x": 2,
-            "y": 5
+            "y": 8
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15b8ffc4887b5f2f0b0fe0.webp",
@@ -3561,17 +3662,17 @@
         {
           "additionalSubtitleKey": "offer.69c4027c16fc6949595b2582.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c4027c16fc6949595b2582.additionalSubtitleLabel",
-          "aspectRatio": "1:1",
+          "aspectRatio": "2:1",
           "countable": false,
           "images": [
-            "/files/shop/6a15c4033053171d500820ef.webp"
+            "/files/shop/Pants_Defender-WG_Bundle_510x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c4027c16fc6949595b2582.name",
           "offerId": "69c4027c16fc6949595b2582",
           "position": {
             "x": 1,
-            "y": 5
+            "y": 6
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c410db1231cce803fd63.webp",
@@ -3597,17 +3698,17 @@
         {
           "additionalSubtitleKey": "offer.69c402dd09abf430375bb78b.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c402dd09abf430375bb78b.additionalSubtitleLabel",
-          "aspectRatio": "1:1",
+          "aspectRatio": "2:2",
           "countable": false,
           "images": [
-            "/files/shop/6a15c61012a8f302b60483de.webp"
+            "/files/shop/Pants_Special-Ops_Bundle_1050x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c402dd09abf430375bb78b.name",
           "offerId": "69c402dd09abf430375bb78b",
           "position": {
-            "x": 1,
-            "y": 3
+            "x": 0,
+            "y": 4
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c61aee72eb3f0d093f0f.webp",
@@ -3633,17 +3734,17 @@
         {
           "additionalSubtitleKey": "offer.69c405eb1a8b338cbcbef5b1.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c405eb1a8b338cbcbef5b1.additionalSubtitleLabel",
-          "aspectRatio": "1:1",
+          "aspectRatio": "2:1",
           "countable": false,
           "images": [
-            "/files/shop/6a15beb88f8a9121030e91d8.webp"
+            "/files/shop/Pants_URON-Coyote_Bundle_510x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c405eb1a8b338cbcbef5b1.name",
           "offerId": "69c405eb1a8b338cbcbef5b1",
           "position": {
             "x": 3,
-            "y": 5
+            "y": 6
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15beb4df0b32c7d30022b0.webp",
@@ -3669,17 +3770,17 @@
         {
           "additionalSubtitleKey": "offer.69c406155b82612e0c619413.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c406155b82612e0c619413.additionalSubtitleLabel",
-          "aspectRatio": "1:2",
+          "aspectRatio": "2:1",
           "countable": false,
           "images": [
-            "/files/shop/6a15ba7612a8f302b60483c6.webp"
+            "/files/shop/Pants_Nord_Bundle_510x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c406155b82612e0c619413.name",
           "offerId": "69c406155b82612e0c619413",
           "position": {
             "x": 2,
-            "y": 4
+            "y": 6
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15ba7612a8f302b60483c6.webp",
@@ -3705,17 +3806,17 @@
         {
           "additionalSubtitleKey": "offer.6a1c8768eb10ae958e056f50.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.6a1c8768eb10ae958e056f50.additionalSubtitleLabel",
-          "aspectRatio": "1:1",
+          "aspectRatio": "2:1",
           "countable": false,
           "images": [
-            "/files/shop/6a15c58a3053171d500820f2.webp"
+            "/files/shop/Pants_ScavTac_Bundle_510x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.6a1c8768eb10ae958e056f50.name",
           "offerId": "6a1c8768eb10ae958e056f50",
           "position": {
-            "x": 0,
-            "y": 3
+            "x": 1,
+            "y": 2
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c595cab5f5d8f203026d.webp",
@@ -3741,17 +3842,17 @@
         {
           "additionalSubtitleKey": "offer.69c402aabcc860aff10a802e.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c402aabcc860aff10a802e.additionalSubtitleLabel",
-          "aspectRatio": "1:2",
+          "aspectRatio": "2:1",
           "countable": false,
           "images": [
-            "/files/shop/6a15c2f50bc40a22f30e0df8.webp"
+            "/files/shop/Pants_Deadly-Frog_Bundle_510x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c402aabcc860aff10a802e.name",
           "offerId": "69c402aabcc860aff10a802e",
           "position": {
             "x": 0,
-            "y": 4
+            "y": 6
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15c2f50bc40a22f30e0df8.webp",
@@ -3777,17 +3878,17 @@
         {
           "additionalSubtitleKey": "offer.69c4063fa6c1b52abc5d5e5c.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c4063fa6c1b52abc5d5e5c.additionalSubtitleLabel",
-          "aspectRatio": "1:1",
+          "aspectRatio": "2:2",
           "countable": false,
           "images": [
-            "/files/shop/6a15b9c1ee72eb3f0d093ef5.webp"
+            "/files/shop/Pants_Instructor_Bundle_1050x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c4063fa6c1b52abc5d5e5c.name",
           "offerId": "69c4063fa6c1b52abc5d5e5c",
           "position": {
-            "x": 3,
-            "y": 3
+            "x": 2,
+            "y": 4
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15b9bd0bc40a22f30e0de4.webp",
@@ -3813,17 +3914,17 @@
         {
           "additionalSubtitleKey": "offer.6a1c980b5aa46dce19935303.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.6a1c980b5aa46dce19935303.additionalSubtitleLabel",
-          "aspectRatio": "1:1",
+          "aspectRatio": "2:1",
           "countable": false,
           "images": [
-            "/files/shop/6a15bde08f8a9121030e91d6.webp"
+            "/files/shop/Pants_Three-Stripes_Bundle_510x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.6a1c980b5aa46dce19935303.name",
           "offerId": "6a1c980b5aa46dce19935303",
           "position": {
-            "x": 2,
-            "y": 3
+            "x": 3,
+            "y": 2
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a15bddcdf0b32c7d30022ae.webp",
@@ -3849,10 +3950,10 @@
         {
           "additionalSubtitleKey": "offer.69c2545afb4c3b7b35c2da74.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c2545afb4c3b7b35c2da74.additionalSubtitleLabel",
-          "aspectRatio": "1:2",
+          "aspectRatio": "2:1",
           "countable": false,
           "images": [
-            "/files/shop/6a15c09d8e6a1426b80644f0.webp"
+            "/files/shop/Pants_DayOff_Bundle_510x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c2545afb4c3b7b35c2da74.name",
@@ -3885,10 +3986,10 @@
         {
           "additionalSubtitleKey": "offer.69c4042ca63a611ba16cf4fb.additionalSubtitle",
           "additionalSubtitleLabelKey": "offer.69c4042ca63a611ba16cf4fb.additionalSubtitleLabel",
-          "aspectRatio": "1:2",
+          "aspectRatio": "2:1",
           "countable": false,
           "images": [
-            "/files/shop/6a2abc956d28b2b3a90d4e40.webp"
+            "/files/shop/Pants_Vacation_Bundle_510x1050.webp"
           ],
           "itemsCount": 1,
           "nameKey": "offer.69c4042ca63a611ba16cf4fb.name",
@@ -3931,7 +4032,7 @@
           "offerId": "6a6342cb0c9b1cb867f470ac",
           "position": {
             "x": 0,
-            "y": 7
+            "y": 11
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a6334a07429ffaebc01efd0.webp",
@@ -3967,7 +4068,7 @@
           "offerId": "6a6343dc50aeb5ede6659f37",
           "position": {
             "x": 2,
-            "y": 7
+            "y": 11
           },
           "purchaseMethod": "INTERNAL_CURRENCY",
           "purchasePopupImage": "/files/shop/6a6333fdbfdc3ba598051288.webp",
@@ -4245,6 +4346,807 @@
           "widgetSettings": {
             "payPro": {
               "sku": ""
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "6a1dde16e396dff503d4b19a",
+      "blocks": [
+        {
+          "additionalSubtitleKey": "bundle.6a1dcf9d8054ba2c8b642262.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dcf9d8054ba2c8b642262.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a7575dcf6f9db8301581c.webp"
+          ],
+          "itemsCount": 4,
+          "nameKey": "bundle.6a1dcf9d8054ba2c8b642262.name",
+          "offerId": "6a1dcf9d8054ba2c8b642262",
+          "position": {
+            "x": 0,
+            "y": 2
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a7575dcf6f9db8301581c.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dcf9d8054ba2c8b642262.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd02efa41230fc44b4efa.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd02efa41230fc44b4efa.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a75ec04203036c90935a9.webp"
+          ],
+          "itemsCount": 4,
+          "nameKey": "bundle.6a1dd02efa41230fc44b4efa.name",
+          "offerId": "6a1dd02efa41230fc44b4efa",
+          "position": {
+            "x": 2,
+            "y": 2
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a75ec04203036c90935a9.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd02efa41230fc44b4efa.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dceb29cc7e8799658c88a.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dceb29cc7e8799658c88a.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a74923501e547ff053262.webp"
+          ],
+          "itemsCount": 3,
+          "nameKey": "bundle.6a1dceb29cc7e8799658c88a.name",
+          "offerId": "6a1dceb29cc7e8799658c88a",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a74923501e547ff053262.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dceb29cc7e8799658c88a.subtitle",
+          "tags": [
+            "HOT"
+          ],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dcf4c9948482439ee7261.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dcf4c9948482439ee7261.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a75130cb8fc841a0944d7.webp"
+          ],
+          "itemsCount": 3,
+          "nameKey": "bundle.6a1dcf4c9948482439ee7261.name",
+          "offerId": "6a1dcf4c9948482439ee7261",
+          "position": {
+            "x": 2,
+            "y": 0
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a75130cb8fc841a0944d7.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dcf4c9948482439ee7261.subtitle",
+          "tags": [
+            "HOT"
+          ],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd1b2e7706dcc5eb72546.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd1b2e7706dcc5eb72546.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2aaf2791cdfdc6b206ae26.webp"
+          ],
+          "itemsCount": 5,
+          "nameKey": "bundle.6a1dd1b2e7706dcc5eb72546.name",
+          "offerId": "6a1dd1b2e7706dcc5eb72546",
+          "position": {
+            "x": 0,
+            "y": 3
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2aaf2791cdfdc6b206ae26.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd1b2e7706dcc5eb72546.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd222cca8f7143c9d96ca.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd222cca8f7143c9d96ca.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a79994d8ef0b0f90b1185.webp"
+          ],
+          "itemsCount": 5,
+          "nameKey": "bundle.6a1dd222cca8f7143c9d96ca.name",
+          "offerId": "6a1dd222cca8f7143c9d96ca",
+          "position": {
+            "x": 2,
+            "y": 3
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a79994d8ef0b0f90b1185.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd222cca8f7143c9d96ca.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd0821a91858b80af3c5d.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd0821a91858b80af3c5d.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a764f12c21f6bfd0b5bc5.webp"
+          ],
+          "itemsCount": 5,
+          "nameKey": "bundle.6a1dd0821a91858b80af3c5d.name",
+          "offerId": "6a1dd0821a91858b80af3c5d",
+          "position": {
+            "x": 0,
+            "y": 4
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a764f12c21f6bfd0b5bc5.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd0821a91858b80af3c5d.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd14ae5ee456f39a8ba54.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd14ae5ee456f39a8ba54.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a76f604203036c90935ab.webp"
+          ],
+          "itemsCount": 5,
+          "nameKey": "bundle.6a1dd14ae5ee456f39a8ba54.name",
+          "offerId": "6a1dd14ae5ee456f39a8ba54",
+          "position": {
+            "x": 2,
+            "y": 4
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a76f604203036c90935ab.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd14ae5ee456f39a8ba54.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd38ee276748f37a63c0e.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd38ee276748f37a63c0e.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a8071886fbf3f660826d6.webp"
+          ],
+          "itemsCount": 3,
+          "nameKey": "bundle.6a1dd38ee276748f37a63c0e.name",
+          "offerId": "6a1dd38ee276748f37a63c0e",
+          "position": {
+            "x": 0,
+            "y": 5
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a8071886fbf3f660826d6.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd38ee276748f37a63c0e.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd6485c64a0544ef2eaf7.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd6485c64a0544ef2eaf7.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a80013501e547ff05326c.webp"
+          ],
+          "itemsCount": 3,
+          "nameKey": "bundle.6a1dd6485c64a0544ef2eaf7.name",
+          "offerId": "6a1dd6485c64a0544ef2eaf7",
+          "position": {
+            "x": 2,
+            "y": 5
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a80013501e547ff05326c.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd6485c64a0544ef2eaf7.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd2a1d79eea3afac2ee05.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd2a1d79eea3afac2ee05.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a7ac248e59c0e380d6ae7.webp"
+          ],
+          "itemsCount": 5,
+          "nameKey": "bundle.6a1dd2a1d79eea3afac2ee05.name",
+          "offerId": "6a1dd2a1d79eea3afac2ee05",
+          "position": {
+            "x": 0,
+            "y": 6
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a7ac248e59c0e380d6ae7.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd2a1d79eea3afac2ee05.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dd336bc8f1d72ef8b75ff.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dd336bc8f1d72ef8b75ff.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a7ee2886fbf3f660826d4.webp"
+          ],
+          "itemsCount": 5,
+          "nameKey": "bundle.6a1dd336bc8f1d72ef8b75ff.name",
+          "offerId": "6a1dd336bc8f1d72ef8b75ff",
+          "position": {
+            "x": 2,
+            "y": 6
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a7ee2886fbf3f660826d4.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dd336bc8f1d72ef8b75ff.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dc240ba88cb8e60097acc.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dc240ba88cb8e60097acc.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a815c886fbf3f660826d8.webp"
+          ],
+          "itemsCount": 13,
+          "nameKey": "bundle.6a1dc240ba88cb8e60097acc.name",
+          "offerId": "6a1dc240ba88cb8e60097acc",
+          "position": {
+            "x": 0,
+            "y": 7
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a815c886fbf3f660826d8.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dc240ba88cb8e60097acc.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dcc50dd87dd9c9ce36b54.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dcc50dd87dd9c9ce36b54.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2a80dd04203036c90935b5.webp"
+          ],
+          "itemsCount": 13,
+          "nameKey": "bundle.6a1dcc50dd87dd9c9ce36b54.name",
+          "offerId": "6a1dcc50dd87dd9c9ce36b54",
+          "position": {
+            "x": 2,
+            "y": 7
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2a80dd04203036c90935b5.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dcc50dd87dd9c9ce36b54.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6a1dcce9e38e8a06bec54415.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6a1dcce9e38e8a06bec54415.additionalSubtitleLabel",
+          "aspectRatio": "1:4",
+          "countable": false,
+          "images": [
+            "/files/shop/6a2ab2b412c21f6bfd0b5be2.webp"
+          ],
+          "itemsCount": 26,
+          "nameKey": "bundle.6a1dcce9e38e8a06bec54415.name",
+          "offerId": "6a1dcce9e38e8a06bec54415",
+          "position": {
+            "x": 0,
+            "y": 8
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6a2ab303886fbf3f660826ea.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6a1dcce9e38e8a06bec54415.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": null
+            },
+            "xsolla": {
+              "sku": null
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6ae07db7d4fbff8476ec54e3.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6ae07db7d4fbff8476ec54e3.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6ae1bf9a86e676a96d067b80.webp"
+          ],
+          "itemsCount": 3,
+          "nameKey": "bundle.6ae07db7d4fbff8476ec54e3.name",
+          "offerId": "6ae07db7d4fbff8476ec54e3",
+          "position": {
+            "x": 0,
+            "y": 1
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6ae1bf9a86e676a96d067b80.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6ae07db7d4fbff8476ec54e3.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": ""
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "bundle.6ae084065aa61a5c40884eb9.additionalSubtitle",
+          "additionalSubtitleLabelKey": "bundle.6ae084065aa61a5c40884eb9.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/6ae1bf5486e676a96d067b7f.webp"
+          ],
+          "itemsCount": 3,
+          "nameKey": "bundle.6ae084065aa61a5c40884eb9.name",
+          "offerId": "6ae084065aa61a5c40884eb9",
+          "position": {
+            "x": 2,
+            "y": 1
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/6ae1bf5486e676a96d067b7f.webp",
+          "scope": [
+            "EFT",
+            "ARENA"
+          ],
+          "subtitleKey": "bundle.6ae084065aa61a5c40884eb9.subtitle",
+          "tags": [],
+          "type": "BUNDLE",
+          "widgetSettings": {
+            "payPro": {
+              "sku": ""
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "6b2b7d8711f5afa06ec51faa",
+      "blocks": [
+        {
+          "additionalSubtitleKey": "offer.6a58a3615ab69ce9535dd036.additionalSubtitle",
+          "additionalSubtitleLabelKey": "offer.6a58a3615ab69ce9535dd036.additionalSubtitleLabel",
+          "aspectRatio": "1:4",
+          "countable": false,
+          "images": [
+            "/files/shop/DOCS_S1_500_2100x510.webp"
+          ],
+          "itemsCount": 1,
+          "nameKey": "offer.6a58a3615ab69ce9535dd036.name",
+          "offerId": "6a58a3615ab69ce9535dd036",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/DOCS_S1_500_2130x1050.webp",
+          "scope": [
+            "EFT"
+          ],
+          "subtitleKey": "offer.6a58a3615ab69ce9535dd036.subtitle",
+          "tags": [],
+          "type": "OFFER",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "offer.6a58a327e02e6e9eb0767df7.additionalSubtitle",
+          "additionalSubtitleLabelKey": "offer.6a58a327e02e6e9eb0767df7.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/DOCS_S1_250_1050x510.webp"
+          ],
+          "itemsCount": 1,
+          "nameKey": "offer.6a58a327e02e6e9eb0767df7.name",
+          "offerId": "6a58a327e02e6e9eb0767df7",
+          "position": {
+            "x": 0,
+            "y": 1
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/DOCS_S1_250_2130x1050.webp",
+          "scope": [
+            "EFT"
+          ],
+          "subtitleKey": "offer.6a58a327e02e6e9eb0767df7.subtitle",
+          "tags": [],
+          "type": "OFFER",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "offer.6a58a2d0429519fc74675ae4.additionalSubtitle",
+          "additionalSubtitleLabelKey": "offer.6a58a2d0429519fc74675ae4.additionalSubtitleLabel",
+          "aspectRatio": "1:2",
+          "countable": false,
+          "images": [
+            "/files/shop/DOCS_S1_75_1050x510.webp"
+          ],
+          "itemsCount": 1,
+          "nameKey": "offer.6a58a2d0429519fc74675ae4.name",
+          "offerId": "6a58a2d0429519fc74675ae4",
+          "position": {
+            "x": 2,
+            "y": 1
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/DOCS_S1_75_2130x1050.webp",
+          "scope": [
+            "EFT"
+          ],
+          "subtitleKey": "offer.6a58a2d0429519fc74675ae4.subtitle",
+          "tags": [],
+          "type": "OFFER",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "offer.6a58a242d3b182f1d025ab0c.additionalSubtitle",
+          "additionalSubtitleLabelKey": "offer.6a58a242d3b182f1d025ab0c.additionalSubtitleLabel",
+          "aspectRatio": "1:1",
+          "countable": false,
+          "images": [
+            "/files/shop/DOCS_S1_40_510x510.webp"
+          ],
+          "itemsCount": 1,
+          "nameKey": "offer.6a58a242d3b182f1d025ab0c.name",
+          "offerId": "6a58a242d3b182f1d025ab0c",
+          "position": {
+            "x": 0,
+            "y": 2
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/DOCS_S1_40_2130x1050.webp",
+          "scope": [
+            "EFT"
+          ],
+          "subtitleKey": "offer.6a58a242d3b182f1d025ab0c.subtitle",
+          "tags": [],
+          "type": "OFFER",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
+            },
+            "steam": {
+              "link": ""
+            },
+            "xsolla": {
+              "sku": ""
+            }
+          }
+        },
+        {
+          "additionalSubtitleKey": "offer.6a58a1a4e499e46c0ea3f150.additionalSubtitle",
+          "additionalSubtitleLabelKey": "offer.6a58a1a4e499e46c0ea3f150.additionalSubtitleLabel",
+          "aspectRatio": "1:1",
+          "countable": false,
+          "images": [
+            "/files/shop/DOCS_S1_20_510x510.webp"
+          ],
+          "itemsCount": 1,
+          "nameKey": "offer.6a58a1a4e499e46c0ea3f150.name",
+          "offerId": "6a58a1a4e499e46c0ea3f150",
+          "position": {
+            "x": 1,
+            "y": 2
+          },
+          "purchaseMethod": "INTERNAL_CURRENCY",
+          "purchasePopupImage": "/files/shop/DOCS_S1_20_2130x1050.webp",
+          "scope": [
+            "EFT"
+          ],
+          "subtitleKey": "offer.6a58a1a4e499e46c0ea3f150.subtitle",
+          "tags": [],
+          "type": "OFFER",
+          "widgetSettings": {
+            "payPro": {
+              "sku": null
             },
             "steam": {
               "link": ""
@@ -4882,6 +5784,102 @@
       "showRelatedOffers": true
     },
     {
+      "id": "6b2288c9c5e4f4602c764e79",
+      "nameKey": "offer.6b2288c9c5e4f4602c764e79.name",
+      "descriptionKey": "offer.6b2288c9c5e4f4602c764e79.description",
+      "subtitleKey": "offer.6b2288c9c5e4f4602c764e79.subtitle",
+      "purchaseMethod": "INTERNAL_CURRENCY",
+      "countable": false,
+      "additionalDemonstrationItems": [],
+      "items": [
+        {
+          "customizationId": "67ac8b19e4d14ccd6005de8c",
+          "customizationType": "suite",
+          "isApplyOnce": false,
+          "persistAfterWipe": true,
+          "type": "CUSTOMIZATION"
+        }
+      ],
+      "tags": [
+        "NEW"
+      ],
+      "relatedOffers": [],
+      "showBundleComposition": false,
+      "showRelatedOffers": false
+    },
+    {
+      "id": "6b22894b9e4a9d4f12507ddf",
+      "nameKey": "offer.6b22894b9e4a9d4f12507ddf.name",
+      "descriptionKey": "offer.6b22894b9e4a9d4f12507ddf.description",
+      "subtitleKey": "offer.6b22894b9e4a9d4f12507ddf.subtitle",
+      "purchaseMethod": "INTERNAL_CURRENCY",
+      "countable": false,
+      "additionalDemonstrationItems": [],
+      "items": [
+        {
+          "customizationId": "67b32bdfab1a22b646087266",
+          "customizationType": "suite",
+          "isApplyOnce": false,
+          "persistAfterWipe": true,
+          "type": "CUSTOMIZATION"
+        }
+      ],
+      "tags": [
+        "NEW"
+      ],
+      "relatedOffers": [],
+      "showBundleComposition": false,
+      "showRelatedOffers": false
+    },
+    {
+      "id": "6b228a51c19a66c2f669ea8f",
+      "nameKey": "offer.6b228a51c19a66c2f669ea8f.name",
+      "descriptionKey": "offer.6b228a51c19a66c2f669ea8f.description",
+      "subtitleKey": "offer.6b228a51c19a66c2f669ea8f.subtitle",
+      "purchaseMethod": "INTERNAL_CURRENCY",
+      "countable": false,
+      "additionalDemonstrationItems": [],
+      "items": [
+        {
+          "customizationId": "67ac8a85e4d14ccd6005de8a",
+          "customizationType": "suite",
+          "isApplyOnce": false,
+          "persistAfterWipe": true,
+          "type": "CUSTOMIZATION"
+        }
+      ],
+      "tags": [
+        "NEW"
+      ],
+      "relatedOffers": [],
+      "showBundleComposition": false,
+      "showRelatedOffers": false
+    },
+    {
+      "id": "6b228a787272d227c03aea4c",
+      "nameKey": "offer.6b228a787272d227c03aea4c.name",
+      "descriptionKey": "offer.6b228a787272d227c03aea4c.description",
+      "subtitleKey": "offer.6b228a787272d227c03aea4c.subtitle",
+      "purchaseMethod": "INTERNAL_CURRENCY",
+      "countable": false,
+      "additionalDemonstrationItems": [],
+      "items": [
+        {
+          "customizationId": "67b32b7c038008b0e105de2e",
+          "customizationType": "suite",
+          "isApplyOnce": false,
+          "persistAfterWipe": true,
+          "type": "CUSTOMIZATION"
+        }
+      ],
+      "tags": [
+        "NEW"
+      ],
+      "relatedOffers": [],
+      "showBundleComposition": false,
+      "showRelatedOffers": false
+    },
+    {
       "id": "6b228e8867934493438b7695",
       "nameKey": "offer.6b228e8867934493438b7695.name",
       "descriptionKey": "offer.6b228e8867934493438b7695.description",
@@ -4980,6 +5978,106 @@
           "isApplyOnce": false,
           "persistAfterWipe": true,
           "type": "CUSTOMIZATION"
+        }
+      ],
+      "tags": [
+        "NEW"
+      ],
+      "relatedOffers": [],
+      "showBundleComposition": false,
+      "showRelatedOffers": false
+    },
+    {
+      "id": "6b22a5f4cb3d624a878485d4",
+      "nameKey": "bundle.6b22a5f4cb3d624a878485d4.name",
+      "descriptionKey": "bundle.6b22a5f4cb3d624a878485d4.description",
+      "subtitleKey": "bundle.6b22a5f4cb3d624a878485d4.subtitle",
+      "purchaseMethod": "INTERNAL_CURRENCY",
+      "countable": false,
+      "additionalDemonstrationItems": [
+        {
+          "thumbUrl": "/files/shop/USEC_WARRIOR_Carousel_510x510_1.webp",
+          "type": "Image",
+          "url": "/files/shop/USEC_WARRIOR_Angles_Card_2190x1470_1.webp"
+        },
+        {
+          "thumbUrl": "/files/shop/USEC_WARRIOR_Carousel_510x510_2.webp",
+          "type": "Image",
+          "url": "/files/shop/USEC_WARRIOR_Angles_Card_2190x1470_2.webp"
+        },
+        {
+          "thumbUrl": "/files/shop/USEC_WARRIOR_Carousel_510x510_4.webp",
+          "type": "Image",
+          "url": "/files/shop/USEC_WARRIOR_Angles_Card_2190x1470_4.webp"
+        },
+        {
+          "thumbUrl": "/files/shop/USEC_WARRIOR_Carousel_510x510_3.webp",
+          "type": "Image",
+          "url": "/files/shop/USEC_WARRIOR_Angles_Card_2190x1470_3.webp"
+        }
+      ],
+      "items": [
+        {
+          "id": "6b2288c9c5e4f4602c764e79",
+          "nameKey": "offer.6b2288c9c5e4f4602c764e79.name",
+          "descriptionKey": "offer.6b2288c9c5e4f4602c764e79.description",
+          "images": []
+        },
+        {
+          "id": "6b22894b9e4a9d4f12507ddf",
+          "nameKey": "offer.6b22894b9e4a9d4f12507ddf.name",
+          "descriptionKey": "offer.6b22894b9e4a9d4f12507ddf.description",
+          "images": []
+        }
+      ],
+      "tags": [
+        "NEW"
+      ],
+      "relatedOffers": [],
+      "showBundleComposition": false,
+      "showRelatedOffers": false
+    },
+    {
+      "id": "6b22a8f51d2f749b18c4416a",
+      "nameKey": "bundle.6b22a8f51d2f749b18c4416a.name",
+      "descriptionKey": "bundle.6b22a8f51d2f749b18c4416a.description",
+      "subtitleKey": "bundle.6b22a8f51d2f749b18c4416a.subtitle",
+      "purchaseMethod": "INTERNAL_CURRENCY",
+      "countable": false,
+      "additionalDemonstrationItems": [
+        {
+          "thumbUrl": "/files/shop/BEAR_WARRIOR_Offer_510x510.webp",
+          "type": "Image",
+          "url": "/files/shop/BEAR_WARRIOR_Angles_Card_2190x1470_1.webp"
+        },
+        {
+          "thumbUrl": "/files/shop/BEAR_WARRIOR_Carousel_510x510_2.webp",
+          "type": "Image",
+          "url": "/files/shop/BEAR_WARRIOR_Angles_Card_2190x1470_2.webp"
+        },
+        {
+          "thumbUrl": "/files/shop/BEAR_WARRIOR_Carousel_510x510_4.webp",
+          "type": "Image",
+          "url": "/files/shop/BEAR_WARRIOR_Angles_Card_2190x1470_4.webp"
+        },
+        {
+          "thumbUrl": "/files/shop/BEAR_WARRIOR_Carousel_510x510_3.webp",
+          "type": "Image",
+          "url": "/files/shop/BEAR_WARRIOR_Angles_Card_2190x1470_3.webp"
+        }
+      ],
+      "items": [
+        {
+          "id": "6b228a51c19a66c2f669ea8f",
+          "nameKey": "offer.6b228a51c19a66c2f669ea8f.name",
+          "descriptionKey": "offer.6b228a51c19a66c2f669ea8f.description",
+          "images": []
+        },
+        {
+          "id": "6b228a787272d227c03aea4c",
+          "nameKey": "offer.6b228a787272d227c03aea4c.name",
+          "descriptionKey": "offer.6b228a787272d227c03aea4c.description",
+          "images": []
         }
       ],
       "tags": [
@@ -5331,6 +6429,13 @@
   ],
   "prices": [
     {
+      "id": "6a4b72f9d3daa2e5f2032bfa",
+      "amount": 1500,
+      "amountWithDiscount": 1500,
+      "multiplier": 1,
+      "status": "AVAILABLE"
+    },
+    {
       "id": "6b2159a5465eaf958f85c20d",
       "amount": 1000,
       "amountWithDiscount": 1000,
@@ -5429,6 +6534,34 @@
       "status": "AVAILABLE"
     },
     {
+      "id": "6b2288c9c5e4f4602c764e79",
+      "amount": 0,
+      "amountWithDiscount": 0,
+      "multiplier": 1,
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "6b22894b9e4a9d4f12507ddf",
+      "amount": 0,
+      "amountWithDiscount": 0,
+      "multiplier": 1,
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "6b228a51c19a66c2f669ea8f",
+      "amount": 0,
+      "amountWithDiscount": 0,
+      "multiplier": 1,
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "6b228a787272d227c03aea4c",
+      "amount": 0,
+      "amountWithDiscount": 0,
+      "multiplier": 1,
+      "status": "AVAILABLE"
+    },
+    {
       "id": "6b228e8867934493438b7695",
       "amount": 0,
       "amountWithDiscount": 0,
@@ -5453,6 +6586,20 @@
       "id": "6b22a1f19119435282e3ca20",
       "amount": 0,
       "amountWithDiscount": 0,
+      "multiplier": 1,
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "6b22a5f4cb3d624a878485d4",
+      "amount": 1600,
+      "amountWithDiscount": 1600,
+      "multiplier": 1,
+      "status": "AVAILABLE"
+    },
+    {
+      "id": "6b22a8f51d2f749b18c4416a",
+      "amount": 1600,
+      "amountWithDiscount": 1600,
       "multiplier": 1,
       "status": "AVAILABLE"
     },
@@ -5488,13 +6635,6 @@
       "id": "6b239d43e373ed1dee9b30a1",
       "amount": 1190,
       "amountWithDiscount": 1190,
-      "multiplier": 1,
-      "status": "AVAILABLE"
-    },
-    {
-      "id": "6a4b72f9d3daa2e5f2032bfa",
-      "amount": 1500,
-      "amountWithDiscount": 1500,
       "multiplier": 1,
       "status": "AVAILABLE"
     }
@@ -5599,7 +6739,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "USEC Gladiator - Lower",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "Ref Specials",
-      "page.6b23d6a45d304ea8fc7e0359.name": "Menu"
+      "page.6b23d6a45d304ea8fc7e0359.name": "Menu",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "After the final round at the Arena, you can head straight into a raid in Tarkov: your USEC gear is already waiting. Get an exclusive set of tactical clothing and gear for EFT: Arena, plus a special Ref trade offer in Escape from Tarkov.\n\nIncludes:\nTactical clothing:\n- Upper: USEC Mission (MultiCam)\n- Lower: USEC K4 (Green)\nGear:\n- EFT: ARENA baseball cap (LL1)\n- Lower half-mask (MultiCam) (LL3)\n- Crye Precision AVS plate carrier (MultiCam) (LL3)\n\nReceiving the items\n\nEscape from Tarkov:\n● Clothing becomes available immediately after purchase and is permanently bound to your account;\n● Gear items appear in Ref's assortment once you reach the required loyalty level (LL1 or LL3);\n● The items remain in the trader's assortment permanently and are purchased separately for in-game currency;\n\nEFT: Arena:\n● Clothing becomes available immediately after purchase;\n● All gear items appear in the Arsenal.\n\nTerms:\n● The clothing in this bundle can only be worn by USEC characters. Owners of The Unheard Edition and The Unheard Steam Edition can use it with any faction;\n● If you do not own EFT or EFT: Arena, the gear will become available after you purchase the corresponding game.",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "USEC ARENA FIGHTER",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "Field uniform for underground fights",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "This BEAR fighter has one superstition: he only steps into the Arena wearing a plaid shirt. Same goes for raids in Tarkov, by the way. Unique BEAR gear is already waiting for you. Get an exclusive set of tactical clothing and gear for EFT: Arena, plus a special Ref trade offer in Escape from Tarkov.\n\nIncludes:\nTactical clothing:\n- Upper: BEAR Phoenix (Green)\n- Lower: BEAR Paladin (Tactical Olive)\nGear:\n- HighCom Striker ULACH IIIA helmet (Coyote Stripes) (LL3)\n- Cold Fear infrared balaclava (DPM Desert) (LL2)\n- ANA Tactical Alpha chest rig (A-TACS AU) (LL3)\n\nReceiving the items\n\nEscape from Tarkov:\n● Clothing becomes available immediately after purchase and is permanently bound to your account;\n● Gear items appear in Ref's assortment once you reach the required loyalty level (LL2 or LL3);\n● The items remain in the trader's assortment permanently and are purchased separately for in-game currency.\n\nEFT: Arena:\n● Clothing becomes available immediately after purchase;\n● All gear items appear in the Arsenal.\n\nTerms:\n● The clothing in this bundle can only be worn by BEAR characters. Owners of The Unheard Edition and The Unheard Steam Edition can use it with any faction;\n● If you do not own EFT or EFT: Arena, the gear will become available after you purchase the corresponding game.",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "BEAR ARENA FIGHTER",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "Everything's at stake except the shirt",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "UNTAR Control Season",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "USEC Arena Fighter - Upper",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "USEC Arena Fighter - Lower",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "BEAR ARENA FIGHTER - Upper",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "BEAR ARENA FIGHTER - Lower",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "ch": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -5700,7 +6871,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "cz": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -5801,7 +7003,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "es": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -5902,7 +7135,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "es-mx": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6003,7 +7267,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "fr": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6104,7 +7399,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "ge": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6205,7 +7531,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "it": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6306,7 +7663,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "jp": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6407,7 +7795,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "kr": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6508,7 +7927,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "pl": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6609,7 +8059,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "po": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6710,7 +8191,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "ro": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6811,7 +8323,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "ru": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -6912,7 +8455,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "USEC Gladiator - низ",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "Лавка Рефа",
-      "page.6b23d6a45d304ea8fc7e0359.name": "Меню"
+      "page.6b23d6a45d304ea8fc7e0359.name": "Меню",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "После финального раунда на Арене можно сразу отправляться в рейд в Тарков — экипировка USEC уже ждёт тебя. Получи эксклюзивный комплект тактической одежды и снаряжения для EFT: Arena, а также особое торговое предложение от Рефа в Escape from Tarkov.\n\nВ комплект входит:\nТактическая одежда:\n- Верх: USEC Mission (MultiCam)\n- Низ: USEC K4 (Green)\nСнаряжение:\n- Кепка с патчем EFT: ARENA (LL1)\n- Нижняя полумаска (MultiCam) (LL3)\n- Чехол для бронеплит Crye Precision «AVS» (MultiCam) (LL3)\n\nПолучение предметов\n\nEscape from Tarkov:\n● Одежда становится доступна сразу после покупки и навсегда привязывается к аккаунту;\n● Предметы снаряжения появляются в ассортименте Рефа по достижении соответствующего уровня лояльности (LL1 или LL3);\n● Предметы остаются в ассортименте торговца навсегда и приобретаются отдельно за внутриигровую валюту;\n\nEFT: Arena:\n● Одежда становится доступна сразу после покупки;\n● Все предметы снаряжения появляются в Арсенале.\n\nУсловия:\n● Одежду из комплекта могут носить только персонажи USEC. Владельцы The Unheard Edition и The Unheard Steam Edition могут использовать её за любую фракцию;\n● Если у тебя нет EFT или EFT: Arena, снаряжение станет доступно после приобретения соответствующей игры.",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "USEC ARENA FIGHTER",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "Полевая форма для подпольных боёв",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "У этого бойца BEAR есть одна примета. На Арену он выходит только в клетчатой рубашке. В рейд в Таркове, кстати, тоже. Уникальная экипировка BEAR уже ждёт тебя. Получи эксклюзивный комплект тактической одежды и снаряжения для EFT: Arena, а также особое торговое предложение от Рефа в Escape from Tarkov.\n\nВ комплект входит:\nТактическая одежда:\n- Верх: BEAR Феникс (Green)\n- Низ: BEAR Paladin (Tactical Olive)\nСнаряжение:\n- Шлем HighCom «Striker ULACH IIIA» (Coyote Stripes) (LL3)\n- Инфракрасная балаклава Cold Fear (DPM Desert) (LL2)\n- Разгрузочный жилет ANA Tactical «Альфа» (A-TACS AU) (LL3)\n\nПолучение предметов\n\nEscape from Tarkov:\n● Одежда становится доступна сразу после покупки и навсегда привязывается к аккаунту;\n● Предметы снаряжения появляются в ассортименте Рефа по достижении соответствующего уровня лояльности (LL2 или LL3);\n● Предметы остаются в ассортименте торговца навсегда и приобретаются отдельно за внутриигровую валюту.\n\nEFT: Arena:\n● Одежда становится доступна сразу после покупки;\n● Все предметы снаряжения появляются в Арсенале.\n\nУсловия:\n● Одежду из комплекта могут носить только персонажи BEAR. Владельцы The Unheard Edition и The Unheard Steam Edition могут использовать её за любую фракцию;\n● Если у тебя нет EFT или EFT: Arena, снаряжение станет доступно после приобретения соответствующей игры.",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "BEAR ARENA FIGHTER",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "На кону все, кроме рубашки",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "Сезон UNTAR Control",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "Usec Arena Fighter - верх",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "Usec Arena Fighter - низ",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "BEAR ARENA FIGHTER - верх",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "BEAR ARENA FIGHTER - низ",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "sk": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -7013,7 +8587,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     },
     "tu": {
       "bundle.6b226bc45a51174455d8d2f2.additionalSubtitle": "",
@@ -7114,7 +8719,38 @@
       "offer.6b22a1f19119435282e3ca20.name": "",
       "offer.6b22a1f19119435282e3ca20.subtitle": "",
       "page.6b22b4e07c0db73b6d6d7799.name": "",
-      "page.6b23d6a45d304ea8fc7e0359.name": ""
+      "page.6b23d6a45d304ea8fc7e0359.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitle": "",
+      "bundle.6b22a5f4cb3d624a878485d4.additionalSubtitleLabel": "",
+      "bundle.6b22a5f4cb3d624a878485d4.description": "",
+      "bundle.6b22a5f4cb3d624a878485d4.name": "",
+      "bundle.6b22a5f4cb3d624a878485d4.subtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitle": "",
+      "bundle.6b22a8f51d2f749b18c4416a.additionalSubtitleLabel": "",
+      "bundle.6b22a8f51d2f749b18c4416a.description": "",
+      "bundle.6b22a8f51d2f749b18c4416a.name": "",
+      "bundle.6b22a8f51d2f749b18c4416a.subtitle": "",
+      "menu.6b2b7daf5c7bef0ab7587c0a.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitle": "",
+      "offer.6b2288c9c5e4f4602c764e79.additionalSubtitleLabel": "",
+      "offer.6b2288c9c5e4f4602c764e79.description": "",
+      "offer.6b2288c9c5e4f4602c764e79.name": "",
+      "offer.6b2288c9c5e4f4602c764e79.subtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitle": "",
+      "offer.6b22894b9e4a9d4f12507ddf.additionalSubtitleLabel": "",
+      "offer.6b22894b9e4a9d4f12507ddf.description": "",
+      "offer.6b22894b9e4a9d4f12507ddf.name": "",
+      "offer.6b22894b9e4a9d4f12507ddf.subtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitle": "",
+      "offer.6b228a51c19a66c2f669ea8f.additionalSubtitleLabel": "",
+      "offer.6b228a51c19a66c2f669ea8f.description": "",
+      "offer.6b228a51c19a66c2f669ea8f.name": "",
+      "offer.6b228a51c19a66c2f669ea8f.subtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitle": "",
+      "offer.6b228a787272d227c03aea4c.additionalSubtitleLabel": "",
+      "offer.6b228a787272d227c03aea4c.description": "",
+      "offer.6b228a787272d227c03aea4c.name": "",
+      "offer.6b228a787272d227c03aea4c.subtitle": ""
     }
   }
 }
