@@ -1,7 +1,6 @@
 using System.Collections.Generic;
 using EFT;
-using Il2CppInterop.Runtime;
-using Il2CppInterop.Runtime.Injection;
+using SPTushonka.SeasonBackport.Json;
 using Il2CppGeneric = Il2CppSystem.Collections.Generic;
 
 namespace SPTushonka.SeasonBackport.Povodyr;
@@ -26,18 +25,12 @@ public static class PovodyrRoles
 
     internal static void AddNames()
     {
-        Dictionary<string, object> names = [];
-        foreach (var (role, name) in Names)
-        {
-            names[name] = (int)role;
-        }
-
-        EnumInjector.InjectEnumValues<WildSpawnType>(names);
+        EnumNames.Inject(Names);
     }
 
     internal static void AddSettings()
     {
-        RefreshEnumHelper();
+        EnumNames.Refresh(Names);
 
         WildSpawnTypeExtension._spawnTypeSettings[Boss] = new WildSpawnTypeSettings(
             true,
@@ -51,7 +44,6 @@ public static class PovodyrRoles
         foreach (var role in Names.Keys)
         {
             ExcludeDifficulties(role);
-            AddToConverters(role);
         }
 
         if (WildSpawnTypeExtension._isInited)
@@ -77,18 +69,6 @@ public static class PovodyrRoles
         WildSpawnTypeExtension.SubInitList(group);
     }
 
-    // The game fills these tables before the plugins load
-    private static void RefreshEnumHelper()
-    {
-        EnumHelper<WildSpawnType>._nameValueMap = null;
-        EnumHelper<WildSpawnType>._valueNameMap = null;
-        EnumHelper<WildSpawnType>._serializationNames = null;
-        EnumHelper<WildSpawnType>._localizationKeys = null;
-        EnumHelper<WildSpawnType>.ByteLength = 0;
-        EnumHelper<WildSpawnType>._minValue = 0;
-        Il2CppType.From(typeof(EnumHelper<WildSpawnType>)).TypeInitializer.Invoke(null, null);
-    }
-
     private static WildSpawnTypeSettings CreateFollowerSettings()
     {
         return new WildSpawnTypeSettings(false, true, false, WildSpawnTypeExtension.SCAV_ROLE_FOLLOWER);
@@ -101,22 +81,5 @@ public static class PovodyrRoles
         difficulties.Add(BotDifficulty.hard);
         difficulties.Add(BotDifficulty.impossible);
         BotInternalSettingsController.ExcludedDifficulties[role] = difficulties;
-    }
-
-    private static void AddToConverters(WildSpawnType role)
-    {
-        foreach (var converter in EftJsonConverters.Converters)
-        {
-            var roles = converter.TryCast<EnumConverter<WildSpawnType>>();
-            if (roles == null)
-            {
-                continue;
-            }
-
-            var name = Names[role];
-            roles._table[roles._caseSensitive ? name : name.ToLowerInvariant()] = role;
-            roles._table[((int)role).ToString()] = role;
-            roles._backwardsTable[role] = name;
-        }
     }
 }

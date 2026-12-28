@@ -112,8 +112,7 @@ public static class ScreensFeature
         MenuBackgrounds.Init(logger);
         new StreamingVideoPathPatch().Enable();
         new SetEnvironmentPatch().Enable();
-        new BackgroundTypePatch().Enable();
         new BackgroundAudioPatch().Enable();
-        new BackgroundNamePatch().Enable();
+        new UnheardBackgroundPatch().Enable();
     }
 }

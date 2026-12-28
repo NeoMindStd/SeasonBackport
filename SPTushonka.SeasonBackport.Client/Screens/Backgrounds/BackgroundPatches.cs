@@ -1,7 +1,6 @@
 using System.Reflection;
 using EFT;
 using EFT.UI;
-using EFT.UI.Settings;
 using HarmonyLib;
 using SPTushonka.Reflection.Il2Cpp;
 using SPTushonka.Reflection.Patching;
@@ -40,20 +39,6 @@ public class SetEnvironmentPatch : ModulePatch
     }
 }
 
-public class BackgroundTypePatch : ModulePatch
-{
-    protected override MethodBase GetTargetMethod()
-    {
-        return AccessTools.Method(typeof(CustomizationSolver), nameof(CustomizationSolver.SetAvailableCustomizations));
-    }
-
-    [PatchPrefix]
-    public static void PatchPrefix(CustomizationSolver __instance)
-    {
-        MenuBackgrounds.SetTypes(__instance);
-    }
-}
-
 public class BackgroundAudioPatch : ModulePatch
 {
     protected override MethodBase GetTargetMethod()
@@ -68,23 +53,27 @@ public class BackgroundAudioPatch : ModulePatch
     }
 }
 
-public class BackgroundNamePatch : ModulePatch
+/// <summary>
+///     Keeps the saved background of The Unheard Edition owners, the game replaces it once on every new computer
+/// </summary>
+public class UnheardBackgroundPatch : ModulePatch
 {
     protected override MethodBase GetTargetMethod()
     {
-        return AccessTools.Method(typeof(GameSettingsTab), nameof(GameSettingsTab.Method_Internal_Static_String_EEnvironmentUIType_PDM_0));
+#pragma warning disable SPT0002 // The quest list asks for a different key
+        return AccessTools.Method(typeof(PrefsUtils), nameof(PrefsUtils.GetBoolForProfile));
+#pragma warning restore SPT0002
     }
 
     [PatchPrefix]
-    public static bool PatchPrefix(EEnvironmentUIType __0, ref string __result)
+    public static bool PatchPrefix(string variable, ref bool __result)
     {
-        var background = MenuBackgrounds.Find(__0);
-        if (background == null)
+        if (variable != "tue_login_first_time")
         {
             return true;
         }
 
-        __result = background.NameKey.Localized();
+        __result = true;
         return false;
     }
 }

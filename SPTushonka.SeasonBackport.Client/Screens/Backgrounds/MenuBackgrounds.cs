@@ -1,17 +1,19 @@
+using System.Collections.Generic;
 using BepInEx.Logging;
+using BepInEx.Unity.IL2CPP;
 using EFT;
 using EFT.UI;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
+using SPTushonka.SeasonBackport.Json;
 using SPTushonka.SeasonBackport.Screens.Prefabs;
 using UnityEngine;
 
 namespace SPTushonka.SeasonBackport.Screens.Backgrounds;
 
 internal sealed record MenuBackground(
-    string Id,
     EEnvironmentUIType Type,
+    string Name,
     string Prefab,
-    string NameKey,
     string Music,
     EMenuPlaylistMode Mode,
     string Ambient
@@ -21,33 +23,16 @@ internal static class MenuBackgrounds
 {
     private static readonly MenuBackground[] _all =
     [
+        new((EEnvironmentUIType)13, "Season02UNTAR01EnvironmentUiType", "UNTAR_01", "track13", EMenuPlaylistMode.Mix, "amb_menu_untar_01"),
         new(
-            "6b1bb10a6d1f80000a0d583e",
-            (EEnvironmentUIType)13,
-            "UNTAR_01",
-            "Season02UNTAR01EnvironmentUiType",
-            "track13",
-            EMenuPlaylistMode.Mix,
-            "amb_menu_untar_01"
-        ),
-        new(
-            "6b1bb1246d1f80000a0d5841",
             (EEnvironmentUIType)14,
-            "UNTAR_02",
             "Season02UNTAR02EnvironmentUiType",
+            "UNTAR_02",
             "track13",
             EMenuPlaylistMode.Replace,
             "amb_menu_untar_02"
         ),
-        new(
-            "6b1bb1374163ba53b00ef049",
-            (EEnvironmentUIType)15,
-            "EOL",
-            "Season02EndOfLineEnvironmentUiType",
-            null,
-            EMenuPlaylistMode.Replace,
-            "amb_menu_eol"
-        ),
+        new((EEnvironmentUIType)15, "Season02EndOfLineEnvironmentUiType", "EOL", null, EMenuPlaylistMode.Replace, "amb_menu_eol"),
     ];
 
     private static PrefabBundle _audio;
@@ -58,6 +43,15 @@ internal static class MenuBackgrounds
     {
         Scenes = new PrefabBundle("screens14_backgrounds", logger);
         _audio = new PrefabBundle("screens14_menuaudio", logger);
+
+        Dictionary<EEnvironmentUIType, string> names = [];
+        foreach (var background in _all)
+        {
+            names[background.Type] = background.Name;
+        }
+
+        EnumNames.Inject(names);
+        IL2CPPChainloader.Instance.Finished += () => EnumNames.Refresh(names);
     }
 
     public static MenuBackground Find(EEnvironmentUIType type)
@@ -71,21 +65,6 @@ internal static class MenuBackgrounds
         }
 
         return null;
-    }
-
-    public static void SetTypes(CustomizationSolver solver)
-    {
-        foreach (var item in solver.EnvironmentUIs)
-        {
-            var id = item.Id.ToString();
-            foreach (var background in _all)
-            {
-                if (background.Id == id)
-                {
-                    item.EnvironmentUIType = background.Type;
-                }
-            }
-        }
     }
 
     public static void AddAudio(MenuEnvironmentAudioCatalog catalog)
