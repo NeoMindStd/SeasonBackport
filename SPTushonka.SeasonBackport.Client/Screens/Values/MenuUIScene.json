@@ -1,0 +1,66 @@
+{
+  "UI/InventoryOtherPlayerProfile": {
+    "PlayerModelWithStats": {
+      "RectTransform": {
+        "m_AnchoredPosition": [-312, -24]
+      }
+    },
+    "PlayerModelWithStats/CharacterPanel/PlayerModelView/IconsContainerLeft/FinalImageHolder/OptionsRoot/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "PlayerModelWithStats/CharacterPanel/PlayerModelView/IconsContainerLeft/PrestigeImageHolder/OptionsRoot/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "RightSide/Scroll View/Viewport/Content/Achievements/ProgressGroup/ProgressBlock/ProgressBar/Bar": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "UI/Matchmaker Location Selection": {
+    "TransferQuestsItemsWindow/Window/Possessions Grid/Content/Vertical Scrollbar/Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "UI/Matchmaker Time Has Come": {
+    "MatchingProgressView/ProgressBar/Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "UI/Merchants List": {
+    "TraderTooltip/Border Shadow": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "UI/NewsHubScreen": {
+    "SurveyScreen/Content/Pages/QuestionsPage/Scroll View/Viewport/Content/QuestionTemplatesContainer/QuestionTemplate/Answers/TextAnswerTemplate/InputFieldGroup/InputField (TMP)/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "SurveyScreen/Content/Pages/Background/Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "UI/ObtainPrestigeScreen": {
+    "Content/ScreenDefaultButtons/NextButton/SizeLabel/IconContainer": {
+      "RectTransform": {
+        "m_SizeDelta": [0, 0]
+      }
+    }
+  },
+  "UI/Trader Screens Group": {
+    "TraderQuestsTab/MainArea/Center/QuestView/Center/Header/RightBlock/Scav": {
+      "LocalizedText": {
+        "_stringCase": 0
+      }
+    },
+    "TraderQuestsTab/MainArea/Center/QuestView/Center/Scrollview/Content/CenterBlock/InitialsContainer/RewardsList/Back/CommonHorizontalRewardView/IconBack/Icon": {
+      "RectTransform": {
+        "m_SizeDelta": [60, 60]
+      }
+    },
+    "TraderDealScreen/Barter Scheme Panel/Scroll View/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "TraderTooltip/Border Shadow": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  }
+}

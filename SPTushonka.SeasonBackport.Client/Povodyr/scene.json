@@ -1,0 +1,2430 @@
+{
+  "hallucinations": {
+    "Laser": {
+      "chance": 0.3,
+      "duration": 4.0,
+      "cooldown": 30.0,
+      "trackPlayer": false,
+      "positionX": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          -0.08,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "positionY": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.3,
+          0.015,
+          0.0,
+          0.0
+        ],
+        [
+          0.6,
+          -0.01,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "positionZ": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationX": [
+        [
+          0.0,
+          -8.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          4.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.38,
+          -3.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          1.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.6,
+          -0.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.7,
+          0.3,
+          0.0,
+          0.0
+        ],
+        [
+          0.76,
+          -0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.82,
+          0.3,
+          0.0,
+          0.0
+        ],
+        [
+          0.88,
+          -0.15,
+          0.0,
+          0.0
+        ],
+        [
+          0.94,
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationY": [
+        [
+          0.0,
+          -35.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          25.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.38,
+          -12.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          6.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.58,
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7,
+          0.4,
+          0.0,
+          0.0
+        ],
+        [
+          0.76,
+          -0.3,
+          0.0,
+          0.0
+        ],
+        [
+          0.82,
+          0.35,
+          0.0,
+          0.0
+        ],
+        [
+          0.88,
+          -0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.94,
+          0.15,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationZ": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "objects": [
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_01/LaserOrigin",
+          "position": [
+            31.8184,
+            11.2171,
+            40.4616
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1153787085",
+          "innerEnter": "hallucination_laser_inner_enter_1153787085",
+          "innerExit": "hallucination_laser_inner_exit_1153787085"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_02/LaserOrigin",
+          "position": [
+            22.7132,
+            10.9041,
+            48.4942
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1346419067",
+          "innerEnter": "hallucination_laser_inner_enter_1346419067",
+          "innerExit": "hallucination_laser_inner_exit_1346419067"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_03/LaserOrigin",
+          "position": [
+            14.959,
+            10.9457,
+            48.4745
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1539051050",
+          "innerEnter": "hallucination_laser_inner_enter_1539051050",
+          "innerExit": "hallucination_laser_inner_exit_1539051050"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_04/LaserOrigin",
+          "position": [
+            15.8387,
+            10.56,
+            51.2549
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_3782850687",
+          "innerEnter": "hallucination_laser_inner_enter_3782850687",
+          "innerExit": "hallucination_laser_inner_exit_3782850687"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_05/LaserOrigin",
+          "position": [
+            23.5271,
+            10.8767,
+            48.5771
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1731683028",
+          "innerEnter": "hallucination_laser_inner_enter_1731683028",
+          "innerExit": "hallucination_laser_inner_exit_1731683028"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_06/LaserOrigin",
+          "position": [
+            10.7098,
+            10.7955,
+            36.8379
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1924315014",
+          "innerEnter": "hallucination_laser_inner_enter_1924315014",
+          "innerExit": "hallucination_laser_inner_exit_1924315014"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_07/LaserOrigin",
+          "position": [
+            16.4898,
+            10.7408,
+            33.9563
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_4168114648",
+          "innerEnter": "hallucination_laser_inner_enter_4168114648",
+          "innerExit": "hallucination_laser_inner_exit_4168114648"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_08/LaserOrigin",
+          "position": [
+            9.0154,
+            10.7397,
+            44.5445
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2116946993",
+          "innerEnter": "hallucination_laser_inner_enter_2116946993",
+          "innerExit": "hallucination_laser_inner_exit_2116946993"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_03-04/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_01/LaserOrigin",
+          "position": [
+            27.2611,
+            10.5559,
+            20.1885
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_483204671",
+          "innerEnter": "hallucination_laser_inner_enter_483204671",
+          "innerExit": "hallucination_laser_inner_exit_483204671"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_03-04/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_02/LaserOrigin",
+          "position": [
+            32.8772,
+            10.5572,
+            22.1178
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2727004308",
+          "innerEnter": "hallucination_laser_inner_enter_2727004308",
+          "innerExit": "hallucination_laser_inner_exit_2727004308"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_03-04/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_03/LaserOrigin",
+          "position": [
+            33.3336,
+            10.6947,
+            31.5929
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2919636290",
+          "innerEnter": "hallucination_laser_inner_enter_2919636290",
+          "innerExit": "hallucination_laser_inner_exit_2919636290"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_03-04/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_04/LaserOrigin",
+          "position": [
+            38.5683,
+            10.847,
+            17.9075
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_868468635",
+          "innerEnter": "hallucination_laser_inner_enter_868468635",
+          "innerExit": "hallucination_laser_inner_exit_868468635"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_05-06/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_01/LaserOrigin",
+          "position": [
+            24.9942,
+            10.9075,
+            0.5314
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_3690164219",
+          "innerEnter": "hallucination_laser_inner_enter_3690164219",
+          "innerExit": "hallucination_laser_inner_exit_3690164219"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_07/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_01/LaserOrigin",
+          "position": [
+            18.7122,
+            11.1165,
+            -4.6758
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1949217335",
+          "innerEnter": "hallucination_laser_inner_enter_1949217335",
+          "innerExit": "hallucination_laser_inner_exit_1949217335"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_07/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_02/LaserOrigin",
+          "position": [
+            21.7233,
+            10.9386,
+            8.6895
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2141849317",
+          "innerEnter": "hallucination_laser_inner_enter_2141849317",
+          "innerExit": "hallucination_laser_inner_exit_2141849317"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_14-15/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_01/LaserOrigin",
+          "position": [
+            -4.0893,
+            10.8013,
+            0.8151
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_4239360206",
+          "innerEnter": "hallucination_laser_inner_enter_4239360206",
+          "innerExit": "hallucination_laser_inner_exit_4239360206"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_14-15/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_01/LaserOrigin",
+          "position": [
+            1.9679,
+            10.7718,
+            -13.2035
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1995560569",
+          "innerEnter": "hallucination_laser_inner_enter_1995560569",
+          "innerExit": "hallucination_laser_inner_exit_1995560569"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_01/LaserOrigin",
+          "position": [
+            15.475,
+            5.8222,
+            6.2109
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_4271521574",
+          "innerEnter": "hallucination_laser_inner_enter_4271521574",
+          "innerExit": "hallucination_laser_inner_exit_4271521574"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_02/LaserOrigin",
+          "position": [
+            31.9098,
+            6.6184,
+            5.0787
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2220353919",
+          "innerEnter": "hallucination_laser_inner_enter_2220353919",
+          "innerExit": "hallucination_laser_inner_exit_2220353919"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_03/LaserOrigin",
+          "position": [
+            35.0162,
+            6.5993,
+            7.8657
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2412985901",
+          "innerEnter": "hallucination_laser_inner_enter_2412985901",
+          "innerExit": "hallucination_laser_inner_exit_2412985901"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_04/LaserOrigin",
+          "position": [
+            39.9978,
+            6.7622,
+            33.1317
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_361818246",
+          "innerEnter": "hallucination_laser_inner_enter_361818246",
+          "innerExit": "hallucination_laser_inner_exit_361818246"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_05/LaserOrigin",
+          "position": [
+            21.052,
+            6.5127,
+            38.6559
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2605617880",
+          "innerEnter": "hallucination_laser_inner_enter_2605617880",
+          "innerExit": "hallucination_laser_inner_exit_2605617880"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_06/LaserOrigin",
+          "position": [
+            35.4178,
+            6.6674,
+            40.9861
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_554450225",
+          "innerEnter": "hallucination_laser_inner_enter_554450225",
+          "innerExit": "hallucination_laser_inner_exit_554450225"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_07/LaserOrigin",
+          "position": [
+            22.4681,
+            6.2599,
+            50.7892
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2798249866",
+          "innerEnter": "hallucination_laser_inner_enter_2798249866",
+          "innerExit": "hallucination_laser_inner_exit_2798249866"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_08/LaserOrigin",
+          "position": [
+            37.8408,
+            6.437,
+            62.9861
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_747082211",
+          "innerEnter": "hallucination_laser_inner_enter_747082211",
+          "innerExit": "hallucination_laser_inner_exit_747082211"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_09/LaserOrigin",
+          "position": [
+            29.2755,
+            6.4831,
+            62.737
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2990881844",
+          "innerEnter": "hallucination_laser_inner_enter_2990881844",
+          "innerExit": "hallucination_laser_inner_exit_2990881844"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_10/LaserOrigin",
+          "position": [
+            22.5609,
+            6.5455,
+            53.15
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_3183513831",
+          "innerEnter": "hallucination_laser_inner_enter_3183513831",
+          "innerExit": "hallucination_laser_inner_exit_3183513831"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_11/LaserOrigin",
+          "position": [
+            27.6675,
+            6.8501,
+            38.8185
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1132346172",
+          "innerEnter": "hallucination_laser_inner_enter_1132346172",
+          "innerExit": "hallucination_laser_inner_exit_1132346172"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_12/LaserOrigin",
+          "position": [
+            14.1199,
+            6.477,
+            37.7003
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_3376145809",
+          "innerEnter": "hallucination_laser_inner_enter_3376145809",
+          "innerExit": "hallucination_laser_inner_exit_3376145809"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_13/LaserOrigin",
+          "position": [
+            19.6401,
+            6.6176,
+            51.0464
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1324978154",
+          "innerEnter": "hallucination_laser_inner_enter_1324978154",
+          "innerExit": "hallucination_laser_inner_exit_1324978154"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_14/LaserOrigin",
+          "position": [
+            9.3357,
+            6.782,
+            50.6408
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_3568777795",
+          "innerEnter": "hallucination_laser_inner_enter_3568777795",
+          "innerExit": "hallucination_laser_inner_exit_3568777795"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_15/LaserOrigin",
+          "position": [
+            3.0844,
+            7.1659,
+            26.2366
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1517610136",
+          "innerEnter": "hallucination_laser_inner_enter_1517610136",
+          "innerExit": "hallucination_laser_inner_exit_1517610136"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_16/LaserOrigin",
+          "position": [
+            23.0186,
+            6.4284,
+            25.2712
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_3761409774",
+          "innerEnter": "hallucination_laser_inner_enter_3761409774",
+          "innerExit": "hallucination_laser_inner_exit_3761409774"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_17/LaserOrigin",
+          "position": [
+            13.6344,
+            5.5498,
+            30.763
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1710242119",
+          "innerEnter": "hallucination_laser_inner_enter_1710242119",
+          "innerExit": "hallucination_laser_inner_exit_1710242119"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_18/LaserOrigin",
+          "position": [
+            15.5035,
+            5.9608,
+            28.3492
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1902874101",
+          "innerEnter": "hallucination_laser_inner_enter_1902874101",
+          "innerExit": "hallucination_laser_inner_exit_1902874101"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_19/LaserOrigin",
+          "position": [
+            9.5042,
+            6.3328,
+            42.457
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_4146673738",
+          "innerEnter": "hallucination_laser_inner_enter_4146673738",
+          "innerExit": "hallucination_laser_inner_exit_4146673738"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_20/LaserOrigin",
+          "position": [
+            6.9301,
+            6.9694,
+            59.6717
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2095506083",
+          "innerEnter": "hallucination_laser_inner_enter_2095506083",
+          "innerExit": "hallucination_laser_inner_exit_2095506083"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_21/LaserOrigin",
+          "position": [
+            14.9648,
+            6.8293,
+            72.337
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_44338425",
+          "innerEnter": "hallucination_laser_inner_enter_44338425",
+          "innerExit": "hallucination_laser_inner_exit_44338425"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_22/LaserOrigin",
+          "position": [
+            35.6742,
+            6.907,
+            35.9554
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2288138066",
+          "innerEnter": "hallucination_laser_inner_enter_2288138066",
+          "innerExit": "hallucination_laser_inner_exit_2288138066"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_23/LaserOrigin",
+          "position": [
+            28.8376,
+            6.5305,
+            45.8371
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_236970411",
+          "innerEnter": "hallucination_laser_inner_enter_236970411",
+          "innerExit": "hallucination_laser_inner_exit_236970411"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_24/LaserOrigin",
+          "position": [
+            -2.0599,
+            6.6073,
+            60.2584
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2480770044",
+          "innerEnter": "hallucination_laser_inner_enter_2480770044",
+          "innerExit": "hallucination_laser_inner_exit_2480770044"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_25/LaserOrigin",
+          "position": [
+            -40.7672,
+            6.7943,
+            57.9367
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_429602389",
+          "innerEnter": "hallucination_laser_inner_enter_429602389",
+          "innerExit": "hallucination_laser_inner_exit_429602389"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_26/LaserOrigin",
+          "position": [
+            -18.7117,
+            6.8683,
+            42.8073
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_622234372",
+          "innerEnter": "hallucination_laser_inner_enter_622234372",
+          "innerExit": "hallucination_laser_inner_exit_622234372"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_27/LaserOrigin",
+          "position": [
+            -25.2884,
+            6.5748,
+            51.688
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2866034009",
+          "innerEnter": "hallucination_laser_inner_enter_2866034009",
+          "innerExit": "hallucination_laser_inner_exit_2866034009"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_28/LaserOrigin",
+          "position": [
+            -2.0112,
+            6.8148,
+            52.3644
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_814866354",
+          "innerEnter": "hallucination_laser_inner_enter_814866354",
+          "innerExit": "hallucination_laser_inner_exit_814866354"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_29/LaserOrigin",
+          "position": [
+            -13.1901,
+            6.9358,
+            32.1783
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_3058665995",
+          "innerEnter": "hallucination_laser_inner_enter_3058665995",
+          "innerExit": "hallucination_laser_inner_exit_3058665995"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_30/LaserOrigin",
+          "position": [
+            -17.3628,
+            9.0142,
+            7.9507
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_1007498336",
+          "innerEnter": "hallucination_laser_inner_enter_1007498336",
+          "innerExit": "hallucination_laser_inner_exit_1007498336"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_01/LaserOrigin",
+          "position": [
+            25.7019,
+            5.0265,
+            -8.7632
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2102765131",
+          "innerEnter": "hallucination_laser_inner_enter_2102765131",
+          "innerExit": "hallucination_laser_inner_exit_2102765131"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_02/LaserOrigin",
+          "position": [
+            24.7389,
+            9.3329,
+            -5.8165
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_51597472",
+          "innerEnter": "hallucination_laser_inner_enter_51597472",
+          "innerExit": "hallucination_laser_inner_exit_51597472"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_03/LaserOrigin",
+          "position": [
+            19.9235,
+            5.0361,
+            -4.1129
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2295397109",
+          "innerEnter": "hallucination_laser_inner_enter_2295397109",
+          "innerExit": "hallucination_laser_inner_exit_2295397109"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_04/LaserOrigin",
+          "position": [
+            23.4016,
+            5.8521,
+            2.5866
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_244229454",
+          "innerEnter": "hallucination_laser_inner_enter_244229454",
+          "innerExit": "hallucination_laser_inner_exit_244229454"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_05/LaserOrigin",
+          "position": [
+            4.3617,
+            6.5222,
+            -15.7728
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_2488029092",
+          "innerEnter": "hallucination_laser_inner_enter_2488029092",
+          "innerExit": "hallucination_laser_inner_exit_2488029092"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_06/LaserOrigin",
+          "position": [
+            27.1148,
+            4.9274,
+            -15.6984
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_436861437",
+          "innerEnter": "hallucination_laser_inner_enter_436861437",
+          "innerExit": "hallucination_laser_inner_exit_436861437"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Laser/INTERACTIVE_Hallucination_Laser_07/LaserOrigin",
+          "position": [
+            14.4296,
+            6.864,
+            9.4785
+          ],
+          "outerEnter": "hallucination_laser_outer_enter_629493419",
+          "innerEnter": "hallucination_laser_inner_enter_629493419",
+          "innerExit": "hallucination_laser_inner_exit_629493419"
+        }
+      ]
+    },
+    "Eyes": {
+      "chance": 0.3,
+      "duration": 1.0,
+      "cooldown": 30.0,
+      "trackPlayer": true,
+      "positionX": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.35,
+          0.03,
+          0.0,
+          0.0
+        ],
+        [
+          0.7,
+          -0.02,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "positionY": [
+        [
+          0.0,
+          -0.02,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.8,
+          0.01,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "positionZ": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationX": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationY": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.3,
+          -8.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          5.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationZ": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          12.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.6,
+          9.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          3.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "objects": [
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_01/Eyes",
+          "position": [
+            16.0089,
+            2.4006,
+            -23.0208
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_3665261899",
+          "innerEnter": "hallucination_eyes_inner_enter_3665261899",
+          "innerExit": "hallucination_eyes_inner_exit_3665261899"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_02/Eyes",
+          "position": [
+            17.9677,
+            2.4744,
+            -23.1462
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_3857893877",
+          "innerEnter": "hallucination_eyes_inner_enter_3857893877",
+          "innerExit": "hallucination_eyes_inner_exit_3857893877"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_03/Eyes",
+          "position": [
+            -0.419,
+            6.6223,
+            1.655
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_1806726223",
+          "innerEnter": "hallucination_eyes_inner_enter_1806726223",
+          "innerExit": "hallucination_eyes_inner_exit_1806726223"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_04/Eyes",
+          "position": [
+            9.8396,
+            5.7907,
+            8.5469
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_1999358205",
+          "innerEnter": "hallucination_eyes_inner_enter_1999358205",
+          "innerExit": "hallucination_eyes_inner_exit_1999358205"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_05/Eyes",
+          "position": [
+            -13.965,
+            6.8922,
+            11.4483
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_4243157842",
+          "innerEnter": "hallucination_eyes_inner_enter_4243157842",
+          "innerExit": "hallucination_eyes_inner_exit_4243157842"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_06/Eyes",
+          "position": [
+            -20.6296,
+            7.2833,
+            43.0895
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_140822528",
+          "innerEnter": "hallucination_eyes_inner_enter_140822528",
+          "innerExit": "hallucination_eyes_inner_exit_140822528"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_07/Eyes",
+          "position": [
+            -48.6249,
+            6.2613,
+            54.4015
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_2384622170",
+          "innerEnter": "hallucination_eyes_inner_enter_2384622170",
+          "innerExit": "hallucination_eyes_inner_exit_2384622170"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_08/Eyes",
+          "position": [
+            -45.35,
+            6.5,
+            47.57
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_2577254148",
+          "innerEnter": "hallucination_eyes_inner_enter_2577254148",
+          "innerExit": "hallucination_eyes_inner_exit_2577254148"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_09/Eyes",
+          "position": [
+            -27.7958,
+            8.8099,
+            13.2893
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_2769886134",
+          "innerEnter": "hallucination_eyes_inner_enter_2769886134",
+          "innerExit": "hallucination_eyes_inner_exit_2769886134"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Eye/INTERACTIVE_Hallucination_Eyes_10/Eyes",
+          "position": [
+            -13.6369,
+            6.904,
+            10.7558
+          ],
+          "outerEnter": "hallucination_eyes_outer_enter_718718479",
+          "innerEnter": "hallucination_eyes_inner_enter_718718479",
+          "innerExit": "hallucination_eyes_inner_exit_718718479"
+        }
+      ]
+    },
+    "Flashlight": {
+      "chance": 0.3,
+      "duration": 4.0,
+      "cooldown": 30.0,
+      "trackPlayer": false,
+      "positionX": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          -0.08,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "positionY": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.3,
+          0.015,
+          0.0,
+          0.0
+        ],
+        [
+          0.6,
+          -0.01,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "positionZ": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationX": [
+        [
+          0.0,
+          -8.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          4.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.38,
+          -3.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          1.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.6,
+          -0.5,
+          0.0,
+          0.0
+        ],
+        [
+          0.7,
+          0.3,
+          0.0,
+          0.0
+        ],
+        [
+          0.76,
+          -0.25,
+          0.0,
+          0.0
+        ],
+        [
+          0.82,
+          0.3,
+          0.0,
+          0.0
+        ],
+        [
+          0.88,
+          -0.15,
+          0.0,
+          0.0
+        ],
+        [
+          0.94,
+          0.1,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationY": [
+        [
+          0.0,
+          -35.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          25.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.38,
+          -12.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.5,
+          6.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.58,
+          -2.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.7,
+          0.4,
+          0.0,
+          0.0
+        ],
+        [
+          0.76,
+          -0.3,
+          0.0,
+          0.0
+        ],
+        [
+          0.82,
+          0.35,
+          0.0,
+          0.0
+        ],
+        [
+          0.88,
+          -0.2,
+          0.0,
+          0.0
+        ],
+        [
+          0.94,
+          0.15,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationZ": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "objects": [
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_01/FlashlightOrigin",
+          "position": [
+            11.9524,
+            10.9803,
+            44.5187
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_775782164",
+          "innerEnter": "hallucination_flashlight_inner_enter_775782164",
+          "innerExit": "hallucination_flashlight_inner_exit_775782164"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_02/FlashlightOrigin",
+          "position": [
+            15.715,
+            10.9591,
+            38.6205
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_3212213787",
+          "innerEnter": "hallucination_flashlight_inner_enter_3212213787",
+          "innerExit": "hallucination_flashlight_inner_exit_3212213787"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_03/FlashlightOrigin",
+          "position": [
+            23.6152,
+            10.9634,
+            48.7278
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_3404845770",
+          "innerEnter": "hallucination_flashlight_inner_enter_3404845770",
+          "innerExit": "hallucination_flashlight_inner_exit_3404845770"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_04/FlashlightOrigin",
+          "position": [
+            26.6008,
+            11.0036,
+            48.6628
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_1353678115",
+          "innerEnter": "hallucination_flashlight_inner_enter_1353678115",
+          "innerExit": "hallucination_flashlight_inner_exit_1353678115"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_05/FlashlightOrigin",
+          "position": [
+            18.4362,
+            10.3469,
+            38.497
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_3597477748",
+          "innerEnter": "hallucination_flashlight_inner_enter_3597477748",
+          "innerExit": "hallucination_flashlight_inner_exit_3597477748"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_06/FlashlightOrigin",
+          "position": [
+            22.9832,
+            10.7161,
+            48.1356
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_3790109734",
+          "innerEnter": "hallucination_flashlight_inner_enter_3790109734",
+          "innerExit": "hallucination_flashlight_inner_exit_3790109734"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_07/FlashlightOrigin",
+          "position": [
+            15.9427,
+            10.937,
+            48.5934
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_1738942076",
+          "innerEnter": "hallucination_flashlight_inner_enter_1738942076",
+          "innerExit": "hallucination_flashlight_inner_exit_1738942076"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_08/FlashlightOrigin",
+          "position": [
+            10.713,
+            10.8849,
+            37.2754
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_3982741713",
+          "innerEnter": "hallucination_flashlight_inner_enter_3982741713",
+          "innerExit": "hallucination_flashlight_inner_exit_3982741713"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_01-02/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_09/FlashlightOrigin",
+          "position": [
+            17.3597,
+            10.8484,
+            36.6713
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_4175373699",
+          "innerEnter": "hallucination_flashlight_inner_enter_4175373699",
+          "innerExit": "hallucination_flashlight_inner_exit_4175373699"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_03-04/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_01/FlashlightOrigin",
+          "position": [
+            22.9865,
+            10.6814,
+            18.4831
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_329656878",
+          "innerEnter": "hallucination_flashlight_inner_enter_329656878",
+          "innerExit": "hallucination_flashlight_inner_exit_329656878"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_03-04/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_02/FlashlightOrigin",
+          "position": [
+            41.6024,
+            10.8934,
+            20.5219
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_714920843",
+          "innerEnter": "hallucination_flashlight_inner_enter_714920843",
+          "innerExit": "hallucination_flashlight_inner_exit_714920843"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_03-04/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_03/FlashlightOrigin",
+          "position": [
+            30.0358,
+            10.7028,
+            20.5056
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2958720476",
+          "innerEnter": "hallucination_flashlight_inner_enter_2958720476",
+          "innerExit": "hallucination_flashlight_inner_exit_2958720476"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_03-04/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_04/FlashlightOrigin",
+          "position": [
+            30.9133,
+            10.9252,
+            14.8822
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_907552822",
+          "innerEnter": "hallucination_flashlight_inner_enter_907552822",
+          "innerExit": "hallucination_flashlight_inner_exit_907552822"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_05-06/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_01/FlashlightOrigin",
+          "position": [
+            24.54,
+            12.2116,
+            -4.6493
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_893370956",
+          "innerEnter": "hallucination_flashlight_inner_enter_893370956",
+          "innerExit": "hallucination_flashlight_inner_exit_893370956"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_07/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_01/FlashlightOrigin",
+          "position": [
+            8.7289,
+            10.9542,
+            -4.0201
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_290572688",
+          "innerEnter": "hallucination_flashlight_inner_enter_290572688",
+          "innerExit": "hallucination_flashlight_inner_exit_290572688"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_07/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_02/FlashlightOrigin",
+          "position": [
+            20.1669,
+            10.9348,
+            5.4644
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2534372325",
+          "innerEnter": "hallucination_flashlight_inner_enter_2534372325",
+          "innerExit": "hallucination_flashlight_inner_exit_2534372325"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_13/INTERACTIVE_Hallucination_Flashlight_01/FlashlightOrigin",
+          "position": [
+            8.5011,
+            10.942,
+            11.9462
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_793425441",
+          "innerEnter": "hallucination_flashlight_inner_enter_793425441",
+          "innerExit": "hallucination_flashlight_inner_exit_793425441"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_14-15/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_01/FlashlightOrigin",
+          "position": [
+            14.9634,
+            11.1876,
+            -8.2628
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_3679443761",
+          "innerEnter": "hallucination_flashlight_inner_enter_3679443761",
+          "innerExit": "hallucination_flashlight_inner_exit_3679443761"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_14-15/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_02/FlashlightOrigin",
+          "position": [
+            5.9928,
+            11.0857,
+            12.9326
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_1628276106",
+          "innerEnter": "hallucination_flashlight_inner_enter_1628276106",
+          "innerExit": "hallucination_flashlight_inner_exit_1628276106"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_01/FlashlightOrigin",
+          "position": [
+            3.2926,
+            6.7653,
+            13.0931
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_1920853603",
+          "innerEnter": "hallucination_flashlight_inner_enter_1920853603",
+          "innerExit": "hallucination_flashlight_inner_exit_1920853603"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_02/FlashlightOrigin",
+          "position": [
+            9.464,
+            6.655,
+            15.153
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_4164653240",
+          "innerEnter": "hallucination_flashlight_inner_enter_4164653240",
+          "innerExit": "hallucination_flashlight_inner_exit_4164653240"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_03/FlashlightOrigin",
+          "position": [
+            31.7438,
+            6.7656,
+            4.5746
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2113485586",
+          "innerEnter": "hallucination_flashlight_inner_enter_2113485586",
+          "innerExit": "hallucination_flashlight_inner_exit_2113485586"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_04/FlashlightOrigin",
+          "position": [
+            10.9982,
+            7.069,
+            13.0497
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_62317931",
+          "innerEnter": "hallucination_flashlight_inner_enter_62317931",
+          "innerExit": "hallucination_flashlight_inner_exit_62317931"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_05/FlashlightOrigin",
+          "position": [
+            25.7105,
+            6.4304,
+            13.0079
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_254949909",
+          "innerEnter": "hallucination_flashlight_inner_enter_254949909",
+          "innerExit": "hallucination_flashlight_inner_exit_254949909"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_06/FlashlightOrigin",
+          "position": [
+            41.4233,
+            7.2001,
+            6.9982
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2498749550",
+          "innerEnter": "hallucination_flashlight_inner_enter_2498749550",
+          "innerExit": "hallucination_flashlight_inner_exit_2498749550"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_07/FlashlightOrigin",
+          "position": [
+            36.8939,
+            6.8894,
+            64.4711
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_447581895",
+          "innerEnter": "hallucination_flashlight_inner_enter_447581895",
+          "innerExit": "hallucination_flashlight_inner_exit_447581895"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_08/FlashlightOrigin",
+          "position": [
+            -13.0525,
+            7.677,
+            53.5477
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2691381529",
+          "innerEnter": "hallucination_flashlight_inner_enter_2691381529",
+          "innerExit": "hallucination_flashlight_inner_exit_2691381529"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_09/FlashlightOrigin",
+          "position": [
+            -40.1488,
+            7.1942,
+            62.6595
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_640213874",
+          "innerEnter": "hallucination_flashlight_inner_enter_640213874",
+          "innerExit": "hallucination_flashlight_inner_exit_640213874"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_10/FlashlightOrigin",
+          "position": [
+            -33.4636,
+            7.3612,
+            68.6292
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2884013515",
+          "innerEnter": "hallucination_flashlight_inner_enter_2884013515",
+          "innerExit": "hallucination_flashlight_inner_exit_2884013515"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_11/FlashlightOrigin",
+          "position": [
+            -18.4477,
+            6.9803,
+            62.4312
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_832845856",
+          "innerEnter": "hallucination_flashlight_inner_enter_832845856",
+          "innerExit": "hallucination_flashlight_inner_exit_832845856"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_12/FlashlightOrigin",
+          "position": [
+            -26.1484,
+            8.6698,
+            13.7063
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_3076645493",
+          "innerEnter": "hallucination_flashlight_inner_enter_3076645493",
+          "innerExit": "hallucination_flashlight_inner_exit_3076645493"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_13/FlashlightOrigin",
+          "position": [
+            -30.9612,
+            7.044,
+            29.5414
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_1025477839",
+          "innerEnter": "hallucination_flashlight_inner_enter_1025477839",
+          "innerExit": "hallucination_flashlight_inner_exit_1025477839"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_14/FlashlightOrigin",
+          "position": [
+            4.207,
+            6.7799,
+            10.161
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_1218109821",
+          "innerEnter": "hallucination_flashlight_inner_enter_1218109821",
+          "innerExit": "hallucination_flashlight_inner_exit_1218109821"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_15/FlashlightOrigin",
+          "position": [
+            -13.5809,
+            6.101,
+            35.1869
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_3461909458",
+          "innerEnter": "hallucination_flashlight_inner_enter_3461909458",
+          "innerExit": "hallucination_flashlight_inner_exit_3461909458"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_16/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_16/FlashlightOrigin",
+          "position": [
+            8.9493,
+            6.5482,
+            16.2773
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_1410741803",
+          "innerEnter": "hallucination_flashlight_inner_enter_1410741803",
+          "innerExit": "hallucination_flashlight_inner_exit_1410741803"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_01/FlashlightOrigin",
+          "position": [
+            24.8289,
+            4.7117,
+            -12.6315
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_79961204",
+          "innerEnter": "hallucination_flashlight_inner_enter_79961204",
+          "innerExit": "hallucination_flashlight_inner_exit_79961204"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_02/FlashlightOrigin",
+          "position": [
+            24.8536,
+            10.6052,
+            -5.5786
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2323760841",
+          "innerEnter": "hallucination_flashlight_inner_enter_2323760841",
+          "innerExit": "hallucination_flashlight_inner_exit_2323760841"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_03/FlashlightOrigin",
+          "position": [
+            4.7595,
+            6.7453,
+            -9.7739
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2516392827",
+          "innerEnter": "hallucination_flashlight_inner_enter_2516392827",
+          "innerExit": "hallucination_flashlight_inner_exit_2516392827"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_04/FlashlightOrigin",
+          "position": [
+            1.4884,
+            6.8006,
+            -17.6641
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_465225168",
+          "innerEnter": "hallucination_flashlight_inner_enter_465225168",
+          "innerExit": "hallucination_flashlight_inner_exit_465225168"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_05/FlashlightOrigin",
+          "position": [
+            21.5728,
+            8.2676,
+            12.8215
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_2709024806",
+          "innerEnter": "hallucination_flashlight_inner_enter_2709024806",
+          "innerExit": "hallucination_flashlight_inner_exit_2709024806"
+        },
+        {
+          "path": "Hallucination_Zone/Zone_23-34/Hallucination_Light/INTERACTIVE_Hallucination_Flashlight_06/FlashlightOrigin",
+          "position": [
+            27.835,
+            4.9303,
+            -16.151
+          ],
+          "outerEnter": "hallucination_flashlight_outer_enter_657857151",
+          "innerEnter": "hallucination_flashlight_inner_enter_657857151",
+          "innerExit": "hallucination_flashlight_inner_exit_657857151"
+        }
+      ]
+    },
+    "Shadow": {
+      "chance": 0.3,
+      "duration": 1.0,
+      "cooldown": 30.0,
+      "trackPlayer": false,
+      "positionX": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "positionY": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.2,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.4,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.6,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "positionZ": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationX": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationY": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.65,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "rotationZ": [
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "objects": [
+        {
+          "path": "Hallucination_Zone/Fake_Shadows/INTERACTIVE_Hallucination_Shadow_01/ShadowCaster",
+          "position": [
+            -0.849,
+            5.271,
+            -1.634
+          ],
+          "outerEnter": "hallucination_shadow_outer_enter_326195467",
+          "innerEnter": "hallucination_shadow_inner_enter_326195467",
+          "innerExit": "hallucination_shadow_inner_exit_326195467",
+          "light": "LightSource"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Shadows/INTERACTIVE_Hallucination_Shadow_02/ShadowCaster",
+          "position": [
+            17.791,
+            9.593,
+            14.77
+          ],
+          "outerEnter": "hallucination_shadow_outer_enter_1210850773",
+          "innerEnter": "hallucination_shadow_inner_enter_1210850773",
+          "innerExit": "hallucination_shadow_inner_exit_1210850773",
+          "light": "LightSource"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Shadows/INTERACTIVE_Hallucination_Shadow_03/ShadowCaster",
+          "position": [
+            12.993,
+            5.461,
+            71.717
+          ],
+          "outerEnter": "hallucination_shadow_outer_enter_3661464263",
+          "innerEnter": "hallucination_shadow_inner_enter_3661464263",
+          "innerExit": "hallucination_shadow_inner_exit_3661464263",
+          "light": "LightSource"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Shadows/INTERACTIVE_Hallucination_Shadow_04/ShadowCaster",
+          "position": [
+            39.953,
+            5.37,
+            3.633
+          ],
+          "outerEnter": "hallucination_shadow_outer_enter_1300075834",
+          "innerEnter": "hallucination_shadow_inner_enter_1300075834",
+          "innerExit": "hallucination_shadow_inner_exit_1300075834",
+          "light": "LightSource"
+        },
+        {
+          "path": "Hallucination_Zone/Fake_Shadows/INTERACTIVE_Hallucination_Shadow_05/ShadowCaster",
+          "position": [
+            -46.482,
+            5.604,
+            61.0942
+          ],
+          "outerEnter": "hallucination_shadow_outer_enter_1653178430",
+          "innerEnter": "hallucination_shadow_inner_enter_1653178430",
+          "innerExit": "hallucination_shadow_inner_exit_1653178430",
+          "light": "LightSource"
+        }
+      ]
+    }
+  },
+  "stages": [
+    {
+      "eventId": "PovadyrState1",
+      "bossDoFight": false,
+      "maxPhantoms": 4,
+      "maxFollowers": 0,
+      "spawnRequestCount": 4,
+      "maxFollowerRespawns": -1,
+      "center": [
+        7.0,
+        6.16,
+        19.8
+      ],
+      "size": [
+        61.5,
+        3.11,
+        40.04
+      ],
+      "connectionGroup": 6,
+      "triggers": [
+        "AIPlaceInfoHolder/AIPlaceLogicEventRaise PovadyrState1",
+        "AIPlaceInfoHolder/AIPlaceLogicEventRaise PovadyrState1 (3)",
+        "AIPlaceInfoHolder/AIPlaceLogicEventRaise PovadyrState1 (4)",
+        "AIPlaceInfoHolder/AIPlaceLogicEventRaise PovadyrState1 (1)"
+      ],
+      "teleportPoints": [
+        [
+          37.6,
+          5.354,
+          7.739
+        ],
+        [
+          21.5,
+          5.35,
+          36.499
+        ],
+        [
+          2.101,
+          5.35,
+          16.0
+        ],
+        [
+          21.401,
+          5.35,
+          13.1
+        ],
+        [
+          -20.801,
+          5.35,
+          38.0
+        ],
+        [
+          -10.418,
+          5.35,
+          32.481
+        ],
+        [
+          31.071,
+          5.356,
+          27.494
+        ],
+        [
+          -15.294,
+          5.35,
+          38.056
+        ],
+        [
+          30.3,
+          5.35,
+          24.199
+        ],
+        [
+          -10.099,
+          5.35,
+          35.701
+        ],
+        [
+          37.5,
+          5.35,
+          19.801
+        ],
+        [
+          17.28,
+          5.432,
+          37.4
+        ],
+        [
+          -5.7,
+          5.4,
+          18.101
+        ],
+        [
+          1.3,
+          5.55,
+          32.699
+        ],
+        [
+          37.5,
+          5.35,
+          21.799
+        ],
+        [
+          34.8,
+          5.35,
+          25.599
+        ],
+        [
+          -11.601,
+          5.35,
+          35.401
+        ],
+        [
+          22.943,
+          5.377,
+          35.509
+        ],
+        [
+          -21.699,
+          5.35,
+          39.401
+        ],
+        [
+          6.4,
+          5.4,
+          19.201
+        ],
+        [
+          -13.2,
+          5.35,
+          27.899
+        ],
+        [
+          18.299,
+          5.35,
+          12.5
+        ],
+        [
+          -22.402,
+          5.9,
+          34.367
+        ],
+        [
+          -13.7,
+          5.4,
+          26.799
+        ],
+        [
+          17.499,
+          4.69,
+          30.3
+        ],
+        [
+          1.201,
+          5.35,
+          14.201
+        ],
+        [
+          -18.801,
+          5.35,
+          39.8
+        ],
+        [
+          5.7,
+          7.45,
+          23.201
+        ],
+        [
+          -19.801,
+          7.5,
+          15.099
+        ],
+        [
+          26.899,
+          5.35,
+          16.9
+        ],
+        [
+          34.761,
+          5.416,
+          12.034
+        ],
+        [
+          18.5,
+          5.36,
+          22.1
+        ],
+        [
+          -18.601,
+          7.55,
+          15.0
+        ]
+      ],
+      "teleportPointGroups": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "eventId": "PovadyrState2",
+      "bossDoFight": true,
+      "maxPhantoms": 4,
+      "maxFollowers": 2,
+      "spawnRequestCount": 4,
+      "maxFollowerRespawns": -1,
+      "center": [
+        5.6,
+        9.16,
+        12.2
+      ],
+      "size": [
+        76.9,
+        1.58,
+        54.1
+      ],
+      "connectionGroup": 6,
+      "triggers": [
+        "AIPlaceInfoHolder/AIPlaceLogicEventRaise PovadyrState2 (2)",
+        "AIPlaceInfoHolder/AIPlaceLogicEventRaise PovadyrState2"
+      ],
+      "teleportPoints": [
+        [
+          25.22,
+          9.5,
+          23.69
+        ],
+        [
+          25.399,
+          9.501,
+          21.501
+        ],
+        [
+          14.596,
+          9.5,
+          -3.248
+        ],
+        [
+          39.9,
+          9.7,
+          11.001
+        ],
+        [
+          1.8,
+          9.55,
+          -7.299
+        ],
+        [
+          18.116,
+          9.55,
+          1.256
+        ],
+        [
+          27.1,
+          9.5,
+          20.541
+        ],
+        [
+          -3.199,
+          9.5,
+          -7.5
+        ],
+        [
+          -5.2,
+          9.5,
+          -7.499
+        ],
+        [
+          1.7,
+          9.55,
+          14.801
+        ],
+        [
+          9.701,
+          9.5,
+          6.2
+        ],
+        [
+          8.7,
+          9.202,
+          -14.341
+        ],
+        [
+          13.466,
+          9.5,
+          -8.372
+        ],
+        [
+          18.635,
+          9.5,
+          31.327
+        ],
+        [
+          28.899,
+          9.5,
+          10.3
+        ],
+        [
+          32.0,
+          9.5,
+          29.401
+        ],
+        [
+          38.5,
+          9.5,
+          16.001
+        ],
+        [
+          6.999,
+          9.5,
+          2.7
+        ],
+        [
+          7.399,
+          9.513,
+          -7.6
+        ],
+        [
+          -3.599,
+          9.5,
+          -7.699
+        ],
+        [
+          1.887,
+          9.5,
+          3.471
+        ],
+        [
+          15.1,
+          9.5,
+          36.901
+        ],
+        [
+          9.5,
+          9.9,
+          35.7
+        ],
+        [
+          32.17,
+          9.5,
+          16.376
+        ],
+        [
+          18.601,
+          9.5,
+          10.8
+        ],
+        [
+          14.933,
+          9.5,
+          14.636
+        ],
+        [
+          9.099,
+          9.5,
+          5.7
+        ],
+        [
+          37.697,
+          9.5,
+          13.089
+        ],
+        [
+          25.599,
+          9.5,
+          27.1
+        ],
+        [
+          0.801,
+          9.5,
+          22.3
+        ],
+        [
+          22.059,
+          9.5,
+          19.6
+        ],
+        [
+          39.761,
+          9.5,
+          29.9
+        ],
+        [
+          18.1,
+          9.5,
+          -14.799
+        ],
+        [
+          8.199,
+          9.5,
+          13.201
+        ]
+      ],
+      "teleportPointGroups": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  ],
+  "hidePoints": [
+    [
+      -59.21,
+      -41.0,
+      -17.96
+    ],
+    [
+      -54.5933,
+      -41.0,
+      -17.96
+    ],
+    [
+      -63.8267,
+      -41.0,
+      -17.96
+    ],
+    [
+      -59.21,
+      -41.0,
+      -12.3123
+    ],
+    [
+      -59.21,
+      -41.0,
+      -23.6077
+    ],
+    [
+      -54.5933,
+      -41.0,
+      -12.3123
+    ],
+    [
+      -54.5933,
+      -41.0,
+      -23.6077
+    ],
+    [
+      -63.8267,
+      -41.0,
+      -12.3123
+    ],
+    [
+      -63.8267,
+      -41.0,
+      -23.6077
+    ]
+  ]
+}

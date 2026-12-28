@@ -1,0 +1,161 @@
+{
+  "Preloader UI/BottomPanel/Content": {
+    "TaskBar/Tabs/GroupPanel/EmptyContainer/EmptyTamplate/Border": {
+      "Image": {
+        "m_Type": 1,
+        "m_Sprite": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_3", "border": 2}
+      }
+    },
+    "TaskBar/Tabs/GroupPanel/GroupContainer/GroupMemberTemplate/NormalBorder": {
+      "Image": {
+        "m_Type": 1,
+        "m_Sprite": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_3", "border": 2}
+      }
+    },
+    "TaskBar/Tabs/GroupPanel/GroupContainer/GroupMemberTemplate/LeaderBorder": {
+      "Image": {
+        "m_Type": 1,
+        "m_Sprite": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_4", "border": 2}
+      }
+    },
+    "TaskBar/Tabs/GroupPanel/EmptyContainer/EmptyTamplate": {
+      "EmptyMemberView": {
+        "_borderIdleSprite": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_3", "border": 2},
+        "_borderHoverSprite": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_6", "border": 2}
+      }
+    },
+    "TaskBar/Tabs/GroupPanel/GroupContainer/GroupMemberTemplate": {
+      "GroupMemberView": {
+        "_borderIdle": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_3", "border": 2},
+        "_borderHover": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_6", "border": 2},
+        "_borderLeaderIdle": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_4", "border": 2},
+        "_borderLeaderHover": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_2", "border": 2}
+      }
+    }
+  },
+  "Preloader UI/UIContext/TooltipContainer/AchievementGlobalProgressTooltip": {
+    "Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/TooltipContainer/CompoundTooltip": {
+    "Background": {
+      "Image": {
+        "m_Color": [0.05882, 0.06667, 0.07451, 1]
+      }
+    }
+  },
+  "Preloader UI/UIContext/TooltipContainer/LocationBlockedForPlayersTooltip": {
+    "Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/TooltipContainer/TaskConditionsTooltip": {
+    "Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/TooltipContainer/TaskRewardsTooltip": {
+    "Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/TooltipContainer/TradingOfferTooltip": {
+    "Background": {
+      "Image": {
+        "m_Color": [0.05882, 0.06667, 0.07451, 1]
+      }
+    },
+    "Border Shadow": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/TooltipContainer/TransferQuestsItemsWindow": {
+    "Window/Possessions Grid/Content/Vertical Scrollbar/Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/AcceptQuestChange": {
+    "Window/TraderReplicContainer/Avatar/Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/AddOfferWindow": {
+    "Inner/Contents/Right Part/RequirementContainer/RequirementPart/PreviewPanel/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Inner/Contents/Right Part/RequirementContainer/RequirementPart/RequirementsPanel/Background/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Inner/Contents/Right Part/Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/BattlePassUniversalDocumentsHandoverWindow": {
+    "Background": {
+      "Image": {
+        "m_Color": [0.05882, 0.06667, 0.07451, 0.8]
+      }
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/GroupInviteWindow": {
+    "Window/Content/GroupContainer/GroupPlayersContainer/GroupMemberTemplate/NormalBorder": {
+      "Image": {
+        "m_Type": 1,
+        "m_Sprite": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_3", "border": 2}
+      }
+    },
+    "Window/Content/GroupContainer/GroupPlayersContainer/GroupMemberTemplate/LeaderBorder": {
+      "Image": {
+        "m_Type": 1,
+        "m_Sprite": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_4", "border": 2}
+      }
+    },
+    "Window/Content/GroupContainer/GroupPlayersContainer/GroupMemberTemplate": {
+      "GroupMemberView": {
+        "_borderIdle": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_3", "border": 2},
+        "_borderHover": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_6", "border": 2},
+        "_borderLeaderIdle": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_4", "border": 2},
+        "_borderLeaderHover": {"asset": "Sprite", "name": "AllScreens_Squad_Player_Background 1_2", "border": 2}
+      }
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/HandoverExchangeableItemsWindow": {
+    "Window/CountPanel/CountInputField": {
+      "CustomTextMeshProInputField": {
+        "m_ContentType": 2,
+        "m_KeyboardType": 2,
+        "m_CharacterValidation": 2
+      }
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/HandoverMoneyWindow": {
+    "Window/CountPanel/CountInputField": {
+      "CustomTextMeshProInputField": {
+        "m_ContentType": 2,
+        "m_KeyboardType": 2,
+        "m_CharacterValidation": 2
+      }
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/MagPresetsWindow": {
+    "Content/PresetEditor/PresetDescrition/NameContainer/NameInput/Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/PlayersInviteWindow": {
+    "Window/Caption Panel/Caption": {
+      "LocalizedText": {
+        "_stringCase": 0
+      }
+    }
+  },
+  "Preloader UI/UIContext/WindowsPlaceholder/SortingTableWindow": {
+    "": {
+      "RectTransform": {
+        "m_AnchorMin": [0, 0],
+        "m_AnchorMax": [1, 1]
+      }
+    }
+  }
+}

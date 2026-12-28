@@ -1,0 +1,296 @@
+{
+  "Common UI/ChatScreen": {
+    "Content/ChatPanel/ChatPart/CaptionPanel/CaptionBlock/Caption/Caption": {
+      "LayoutElement": {
+        "m_PreferredHeight": 18
+      }
+    },
+    "Content/ChatPanel/ChatPart/CaptionPanel/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Content/ChatPanel/ChatPart/InputPanel/EnterMessagePanel/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Content/ChatPanel/ChatPart/InputPanel/MessageSendBlockPanel/ReceiveAllButton/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Content/ChatPanel/ChatPart/BorderChatPart": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Common UI/InventoryScreen": {
+    "Items Panel/LeftSide": {
+      "RectTransform": {
+        "m_AnchoredPosition": [-901.91998, -48],
+        "m_SizeDelta": [604.35999, -178]
+      }
+    },
+    "Items Panel/LeftSide/Left Panel/EquipmentBuildPanel": {
+      "RectTransform": {
+        "m_SizeDelta": [620, 76]
+      }
+    },
+    "Items Panel/Quick Use Panel": {
+      "RectTransform": {
+        "m_AnchoredPosition": [26, 30],
+        "m_SizeDelta": [854, 115]
+      }
+    },
+    "Tasks Panel/QuestItemsPanel/RaidStashPanel/RaidPanel/Grid": {
+      "RectTransform": {
+        "m_AnchoredPosition": [-4, 0],
+        "m_SizeDelta": [518, 386]
+      }
+    },
+    "Tasks Panel/QuestItemsPanel/LobbyStashPanel/StashPanel/Grid": {
+      "RectTransform": {
+        "m_SizeDelta": [518, -24]
+      }
+    },
+    "Tasks Panel/NoteWindow/Shift/Window/InputText": {
+      "ValidationInputField": {
+        "m_OnFocusSelectAll": false
+      }
+    },
+    "Items Panel/LeftSide/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Overall Panel/LeftSide/CharacterPanel/PlayerModelView/IconsContainerLeft/FinalImageHolder/OptionsRoot/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Overall Panel/LeftSide/CharacterPanel/PlayerModelView/IconsContainerLeft/PrestigeImageHolder/OptionsRoot/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Tasks Panel/QuestItemsPanel/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Tasks Panel/NotesPart/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Tasks Panel/TasksPart/SideQuestsPanel/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Tasks Panel/QuestsFilterInput/SearchInputField/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "InventoryAchievementsTab/PlayerModelWithStats/CharacterPanel/PlayerModelView/IconsContainerLeft/FinalImageHolder/OptionsRoot/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "InventoryAchievementsTab/PlayerModelWithStats/CharacterPanel/PlayerModelView/IconsContainerLeft/PrestigeImageHolder/OptionsRoot/Border": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Common UI/MenuScreen": {
+    "MenuShadow": {
+      "RectTransform": {
+        "m_AnchorMin": [0.5, 0.5],
+        "m_AnchorMax": [0.5, 0.5],
+        "m_AnchoredPosition": [0, -216],
+        "m_SizeDelta": [1286, 648],
+        "m_Pivot": [0.5, 0.5]
+      },
+      "Image": {
+        "m_Color": [1, 1, 1, 0.23922],
+        "m_RaycastTarget": true,
+        "m_Sprite": {"asset": "Sprite", "name": "MainMenu_BackgroundShadow"},
+        "m_Type": 0
+      },
+      "CanvasRenderer": {
+        "m_CullTransparentMesh": true
+      }
+    },
+    "": {
+      "children": ["MenuShadow"]
+    },
+    "ChangeGameModeButton/Available/GlowBackground": {
+      "Image": {
+        "m_Material": {"asset": "Material", "name": "UI Additive"}
+      }
+    },
+    "ChangeGameModeButton/Available/GlowBackgroundHover": {
+      "Image": {
+        "m_Material": {"asset": "Material", "name": "UI Additive"}
+      }
+    }
+  },
+  "Common UI/SpectatorScreen": {
+    "SelectedPlayer/SpectatorPlayerView/Border": {
+      "Image": {
+        "m_PixelsPerUnitMultiplier": 1
+      },
+      "PixelPerfectSpriteScaler": {}
+    },
+    "SelectedPlayer/SpectatorPlayerView/SelectedBorder": {
+      "Image": {
+        "m_PixelsPerUnitMultiplier": 1
+      },
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Selector/SpectatorPlayerView/Border": {
+      "Image": {
+        "m_PixelsPerUnitMultiplier": 1
+      },
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Selector/SpectatorPlayerView/SelectedBorder": {
+      "Image": {
+        "m_PixelsPerUnitMultiplier": 1
+      },
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "Common UI/Transfer Items Screen": {
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/All/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -5],
+        "m_SizeDelta": [30, 30]
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Weapons/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -5],
+        "m_SizeDelta": [30, 30]
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Magazines/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -5]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Ammo/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -5],
+        "m_SizeDelta": [28, 28]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Meds/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Food/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Knifes/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Mods/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [1, -4],
+        "m_SizeDelta": [30, 30]
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Grenades/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Barter/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Gear/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Goggles/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Containers/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Vests/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Info/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Keys/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [24, 24]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/Special/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    },
+    "TransferScreen/Left Person/Possessions Grid/Filter Panel/FoundInRaid/Image": {
+      "RectTransform": {
+        "m_AnchoredPosition": [2, -4],
+        "m_SizeDelta": [30, 30]
+      },
+      "Image": {
+        "m_PreserveAspect": true
+      }
+    }
+  },
+  "Common UI/EFTBattleUIScreen Variant": {
+    "GameTimePanel": {
+      "LocationTimeUIPanel": {
+        "_sunriseIcon": {"asset": "Sprite", "name": "EFT_watch_dawn-rise"},
+        "_dayIcon": {"asset": "Sprite", "name": "EFT_watch_day"},
+        "_nightIcon": {"asset": "Sprite", "name": "EFT_watch_night"}
+      }
+    }
+  }
+}

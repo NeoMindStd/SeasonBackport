@@ -1,0 +1,117 @@
+{
+  "BufferZoneTimerTemplate": {
+    "TimerPanel": {
+      "HorizontalLayoutGroup": {
+        "m_Padding": [0, 122, 0, 0]
+      }
+    },
+    "TimerPanel/Description": {
+      "HorizontalLayoutGroup": {
+        "m_Padding": [12, 10, 0, 0],
+        "m_Spacing": 6
+      },
+      "LayoutElement": {
+        "m_PreferredWidth": 370,
+        "m_PreferredHeight": 45
+      }
+    },
+    "TimerPanel/Description/Image": {
+      "Image": {
+        "m_Color": [0.07451, 0.07843, 0.07843, 0.90196]
+      }
+    },
+    "TimerPanel/Description/BufferZoneIcon": {
+      "LayoutElement": {
+        "m_PreferredWidth": 30,
+        "m_PreferredHeight": 30
+      }
+    },
+    "TimerPanel/Description/Name": {
+      "CustomTextMeshProUGUI": {
+        "m_fontColor": [0.6902, 0.72941, 0.75686, 1],
+        "m_fontSize": 16,
+        "m_enableAutoSizing": true,
+        "m_fontSizeMin": 14,
+        "m_fontSizeMax": 16,
+        "m_lineSpacing": -12,
+        "m_TextWrappingMode": 1,
+        "m_overflowMode": 0
+      }
+    },
+    "TimerPanel/Clock": {
+      "RectTransform": {
+        "m_SizeDelta": [120, 45]
+      },
+      "LayoutElement": {
+        "m_PreferredWidth": 120,
+        "m_PreferredHeight": 45
+      }
+    },
+    "TimerPanel/Clock/Image": {
+      "Image": {
+        "m_Color": [0.07451, 0.07843, 0.07843, 0.90196]
+      }
+    },
+    "TimerPanel/Clock/TimeLeft": {
+      "CustomTextMeshProUGUI": {
+        "m_fontColor": [0.6902, 0.72941, 0.75686, 1],
+        "m_fontSize": 20
+      }
+    },
+    "": {
+      "RectTransform": {
+        "m_SizeDelta": [492, 45]
+      },
+      "ExitTimerPanel": {
+        "_visitedTextColor": [0.41961, 0.82745, 0.5098, 1],
+        "_notVisitedTextColor": [0.6902, 0.72941, 0.75686, 1],
+        "_lockedTextColor": [0.72941, 0.18431, 0.16863, 1],
+        "_bufferZoneTextColor": [0.07451, 0.07843, 0.07843, 1],
+        "_defaultTimerColor": [0.6902, 0.72941, 0.75686, 1],
+        "_warningTimerColor": [0.72941, 0.18431, 0.16863, 1],
+        "_defaultTimerBackgroundColor": [0.07451, 0.07843, 0.07843, 0.90196]
+      },
+      "LayoutElement": {
+        "m_MinWidth": 460,
+        "m_MinHeight": 45
+      }
+    }
+  },
+  "ClothingItem": {
+    "InnerBorder": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "DefaultState/SelectedBorder": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "RewardsList": {
+    "Back/CommonHorizontalRewardView/IconBack/Icon": {
+      "RectTransform": {
+        "m_SizeDelta": [60, 60]
+      }
+    }
+  },
+  "SourcePlaceholder": {
+    "Frame": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  },
+  "SpectatorPlayerView": {
+    "Border": {
+      "Image": {
+        "m_PixelsPerUnitMultiplier": 1
+      },
+      "PixelPerfectSpriteScaler": {}
+    },
+    "SelectedBorder": {
+      "Image": {
+        "m_PixelsPerUnitMultiplier": 1
+      },
+      "PixelPerfectSpriteScaler": {}
+    }
+  }
+}

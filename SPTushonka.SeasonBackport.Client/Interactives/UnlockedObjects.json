@@ -1,0 +1,135 @@
+{
+  "City_NE_02_DesignStuff": [
+    "container_City_NE_02_DesignStuff_00039",
+    "container_City_NE_02_DesignStuff_00040",
+    "container_City_NE_02_DesignStuff_00041",
+    "container_City_NE_02_DesignStuff_00073",
+    "container_City_NE_02_DesignStuff_00075",
+    "container_City_NE_02_DesignStuff_00078",
+    "container_City_NE_02_DesignStuff_00079",
+    "container_City_NE_02_DesignStuff_00081",
+    "container_City_NE_02_DesignStuff_00083",
+    "container_City_NE_02_DesignStuff_00084",
+    "container_City_NE_02_DesignStuff_00085",
+    "container_City_NE_02_DesignStuff_00086",
+    "container_City_NE_02_DesignStuff_00087",
+    "container_City_NE_02_DesignStuff_00088",
+    "container_City_NE_02_DesignStuff_00089",
+    "container_City_NE_02_DesignStuff_00090",
+    "container_City_NE_02_DesignStuff_00091",
+    "container_City_NE_02_DesignStuff_00092",
+    "container_City_NE_02_DesignStuff_00093",
+    "container_City_NE_02_DesignStuff_00094",
+    "container_City_NE_02_DesignStuff_00095",
+    "container_City_NE_02_DesignStuff_00096",
+    "container_City_NE_02_DesignStuff_00098",
+    "container_City_NE_02_DesignStuff_00099",
+    "container_City_NE_02_DesignStuff_00100",
+    "container_City_NE_02_DesignStuff_00101",
+    "container_City_NE_02_DesignStuff_00102",
+    "container_City_NE_02_DesignStuff_00103",
+    "container_City_NE_02_DesignStuff_00104"
+  ],
+  "City_NE_02_TD_Klimova_Beluga_indoor": [
+    "trunk_City_NE_02_TD_Klimova_Beluga_indoor_00000"
+  ],
+  "City_NW_01_Cardinal_indoor": [
+    "door_City_NW_01_Cardinal_indoor_00035",
+    "trunk_City_SE_01_DesignStuff_00012"
+  ],
+  "City_NW_01_DesignStuff": [
+    "trunk_City_NW_01_DesignStuff_00000",
+    "trunk_City_NW_01_DesignStuff_00001"
+  ],
+  "City_NW_03_DesignStuff": [
+    "container_City_NW_03_DesignStuff_00000"
+  ],
+  "City_SE_01_DesignStuff": [
+    "container_City_SE_01_DesignStuff_00037",
+    "container_City_SE_01_DesignStuff_00075",
+    "container_City_SE_01_DesignStuff_00076",
+    "container_City_SE_01_DesignStuff_00077",
+    "trunk_City_SE_01_DesignStuff_00000",
+    "trunk_City_SE_01_DesignStuff_00001",
+    "trunk_City_SE_01_DesignStuff_00002"
+  ],
+  "City_SE_01_Pinewood_Hotel_indoor": [
+    "door_City_SE_01_Pinewood_Hotel_indoor_00059"
+  ],
+  "City_SE_02_DesignStuff": [
+    "container_City_SE_02_DesignStuff_00046"
+  ],
+  "City_SE_03_Cinema_Street": [
+    "trunk_City_SE_03_Cinema_Street_00000"
+  ],
+  "City_SE_04_DesignStuff": [
+    "container_City_SE_04_DesignStuff_00020",
+    "trunk_City_SE_04_DesignStuff_00000"
+  ],
+  "City_SW_01_A_DesignStuff": [
+    "container_City_SW_01_A_DesignStuff_00129",
+    "container_City_SW_01_A_DesignStuff_00143",
+    "trunk_City_SW_01_A_DesignStuff_00000",
+    "trunk_Test_for_export_00001"
+  ],
+  "City_SW_01_B_School_30": [
+    "door_City_SW_01_B_School_30_00000"
+  ],
+  "City_SW_01_B_School_30_indoor": [
+    "door_City_SW_01_B_School_30_indoor_00002"
+  ],
+  "City_SW_01_B_Zmeiskiy_6_indoor": [
+    "trunk_City_SW_01_B_Zmeiskiy_6_indoor_00003"
+  ],
+  "City_SW_02_Construction_outdoor": [
+    "trunk_City_SW_02_Construction_outdoor_00000"
+  ],
+  "City_SW_02_DesignStuff": [
+    "container_City_SW_02_DesignStuff_00166",
+    "container_City_SW_02_DesignStuff_00167"
+  ],
+  "City_SW_04_Primorskiy_58_str1_indoor": [
+    "door_City_SW_04_Primorskiy_58_str1_indoor_00000"
+  ],
+  "Laboratory_DesignStuff": [
+    "container_Laboratory_DesignStuff_00273",
+    "container_Test_for_export_00001"
+  ],
+  "Lighthouse_Complex": [
+    "trunk_Lighthouse_Complex_00002",
+    "trunk_Lighthouse_Complex_00003"
+  ],
+  "Lighthouse_Light": [
+    "trunk_Lighthouse_Logistics_Terminal_00000",
+    "trunk_Lighthouse_Roads_00002",
+    "trunk_Lighthouse_Roads_00022",
+    "trunk_Lighthouse_Roads_00045",
+    "trunk_Lighthouse_Roads_00053",
+    "trunk_Lighthouse_SwampVillage_00002",
+    "trunk_Lighthouse_SwampVillage_00014",
+    "trunk_Lighthouse_island_00002"
+  ],
+  "Sandbox_Area_01_indoor": [
+    "trunk_Sandbox_Area_01_indoor_00000",
+    "trunk_Sandbox_Area_01_indoor_00001",
+    "trunk_Sandbox_Area_01_indoor_00002",
+    "trunk_Sandbox_Area_01_indoor_00003",
+    "trunk_Test_for_export_00001"
+  ],
+  "Sandbox_Design_Stuff": [
+    "container_Sandbox_Design_Stuff_00062",
+    "container_Sandbox_Design_Stuff_00152"
+  ],
+  "Sandbox_bottom_area": [
+    "trunk_Sandbox_bottom_area_00017"
+  ],
+  "Sandbox_roads": [
+    "trunk_Sandbox_roads_00032"
+  ],
+  "Shoreline_Sanatorium_indoor": [
+    "door_Shoreline_Sanatorium_indoor_00017"
+  ],
+  "Shoreline_South": [
+    "trunk_Shoreline_South_00020"
+  ]
+}

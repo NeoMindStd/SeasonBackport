@@ -1,0 +1,13 @@
+{
+  "InventoryOtherPlayerProfile": {
+    "PlayerModelWithStats/CharacterPanel/PlayerModelView/IconsContainerLeft/FinalImageHolder/OptionsRoot/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "PlayerModelWithStats/CharacterPanel/PlayerModelView/IconsContainerLeft/PrestigeImageHolder/OptionsRoot/Border": {
+      "PixelPerfectSpriteScaler": {}
+    },
+    "RightSide/Scroll View/Viewport/Content/Achievements/ProgressGroup/ProgressBlock/ProgressBar/Bar": {
+      "PixelPerfectSpriteScaler": {}
+    }
+  }
+}

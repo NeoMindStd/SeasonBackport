@@ -1,0 +1,189 @@
+{
+  "Values": {
+    "ReverbLevel": 0,
+    "EchoDelay": 115,
+    "EchoDecay": 0.35,
+    "EchoDryMix": 0,
+    "EchoWetMix": 0.08,
+    "ChorusDryMix": 0,
+    "ChorusWetMix1": 0.25,
+    "ChorusWetMix2": 0.25,
+    "ChorusWetMix3": 0.25,
+    "ChorusDelay": 15,
+    "ChorusRate": 0.5,
+    "ChorusDepth": 0.3,
+    "ChorusFeedback": 0.3
+  },
+  "LowpassCurve": {
+    "Keys": [
+      {
+        "Time": 0,
+        "Value": 22000,
+        "InTangent": -105301.7,
+        "OutTangent": -105301.7
+      },
+      {
+        "Time": 0.2483871,
+        "Value": 3528.734,
+        "InTangent": 1362.22,
+        "OutTangent": 1362.22
+      },
+      {
+        "Time": 0.75,
+        "Value": 15000,
+        "InTangent": 59853.46,
+        "OutTangent": 59853.46
+      }
+    ],
+    "PreWrapMode": 8,
+    "PostWrapMode": 8
+  },
+  "HighpassCurve": {
+    "Keys": [
+      {
+        "Time": 0,
+        "Value": 10,
+        "InTangent": 912.8841,
+        "OutTangent": 912.8841
+      },
+      {
+        "Time": 0.1261229,
+        "Value": 120.1966,
+        "InTangent": -2.017385,
+        "OutTangent": -2.017385
+      },
+      {
+        "Time": 1,
+        "Value": 80,
+        "InTangent": -126.6697,
+        "OutTangent": -126.6697
+      }
+    ],
+    "PreWrapMode": 8,
+    "PostWrapMode": 8
+  },
+  "HighpassResonance": 2.5,
+  "EchoLowpassFreq": 8000,
+  "ApplyTime": 10,
+  "Intensity": 1,
+  "FadeInTime": 2,
+  "FadeOutTime": 3,
+  "FadeInType": 2,
+  "FadeOutType": 2,
+  "LoopClip": "toxin_loop",
+  "LoopVolume": 1,
+  "CueStorage": {
+    "Categories": [
+      {
+        "Name": "footsteps",
+        "MinIntensity": 0,
+        "Weight": 1,
+        "Entries": [
+          {
+            "Bank": "toxin_footsteps",
+            "AngleRange": {
+              "X": 90,
+              "Y": 270
+            },
+            "DistanceRange": {
+              "X": 25,
+              "Y": 39
+            }
+          }
+        ]
+      },
+      {
+        "Name": "voices",
+        "MinIntensity": 0,
+        "Weight": 1,
+        "Entries": [
+          {
+            "Bank": "toxin_voices",
+            "AngleRange": {
+              "X": 120,
+              "Y": 240
+            },
+            "DistanceRange": {
+              "X": 10,
+              "Y": 25
+            }
+          },
+          {
+            "Bank": "toxin_low_voices",
+            "AngleRange": {
+              "X": 90,
+              "Y": 270
+            },
+            "DistanceRange": {
+              "X": 10,
+              "Y": 25
+            }
+          }
+        ]
+      },
+      {
+        "Name": "high_frictions",
+        "MinIntensity": 0,
+        "Weight": 1,
+        "Entries": [
+          {
+            "Bank": "toxin_high_frictions",
+            "AngleRange": {
+              "X": 60,
+              "Y": 300
+            },
+            "DistanceRange": {
+              "X": 15,
+              "Y": 25
+            }
+          }
+        ]
+      },
+      {
+        "Name": "low_metal",
+        "MinIntensity": 0,
+        "Weight": 1,
+        "Entries": [
+          {
+            "Bank": "toxin_low_metal",
+            "AngleRange": {
+              "X": 120,
+              "Y": 240
+            },
+            "DistanceRange": {
+              "X": 10,
+              "Y": 40
+            }
+          }
+        ]
+      },
+      {
+        "Name": "radio",
+        "MinIntensity": 0,
+        "Weight": 1,
+        "Entries": [
+          {
+            "Bank": "toxin_radio",
+            "AngleRange": {
+              "X": 90,
+              "Y": 270
+            },
+            "DistanceRange": {
+              "X": 10,
+              "Y": 25
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "Cues": {
+    "Chance": 0.3,
+    "ChanceIncrease": 0.1,
+    "CheckIntervalSeconds": 10,
+    "HearDurationSeconds": 6,
+    "MinSounds": 2,
+    "MaxSounds": 4,
+    "Volume": 1
+  }
+}
