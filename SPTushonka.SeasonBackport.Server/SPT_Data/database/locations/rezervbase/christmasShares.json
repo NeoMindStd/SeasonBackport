@@ -1,0 +1,6170 @@
+{
+  "Loot 135 (2) [5bf63cd1-23a5-4a35-8eac-29d03fb926f0]": [
+    {
+      "share": 0.21028,
+      "items": [
+        {
+          "_id": "dbbaf541ee7200e915609ea6",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02336,
+      "items": [
+        {
+          "_id": "f2594381cd76c4393bc0393e",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00467,
+      "items": [
+        {
+          "_id": "2ce13c1400990614f8581330",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00467,
+      "items": [
+        {
+          "_id": "88ebb0bd5549445bd34423b4",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot 135 (8) [c20cf0ce-ff60-446e-ad04-896ca8a1ba8d]": [
+    {
+      "share": 0.19807,
+      "items": [
+        {
+          "_id": "335018301316e216bc8d49d6",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01932,
+      "items": [
+        {
+          "_id": "830a40d965ad12ec6450d231",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01449,
+      "items": [
+        {
+          "_id": "f79db3fa67fefebe09a01cfc",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01449,
+      "items": [
+        {
+          "_id": "7ed5951bdfbabc57cb424b4a",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (1) [6380def4-2eeb-4250-a324-580a644486d3]": [
+    {
+      "share": 0.23875,
+      "items": [
+        {
+          "_id": "45be523076f74e0f030f7f7d",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (10) [7c273eef-4e2d-4748-927a-e3e207cd6ab7]": [
+    {
+      "share": 0.29478,
+      "items": [
+        {
+          "_id": "9e8dd5bc99b9e9d9ce4981f7",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (11) [50a86e51-3a80-485f-b334-1bb36df6e07a]": [
+    {
+      "share": 0.29167,
+      "items": [
+        {
+          "_id": "f403f2ca56522afc980a1aeb",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (12) [f180e2cc-dbf5-45ad-bb48-0a99dcb70314]": [
+    {
+      "share": 0.25352,
+      "items": [
+        {
+          "_id": "f5c4947502ff12b5a6aeb640",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (14) [2b9350ae-9ea1-49a7-bdbf-b2b78db04fc4]": [
+    {
+      "share": 0.27397,
+      "items": [
+        {
+          "_id": "628ccea7cb076de3db19d260",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (15) [414611c9-7943-42c5-80e4-1a5ed35c174c]": [
+    {
+      "share": 0.28839,
+      "items": [
+        {
+          "_id": "54659040e45224500b724438",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (16) [edf3fa6b-42a6-4f3e-872e-9c16179b79c3]": [
+    {
+      "share": 0.30038,
+      "items": [
+        {
+          "_id": "a493cd76b00a1ca2419f0b7a",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (17) [15b94190-8f81-445b-aa41-9e8f229f60be]": [
+    {
+      "share": 0.22593,
+      "items": [
+        {
+          "_id": "43c6684c64bfca712622b962",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (18) [c6b273a4-58fe-429f-973b-fe2b390df841]": [
+    {
+      "share": 0.24188,
+      "items": [
+        {
+          "_id": "b07b1bf496866d860cdce132",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (19) [2836502b-8dd8-4af8-b7d3-c7477865cd42]": [
+    {
+      "share": 0.24354,
+      "items": [
+        {
+          "_id": "6b424d54f56ae22ad7802468",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (2) [12b9ac82-998a-4991-a40a-c4338cc06284]": [
+    {
+      "share": 0.24521,
+      "items": [
+        {
+          "_id": "0018a80ef4338114bd946435",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (20) [0136e4af-4563-47a6-8e58-90155df5884a]": [
+    {
+      "share": 0.28674,
+      "items": [
+        {
+          "_id": "972eca9da1a164340d6b114b",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (22) [b7e3e137-16ea-4ed4-a8c9-ccd26e36591a]": [
+    {
+      "share": 0.26587,
+      "items": [
+        {
+          "_id": "2c830033ec7aa75c1596bc66",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (23) [30f90d9e-8d69-454f-9203-0dec62865e26]": [
+    {
+      "share": 0.28968,
+      "items": [
+        {
+          "_id": "312dfdfd66d4286879237732",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (24) [b7989b39-d7b1-48d6-9d4f-24496cc780d7]": [
+    {
+      "share": 0.24211,
+      "items": [
+        {
+          "_id": "25d5a09aea19d90749f9800f",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (25) [74801ccf-c784-48e9-9276-587740a8d394]": [
+    {
+      "share": 0.24254,
+      "items": [
+        {
+          "_id": "ab680bcdc961815c2266ab16",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (26) [1d91df6a-825e-4b5a-bb9d-f51f79c0926f]": [
+    {
+      "share": 0.30717,
+      "items": [
+        {
+          "_id": "c1de1dd2e3788a3b158d3394",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (27) [935c255d-a0ed-497d-a104-03ec07fab722]": [
+    {
+      "share": 0.31835,
+      "items": [
+        {
+          "_id": "3de65dbe0b4c82f7b9345044",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (28) [1d2105c2-e752-466d-b334-704c5a379bd7]": [
+    {
+      "share": 0.29845,
+      "items": [
+        {
+          "_id": "7ab35e3a02155abea1fa871a",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (29) [4e23b6bb-865b-4295-b4bc-07e0067631bf]": [
+    {
+      "share": 0.29457,
+      "items": [
+        {
+          "_id": "c7b51bc6f0b19b095e7336b5",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (3) [cfbe9e5b-5f6a-4479-81e9-bf6534e396b7]": [
+    {
+      "share": 0.26545,
+      "items": [
+        {
+          "_id": "29c3933738b447b3b0ce1844",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (30) [5f7917b6-36e6-434f-85f8-e64aa6322287]": [
+    {
+      "share": 0.30451,
+      "items": [
+        {
+          "_id": "6062096d583da9479091435d",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (31) [58504fd6-545e-46b1-b1b3-267af7afd00a]": [
+    {
+      "share": 0.25843,
+      "items": [
+        {
+          "_id": "4e9fc7afe6af6c3f28cce6d3",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (32) [813cc3b8-cc02-479f-9608-e3f043c5ed55]": [
+    {
+      "share": 0.27972,
+      "items": [
+        {
+          "_id": "af2790392eeb1907e86a999e",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (33) [c4daae1b-6f55-4a2c-8acd-c53fb59c5835]": [
+    {
+      "share": 0.31022,
+      "items": [
+        {
+          "_id": "da024f23611a3926d3a8737c",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (34) [c0ef2263-9897-4089-b415-8fdf9d2f31c0]": [
+    {
+      "share": 0.33808,
+      "items": [
+        {
+          "_id": "11b69fd3aa8cc5cd524da386",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (35) [e9b0d520-8b52-4626-961f-754cb14d0ca1]": [
+    {
+      "share": 0.25098,
+      "items": [
+        {
+          "_id": "6569d77bc8fece26c157f926",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (36) [468c775f-6662-4f9b-a040-d09c0a0c7301]": [
+    {
+      "share": 0.28571,
+      "items": [
+        {
+          "_id": "34320da22a85ab673abb77e9",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (39) [5be324a5-3a47-4d3e-91c1-776bb56b168c]": [
+    {
+      "share": 0.30952,
+      "items": [
+        {
+          "_id": "bd7e09773971a078b2ab0367",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (4) [b32a05e2-e1be-48dc-9b81-a98de5a76954]": [
+    {
+      "share": 0.22441,
+      "items": [
+        {
+          "_id": "5f3db868e58453e79db44f3d",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (40) [5ea99091-b2b5-47c7-a328-8a817b4f1226]": [
+    {
+      "share": 0.27737,
+      "items": [
+        {
+          "_id": "401fba22394c36bbd3dc3a11",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (41) [5a5c103a-8656-45c8-af2d-3d30e10aa1fe]": [
+    {
+      "share": 0.32576,
+      "items": [
+        {
+          "_id": "695efff607bf2306a18e4d50",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (42) [9a535d92-01d5-4da4-9bd2-2a1818f45361]": [
+    {
+      "share": 0.32246,
+      "items": [
+        {
+          "_id": "683c7f67ca8272b1c15ce23b",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (44) [c2c35d4e-5a4d-44bd-af67-fcf65db8ecfb]": [
+    {
+      "share": 0.28912,
+      "items": [
+        {
+          "_id": "a3349d1c8670ba39172716d2",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (45) [b32d0c2f-01be-4ea1-bd0f-882b2795a4ef]": [
+    {
+      "share": 0.25882,
+      "items": [
+        {
+          "_id": "9bad23ca5945ba2e780eb387",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (46) [c9105e88-d739-4109-bf99-778483df1cdc]": [
+    {
+      "share": 0.27174,
+      "items": [
+        {
+          "_id": "f072e929cc7780423d91fd25",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (47) [111ab7c6-3112-4efa-8c4f-0222615ac31b]": [
+    {
+      "share": 0.23228,
+      "items": [
+        {
+          "_id": "cbc3e537b29879ba315e6d2a",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (48) [72baff5e-59a4-4791-8d6b-e80982eae238]": [
+    {
+      "share": 0.23881,
+      "items": [
+        {
+          "_id": "c61f458e56929d4db2921abf",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (49) [e4b2a429-5821-49cd-a71b-9dce730c7a36]": [
+    {
+      "share": 0.25954,
+      "items": [
+        {
+          "_id": "5f88ae69190af6ec4780aa0f",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (50) [2abcc122-6373-49fa-835a-f05ef5ee0f79]": [
+    {
+      "share": 0.27338,
+      "items": [
+        {
+          "_id": "5212476533c58411be8788be",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (51) [6c03e775-a793-457c-8e44-a03b89985de4]": [
+    {
+      "share": 0.30483,
+      "items": [
+        {
+          "_id": "ac301c79feeab55d716c4fd5",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (52) [470f8f49-58fb-418f-a059-8fc1d46454cc]": [
+    {
+      "share": 0.29502,
+      "items": [
+        {
+          "_id": "677cf6728d80bbdfe684247c",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (53) [c667dac6-a2cb-447c-8ff8-9e5ff45392bb]": [
+    {
+      "share": 0.25769,
+      "items": [
+        {
+          "_id": "420be06c3f92ab9de94ec17c",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (54) [daf0fa7e-039a-48ca-b5c4-b28472f63d2a]": [
+    {
+      "share": 0.31469,
+      "items": [
+        {
+          "_id": "a4efa646841c3a068a7b2ade",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (55) [4b2a3b0e-4bab-4fe3-902b-84c3e34642c8]": [
+    {
+      "share": 0.33852,
+      "items": [
+        {
+          "_id": "eca233b3459c9a6567ce9f36",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (56) [8a65a07d-1c69-45ce-8330-487c89419383]": [
+    {
+      "share": 0.28205,
+      "items": [
+        {
+          "_id": "581e62741247cb2e142c7d93",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (57) [d59fbb85-d42e-4ed5-b537-fffd6714a17b]": [
+    {
+      "share": 0.30851,
+      "items": [
+        {
+          "_id": "6cf9c5961fb3e4472480fbbc",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (58) [0e02e8a6-52fc-43df-853d-a90bdc6ed0bd]": [
+    {
+      "share": 0.25874,
+      "items": [
+        {
+          "_id": "f0d2a5ef9d15e69b19289c37",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (59) [251b8a50-5eaa-4c78-a599-42e843dd4ec0]": [
+    {
+      "share": 0.28261,
+      "items": [
+        {
+          "_id": "cfccc5eb8b9272af82e94263",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (7) [cabe348b-0495-434d-b148-ac2c2d68f97b]": [
+    {
+      "share": 0.28839,
+      "items": [
+        {
+          "_id": "d602f860a75196d590ab4908",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (8) [3d7a0bec-5041-4d86-9f0a-707cf20cc6ca]": [
+    {
+      "share": 0.28956,
+      "items": [
+        {
+          "_id": "ff50cabdf665f80189457c0f",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev (9) [fed481f2-7a4a-464c-b7be-bbdf34ea541b]": [
+    {
+      "share": 0.27,
+      "items": [
+        {
+          "_id": "f9bbd3feb6ca34619cf115a0",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Tarko_jev [95ae4bf3-a31a-4372-a24a-247f0544313c]": [
+    {
+      "share": 0.28315,
+      "items": [
+        {
+          "_id": "b5a61973091e8412ce70dce4",
+          "_tpl": "655c67ab0d37ca5135388f4b",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_building (3) [3ed8c31c-4262-4be4-a6d1-192ab5267263]": [
+    {
+      "share": 0.01852,
+      "items": [
+        {
+          "_id": "8042f476501c79ae01d77be1",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (10) [b3c390f8-5aff-4bd3-b187-dd1a35456c9e]": [
+    {
+      "share": 0.24257,
+      "items": [
+        {
+          "_id": "11c1f6428baac11b9b4433f6",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02475,
+      "items": [
+        {
+          "_id": "ec394885ccf5fc5d23ec522f",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01485,
+      "items": [
+        {
+          "_id": "6f1c41c5ad41cb04e4e21252",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00495,
+      "items": [
+        {
+          "_id": "c17f33cb9271683d7d75e10b",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (11) [2266066d-1698-4f4d-8f8e-e9e78c444785]": [
+    {
+      "share": 0.18537,
+      "items": [
+        {
+          "_id": "eab7a85643d2dd279069ea8b",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03415,
+      "items": [
+        {
+          "_id": "23cf637cedfbe06a8a9ae66d",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01463,
+      "items": [
+        {
+          "_id": "63800c9cb6ec767f9584ae5d",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00976,
+      "items": [
+        {
+          "_id": "db1c0c3893161429bdb2423d",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (12) [7cbdb8a2-a839-405c-b0ee-4bff4590a5ae]": [
+    {
+      "share": 0.1658,
+      "items": [
+        {
+          "_id": "c2d79415ff5b206f4b58a497",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03109,
+      "items": [
+        {
+          "_id": "a7f0e172ba2efffaadf493a5",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01036,
+      "items": [
+        {
+          "_id": "b643c01acd47aa4420dd16c1",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00518,
+      "items": [
+        {
+          "_id": "a8c9d858095d8ef9c75416b6",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (13) [ba9dfd89-3006-46a6-8c9a-c235b83164ec]": [
+    {
+      "share": 0.18868,
+      "items": [
+        {
+          "_id": "73fdd21b9f5a3adafb7d4af5",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04245,
+      "items": [
+        {
+          "_id": "325dd5b11a04c9db39252b5e",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01415,
+      "items": [
+        {
+          "_id": "c4dacc8bf20d8e0299251e13",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00472,
+      "items": [
+        {
+          "_id": "bebfd007f27a7184d3ca0a71",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (14) [ed3ec4c3-d7f9-4724-939d-c58f2bff0581]": [
+    {
+      "share": 0.12834,
+      "items": [
+        {
+          "_id": "77ff11a9fca292bc5d2d7dfa",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03209,
+      "items": [
+        {
+          "_id": "ac43a87c783c594bf9da159c",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01604,
+      "items": [
+        {
+          "_id": "aa8eca4bb0d2e411c2306601",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01604,
+      "items": [
+        {
+          "_id": "f5579b69907ef02c2e845e40",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (15) [b50b59b6-5099-4ef6-9e2d-af04aa556a5f]": [
+    {
+      "share": 0.17857,
+      "items": [
+        {
+          "_id": "02fb26b9188f35c1243d90a3",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02041,
+      "items": [
+        {
+          "_id": "6329695d1d07ef2a86d3feae",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0102,
+      "items": [
+        {
+          "_id": "e3958bc6795f21c37d38c5cf",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0051,
+      "items": [
+        {
+          "_id": "918a04390fb93bd617d3245d",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (16) [e3c26f78-3532-4fa6-8114-8a8f76c164f3]": [
+    {
+      "share": 0.19212,
+      "items": [
+        {
+          "_id": "5d41a52b4d0b0a7ec651716c",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03448,
+      "items": [
+        {
+          "_id": "254af496faaae523fe392877",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00493,
+      "items": [
+        {
+          "_id": "5b0fed491b2cf3b7a8b166c1",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (17) [32717126-05ae-407d-92d6-ee050b3341fe]": [
+    {
+      "share": 0.22705,
+      "items": [
+        {
+          "_id": "b8d9b9ddcc1bb133cf767992",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01449,
+      "items": [
+        {
+          "_id": "3942ffcc957b5db648f20ef3",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00966,
+      "items": [
+        {
+          "_id": "79a15a45914f78fd0085e9c7",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00483,
+      "items": [
+        {
+          "_id": "9ef0cc4d456b284078f6b946",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (18) [577146d2-2d76-42be-ac74-61a4d1b91a91]": [
+    {
+      "share": 0.18056,
+      "items": [
+        {
+          "_id": "26b5c680e65ce14ab5cb330e",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02778,
+      "items": [
+        {
+          "_id": "c9bb41eae605a3f0f9a80a34",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02778,
+      "items": [
+        {
+          "_id": "f9c54974de119cd4a47e8c5a",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01389,
+      "items": [
+        {
+          "_id": "6fea7453a97704793bab406c",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (18) [c7e784d3-e4f8-4678-8865-68ba2f0a3ae1]": [
+    {
+      "share": 0.21106,
+      "items": [
+        {
+          "_id": "a2cfb68d874b8a6496c19176",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03518,
+      "items": [
+        {
+          "_id": "32b289d9b135e5f806a54c12",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01508,
+      "items": [
+        {
+          "_id": "9d19cc179efa4ae038df3fef",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00503,
+      "items": [
+        {
+          "_id": "99f990e9c5d0ca50dfbaeffa",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (19) [2ff3dca9-732e-4dc9-990d-88903361b223]": [
+    {
+      "share": 0.17822,
+      "items": [
+        {
+          "_id": "1575f0f0409accc690529fba",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0297,
+      "items": [
+        {
+          "_id": "d54847e7604a0ae324287bb8",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02475,
+      "items": [
+        {
+          "_id": "04121ae61f919aeda579f66e",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02475,
+      "items": [
+        {
+          "_id": "09aa575e35793305bb436366",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (19) [e0457ee2-3ad8-4183-8245-0fbca7ac1558]": [
+    {
+      "share": 0.29231,
+      "items": [
+        {
+          "_id": "c0cf3bf32ee0b2670f14fd60",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04615,
+      "items": [
+        {
+          "_id": "460ca4ff45dc79f0eac8b5d6",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01538,
+      "items": [
+        {
+          "_id": "6b5fd8e331fb61e0bd3e6168",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01538,
+      "items": [
+        {
+          "_id": "941d18ab7fdb5fed81667137",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (20) [36466b1a-7b52-4272-a4d9-6eba5cd9e190]": [
+    {
+      "share": 0.17949,
+      "items": [
+        {
+          "_id": "6e46db7a417e0d53228c24fc",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0359,
+      "items": [
+        {
+          "_id": "916156a045ea86395eae7f80",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02051,
+      "items": [
+        {
+          "_id": "439653ccb710951f10c77a88",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00513,
+      "items": [
+        {
+          "_id": "c022c8b169ce881c9a533bdb",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (21) [955166a7-3dad-47bb-8683-8886feaea700]": [
+    {
+      "share": 0.1791,
+      "items": [
+        {
+          "_id": "a8c2a45ba309c33ac92a0675",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02488,
+      "items": [
+        {
+          "_id": "71980205cc7d3413913ee1d0",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01493,
+      "items": [
+        {
+          "_id": "ded09a1a05de90908938f02e",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00498,
+      "items": [
+        {
+          "_id": "842f68eaaad690c6f22b34c3",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_cult_jeverly (9) [8a7de188-d72e-41c1-94a7-f5a54a88a714]": [
+    {
+      "share": 0.20588,
+      "items": [
+        {
+          "_id": "546cdc72972e6dc2c541850b",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03431,
+      "items": [
+        {
+          "_id": "782821953648fb8009836f5c",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02451,
+      "items": [
+        {
+          "_id": "13ee08d3a921fbfff2e36e87",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01471,
+      "items": [
+        {
+          "_id": "fbfcf4f6844cb288eb02b012",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_electr (10) [a587f2e5-0158-497a-90a6-e8c4a9c17b4d]": [
+    {
+      "share": 0.02049,
+      "items": [
+        {
+          "_id": "3d23d7078d24f33badaecab3",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (10) [40fd9ac0-3bfd-4f9e-b057-5d230ff850ad]": [
+    {
+      "share": 0.02941,
+      "items": [
+        {
+          "_id": "d8a1c3b84f64acf649de0087",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (19) [a9fa3e10-ea93-44c5-beb8-c59eb4075290]": [
+    {
+      "share": 0.04,
+      "items": [
+        {
+          "_id": "1208d7aa1737375bf424ea3c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (2) [354f78a6-3878-44b1-ad72-d2f1b9b40f23]": [
+    {
+      "share": 0.03704,
+      "items": [
+        {
+          "_id": "4c4c755fe48e4f833555f601",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (21) [256fb9be-c524-4232-b83e-6c0adf00520a]": [
+    {
+      "share": 0.125,
+      "items": [
+        {
+          "_id": "691ff6a525c4eb2bfc5df0f1",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (22) [f2353729-a3ab-4df8-bede-2b1e737cac99]": [
+    {
+      "share": 0.03704,
+      "items": [
+        {
+          "_id": "9362721c51aef26442903548",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (24) [5a56e74b-09d1-47df-afe0-7953a6abc869]": [
+    {
+      "share": 0.02817,
+      "items": [
+        {
+          "_id": "31b5fdcdee7164f7adb0c25f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (26) [80ad3813-36bc-4f36-8910-7f6b8f0e5452]": [
+    {
+      "share": 0.02941,
+      "items": [
+        {
+          "_id": "c80013271e48cc8aa24086c6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (27) [5314db8b-107c-40b8-a4a1-144305e4fd85]": [
+    {
+      "share": 0.02941,
+      "items": [
+        {
+          "_id": "aaa1ca5f06ae90387257ff6d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (28) [08eb14e7-abcf-4ca3-8f38-2d0b89e35a26]": [
+    {
+      "share": 0.03226,
+      "items": [
+        {
+          "_id": "616c6e7152ad1b103e247b67",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (31) [7f3234db-d6d3-4862-914f-d3dbf8b162db]": [
+    {
+      "share": 0.02174,
+      "items": [
+        {
+          "_id": "7b32a98757020960d87336bb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food (6) [176fc70c-0f38-46cd-8ade-58aa1271388c]": [
+    {
+      "share": 0.06897,
+      "items": [
+        {
+          "_id": "c8eb0c974d10eedb757a87bc",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [187e1ca1-f6e0-401d-8f56-1dc04886cba7]": [
+    {
+      "share": 0.03125,
+      "items": [
+        {
+          "_id": "ceca1617bdfa796667c3ae1d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [4067dea1-6cf5-4b0a-8173-7c3712a0970d]": [
+    {
+      "share": 0.02151,
+      "items": [
+        {
+          "_id": "b11b649ad3d837b5a3036554",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [45f1f539-f6b8-4f86-920e-980a7e9175d1]": [
+    {
+      "share": 0.0049,
+      "items": [
+        {
+          "_id": "aaa3b7ae2e25ea11a00539e4",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [4baff402-f580-4bce-a9f8-fc973991932b]": [
+    {
+      "share": 0.00588,
+      "items": [
+        {
+          "_id": "b579f5a688ec25673232aa5e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [716ef371-99b8-46a8-97d4-6f646186182e]": [
+    {
+      "share": 0.00957,
+      "items": [
+        {
+          "_id": "067b3e718c9f3c4f1e4d33d0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [72e83b31-6481-4ff4-8dc4-1032f41b3fc8]": [
+    {
+      "share": 0.00606,
+      "items": [
+        {
+          "_id": "2634baddfee724e25bb951f9",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [75b8a873-0509-40af-9d0d-3a5138c3fd5b]": [
+    {
+      "share": 0.01026,
+      "items": [
+        {
+          "_id": "d4586a23bbbf8f02cd0c4242",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [80e3635a-b89c-4afe-9365-afacfc3a3665]": [
+    {
+      "share": 0.01176,
+      "items": [
+        {
+          "_id": "73f6b3d81c7f0c3d3ab3a726",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [8944dd25-61e3-4b2f-bcff-ecbf98520c66]": [
+    {
+      "share": 0.01183,
+      "items": [
+        {
+          "_id": "8495049eecc857f950f2cd2a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [9735971d-71fa-4cdc-9d6c-6e623006e408]": [
+    {
+      "share": 0.01554,
+      "items": [
+        {
+          "_id": "be7170589e5c318d40538981",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [9a5b909b-00be-4993-ac2d-89b298243857]": [
+    {
+      "share": 0.00559,
+      "items": [
+        {
+          "_id": "5b0ddcb24b1ea9c5ab5af4bf",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [b9939961-9487-4d06-8d6c-5dd02617346d]": [
+    {
+      "share": 0.01205,
+      "items": [
+        {
+          "_id": "a221675b5325bb3d427b72a8",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [ba14c6e5-fe9e-4ae6-b155-9a17f338575f]": [
+    {
+      "share": 0.00722,
+      "items": [
+        {
+          "_id": "6c546f592f9a0f4c4bd5dce9",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [d10693bb-2cf1-48f9-a54e-77170715324f]": [
+    {
+      "share": 0.00541,
+      "items": [
+        {
+          "_id": "7aba98371c8eb07989f0b296",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [d12871db-3127-4d84-951e-3e7387a01747]": [
+    {
+      "share": 0.00543,
+      "items": [
+        {
+          "_id": "00574acd14d708604decdb87",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [d85ad038-15ad-41d9-92eb-8f6be877f47f]": [
+    {
+      "share": 0.00518,
+      "items": [
+        {
+          "_id": "eba2353c212e77971af17abe",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [db474381-e540-4ff8-875e-b8902d9fb021]": [
+    {
+      "share": 0.01508,
+      "items": [
+        {
+          "_id": "17294ce5f856c53f39074650",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [eaa9d292-c37b-4599-81bf-5de5698b7743]": [
+    {
+      "share": 0.00568,
+      "items": [
+        {
+          "_id": "dd408c2ff3f1766a37795870",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [f1734d10-27c2-43ff-a92e-3eef9d175ca4]": [
+    {
+      "share": 0.01754,
+      "items": [
+        {
+          "_id": "5dd9fc9f562907159438c62d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [fba30254-e921-4a5c-b7c0-b4699f262cf4]": [
+    {
+      "share": 0.01176,
+      "items": [
+        {
+          "_id": "8fe1783f438af2ef6aecf562",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [fc71b1b1-668e-40d5-875c-89824e2420c5]": [
+    {
+      "share": 0.0061,
+      "items": [
+        {
+          "_id": "47d6009ad22705066cab6960",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [ff63d9c1-c36a-4378-bca1-d8c3c39721e9]": [
+    {
+      "share": 0.00549,
+      "items": [
+        {
+          "_id": "1dfa537b801b5d32a8f95db3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food [ff68e515-dd05-4edb-aad2-3829ed492645]": [
+    {
+      "share": 0.00508,
+      "items": [
+        {
+          "_id": "5f72290c317a81bbd629f616",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (1) [62ab87d3-eea2-4df9-a8a8-61ce636ee934]": [
+    {
+      "share": 0.04255,
+      "items": [
+        {
+          "_id": "5df25ed87ac6f95f3ee50f38",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (1) [93d84d7a-c1ac-4e49-be58-6a863b7d8ee9]": [
+    {
+      "share": 0.00268,
+      "items": [
+        {
+          "_id": "9b7061919d06d56e52c3c917",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (10) [97e2bc9f-0e30-465b-b2c6-babe2ed03828]": [
+    {
+      "share": 0.02564,
+      "items": [
+        {
+          "_id": "f2752242fd39ba91437b1e3a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (101) [db2b6c77-9490-4586-a228-bc4e24374777]": [
+    {
+      "share": 0.03125,
+      "items": [
+        {
+          "_id": "c0865adb20b85be14bbabbba",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (102) [88d14b4f-6a8c-44ab-b1d3-597f154669e3]": [
+    {
+      "share": 0.02222,
+      "items": [
+        {
+          "_id": "7d4cdd9d434348f3a9d13d14",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (104) [bdd59270-1519-460e-9a9c-bc6e9d3f69fd]": [
+    {
+      "share": 0.02381,
+      "items": [
+        {
+          "_id": "31980482280a43ebd224cf41",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (109) [6464f24f-bfea-4cbd-9fc4-18335aaf124d]": [
+    {
+      "share": 0.02,
+      "items": [
+        {
+          "_id": "00cee9abe2314e23ff31ec89",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (11) [e71a0bba-086f-4ad1-b8e7-eb8bf811d444]": [
+    {
+      "share": 0.02273,
+      "items": [
+        {
+          "_id": "4cf5e52bde73fd94c0e92179",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (110) [08bc3c29-a929-44d6-9728-28fcb22f8700]": [
+    {
+      "share": 0.01786,
+      "items": [
+        {
+          "_id": "20c1cc75f8573fc1b5a49191",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (111) [af3f9cb9-5ea3-4284-b00b-59b4bb5261d7]": [
+    {
+      "share": 0.02174,
+      "items": [
+        {
+          "_id": "15a470bf1909e380020b4d0b",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (112) [e1354af2-2831-495f-857f-a11525708241]": [
+    {
+      "share": 0.01887,
+      "items": [
+        {
+          "_id": "eac29b84eec6fe3502389be8",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (14) [6dc5acfc-9e82-4840-bc5e-e55d73f31e47]": [
+    {
+      "share": 0.02439,
+      "items": [
+        {
+          "_id": "44a2ad2412207a1950452b10",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (15) [b36a2f42-ca9b-46ca-86fe-f4f971f3cb66]": [
+    {
+      "share": 0.00279,
+      "items": [
+        {
+          "_id": "ce0d11fc91e224a3121baf65",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (16) [a3c4a7e4-a016-490f-8b12-4061d4d26294]": [
+    {
+      "share": 0.00273,
+      "items": [
+        {
+          "_id": "517f145634c4ad4da836a23a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (17) [e08f8d08-b20b-43a1-825a-5989ce144098]": [
+    {
+      "share": 0.0026,
+      "items": [
+        {
+          "_id": "b2585845d4abc52a20eb1cf3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (18) [b68894d4-a9f9-4853-9934-600f96abcc5a]": [
+    {
+      "share": 0.01961,
+      "items": [
+        {
+          "_id": "5d5a8af7a000f0f8c075a332",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (19) [4e0e0de6-d8e7-4ffa-bd98-b24f7eb1253a]": [
+    {
+      "share": 0.02,
+      "items": [
+        {
+          "_id": "24046f1623deafbf47bb3da9",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (19) [b8029b96-c06c-4bc5-a4ec-8c38afe9bfa4]": [
+    {
+      "share": 0.01724,
+      "items": [
+        {
+          "_id": "7b48f61d7ef31a002995ef97",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (2) [577aeb3e-c9d3-4823-83a7-9c0eaf8cfce0]": [
+    {
+      "share": 0.02128,
+      "items": [
+        {
+          "_id": "d72bf8101865ce0ecef63a82",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (2) [5bdb5f23-27ad-479a-978a-05c21edf784f]": [
+    {
+      "share": 0.04762,
+      "items": [
+        {
+          "_id": "9bc09b06377a9155b6cd6d56",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (2) [a726671e-cd2b-49e2-af41-9e2d686d097a]": [
+    {
+      "share": 0.00272,
+      "items": [
+        {
+          "_id": "6de28d43fb0ac589fede6cd6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (21) [1b6e46b0-8090-49b9-9714-5b312f235f94]": [
+    {
+      "share": 0.00272,
+      "items": [
+        {
+          "_id": "bb6de355681b4bd545c4e196",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (25) [a828b085-c3e5-4b07-9c96-d67c5a975ee9]": [
+    {
+      "share": 0.00536,
+      "items": [
+        {
+          "_id": "282d44647d008a85d082844c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (26) [a1425b0c-184e-4edb-a319-cd3cae571540]": [
+    {
+      "share": 0.025,
+      "items": [
+        {
+          "_id": "ff8de8a16c9acecfd9b88d28",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (29) [bb199865-b30e-420f-be5b-98b17ccca00f]": [
+    {
+      "share": 0.02381,
+      "items": [
+        {
+          "_id": "4fc510da65c6509e71ca4dc3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (3) [29a918b8-8df8-4c50-920d-856ca6e672a2]": [
+    {
+      "share": 0.00262,
+      "items": [
+        {
+          "_id": "4e5f0d32b4a1fb14109aa168",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (30) [bf6d7ecf-9c7f-4b26-b9e8-a848599747e4]": [
+    {
+      "share": 0.00831,
+      "items": [
+        {
+          "_id": "3ad49fc859092308af857ee3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (31) [638f2704-ec02-4ec9-b01b-1ebb7ed7ff69]": [
+    {
+      "share": 0.02222,
+      "items": [
+        {
+          "_id": "6030cb2987cf457830665313",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (32) [3f9e725b-3197-4670-a0ba-8b9fc005ba94]": [
+    {
+      "share": 0.00206,
+      "items": [
+        {
+          "_id": "9cf1661406d185ee190b32ef",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (33) [1c04ba4e-940f-4f75-9bce-b5090c6a5f07]": [
+    {
+      "share": 0.0052,
+      "items": [
+        {
+          "_id": "62e5eab69516e8824a8afe12",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (34) [bb2883ed-36f3-458e-b9d9-57496c8dcc31]": [
+    {
+      "share": 0.02041,
+      "items": [
+        {
+          "_id": "e1b94ad07e44de68585128a0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (34) [d3ec9c54-30ec-42e5-9e60-bdc68fa5c0cb]": [
+    {
+      "share": 0.0075,
+      "items": [
+        {
+          "_id": "aaa8cc3941790c1fb861ab86",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (35) [b447f993-d997-4e61-8a5e-93f3b0ba754f]": [
+    {
+      "share": 0.00386,
+      "items": [
+        {
+          "_id": "d61389ab9398a2116935a253",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (41) [5990bdf8-2825-47b6-b3b5-22269b465ac6]": [
+    {
+      "share": 0.02174,
+      "items": [
+        {
+          "_id": "304d52cbdeba2d123c14b7f3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (5) [d1c67684-fbfd-4901-bc92-a01cfb65f902]": [
+    {
+      "share": 0.00275,
+      "items": [
+        {
+          "_id": "5c055dd07c60b6cfdb3e5b7a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (53) [0e5ff455-372d-4f0b-b71a-3c92bc8fd6d9]": [
+    {
+      "share": 0.02778,
+      "items": [
+        {
+          "_id": "459f7eada1a374ef7f5be56d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (6) [ed808ae2-91a5-48e7-a3d6-ad77cf64b484]": [
+    {
+      "share": 0.025,
+      "items": [
+        {
+          "_id": "79dbdfcb5043b9c8e008acfe",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (7) [1760839a-36a0-46eb-9e46-2385ef9b3330]": [
+    {
+      "share": 0.00269,
+      "items": [
+        {
+          "_id": "037d6a4ae70fbfb098f19e0e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (73) [ee45f775-37d7-4478-8ffa-de7d6e5cf536]": [
+    {
+      "share": 0.04762,
+      "items": [
+        {
+          "_id": "48b4fbb6a9a3f668a7e3d3cb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (74) [265cdea0-c859-4d32-9429-3330dad0c4c9]": [
+    {
+      "share": 0.0339,
+      "items": [
+        {
+          "_id": "8e8a7d1cd873e973aa6f8fd2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (80) [51e4b49f-58ce-4a58-97ea-a475d8fb8d18]": [
+    {
+      "share": 0.02326,
+      "items": [
+        {
+          "_id": "f2124e7d80265e6e27027ddb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (81) [6b4bf5ba-2c30-4e3f-ae1d-abfb1b875437]": [
+    {
+      "share": 0.01818,
+      "items": [
+        {
+          "_id": "3a58edff0251c4a89947e64c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (85) [1c82ab31-6068-4ca9-ba51-b7637daf869b]": [
+    {
+      "share": 0.03448,
+      "items": [
+        {
+          "_id": "780d77dbc7939054071497ed",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (87) [ba5f342f-b00e-475d-b76b-e6b9791dd570]": [
+    {
+      "share": 0.02273,
+      "items": [
+        {
+          "_id": "ae5101bfe1d680a11e7cd129",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (89) [3d6b8707-211b-4d56-bdf1-5de71df46213]": [
+    {
+      "share": 0.01923,
+      "items": [
+        {
+          "_id": "611dc29b499a0649298959d2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (9) [551dd727-b058-4ba8-ba56-6e3fcaa2ff32]": [
+    {
+      "share": 0.02128,
+      "items": [
+        {
+          "_id": "d550fcc24a8162edbc6a4ce3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (91) [056519a5-530b-444f-8bf6-04d3e06f4e2f]": [
+    {
+      "share": 0.01923,
+      "items": [
+        {
+          "_id": "a04d0663f3451f9156f0bfe0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (91) [5b785db6-70dd-42ed-a4ae-0c58e26d9b12]": [
+    {
+      "share": 0.01887,
+      "items": [
+        {
+          "_id": "fb3fd86131ce8eeb4bb9e9d2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink (93) [788d7e25-7e60-43f2-ab0c-7cf7b9d52be8]": [
+    {
+      "share": 0.04348,
+      "items": [
+        {
+          "_id": "16fb8e753b4ce68df165d426",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_food_drink [229afd68-c426-413d-9f89-200102faccaf]": [
+    {
+      "share": 0.01587,
+      "items": [
+        {
+          "_id": "b57ee3a475c88a8ee5fb371c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (1) [1fae62ec-5c31-424e-9f19-105435d54cab]": [
+    {
+      "share": 0.01053,
+      "items": [
+        {
+          "_id": "f64dfe764c76b8e44ead79aa",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (1) [8f1ca41d-fc78-44a5-9205-7af4d32f6d0a]": [
+    {
+      "share": 0.03448,
+      "items": [
+        {
+          "_id": "ca510745d736284f3cb13091",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (10) [29e99423-20e1-4a32-bda6-a754fff99660]": [
+    {
+      "share": 0.0303,
+      "items": [
+        {
+          "_id": "8a336eb76fd0aa98259de236",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (11) [e4db23c6-6502-4758-88d8-25fd9cc73d8e]": [
+    {
+      "share": 0.02041,
+      "items": [
+        {
+          "_id": "d8b0c49444cfce4a63335bab",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (12) [fd9b0deb-b9af-4344-8ecb-52c4456fb32e]": [
+    {
+      "share": 0.00621,
+      "items": [
+        {
+          "_id": "7e0de91593610116ded7abf6",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (13) [b17734b3-11d6-47c6-ad4b-c6a2d421852b]": [
+    {
+      "share": 0.02614,
+      "items": [
+        {
+          "_id": "9f760d5ec1bcb5aeb6f79da8",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (14) [19cdb36b-9a85-4554-912c-2d906cff104e]": [
+    {
+      "share": 0.02326,
+      "items": [
+        {
+          "_id": "e54ba947272d2a88b321a528",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (2) [56c01976-e3b4-44a2-af1a-51623ea8c623]": [
+    {
+      "share": 0.01695,
+      "items": [
+        {
+          "_id": "70bbe2773dc93e24f60f13de",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (2) [d7f74c3f-23b5-434b-a268-a1b73ab8585e]": [
+    {
+      "share": 0.00952,
+      "items": [
+        {
+          "_id": "c3fa8677d7e8aa103708d8f7",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (3) [b0df3d00-2822-42d6-ac96-7d81f5c46808]": [
+    {
+      "share": 0.0117,
+      "items": [
+        {
+          "_id": "f257a6bbdab8b39bd0bdaa1a",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (3) [e1e9cb4f-8dec-4d98-a6c7-c4df73147438]": [
+    {
+      "share": 0.02727,
+      "items": [
+        {
+          "_id": "8463c85e0f5e81bc1c8a70ec",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (4) [f4e60b43-cf40-4713-aa02-9cda59100a74]": [
+    {
+      "share": 0.02105,
+      "items": [
+        {
+          "_id": "eb797d15aecc9034f2e03580",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (5) [7af3501f-fa91-4b57-aa8e-5e22802ab79d]": [
+    {
+      "share": 0.01807,
+      "items": [
+        {
+          "_id": "c0170382667a06e302400a56",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (6) [d43f13f3-596e-40e9-97c7-6eff0bcbb78e]": [
+    {
+      "share": 0.00541,
+      "items": [
+        {
+          "_id": "9ce68b72f80bba0e45da8d75",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (6) [f80f37f4-f09d-4d65-8b46-1b24c9e7b3a2]": [
+    {
+      "share": 0.0303,
+      "items": [
+        {
+          "_id": "92c8400292d2d2d9c24a6fce",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0202,
+      "items": [
+        {
+          "_id": "bccac210da334bc66a3c800f",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (7) [65906e48-45ab-4e0a-acdd-53274c3cd91f]": [
+    {
+      "share": 0.0122,
+      "items": [
+        {
+          "_id": "9dbb3c533dbeaae7423ffc49",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (8) [2f90dfaf-366c-494f-9771-1d51e5b56e85]": [
+    {
+      "share": 0.0107,
+      "items": [
+        {
+          "_id": "4cd1bad5ca5481a30a1b8dc8",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (8) [530be274-c544-474a-9dd3-0c6e24cb47c5]": [
+    {
+      "share": 0.03158,
+      "items": [
+        {
+          "_id": "50006aca9908e3c9f8a8d3ee",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household (9) [f385246a-e431-43da-a67c-cd04b214ed02]": [
+    {
+      "share": 0.00562,
+      "items": [
+        {
+          "_id": "df72ac80ff7d82ce9d62d351",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00562,
+      "items": [
+        {
+          "_id": "d1b20c0ecf0b191ff4457755",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_household [2c053371-08d7-4a66-9bd4-af8bc56d667e]": [
+    {
+      "share": 0.02597,
+      "items": [
+        {
+          "_id": "fde11a230a0d5e80527f89c9",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (1) [222219d5-1bd9-4ac2-9ab3-41597c1fc208]": [
+    {
+      "share": 0.00442,
+      "items": [
+        {
+          "_id": "f3f241496c4643e7d3c82f96",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (10) [cb26fc09-c575-41fe-93c2-295acefd9e5a]": [
+    {
+      "share": 0.00455,
+      "items": [
+        {
+          "_id": "c72768418c8944f8e3cc668e",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (11) [0961f4b2-ba0f-47f6-b469-0944f94fee56]": [
+    {
+      "share": 0.01923,
+      "items": [
+        {
+          "_id": "0411d0ffcc273e11a61c30eb",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00385,
+      "items": [
+        {
+          "_id": "8fa86f1caae2f8bcbc6ab3a2",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (12) [7b3ed56b-5609-4fc4-a970-df9808077f35]": [
+    {
+      "share": 0.0045,
+      "items": [
+        {
+          "_id": "94c07efcdda6746db6e98d3a",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (2) [0bde09d7-2571-4360-b167-b9c9a8cb1bb1]": [
+    {
+      "share": 0.00913,
+      "items": [
+        {
+          "_id": "bebb6c313257407687d4b0e4",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (3) [660da4e9-6800-48b9-8489-222ba25613e4]": [
+    {
+      "share": 0.01435,
+      "items": [
+        {
+          "_id": "7cb6eecb1e3d760586e0f52e",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (4) [ef1c0cd4-9fa1-4be8-80be-9361be62b1ef]": [
+    {
+      "share": 0.00402,
+      "items": [
+        {
+          "_id": "210f77b3057845a5a9da8f82",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (5) [e74096ce-a711-4f44-b3f7-4e71a47bbe40]": [
+    {
+      "share": 0.02232,
+      "items": [
+        {
+          "_id": "14cbfe35c457767fd20a7261",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (6) [56810878-78b0-4ffb-816d-c3b3b91eb43b]": [
+    {
+      "share": 0.01136,
+      "items": [
+        {
+          "_id": "84edf8db4b111780e2bc0f1d",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (7) [d0cd2ea8-e301-4a78-99f5-54e4d84dc5ec]": [
+    {
+      "share": 0.01339,
+      "items": [
+        {
+          "_id": "804fe0ddfd9b5094736a49a1",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (8) [82a16006-4f35-4db4-a9e7-fcd7f1192d64]": [
+    {
+      "share": 0.01154,
+      "items": [
+        {
+          "_id": "9a38a2ed9db0721ea43c4ed8",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households (9) [d28a79c2-e0fe-49d9-9fd3-1df67648bd8a]": [
+    {
+      "share": 0.00917,
+      "items": [
+        {
+          "_id": "427d2ced31713bef5d7484f0",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_households [c7b6bfdb-4ec5-43bd-b0f2-344384727c71]": [
+    {
+      "share": 0.01674,
+      "items": [
+        {
+          "_id": "3d2407827de11c5d1db3f4ae",
+          "_tpl": "67586c61a0c49554ed0bb4a8",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (1) [4602379b-34eb-4d96-9f07-5093a4b59681]": [
+    {
+      "share": 0.28676,
+      "items": [
+        {
+          "_id": "c7bde682e4cb8788b288d1db",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01471,
+      "items": [
+        {
+          "_id": "29c4d617ff6d1059b69c1c54",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01471,
+      "items": [
+        {
+          "_id": "5d80803a325a35b6a2341320",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00735,
+      "items": [
+        {
+          "_id": "0ce0022fc2fa77d2e07d7a96",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (1) [7cf3c1cc-6006-4cb3-90bb-27ed33fd327b]": [
+    {
+      "share": 0.21893,
+      "items": [
+        {
+          "_id": "151b235bec41fedcbc036b2b",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04142,
+      "items": [
+        {
+          "_id": "f3dd84b7ccec5d3c3675efe7",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01775,
+      "items": [
+        {
+          "_id": "5fee6b18d6a64216949dac16",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00592,
+      "items": [
+        {
+          "_id": "60da9fc02912972f9ed45fd3",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (1) [87df135e-d393-4af2-abf0-2b90e7c61358]": [
+    {
+      "share": 0.41176,
+      "items": [
+        {
+          "_id": "9fa4d7606af3c3ce5360ed68",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.05882,
+      "items": [
+        {
+          "_id": "d5931aad1c4d9b6843d7d7ac",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.05882,
+      "items": [
+        {
+          "_id": "143afaaa659cbaba5a4c8fb2",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (1) [cf3d92bc-4cf2-443c-aa8d-bf67933854f3]": [
+    {
+      "share": 0.15306,
+      "items": [
+        {
+          "_id": "e13206cdd5dad239c35db42b",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03571,
+      "items": [
+        {
+          "_id": "b34be7f87762be8f70165fcd",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01531,
+      "items": [
+        {
+          "_id": "b878aa5741ee37f51c880a98",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0102,
+      "items": [
+        {
+          "_id": "1b166ce87acb0a4d1145df6f",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (10) [b300c946-9364-4c34-baf5-3ec11a7f33dd]": [
+    {
+      "share": 0.25,
+      "items": [
+        {
+          "_id": "9c4c9a07bf6a0a9af0460e2c",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03241,
+      "items": [
+        {
+          "_id": "2102d0c8fd76645e1471b34d",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01852,
+      "items": [
+        {
+          "_id": "e7c15c11e64651732834de61",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (10) [c2976a68-0ae8-4776-9948-72ed3c9fada0]": [
+    {
+      "share": 0.21965,
+      "items": [
+        {
+          "_id": "c747eee49dffd5eb2319b714",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02312,
+      "items": [
+        {
+          "_id": "7ad216cd4c1886ee6ff8ccbd",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01156,
+      "items": [
+        {
+          "_id": "c80bc10e87fe2174567710cf",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01156,
+      "items": [
+        {
+          "_id": "beef251aa6caec3a1a79a30a",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (11) [303572b2-0fe0-4841-9431-bc2c118437e4]": [
+    {
+      "share": 0.20346,
+      "items": [
+        {
+          "_id": "95b925cb94fa1d46b20404a5",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01732,
+      "items": [
+        {
+          "_id": "6998be347b71c84ee38b1612",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01299,
+      "items": [
+        {
+          "_id": "65f7657af2edaf2209d57aa4",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01299,
+      "items": [
+        {
+          "_id": "72cf652b508d3796fdc32a5d",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (11) [4f52ad4c-2e71-430e-8ba6-30248025063c]": [
+    {
+      "share": 0.18636,
+      "items": [
+        {
+          "_id": "f2ab1081d872af5fb85b6dc3",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04091,
+      "items": [
+        {
+          "_id": "fd2d2cd56d8ae638ab5b085f",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01818,
+      "items": [
+        {
+          "_id": "ba717b5d4919fa4cf452408b",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01818,
+      "items": [
+        {
+          "_id": "60f9ee67abde2eb2bdccce82",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (12) [0dd3f14c-7504-40bd-99f7-e1362720a1da]": [
+    {
+      "share": 0.15311,
+      "items": [
+        {
+          "_id": "dff1c1f0885a64a4bda77845",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03828,
+      "items": [
+        {
+          "_id": "72dc82163e693bbdc9569b7f",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00957,
+      "items": [
+        {
+          "_id": "e58b6ae1e211d47ea1d4d8b9",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00478,
+      "items": [
+        {
+          "_id": "867dc7d4eea936ebfccfe295",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (12) [caa0ce80-51f4-48fc-b350-2cbdd2188d87]": [
+    {
+      "share": 0.18182,
+      "items": [
+        {
+          "_id": "0fa36159f4231e1561a55c4f",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04545,
+      "items": [
+        {
+          "_id": "aabd5ca0fa8bf32b92e814c1",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00909,
+      "items": [
+        {
+          "_id": "b94e76d4aa99a03d9e876a1d",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00909,
+      "items": [
+        {
+          "_id": "5a3aa01379bd8a340f23fefb",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (13) [3000f844-d839-4dff-9878-f5c2d0013d8a]": [
+    {
+      "share": 0.23246,
+      "items": [
+        {
+          "_id": "105896e044494c38a3c2874b",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0307,
+      "items": [
+        {
+          "_id": "6244f4e1aa4ababafab19055",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01754,
+      "items": [
+        {
+          "_id": "4547699c6f25968eb4f7e784",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00877,
+      "items": [
+        {
+          "_id": "4695d501eb06882b0464f994",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (13) [364a6a3a-0de5-4c87-8992-5db00b5ef77a]": [
+    {
+      "share": 0.22843,
+      "items": [
+        {
+          "_id": "89856307f6a22c4e8bb45fc0",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04061,
+      "items": [
+        {
+          "_id": "48207d49dee7a981a1d71f59",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01015,
+      "items": [
+        {
+          "_id": "2826e4a924809379c455ac00",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (14) [3acaeb65-48cc-469b-afcc-ed8a8286bc85]": [
+    {
+      "share": 0.16279,
+      "items": [
+        {
+          "_id": "774689b7831c9c4528eccfba",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02326,
+      "items": [
+        {
+          "_id": "be8f01fd79a364048050b29e",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01395,
+      "items": [
+        {
+          "_id": "e1d6f5109c465635e64e0483",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00465,
+      "items": [
+        {
+          "_id": "cca809edd243329e325f0cae",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (15) [6b150439-f0d0-4857-9492-b14599bde0bc]": [
+    {
+      "share": 0.14976,
+      "items": [
+        {
+          "_id": "ecc5a42290215c6b3a990ee4",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02415,
+      "items": [
+        {
+          "_id": "0e7cd32f243fb36239442e44",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01932,
+      "items": [
+        {
+          "_id": "defa834926cf59fe2920a07f",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01932,
+      "items": [
+        {
+          "_id": "bb902b24e383f824c8472c33",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (15) [7663be7c-0537-40c0-8049-cfa7b674e9b1]": [
+    {
+      "share": 0.04234,
+      "items": [
+        {
+          "_id": "16d248c15db2044e0d54c314",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02432,
+      "items": [
+        {
+          "_id": "ab3ff1e894f1d6e1c9dc5623",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00541,
+      "items": [
+        {
+          "_id": "2072b85b2bcfbacbfaac673e",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0009,
+      "items": [
+        {
+          "_id": "5bd6458a638e219d6c6cde6e",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (16) [3ca8634d-d21c-4800-be31-e8df680a273a]": [
+    {
+      "share": 0.22936,
+      "items": [
+        {
+          "_id": "3d0af6476e59880526145382",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0367,
+      "items": [
+        {
+          "_id": "59573d585033de8ca47da10e",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02294,
+      "items": [
+        {
+          "_id": "a05437964411bd1293bba6fc",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00917,
+      "items": [
+        {
+          "_id": "2566a21e56642eab459ffe12",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (16) [b39c34f3-bd0e-44db-abd2-d23a2267fe13]": [
+    {
+      "share": 0.19608,
+      "items": [
+        {
+          "_id": "5e41d9811aad2baa234da8fb",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04412,
+      "items": [
+        {
+          "_id": "b236cdae5b908c46b149eff8",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0098,
+      "items": [
+        {
+          "_id": "c0bbdf12eea59b71d71e01f3",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (17) [e8fe23fb-de1e-4bfd-9d15-451e2f319c04]": [
+    {
+      "share": 0.13615,
+      "items": [
+        {
+          "_id": "36aadc12e03563a397237773",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02347,
+      "items": [
+        {
+          "_id": "1be78caa9db315e91dc32422",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01878,
+      "items": [
+        {
+          "_id": "9210a1437ebee0af1b8b4ba6",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01878,
+      "items": [
+        {
+          "_id": "b83a1750f7d03bd7f8debc87",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (17) [f69e990d-cb5a-4eb0-9db1-9a31ddf82d4d]": [
+    {
+      "share": 0.2,
+      "items": [
+        {
+          "_id": "4e9bdcc356d27f47f7fd895f",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02632,
+      "items": [
+        {
+          "_id": "34e95d8f5027e7bcf2f2651b",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02105,
+      "items": [
+        {
+          "_id": "999a9f61f85675cc5bfa9045",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01579,
+      "items": [
+        {
+          "_id": "037633ada7e4c398917c38b2",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (18) [0bb9cc97-76c9-4636-829b-ae5d3e955194]": [
+    {
+      "share": 0.23223,
+      "items": [
+        {
+          "_id": "71a2262a3a2e309486051725",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01896,
+      "items": [
+        {
+          "_id": "74d10f676dc546120b83c4eb",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01896,
+      "items": [
+        {
+          "_id": "b9ac16943ba27f251e24e292",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01422,
+      "items": [
+        {
+          "_id": "4c1c4d8af460674f5e5803df",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (18) [73ce525c-f88f-4edd-8efb-b45c844b6901]": [
+    {
+      "share": 0.26829,
+      "items": [
+        {
+          "_id": "aafe8ec289c1d7cb8edd396d",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01951,
+      "items": [
+        {
+          "_id": "0bba912c207d5eebb471f821",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00976,
+      "items": [
+        {
+          "_id": "781eacd05973dc2794155851",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (2) [3eae0fb6-e17d-47db-bd3a-9c2a8a44e61b]": [
+    {
+      "share": 0.25749,
+      "items": [
+        {
+          "_id": "68d59c586f5f1a497fd44081",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02395,
+      "items": [
+        {
+          "_id": "da4388d8ccb8d792525c193a",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01796,
+      "items": [
+        {
+          "_id": "00827dc8c49c9b8dddc455e4",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00599,
+      "items": [
+        {
+          "_id": "9f4abc39930fdfd651a3e1b1",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (2) [68218bb8-a1e9-4e6c-a7f0-1059ea42381b]": [
+    {
+      "share": 0.03381,
+      "items": [
+        {
+          "_id": "cbbbf4a320a9ca450d028716",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02847,
+      "items": [
+        {
+          "_id": "65a9fb9b221e741e04a9f4dd",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00801,
+      "items": [
+        {
+          "_id": "2964f4c470dc33675a9e30ab",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00089,
+      "items": [
+        {
+          "_id": "b25fcb74a5fa6fe644da71ac",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (2) [851eb0f4-071f-4ff2-bf05-85c645023145]": [
+    {
+      "share": 0.21849,
+      "items": [
+        {
+          "_id": "5356839c2ebc623fa11e675c",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03361,
+      "items": [
+        {
+          "_id": "8949c73faac457505f830ed5",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01681,
+      "items": [
+        {
+          "_id": "8b0868cadb9d029678922677",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01681,
+      "items": [
+        {
+          "_id": "d2bdc526bf831aff702d2092",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (2) [b786096c-7ec5-475c-b2b7-a89c4535f092]": [
+    {
+      "share": 0.24339,
+      "items": [
+        {
+          "_id": "1f1608fd9a07cfdf2b10d86f",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02646,
+      "items": [
+        {
+          "_id": "c9dafda6ce5eb65117607520",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01058,
+      "items": [
+        {
+          "_id": "4b0e89d6b2e62ac9662d65f4",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01058,
+      "items": [
+        {
+          "_id": "d987530250db143ec93ede34",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (2) [c9e18ff9-2696-481a-95b7-381799dcd7d3]": [
+    {
+      "share": 0.21014,
+      "items": [
+        {
+          "_id": "53c53f6c3662b5fe755ec8c0",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.06522,
+      "items": [
+        {
+          "_id": "3b3e56e7c5ecec84156cf40c",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03623,
+      "items": [
+        {
+          "_id": "3c86aa75e120da6226749d23",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00725,
+      "items": [
+        {
+          "_id": "a949710595d7bfb21adfe58f",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (3) [5c46d707-3e56-43de-9235-5275feb49c95]": [
+    {
+      "share": 0.2156,
+      "items": [
+        {
+          "_id": "e350fe7b93ca5d88e91fe360",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0367,
+      "items": [
+        {
+          "_id": "65942d940c10cce27c67f120",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00917,
+      "items": [
+        {
+          "_id": "fd10d8096080fed81c0d84f8",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00917,
+      "items": [
+        {
+          "_id": "478a9fdc92c99b4a340bb7a5",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (3) [885f5cb7-a5c2-4751-84ff-2f949b5af2de]": [
+    {
+      "share": 0.26286,
+      "items": [
+        {
+          "_id": "cbaee7277dd203522f36930f",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02286,
+      "items": [
+        {
+          "_id": "76a58ca568f6864262edb277",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01714,
+      "items": [
+        {
+          "_id": "be732914c35c7adf800e0163",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01714,
+      "items": [
+        {
+          "_id": "0cf71ba085b6ace9c4a0c3ec",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (3) [aff46234-453f-4274-9c8e-41a5d3f2f321]": [
+    {
+      "share": 0.30928,
+      "items": [
+        {
+          "_id": "689ab42023436152e3472340",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01031,
+      "items": [
+        {
+          "_id": "384ba364876f06ce93b3279f",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (3) [e1e7d305-b9c7-47f4-b0fe-ce3862d1a78a]": [
+    {
+      "share": 0.21849,
+      "items": [
+        {
+          "_id": "a746dfe71a1583da0b681cd7",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02521,
+      "items": [
+        {
+          "_id": "10bdb5be7ce3d7f6a9078c58",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01681,
+      "items": [
+        {
+          "_id": "c70a8943db2151fdc32f21cf",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0084,
+      "items": [
+        {
+          "_id": "f11c209dbd94349de8bef2ab",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (3) [e321fd18-8334-46c8-a035-6e0bfba97b6a]": [
+    {
+      "share": 0.25263,
+      "items": [
+        {
+          "_id": "ff78db13e8be0127599236e5",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03158,
+      "items": [
+        {
+          "_id": "ae0f7c8412cd6e8b87afd179",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (4) [54a5bb3d-383d-46dd-b528-ba74dafc3756]": [
+    {
+      "share": 0.19895,
+      "items": [
+        {
+          "_id": "5fa4a4915bc9e4f78ff1b015",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04188,
+      "items": [
+        {
+          "_id": "7c8ab3a55b3591aac76f3d6d",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01047,
+      "items": [
+        {
+          "_id": "f5a8e486ef5eac990408d70c",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01047,
+      "items": [
+        {
+          "_id": "6956ccf12f782fc5339a74c5",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (4) [6a1a9446-9278-425e-a187-f7959beb2299]": [
+    {
+      "share": 0.22222,
+      "items": [
+        {
+          "_id": "f729d2d7b48ce3f9d0a9d770",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0303,
+      "items": [
+        {
+          "_id": "14b2a796cc76e280b65d5cb9",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0202,
+      "items": [
+        {
+          "_id": "f0c9a5395cb349deefb9a633",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0101,
+      "items": [
+        {
+          "_id": "a827e44ab7bc3e2573bb910b",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (4) [9bc0ccd5-05de-4c57-9021-52c91fde8c9f]": [
+    {
+      "share": 0.03904,
+      "items": [
+        {
+          "_id": "2ebafeb08714152ac66b3a99",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03194,
+      "items": [
+        {
+          "_id": "6ec16e8e270e02aa51bf8743",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0071,
+      "items": [
+        {
+          "_id": "3a2bcebe2b2a40e279d017b4",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (4) [bfb11ecb-5333-4237-b066-31193e3da11a]": [
+    {
+      "share": 0.15385,
+      "items": [
+        {
+          "_id": "e5816a9da3311b67f360beeb",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02051,
+      "items": [
+        {
+          "_id": "d944b84081f1b5d0f4d5151f",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01538,
+      "items": [
+        {
+          "_id": "17b49dc808971852d1b26970",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01538,
+      "items": [
+        {
+          "_id": "8c67745cec5f838c1becf6d1",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (4) [d2997850-9dea-4ce1-a6a1-6bdc457435b2]": [
+    {
+      "share": 0.232,
+      "items": [
+        {
+          "_id": "7243c332ea3fdac036f61e62",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.032,
+      "items": [
+        {
+          "_id": "7e215f7bc739440ac17aa0a8",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.008,
+      "items": [
+        {
+          "_id": "bed998f746ab36a8d9aebd44",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (5) [63e91caf-f834-47f8-9958-65f69ec7febc]": [
+    {
+      "share": 0.22527,
+      "items": [
+        {
+          "_id": "5e4b866f909f87c8130690cb",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01648,
+      "items": [
+        {
+          "_id": "0b584ea06454f6e180634f56",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01648,
+      "items": [
+        {
+          "_id": "70a6e2c218758e348d6c8e92",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (5) [6556fb69-22a3-437f-992f-0b3c36b4d2bf]": [
+    {
+      "share": 0.20168,
+      "items": [
+        {
+          "_id": "87003d0bfa83a1a403251131",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02521,
+      "items": [
+        {
+          "_id": "04844b31b5c4a608eb4ce626",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02521,
+      "items": [
+        {
+          "_id": "6fba0e99d1d31d8a20743c07",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01681,
+      "items": [
+        {
+          "_id": "6a01c981c4171aaa72905fc0",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (5) [872f6195-c25c-4f8a-aee4-c9dac0d107c8]": [
+    {
+      "share": 0.25258,
+      "items": [
+        {
+          "_id": "ea368bd93f4c5e01dd7ced3a",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03093,
+      "items": [
+        {
+          "_id": "71b3e53ee3ce93f3cbe4e68c",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01546,
+      "items": [
+        {
+          "_id": "4e4afbf0232e3b90b5d24b26",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01031,
+      "items": [
+        {
+          "_id": "ab82d4100673a2b27d6231b3",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (5) [acee4064-bc94-44f1-9536-09c9393664ab]": [
+    {
+      "share": 0.04719,
+      "items": [
+        {
+          "_id": "1a4ed31f195c5d1f7876a626",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03902,
+      "items": [
+        {
+          "_id": "a69ee8df0442335c30f5985c",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00544,
+      "items": [
+        {
+          "_id": "a3e9aed1068285fcb4571451",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (5) [c092b59a-30cd-49d4-a728-8b9ca3296011]": [
+    {
+      "share": 0.2488,
+      "items": [
+        {
+          "_id": "17d4a184ae6bec17cf8f4d36",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03349,
+      "items": [
+        {
+          "_id": "a30af10796f28c1d43c3cb24",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01435,
+      "items": [
+        {
+          "_id": "4de753449c751452439e85df",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01435,
+      "items": [
+        {
+          "_id": "8fe46e536c2deeb9e2861de4",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (6) [0ac53808-1943-4c75-85fa-0664b5948945]": [
+    {
+      "share": 0.1913,
+      "items": [
+        {
+          "_id": "8bc8345967d3b8410baa545d",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02609,
+      "items": [
+        {
+          "_id": "9c32191817b455fb0023e3e9",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01739,
+      "items": [
+        {
+          "_id": "ccad0b6ab822cece1ba5edd3",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01739,
+      "items": [
+        {
+          "_id": "10fbec7b0cd5854d77d1aed9",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (6) [299b576a-7bee-4bf6-b4c6-3ef35bc06c37]": [
+    {
+      "share": 0.20297,
+      "items": [
+        {
+          "_id": "abd0962b19133355e3a0f343",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0396,
+      "items": [
+        {
+          "_id": "c15826d86ce30e88a8d12ee5",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0099,
+      "items": [
+        {
+          "_id": "035a0f15be51c8483ef402b2",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00495,
+      "items": [
+        {
+          "_id": "3d578844738ea2db19bd3cc8",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (6) [838bf12f-8089-4364-b6ea-987fbfb21c35]": [
+    {
+      "share": 0.2449,
+      "items": [
+        {
+          "_id": "46a5773662e2540e3ac546fd",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0102,
+      "items": [
+        {
+          "_id": "b213f84da1f4c1ed94e90b9c",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (6) [a4a5d4ef-7570-47a1-b838-e09c84d0535f]": [
+    {
+      "share": 0.04833,
+      "items": [
+        {
+          "_id": "0df6ae6f513896e184cdc9b4",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03346,
+      "items": [
+        {
+          "_id": "c2b4df4869b4f1cace55dce5",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00093,
+      "items": [
+        {
+          "_id": "07ab988b81f137e3e354ab78",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00093,
+      "items": [
+        {
+          "_id": "7f816b5107e8f67f7fac1eec",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (6) [b691ebc8-09b1-442b-90c1-ef25c5d00c78]": [
+    {
+      "share": 0.1978,
+      "items": [
+        {
+          "_id": "ba4e4c88e3bae792f9207e29",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02198,
+      "items": [
+        {
+          "_id": "b8ff497b27bec367347c7c4c",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02198,
+      "items": [
+        {
+          "_id": "657938681bd5337b2e5140ee",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01099,
+      "items": [
+        {
+          "_id": "35d56470c99998b9d7f0ba6f",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (7) [264a8726-a371-4cf3-91b1-18bb4aca8088]": [
+    {
+      "share": 0.24895,
+      "items": [
+        {
+          "_id": "a00879462963e1c47b234361",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0211,
+      "items": [
+        {
+          "_id": "0f8b9ce24f21d329f70444e1",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01688,
+      "items": [
+        {
+          "_id": "f4ca6e51dea475e86a263ed2",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (7) [44b9b4bb-623a-4f68-9b64-4e00cf729608]": [
+    {
+      "share": 0.04397,
+      "items": [
+        {
+          "_id": "065d27cbd1255b2c6c6f793c",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03272,
+      "items": [
+        {
+          "_id": "2d88f6f6a59148b974ac5895",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00613,
+      "items": [
+        {
+          "_id": "af922e97bf86f79f8661dd75",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00204,
+      "items": [
+        {
+          "_id": "778263887e7345d798c72b5c",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (7) [4aef27b3-35e4-481e-883f-bb0ef5b2d1fc]": [
+    {
+      "share": 0.22,
+      "items": [
+        {
+          "_id": "60656ed1a3de0353f7ecedd9",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.045,
+      "items": [
+        {
+          "_id": "995c4e39222d4d9ceef86889",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03,
+      "items": [
+        {
+          "_id": "a387c6370a8fb249465e42a6",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02,
+      "items": [
+        {
+          "_id": "d9be49629442ec4ccd47cb65",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (7) [c5d7829e-ef4c-4653-b781-aa5cec185cad]": [
+    {
+      "share": 0.19444,
+      "items": [
+        {
+          "_id": "d7112fa48789fceb50d560dd",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02778,
+      "items": [
+        {
+          "_id": "90769ada0446c78ec3f006d6",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02778,
+      "items": [
+        {
+          "_id": "c5b32b46e12950464736b5f7",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (7) [fadfa6a3-046d-4f9b-a247-2de675020a31]": [
+    {
+      "share": 0.22881,
+      "items": [
+        {
+          "_id": "e9ebcf20c8d6a901e7156fc7",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04237,
+      "items": [
+        {
+          "_id": "954a4452d66d491ac133f208",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00847,
+      "items": [
+        {
+          "_id": "b9d4a84256d4146548ddddf6",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (8) [086aa3d6-97af-45e3-8d29-8499f860c93e]": [
+    {
+      "share": 0.17895,
+      "items": [
+        {
+          "_id": "c0a46adaa0593419bb152700",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03684,
+      "items": [
+        {
+          "_id": "11a6be5e229073001bd1ffec",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01579,
+      "items": [
+        {
+          "_id": "ad6cddacadda197cb112c85c",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00526,
+      "items": [
+        {
+          "_id": "9108bab17c8a2c97df1452df",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (8) [234d1d2d-ea54-463d-a1fd-89f9e2073628]": [
+    {
+      "share": 0.19008,
+      "items": [
+        {
+          "_id": "6ffee1a8ae628cc8c8217c66",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02479,
+      "items": [
+        {
+          "_id": "9a574b36858d58007b8a8e00",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01653,
+      "items": [
+        {
+          "_id": "532929406ea9d226acae1548",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01653,
+      "items": [
+        {
+          "_id": "c2ba42336ac63f5e445adba0",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (8) [89bfcd6a-391b-4779-87b0-51c2de522031]": [
+    {
+      "share": 0.04038,
+      "items": [
+        {
+          "_id": "42ccd17f2e0a7879c55ce2ba",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03286,
+      "items": [
+        {
+          "_id": "def2887348d3f8ce32eb7b2a",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00845,
+      "items": [
+        {
+          "_id": "f07581dff5ee981221f53529",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (8) [b0a6521f-a963-48bd-bd4d-fd2c80b154e0]": [
+    {
+      "share": 0.18947,
+      "items": [
+        {
+          "_id": "36f6830d46730fddf13ee1a2",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03684,
+      "items": [
+        {
+          "_id": "94ade52c6337a05ddbddfbc9",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02105,
+      "items": [
+        {
+          "_id": "d7020833faf2d244e386ed3b",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01579,
+      "items": [
+        {
+          "_id": "7c6fe0323b8070acbd0bf549",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (9) [69e5afc0-207e-4290-9423-0c2a455217b0]": [
+    {
+      "share": 0.20652,
+      "items": [
+        {
+          "_id": "e45718a6f26fe75a6cbd90cb",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0163,
+      "items": [
+        {
+          "_id": "9d97bb6629a5f2565fc232a5",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0163,
+      "items": [
+        {
+          "_id": "65e9e2e78f76b86965e64377",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01087,
+      "items": [
+        {
+          "_id": "ef30adc8793fd90efffda5e8",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (9) [8427fd5c-9e87-4a56-a40b-a09c5b035f63]": [
+    {
+      "share": 0.19807,
+      "items": [
+        {
+          "_id": "b905a780fcb20fcf3994bc16",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01932,
+      "items": [
+        {
+          "_id": "b407600a1e6a298e2a93a3ea",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01449,
+      "items": [
+        {
+          "_id": "f3fc4ebe9cd1f0577676eba4",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01449,
+      "items": [
+        {
+          "_id": "ce24b9f57f2a0fdf271bf2a6",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (9) [a581c13e-2b0b-48e3-a573-8489df328762]": [
+    {
+      "share": 0.22699,
+      "items": [
+        {
+          "_id": "d242aadffdfb435c4806d90e",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.02454,
+      "items": [
+        {
+          "_id": "24439ae5354ad3cc288b343a",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00613,
+      "items": [
+        {
+          "_id": "0b47fab75cce4822cbd76081",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly (9) [de6dff68-431b-4a77-8a97-1e8d9a0e8df7]": [
+    {
+      "share": 0.20423,
+      "items": [
+        {
+          "_id": "8823e6d04d610f1d8dfbf754",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03521,
+      "items": [
+        {
+          "_id": "56f6f7ddedd5e3b2acd9a783",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01408,
+      "items": [
+        {
+          "_id": "27b55649e396dcb84b79667d",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01408,
+      "items": [
+        {
+          "_id": "2e4c1aef3d2b329a3bbb96b3",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly [06358cce-47c6-4b9c-8047-b5f8fa7eae31]": [
+    {
+      "share": 0.54545,
+      "items": [
+        {
+          "_id": "2cea5a1b1d696ccb0107c0fb",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.18182,
+      "items": [
+        {
+          "_id": "126db518940dae0f0b49f6ca",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.09091,
+      "items": [
+        {
+          "_id": "3e580104ce7a364ae1f2658d",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly [327bba66-0a3a-4216-9030-da2d335afc10]": [
+    {
+      "share": 0.18605,
+      "items": [
+        {
+          "_id": "9e320e30c29b290a3398cf12",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04186,
+      "items": [
+        {
+          "_id": "ffa05a9742dd78246a7aaf6e",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01395,
+      "items": [
+        {
+          "_id": "ebeedb62141ae91202410741",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01395,
+      "items": [
+        {
+          "_id": "89cd5ba72c53a61d5a1d5680",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly [3a368a9f-22d9-4aef-beac-cd09b2d9ad89]": [
+    {
+      "share": 0.21675,
+      "items": [
+        {
+          "_id": "86cdce796b1a2718b36686b1",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.03448,
+      "items": [
+        {
+          "_id": "22dc0f7083c507ec2ad471f7",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01478,
+      "items": [
+        {
+          "_id": "d52c0a70ae898adf601118a9",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.01478,
+      "items": [
+        {
+          "_id": "50d9133409218b1bdcfa653f",
+          "_tpl": "5df8a77486f77412672a1e3f",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "loot_jeverly [9e09b7e6-b694-49ea-8a41-8605920545ff]": [
+    {
+      "share": 0.2551,
+      "items": [
+        {
+          "_id": "43a2aad73ee96dd6cb5e4ebf",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.04082,
+      "items": [
+        {
+          "_id": "acf5dff27279d44518140413",
+          "_tpl": "6937ed118715e9fd1b0f286d",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0102,
+      "items": [
+        {
+          "_id": "5527da8893ef8d7ae47be4ac",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ]
+}

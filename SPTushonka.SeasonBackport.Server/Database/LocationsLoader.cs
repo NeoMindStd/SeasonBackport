@@ -4,6 +4,7 @@ using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Eft.Common;
 using SPTarkov.Server.Core.Models.Spt.Config;
 using SPTarkov.Server.Core.Models.Spt.Tables;
+using SPTarkov.Server.Core.Services.Server;
 using SPTarkov.Server.Core.Utils;
 
 namespace SPTushonka.SeasonBackport.Server.Database;
@@ -13,6 +14,7 @@ public sealed class LocationsLoader(
     ImporterUtil importerUtil,
     LocationTable locationTable,
     LocationConfig locationConfig,
+    SeasonalEventService seasonalEventService,
     ModDatabase database,
     ISptLogger<LocationsLoader> logger
 ) : IOnLoad
@@ -51,6 +53,15 @@ public sealed class LocationsLoader(
             if (File.Exists(Path.Combine(folder, "looseLoot.json")))
             {
                 known.LooseLoot?.AddTransformer(loot => AddLoot(loot, database.Load<LooseLoot>($"locations/{name}/looseLoot.json")));
+            }
+
+            if (File.Exists(Path.Combine(folder, "christmasLoot.json")))
+            {
+                known.LooseLoot?.AddTransformer(loot =>
+                    seasonalEventService.ChristmasEventEnabled()
+                        ? AddLoot(loot, database.Load<LooseLoot>($"locations/{name}/christmasLoot.json"))
+                        : loot
+                );
             }
         }
 

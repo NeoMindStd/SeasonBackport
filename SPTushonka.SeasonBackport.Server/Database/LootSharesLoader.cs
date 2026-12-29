@@ -3,11 +3,12 @@ using SPTarkov.Server.Core.DI;
 using SPTarkov.Server.Core.Models.Common;
 using SPTarkov.Server.Core.Models.Eft.Common;
 using SPTarkov.Server.Core.Models.Spt.Tables;
+using SPTarkov.Server.Core.Services.Server;
 
 namespace SPTushonka.SeasonBackport.Server.Database;
 
 [Injectable(TypePriority = OnLoadOrder.Preload + 3)]
-public sealed class LootSharesLoader(LocationTable locationTable, ModDatabase database) : IOnLoad
+public sealed class LootSharesLoader(LocationTable locationTable, SeasonalEventService seasonalEventService, ModDatabase database) : IOnLoad
 {
     // The loot files of this map already hold the 1.4 items
     private const string EndOfLine = "end_of_line";
@@ -15,6 +16,7 @@ public sealed class LootSharesLoader(LocationTable locationTable, ModDatabase da
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
         var containers = database.Load<ContainerLootShares>("templates/containerLoot.json");
+        var christmas = database.Load<Dictionary<MongoId, Dictionary<MongoId, double>>>("templates/christmasContainerLoot.json");
         foreach (var (name, location) in locationTable.GetDictionary())
         {
             if (name == EndOfLine)
@@ -43,12 +45,30 @@ public sealed class LootSharesLoader(LocationTable locationTable, ModDatabase da
                 );
             }
 
+            if (File.Exists(Path.Combine(folder, "christmasShares.json")))
+            {
+                location?.LooseLoot?.AddTransformer(loot =>
+                    seasonalEventService.ChristmasEventEnabled()
+                        ? AddChristmasItems(
+                            loot,
+                            database.Load<Dictionary<string, List<LooseItemShare>>>($"locations/{name}/christmasShares.json")
+                        )
+                        : loot
+                );
+            }
+
             if (File.Exists(Path.Combine(folder, "containerTypes.json")))
             {
                 var types = database.Load<Dictionary<MongoId, ContainerType>>($"locations/{name}/containerTypes.json");
                 location?.StaticContainers?.AddTransformer(details => ChangeTypes(details, types));
                 location?.StaticLoot?.AddTransformer(loot => AddTypes(loot, types));
             }
+        }
+
+        // The Christmas items also go into the container types added above
+        foreach (var location in locationTable.GetDictionary().Values)
+        {
+            location.StaticLoot?.AddTransformer(loot => seasonalEventService.ChristmasEventEnabled() ? AddShares(loot, christmas) : loot);
         }
 
         return Task.CompletedTask;
@@ -72,9 +92,17 @@ public sealed class LootSharesLoader(LocationTable locationTable, ModDatabase da
             }
         }
 
-        foreach (var (container, shares) in added.Shares)
+        return AddShares(loot, added.Shares);
+    }
+
+    private static Dictionary<MongoId, StaticLootDetails>? AddShares(
+        Dictionary<MongoId, StaticLootDetails>? loot,
+        Dictionary<MongoId, Dictionary<MongoId, double>> added
+    )
+    {
+        foreach (var (container, shares) in added)
         {
-            if (!loot.TryGetValue(container, out var details))
+            if (loot?.TryGetValue(container, out var details) != true || details is null)
             {
                 continue;
             }
@@ -88,17 +116,17 @@ public sealed class LootSharesLoader(LocationTable locationTable, ModDatabase da
                 total += item.RelativeProbability ?? 0;
             }
 
-            double added14 = 0;
+            double newShares = 0;
             foreach (var (item, share) in shares)
             {
-                added14 += known.Contains(item) ? 0 : share;
+                newShares += known.Contains(item) ? 0 : share;
             }
 
             foreach (var (item, share) in shares)
             {
                 if (!known.Contains(item))
                 {
-                    items.Add(new ItemDistribution { Tpl = item, RelativeProbability = (float)GetWeight(total, share, added14) });
+                    items.Add(new ItemDistribution { Tpl = item, RelativeProbability = (float)GetWeight(total, share, newShares) });
                 }
             }
 
@@ -137,6 +165,36 @@ public sealed class LootSharesLoader(LocationTable locationTable, ModDatabase da
         return loot;
     }
 
+    // Christmas items lie there on top of the normal loot, so a spot has to spawn more often or it loses other items
+    private static LooseLoot? AddChristmasItems(LooseLoot? loot, Dictionary<string, List<LooseItemShare>> added)
+    {
+        if (loot?.Spawnpoints is null || loot.SpawnpointCount is null)
+        {
+            return loot;
+        }
+
+        foreach (var spawnpoint in loot.Spawnpoints)
+        {
+            if (spawnpoint.Template is null || !added.TryGetValue(spawnpoint.Template.Id, out var shares))
+            {
+                continue;
+            }
+
+            double newShares = 0;
+            foreach (var share in shares)
+            {
+                newShares += share.Share;
+            }
+
+            var chance = spawnpoint.Probability ?? 0;
+            var raisedChance = Math.Min(1, chance / (1 - newShares));
+            spawnpoint.Probability = raisedChance;
+            loot.SpawnpointCount.Mean += raisedChance - chance;
+        }
+
+        return AddToSpots(loot, added);
+    }
+
     private static LooseLoot? AddToSpots(LooseLoot? loot, Dictionary<string, List<LooseItemShare>> added)
     {
         foreach (var spawnpoint in loot?.Spawnpoints ?? [])
@@ -156,10 +214,10 @@ public sealed class LootSharesLoader(LocationTable locationTable, ModDatabase da
                 total += item.RelativeProbability ?? 0;
             }
 
-            double added14 = 0;
+            double newShares = 0;
             foreach (var share in shares)
             {
-                added14 += share.Share;
+                newShares += share.Share;
             }
 
             List<SptLootItem> items = [.. spawnpoint.Template.Items];
@@ -173,7 +231,7 @@ public sealed class LootSharesLoader(LocationTable locationTable, ModDatabase da
                     new LooseLootItemDistribution
                     {
                         ComposedKey = new ComposedKey { Key = key },
-                        RelativeProbability = GetWeight(total, share.Share, added14),
+                        RelativeProbability = GetWeight(total, share.Share, newShares),
                     }
                 );
             }

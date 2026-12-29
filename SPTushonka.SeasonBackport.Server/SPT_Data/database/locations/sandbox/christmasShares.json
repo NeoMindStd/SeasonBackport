@@ -1,0 +1,5744 @@
+{
+  "LootGarbage (37) [38dfe741-3a9c-46f6-845e-5021fcd326f9]": [
+    {
+      "share": 0.00581,
+      "items": [
+        {
+          "_id": "f5d1d1b44546166903e52034",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "LootGarbage (37) [4a5881d9-6876-49fd-a037-39e67541b636]": [
+    {
+      "share": 0.00581,
+      "items": [
+        {
+          "_id": "1a6f005dc5cdd0de8c91cc78",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "LootGarbage (37) [7b67b047-5ad3-4703-8b2d-801b0db78fa6]": [
+    {
+      "share": 0.00543,
+      "items": [
+        {
+          "_id": "529a904717583abbcea39295",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_bus_garbage [18a3dec8-7064-410a-bbc1-82b1669fc8bd]": [
+    {
+      "share": 0.01956,
+      "items": [
+        {
+          "_id": "fb8ce157ab8e832027a96ff1",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_bus_garbage [2ed9ac15-e63b-4679-a996-1e56b7c8ed6b]": [
+    {
+      "share": 0.00721,
+      "items": [
+        {
+          "_id": "f3b71f919ee7d8f6b63dfce5",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_bus_garbage [34d99736-3b6a-4e1a-aaeb-ef129184fd61]": [
+    {
+      "share": 0.00959,
+      "items": [
+        {
+          "_id": "8ca5cbab2aa43493e1984413",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0024,
+      "items": [
+        {
+          "_id": "c50b34d853f4eb3fe202dbce",
+          "_tpl": "5df8a6a186f77412640e2e80",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_bus_garbage [d6087f1b-1de7-4ebe-aea0-a3f4ec37a949]": [
+    {
+      "share": 0.01263,
+      "items": [
+        {
+          "_id": "d84f6197c73a1ef8c3f39b7a",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_bus_garbage [d9672cc6-2929-49c7-894d-08156971508b]": [
+    {
+      "share": 0.00883,
+      "items": [
+        {
+          "_id": "7e909788f4e1666fbae1c2b2",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_bus_garbage [e651171b-2a4e-4c6d-9ae8-7b7c237a7e1e]": [
+    {
+      "share": 0.01256,
+      "items": [
+        {
+          "_id": "b6a5dfbd5c7991c29f4385ff",
+          "_tpl": "5df8a72c86f77412640e2e83",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (1) [74daf8ec-7b02-488e-bcc1-32a12212f6e1]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "b99eb005c5184c60ca265b3c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (10) [892f7108-ca15-4ba1-a91e-96f2dfb8582f]": [
+    {
+      "share": 0.00176,
+      "items": [
+        {
+          "_id": "dd539c222920b11808956d66",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (100) [716f11a2-5caa-4fd3-827e-40c4212a4a78]": [
+    {
+      "share": 0.00382,
+      "items": [
+        {
+          "_id": "1053f95e06b9af24630af42c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (103) [eb4801bd-d791-438c-9ce0-0334d31f9c0a]": [
+    {
+      "share": 0.00184,
+      "items": [
+        {
+          "_id": "a0ce8ef49f0bea2d6f5464e9",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00184,
+      "items": [
+        {
+          "_id": "70c2036e5c52d9b7feb696ee",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (104) [ff761b5b-2c03-4f56-bb5e-5d195a9fb9e3]": [
+    {
+      "share": 0.00381,
+      "items": [
+        {
+          "_id": "c180bcdbeff2e3f628d69a8d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (106) [478b254b-1b42-491a-98d7-bc721ade2812]": [
+    {
+      "share": 0.00718,
+      "items": [
+        {
+          "_id": "606f82e0164faf73a90c4b4a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (107) [402bf788-f800-4f68-9bf5-63111a10684c]": [
+    {
+      "share": 0.00184,
+      "items": [
+        {
+          "_id": "c49e17ea286dc4e5fca9bbb6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (108) [3c9205f4-13c2-4649-9910-226eda83d845]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "49dd3034b7a2d85fe89b5db0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (11) [b30cfad5-5061-4c42-874d-9423d198567f]": [
+    {
+      "share": 0.00358,
+      "items": [
+        {
+          "_id": "033f2eaaac3960cd8b5b38b8",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (110) [933d21fc-6af6-4ecd-b5ac-d816fe43bc71]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "b66f9c37918ad4bb68c19c76",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (111) [47774adc-8ab0-4bc7-90d5-ae5801a40230]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "75c16661ba7a25f0205dea66",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (113) [98896ec5-f0c8-42ef-a935-43e4e1e2b40e]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "fae49c7d5cf2063d46f50e07",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (118) [24790a6b-fb4e-475f-a0c2-2b7d67dcd0a4]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "2485530bd09caa92289ff89d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (119) [3129cad5-fdc6-4d64-9d34-dc2f40c90fa6]": [
+    {
+      "share": 0.00377,
+      "items": [
+        {
+          "_id": "1908913b7181a3c35977308d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (119) [8e94c1d9-3cdc-4cdd-b555-34c7e955491a]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "ea6d0bea316ee88615bd5171",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (12) [4042d446-5b7e-4467-92eb-4cf360203162]": [
+    {
+      "share": 0.00372,
+      "items": [
+        {
+          "_id": "49ed0844dfedbde6feced769",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (120) [156395e1-ba51-4b17-b243-7535c3283906]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "3c271dca6fa6edf37bbb951a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (121) [74f2e105-1717-4dbd-9d38-a7308099b914]": [
+    {
+      "share": 0.00378,
+      "items": [
+        {
+          "_id": "6382c7d1e9d7a176b710ae92",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (121) [9cef3e96-8c14-4a2c-9310-718f20345865]": [
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "7f612dc970f8c79ea67be4f5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "4d7144ab2ffe0c1967644d45",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (122) [0b2fb96e-5f13-43f2-abe2-2d4c1432588b]": [
+    {
+      "share": 0.0054,
+      "items": [
+        {
+          "_id": "861ba571920b40dea563791e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0036,
+      "items": [
+        {
+          "_id": "754fd0120c5060c5a5bfd015",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (122) [83fb39c3-3da5-47ee-9eed-8c2c7d9e4a3d]": [
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "0f6d934e488c9bf4d43aa0b4",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (123) [1e293315-6b93-4489-98c7-befea1f49fae]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "ab1fd14d9aa4817fae76edef",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (123) [eec50441-f5ca-4e4d-b955-d1d561beecce]": [
+    {
+      "share": 0.00519,
+      "items": [
+        {
+          "_id": "a488ed35bea4d77b65b379e9",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (124) [d050b1a5-942c-4e80-84d7-868b30d1dee6]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "b488cac3d5b23f9d68f7de5c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (124) [d2b6d518-f45f-42a5-b837-8ac35e45e671]": [
+    {
+      "share": 0.00366,
+      "items": [
+        {
+          "_id": "c5c0d7dd2205cdc7ea78c643",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "f15cd2408e1b6008b3eb83f2",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (125) [1c0a9e7f-8a61-45f0-b606-fd50e6517b0b]": [
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "7e25a0db2af99461ea28dcd2",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (126) [0174c7d4-4c1c-4aca-ba35-5a41fb5e6aa0]": [
+    {
+      "share": 0.00169,
+      "items": [
+        {
+          "_id": "47109f2830f2f82ddcdfe9c8",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (127) [98429f2c-b856-4d6c-ac88-f8f94fdeec52]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "baf1d23c2a185e3289928ce0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (127) [d64ad47f-ed7d-47ed-914b-e8ceed14c05d]": [
+    {
+      "share": 0.00533,
+      "items": [
+        {
+          "_id": "627ce4a833a0bc74cdd546b2",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00355,
+      "items": [
+        {
+          "_id": "ee9c879424074c1501ac53da",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (129) [4e73894c-7992-4d87-bd36-e04aa45ba9b1]": [
+    {
+      "share": 0.0038,
+      "items": [
+        {
+          "_id": "0615e7973cdd234421f5936c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (129) [7e99a254-4c4b-432c-82fc-711c12386567]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "0ee4b766e98c54ea63750715",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (130) [18798c58-b6f8-4969-9fc2-01c5c475e8c6]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "66380b0e44d3cf36600d5100",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (130) [3b0b5465-11b4-4a62-b0bb-967727335f2f]": [
+    {
+      "share": 0.00174,
+      "items": [
+        {
+          "_id": "ff41f112302e16aadafea6f2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (131) [8cf57981-a6de-4686-a19b-c4b458ba54c1]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "9a737345ee3a1793bdfd0832",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (132) [1fc35b7e-7cc2-4d11-bc07-f80971b9c5bd]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "de80878033f3d643c974393c",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (132) [21b263fc-f7db-4c48-924d-1bac5a9efcb1]": [
+    {
+      "share": 0.00177,
+      "items": [
+        {
+          "_id": "67955ec75813c6a3712b9984",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (133) [7f6a9983-03e1-4601-ae8e-084a7db11f56]": [
+    {
+      "share": 0.00374,
+      "items": [
+        {
+          "_id": "f52bd69eaf2e36e3c9ba8f5a",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (134) [9861dca5-30c4-4a65-9308-c0e839f1ea21]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "35f9b17190fbb0a7064773fb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (135) [7aa0ab34-2693-4e88-9151-0e2e4d0234fa]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "1e2a53ec14c09851922b1737",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (137) [3fcbdf1b-9c33-4bf1-b30e-b9baa593c32f]": [
+    {
+      "share": 0.00189,
+      "items": [
+        {
+          "_id": "140a97bd050e48a752fc4407",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (138) [68035935-ae5a-466d-8530-51965f553ccf]": [
+    {
+      "share": 0.00382,
+      "items": [
+        {
+          "_id": "05632e02bb5fc5e260fa8c03",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (139) [fa887c54-8caa-4743-a267-b009c9ebcec2]": [
+    {
+      "share": 0.00358,
+      "items": [
+        {
+          "_id": "2e3c8750d176dfa65d0ab239",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (14) [67340c5e-d494-46d4-8f20-7c8b3d21dd73]": [
+    {
+      "share": 0.00701,
+      "items": [
+        {
+          "_id": "b1fab1cecd30a609f03a64b5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (140) [270293e9-a1e2-46d9-b7b2-5288b45bfcb9]": [
+    {
+      "share": 0.00386,
+      "items": [
+        {
+          "_id": "c8f1558f7e9227cfa70c3d18",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "0e19290eb4e9dd00dd4fb82b",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (142) [c818f2f5-6571-4b30-8ee0-1caa345c31d8]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "257a89aed989e184508a26b8",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (143) [8b6b9e8a-a278-4672-af11-3ca7342938c6]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "ff96b33df0fad600eb747c23",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (144) [1cbcb093-5d33-42ac-84f5-22b996355a9c]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "0729fbbcb49a63bdfbdeef34",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (145) [487fa3a6-d777-4581-a251-f0fcc3eda673]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "1d556ad102942864c8677da3",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (15) [f49c4ed7-9789-4262-9f3b-5f6c4808a5d2]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "d70c5a786562aa2ad8a02606",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "32864d3bab34305276781327",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (153) [b77a0d74-91f8-477c-b980-d68e4a8b07f2]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "8ba5c2848d0238f16f05f54d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (155) [5d1736e0-1481-4593-9f90-85857cfb028f]": [
+    {
+      "share": 0.00365,
+      "items": [
+        {
+          "_id": "aedee72d2a3e6ed4b1863cd1",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (156) [b26cdcb2-c89b-4c9a-98e8-01dabd7a86c8]": [
+    {
+      "share": 0.00368,
+      "items": [
+        {
+          "_id": "a9058e95c19c5fca5fd38e7e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (157) [966f0ba9-daf9-46ab-b8cc-3991800f82df]": [
+    {
+      "share": 0.00184,
+      "items": [
+        {
+          "_id": "b2ab396f5c3825e809baafa3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (158) [790260c0-60f5-4530-bcef-dcf522884646]": [
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "af2225df068bdfcd422af38f",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "ad971b3d1e1d7d217095b8ed",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (159) [39a60221-958c-4ac6-a428-5f6bab82a6d8]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "40ad067ae11a6e768e72dbb8",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (16) [7a51de1b-2888-4cab-9908-83d545766683]": [
+    {
+      "share": 0.00367,
+      "items": [
+        {
+          "_id": "104f1c8eea2818b5f56c32fb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (160) [a4e7107f-bc67-4b85-b24f-0cf31405e56b]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "46eab6e2695ec0277b4c8b83",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (161) [40ab5d10-5ae8-4d0f-b367-632fdd138f8b]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "79c02b7df103d015825596d4",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (162) [6a109e6d-1bc7-4bc5-8943-f4a396452f34]": [
+    {
+      "share": 0.00202,
+      "items": [
+        {
+          "_id": "e706fee53bd2d6adaaa8f668",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (163) [d1815333-027a-4462-82f4-0bee1c5ae837]": [
+    {
+      "share": 0.00559,
+      "items": [
+        {
+          "_id": "3b7dd4ac99dba5b67a6c7365",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (164) [888cffc5-bb23-4d33-aaba-8fedc451e92b]": [
+    {
+      "share": 0.00172,
+      "items": [
+        {
+          "_id": "1f7186e3a9cac2e1531dd91e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (165) [829eec27-93a6-454f-b696-bf82ff49adf7]": [
+    {
+      "share": 0.00561,
+      "items": [
+        {
+          "_id": "2ed4b9acddf85b9dce7fbdd3",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "66eecc4e27b4eead3face33f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (166) [31aa2188-72b9-4a4f-a3d7-64ac6c2b1131]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "dc24dba6acf2fe71516497eb",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (167) [3aef4ace-4e45-47da-82f9-65b11d6fa6b5]": [
+    {
+      "share": 0.00172,
+      "items": [
+        {
+          "_id": "9776250f9901b055a0b2fa2e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (168) [c2c5a9c5-cc98-47e3-b77c-fffa60d1199d]": [
+    {
+      "share": 0.00536,
+      "items": [
+        {
+          "_id": "16bf8f74220944dda0ac44b4",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "7d9b39f96625a68f4dea8250",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (169) [5f3bab72-085b-4bf1-b715-6f40c70094b3]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "421df591b7120d12fd5af854",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (17) [11fa52c5-4e97-4f39-a11a-72dfc5cc6b4c]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "358eb53558b3b8f911be88a9",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "eea27dc0de82836268a791dd",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (171) [0f1ce239-a13b-41fb-a7ee-3f147c860ff4]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "918986dee9d69b39ef59df2a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (172) [96a14da7-bc86-4020-9db7-d4c96cdd05fb]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "28ca220e0d0564e2bd22ce15",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (172) [eab4c2d4-137f-4b94-9733-4d9830bdd836]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "c140f1075a289bcead464ba0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (173) [73385466-e5aa-46cb-97de-d6e8142e7db9]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "7374f45ca8dd01a8a7345ef3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (174) [68e0d3bc-951c-439e-a8be-8d829d3ad77f]": [
+    {
+      "share": 0.00174,
+      "items": [
+        {
+          "_id": "6e406230fe62fbbebf8ebf92",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (176) [16452363-4638-4d58-80db-263e7f767496]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "ebd609d7f4438f3000f012b4",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (176) [414dd48d-4cb4-4021-9c7f-26c4644253d5]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "c499525abcdda562946d4761",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (178) [6b059144-9a89-4b2f-a201-9c1be7842f0d]": [
+    {
+      "share": 0.00375,
+      "items": [
+        {
+          "_id": "323209c75a121b409576fe01",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (178) [8bc4a4a9-8248-4c06-b902-062f62d10979]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "54dac0c697f777980ff9762c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (179) [80c11434-d721-4a35-ae21-c88ea1fabf15]": [
+    {
+      "share": 0.00539,
+      "items": [
+        {
+          "_id": "bb056052bd00442ef9ff30cd",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (18) [667ddb30-b454-47b7-9e4b-db3fd6ff0999]": [
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "b31c078044d2d32eb24de3fc",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "ee3e2437d399973fce6571ce",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (180) [3d2e31c0-d6ea-4fb4-8c12-bf01ec471aa4]": [
+    {
+      "share": 0.00355,
+      "items": [
+        {
+          "_id": "d01e8932c96e13d9513bb1e3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (180) [b8c3d7c4-8867-46d8-b9c2-512d2f4cd349]": [
+    {
+      "share": 0.00368,
+      "items": [
+        {
+          "_id": "9f8eaa4ea51c9cafaa3437af",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (181) [05c303b0-a9cd-4896-b299-643a9110d530]": [
+    {
+      "share": 0.00544,
+      "items": [
+        {
+          "_id": "6d0f0005818a71a8c5797028",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "4f636e20aab072f30c07f885",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (181) [cdf6f77a-7b0a-4139-a76c-63b7e128e3ec]": [
+    {
+      "share": 0.0038,
+      "items": [
+        {
+          "_id": "3f189d1887e5b139043d45c1",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (183) [8569e5ee-88f5-4ed9-9544-b23f28d75c71]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "6f77d915fd24c1e47a6a2610",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (185) [3815d629-677b-4f20-af1e-e996f2e4dcc6]": [
+    {
+      "share": 0.00351,
+      "items": [
+        {
+          "_id": "2d2ab0c2ff703853c27145ac",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (186) [ab6c70a7-7ef8-469f-9165-123347c9b464]": [
+    {
+      "share": 0.0055,
+      "items": [
+        {
+          "_id": "102a1c66e602e8cc939f5138",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (187) [bac95630-5054-4b9d-9717-ed2b4d8f4b17]": [
+    {
+      "share": 0.0035,
+      "items": [
+        {
+          "_id": "f648d1d7e719df6ed66fb537",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0035,
+      "items": [
+        {
+          "_id": "bf21f82d3ab6c18f670b1c87",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (188) [cd8f6bbe-d2f2-448a-a910-7756a6108ff7]": [
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "79e7d6b44d07ce455182bc32",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (189) [8241041a-830e-4cb5-9d76-43bf695f0ae4]": [
+    {
+      "share": 0.00358,
+      "items": [
+        {
+          "_id": "2eab8c1fe675c580fdde73da",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (190) [41b632a8-6f32-4fe4-a3a5-fafbcef8ea3a]": [
+    {
+      "share": 0.00195,
+      "items": [
+        {
+          "_id": "029db7914d6d706782c0dfd4",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (192) [758ab456-8399-40e3-bc3f-bd6a6629d7ad]": [
+    {
+      "share": 0.00687,
+      "items": [
+        {
+          "_id": "9bf4c8f87b4210183d058472",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (193) [ac9c97f1-b94d-4dbb-a088-d193bcbc9eb2]": [
+    {
+      "share": 0.00531,
+      "items": [
+        {
+          "_id": "2f1ea2ed01d5fda5d73eec88",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (194) [c0a147c5-a4a7-4e76-a537-39a83a9685c2]": [
+    {
+      "share": 0.00197,
+      "items": [
+        {
+          "_id": "ee5a88bc61fa1f6c5415d7cb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (195) [7c6bbbb2-a9af-4b01-87b4-b3991c1ee064]": [
+    {
+      "share": 0.00196,
+      "items": [
+        {
+          "_id": "b161e58c7b0e9e187037e741",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (197) [1d013706-c708-4c6a-a482-d80acb58b2ae]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "e996c43504664d33737de42b",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "ab8b2de439f8ac70b559d94f",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (198) [28de7fd2-6e2c-4ee4-a9e4-b80d7e096554]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "2a8eb4cdb59d7feec28f60da",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (199) [10f3caea-0e3b-4f43-9949-754ab6789e0e]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "7d2ed8c362c66d00272938dc",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (2) [6497426b-9306-487a-bc7a-072539b89cd3]": [
+    {
+      "share": 0.0035,
+      "items": [
+        {
+          "_id": "075f8454e7e811393b832149",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (20) [ae5a4e6b-68d7-4993-9f8b-61006573dff4]": [
+    {
+      "share": 0.00198,
+      "items": [
+        {
+          "_id": "4b543db4dd58e59b1743c5bf",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (200) [24c84fe9-c564-4e37-ba15-97c29e77f661]": [
+    {
+      "share": 0.00345,
+      "items": [
+        {
+          "_id": "69cfeed7d39e6a6fbf82da0c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (201) [ab1a25be-696d-491f-bce0-99c1c6e0d160]": [
+    {
+      "share": 0.00194,
+      "items": [
+        {
+          "_id": "680711f200973dfc37cb980c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (202) [d67e1906-98ef-45b4-baf7-5b5a8891598e]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "47b2d4735e584846e5dc288a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (203) [3790a0b2-fdf6-4888-82db-3c6aef292ab4]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "a0f1e0efed5414996ff73edb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (205) [7244370b-1739-4c0f-9b26-b907097fff2f]": [
+    {
+      "share": 0.00174,
+      "items": [
+        {
+          "_id": "b2c912ed8e676eeb9e94d03e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (206) [7736c57e-e51d-43ea-89e0-415eec0bbb09]": [
+    {
+      "share": 0.00374,
+      "items": [
+        {
+          "_id": "a361b4377123e7b49faf15ed",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (207) [07073776-6e92-4abe-99cf-698e139f5083]": [
+    {
+      "share": 0.00202,
+      "items": [
+        {
+          "_id": "3e9562359e104cb30475829e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (209) [8e18fb2f-582e-4a5b-985f-30d7bbbf1a35]": [
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "dc4f876a80063566e3a4cdd7",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "d3989e11f032733a0845d16e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (215) [acda1568-aa00-4fba-b32f-bb83fdb1567f]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "71693b5f277d525e754bfdfb",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (217) [57faf073-e95d-406b-bc05-e34c63e98cee]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "46ce58e37c574a34dd12202d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (217) [8f4d0ae8-26f7-4072-b8c7-18b49a086434]": [
+    {
+      "share": 0.00189,
+      "items": [
+        {
+          "_id": "b33c139845112a601c31cc70",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (218) [9234a482-3c9a-4d5c-8265-d73e25e97278]": [
+    {
+      "share": 0.00189,
+      "items": [
+        {
+          "_id": "d7dfcedd2ba931ecba1dee53",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (218) [983bf271-d093-495c-b802-38a20eb314d6]": [
+    {
+      "share": 0.00173,
+      "items": [
+        {
+          "_id": "3fb78447181f588f04022b87",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (219) [ccfae913-72b2-4c81-a3e1-b3b4800d2eda]": [
+    {
+      "share": 0.00361,
+      "items": [
+        {
+          "_id": "97b164595aefab337fda828d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (220) [a8b422cf-f5ee-456a-9a90-35bd817f2359]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "bd334c56600568850c876276",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (221) [a42ffe9f-b60d-480f-a1e3-9f85b9166bdd]": [
+    {
+      "share": 0.00375,
+      "items": [
+        {
+          "_id": "d81ddcb432f73cd025e20209",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "bee46dc089a42cba929c2bfc",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (223) [86646b0b-aec2-4a82-8388-942f094533ec]": [
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "861c605a8fd194f94698a644",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (225) [9e714895-efec-4a40-b796-381505f494d5]": [
+    {
+      "share": 0.00365,
+      "items": [
+        {
+          "_id": "0d92dd57334b136a00b8b722",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "328f2b8b192d37714687ef8c",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (226) [c51dac4e-3798-484d-ac17-77886502a63d]": [
+    {
+      "share": 0.00558,
+      "items": [
+        {
+          "_id": "dd062a8cab97b934551085d4",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (23) [a824e891-3d8b-41d2-8ae1-914944ab6281]": [
+    {
+      "share": 0.00391,
+      "items": [
+        {
+          "_id": "1f3346c356b8bb244289baab",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (230) [a5939f71-8845-429b-b7b2-30c03013ebe4]": [
+    {
+      "share": 0.00545,
+      "items": [
+        {
+          "_id": "95e4262455121bade13580b8",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (231) [73c747f2-2111-4bbe-883c-fc6d3e8f45ee]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "d0002bcc1d2dd2b0fd57fadf",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (232) [0c1d8435-ed4c-4dbc-ab63-bf432d26c472]": [
+    {
+      "share": 0.00176,
+      "items": [
+        {
+          "_id": "e368d75a3a23873dc8b23fa9",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00176,
+      "items": [
+        {
+          "_id": "063a9f9ff8b96094e746ebf0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (233) [cb8b7688-ad20-47f5-ac8d-2b646c608e30]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "0a2625ec5b90b6c9d6fd2749",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (234) [5fd308f9-f88f-4677-b219-fcdfd5c0c9b7]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "b6da3ceca80c479ca20a789a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (235) [282f1318-07d8-48fd-8ff5-3bcbadd0db96]": [
+    {
+      "share": 0.002,
+      "items": [
+        {
+          "_id": "7b5515d7c4b2f3796c1ab8fa",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (239) [46a7f3fe-67d0-49e4-8e86-7e16c05696ed]": [
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "bcc87c00461074937c57886d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (242) [3fec43e0-b6d9-42ae-b76e-b9d1cd6917a2]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "b67f28181f6d337241e49ddb",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (243) [aac6f0e1-477d-43bf-b6f1-0d50334f38be]": [
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "cb83031e5441c849de390af9",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (244) [1c587836-24fa-4b5e-910c-23486dc9f991]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "412e790db860c6a1fa84dd04",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "ca9a427be7b373bd14381bc3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (245) [0b679385-5b7e-48c1-b09a-61fbec4854e8]": [
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "80de26e102d3e38694234ba3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (246) [037fed1e-b44f-43d5-8f95-c00726d2d883]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "e3d1306fb17145b188c2a783",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (247) [c1c1f820-8c10-4673-b06b-c31fbb538372]": [
+    {
+      "share": 0.0054,
+      "items": [
+        {
+          "_id": "114e52a8f79c5818c89bb424",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (248) [fe273d95-6c90-401e-9fa4-5cb5bd50652e]": [
+    {
+      "share": 0.00545,
+      "items": [
+        {
+          "_id": "bb44f7fd6a9a5eadd550beb7",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (249) [9d91fdcd-7cf1-4cbc-b3a3-78ff00f28bf7]": [
+    {
+      "share": 0.0037,
+      "items": [
+        {
+          "_id": "ffac6f7fe5cbbe65e4dcba02",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "d5744c89265a7ec638f50e8c",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (25) [f96419c4-7408-4438-a1a6-5d96ec9c7aa7]": [
+    {
+      "share": 0.00545,
+      "items": [
+        {
+          "_id": "056b8b2f98176f48810601db",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (250) [b3bfeaaa-6604-470b-9e57-f3c181415340]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "1a95960d911998ed97066e24",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (254) [ef44173d-c2c5-4e56-a9f7-67ca5ceadb6e]": [
+    {
+      "share": 0.0036,
+      "items": [
+        {
+          "_id": "68e6604eabefa411bf05036f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (257) [ea965118-f26c-47ba-b471-4e16804b8017]": [
+    {
+      "share": 0.00388,
+      "items": [
+        {
+          "_id": "415bb46eb3ebd525f17f3e52",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (258) [afb55f7e-38a2-49ff-ade2-21ca5f11824e]": [
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "e5036570ca292ab46bfb4e89",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (259) [1f2df7cd-d102-404a-a109-22449f8923ef]": [
+    {
+      "share": 0.00387,
+      "items": [
+        {
+          "_id": "cb2c798b533f4a2c91382719",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (26) [aed72d40-02d4-48bd-87a9-fcb0f3f6c71b]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "cf740dc160553ebf7eec994d",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "4d8d5e9510fa84000f1a202a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (260) [398d8a9c-f8d9-44a7-81d7-11fb6891eb19]": [
+    {
+      "share": 0.00373,
+      "items": [
+        {
+          "_id": "aa29991a88612543b51d266c",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (261) [076ba862-0f69-4f94-9d7f-baf9be49ae81]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "e26f3c183d7bece0cd5776ec",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "b8b2104826c646bab7e91efc",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (262) [8e7f348b-e5a0-4817-a83f-742a374d015e]": [
+    {
+      "share": 0.00197,
+      "items": [
+        {
+          "_id": "a8b3400e7bec08b333530cc2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (263) [92a4b530-94c9-4bbe-8119-51b921d2cc44]": [
+    {
+      "share": 0.00366,
+      "items": [
+        {
+          "_id": "8964e1de6dccbd4770dd258e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (263) [a7f52d46-75b7-459e-b407-eff414f19e9c]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "48c4ab7d64c6deafc1f69469",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (264) [197cd769-b057-4bf2-9fb2-afcfe65830fc]": [
+    {
+      "share": 0.00371,
+      "items": [
+        {
+          "_id": "cfb7293c2f9b0d8a4c688baa",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (264) [d1d5bd3b-f9fe-44c4-bf26-1422089a6775]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "e299495d15333270e61f5e49",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (265) [2baa9cb7-f874-427e-b3c2-fa3a5b7a306c]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "ab5956c9731c1e4e499d2d0e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (266) [f9959572-546e-410a-9638-7c61b32f8ed2]": [
+    {
+      "share": 0.00198,
+      "items": [
+        {
+          "_id": "b971e015466bf84e62adcfcb",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (267) [274fec7b-1c2e-458d-9c2d-027bcea140d9]": [
+    {
+      "share": 0.00373,
+      "items": [
+        {
+          "_id": "17eed09904c139aa6e647664",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (268) [e678a552-203b-42ac-a111-277ab6121139]": [
+    {
+      "share": 0.00555,
+      "items": [
+        {
+          "_id": "e71b17f4320f9d94a1381ef0",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "8098f9cd6d9f0136b14daf44",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (269) [278b4dc3-35f8-4f6e-ab74-22b8ad724781]": [
+    {
+      "share": 0.00199,
+      "items": [
+        {
+          "_id": "4db86849be7d11a83eebc4b3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (27) [1516bd6e-3aee-47d7-b8db-1156885515f3]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "5755c74c2f428fc6259c2ab6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (271) [d65f2913-0a46-49b4-9583-0f1eeb614363]": [
+    {
+      "share": 0.00548,
+      "items": [
+        {
+          "_id": "4384c27983924c7e88f65c4d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "8745d24107eecc9f7402a476",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (272) [b8cc6f7b-461e-4e23-b002-520200ace2ba]": [
+    {
+      "share": 0.00184,
+      "items": [
+        {
+          "_id": "b6371e11c346645f14aada08",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (273) [cfb06611-2976-4012-9e0f-395d220798c4]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "0852eca2427573ad1e627759",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "12d251f4f64b8672cc1dd1fc",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (274) [55f4b076-897a-4439-a42c-8f9819d615d7]": [
+    {
+      "share": 0.00371,
+      "items": [
+        {
+          "_id": "38a37fed96f68d66a40d8a64",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (275) [90817000-50e5-43ad-80be-757e73ad538e]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "f7328233a295a81692610ac6",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (276) [9c89ed5b-bf48-49a3-9456-80b16d3b45db]": [
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "2c8454a829294036f400fcb1",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (279) [9459d7bc-2cf9-46f4-9979-9e36989fb8ad]": [
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "89b79d08fc893e4168708ef1",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (280) [b642504c-9185-448a-a0ad-5dc70b04226e]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "40c2b72bf3cf89c5435cfc79",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (281) [af1e370b-07ab-49b5-8ca0-69cb962299fa]": [
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "3c5840176ec53cc588eebdee",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "a6840aa3f04709ea4eb0916e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (282) [b440bfdc-3cc0-4bba-a8c1-cd26eb19bb41]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "e80885258ec67f01a5285ef3",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "a2393ed5f51593590a906620",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (283) [a8c3c091-bb99-4f3a-bcfd-1358a712c0bd]": [
+    {
+      "share": 0.00189,
+      "items": [
+        {
+          "_id": "4b26c6aac4efcc7472837136",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (284) [7e56a1d5-e3f9-4493-ba64-c04459e73c2c]": [
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "62f2e05f4ec689f9d8bdf96e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "c64e82a24fb881ee3e941b84",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (286) [0cb951f8-e42e-4f5d-9389-b3dc63ade897]": [
+    {
+      "share": 0.00534,
+      "items": [
+        {
+          "_id": "6e3c12d29de7771436fe5c2c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "040f57d2955aafd08c81e6c6",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (289) [cef0a98d-a7ef-496f-a796-e2749a460647]": [
+    {
+      "share": 0.00411,
+      "items": [
+        {
+          "_id": "c97444efffe1c800a056d7a7",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00205,
+      "items": [
+        {
+          "_id": "7a6f68dd398549157a0193ad",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (29) [ad0fbfde-97e0-4aae-82ca-1ec5c6d481d5]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "fdce9aa5c81a09c6760ed6fa",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (290) [da85ea82-58f7-4a30-a3ac-492c80b8ba8b]": [
+    {
+      "share": 0.00184,
+      "items": [
+        {
+          "_id": "dd880ce7926791918311741d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (291) [8cb6bdb7-ffd4-4426-8bcd-71e8457d580f]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "74ec4470e0effdbdaa8627ba",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (292) [44c334e0-85dd-4b9f-abdc-f8ff80268ef5]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "669a61bc1d02ca30a2513327",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (293) [63f3766f-f7c1-46b2-8793-a529893c02d6]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "1a4bc3f690dfc9b5c61d01df",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (294) [24aac522-3cc9-4b5b-b25d-d3cb45dfe2e7]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "ab84cacbbd43c9e5d919d16a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (296) [6d1ef215-9c3d-4c0c-9dab-1c4c3ca5961e]": [
+    {
+      "share": 0.00403,
+      "items": [
+        {
+          "_id": "b1661e02e018429f73fba448",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (297) [aff6955f-ccaf-419a-be49-0271a8036d7b]": [
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "852e8293483c5d88122bfe9e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (298) [81ab4110-a595-4588-9114-4b30b24b8911]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "b3bf7886164d6ad48822e51c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (302) [a09c1542-9c6d-4d92-b62b-96f10c56005f]": [
+    {
+      "share": 0.00522,
+      "items": [
+        {
+          "_id": "a283004ded2dc474553a9b0b",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (303) [bf6f23e4-246d-4afc-9200-4a787d6460dc]": [
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "654ee6ceff9023ed43ffdf3c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (304) [1c602c13-71f3-44b4-9ee5-9d64bb89d4ea]": [
+    {
+      "share": 0.00362,
+      "items": [
+        {
+          "_id": "058f76f515a312057890d26b",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "c23f48b9fe7bd900a1339b29",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (306) [64c92b1c-71c0-4bae-861c-6e9bf6a10245]": [
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "39209191abd4b339b804fedb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (307) [00e55d86-7792-4ff7-9e04-bf5a20a0848b]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "b179ebaf4c4b75e5e23c1c83",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (309) [7b847a3c-9fb9-42e1-b626-f2a51a4afbc9]": [
+    {
+      "share": 0.00379,
+      "items": [
+        {
+          "_id": "10b7b33c4f8f939805f70131",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00379,
+      "items": [
+        {
+          "_id": "9e41ae501be360b55dc7de2f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (31) [66c10669-431d-40c0-94a5-c2de811a146b]": [
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "65888c6275afe17262ecd617",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "00ec71c708636628c908cad6",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (310) [40ccfbf8-7e9a-4818-a1fd-76ae608335da]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "a5d956e96b469eb8bb29bc87",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (311) [a3e9cede-dac5-4b06-b2f7-f7db445e48f8]": [
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "295d4cfd6782541924358dcf",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (312) [38195910-e7ec-459e-82a9-8639bf6eba98]": [
+    {
+      "share": 0.00729,
+      "items": [
+        {
+          "_id": "934060a251ce50a15aefb4de",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "27158a12e0d1a653b4369fbf",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (313) [3393715c-99a5-49a5-89b2-26e479e792c2]": [
+    {
+      "share": 0.00361,
+      "items": [
+        {
+          "_id": "8f9a70b71b42abd58855e328",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (319) [b0cca585-ce5d-421b-b671-96f7caa2e06b]": [
+    {
+      "share": 0.00363,
+      "items": [
+        {
+          "_id": "cd41966e82e9b6fac3f717fc",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (32) [ab597199-24e0-4f92-9b93-1e38cb730c19]": [
+    {
+      "share": 0.00184,
+      "items": [
+        {
+          "_id": "05453f932946987cc8d4972f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (320) [bef18a66-7eb6-4d4d-9357-eb074d011559]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "b2ef3df9ba54ff23ea37167a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "30bd1ae14034ea209d06a6a9",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (321) [ad5a7d9f-f211-444f-aad8-868034dcfe52]": [
+    {
+      "share": 0.00198,
+      "items": [
+        {
+          "_id": "f3db3324ab85d1a598c3a3c9",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00198,
+      "items": [
+        {
+          "_id": "0210578175a078ce7cf178f9",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (323) [49b6c758-c117-4e42-a435-0b27c0662ead]": [
+    {
+      "share": 0.00358,
+      "items": [
+        {
+          "_id": "1b1af0bbabeeccf637641369",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (324) [af7213ea-3200-4460-b746-473d1a65a001]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "937287f9220cc8a776e5910d",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "ae40666cac92864e5ccb43a0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (325) [c8eae324-d947-477f-83e6-a86713be758e]": [
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "9e0d97ce9a666b8c8a521925",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (326) [b8282260-013a-4539-b34b-4dace41c058f]": [
+    {
+      "share": 0.00195,
+      "items": [
+        {
+          "_id": "8945ce7e9e8f0fe5724a7da9",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (327) [e247b6ec-f1b0-4af6-85d2-b6f488c489a0]": [
+    {
+      "share": 0.00189,
+      "items": [
+        {
+          "_id": "0cd09b7a0fa9f4d9978e1390",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (33) [fccf9750-f239-412c-a48b-1aff1b3e5bf7]": [
+    {
+      "share": 0.00366,
+      "items": [
+        {
+          "_id": "cfbd4e5790271c0553bb7320",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (35) [9763289a-b9c6-43c7-9520-83b15d3a80a8]": [
+    {
+      "share": 0.00184,
+      "items": [
+        {
+          "_id": "a33d1463c98cd33af38c6b7e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (36) [d4c17ebd-30b2-413d-bf06-7bb91f385c35]": [
+    {
+      "share": 0.00176,
+      "items": [
+        {
+          "_id": "70004cb3c976406238aed440",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00176,
+      "items": [
+        {
+          "_id": "7de7d08b1ed91b54d0f7fa98",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (37) [da05f8cd-b4bc-44db-a129-47837ef241a0]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "069f72dad864d4424612e952",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (4) [696ce78b-ddbc-41f9-ae69-190815ba1d85]": [
+    {
+      "share": 0.00345,
+      "items": [
+        {
+          "_id": "a60bb5a50552fea6e958f8de",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (42) [4562c5b0-d6f2-42a4-ac3e-4deadca22cad]": [
+    {
+      "share": 0.00353,
+      "items": [
+        {
+          "_id": "e5fa90b958f0d18df9ba0b97",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (46) [b398d4ff-6d40-4529-a522-a11a5043abf3]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "cdea2532c02b04f92a815c50",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (49) [74cc9b31-7d00-4c0d-9ac6-41dd58668f64]": [
+    {
+      "share": 0.00357,
+      "items": [
+        {
+          "_id": "76ebc26343c27321e42e73b3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "05226d22cd63eda8b9e5a947",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (5) [885f9d20-d57c-49f8-92e0-922dac378b15]": [
+    {
+      "share": 0.0017,
+      "items": [
+        {
+          "_id": "68eeb5d5ee5f68a0abd4099e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (51) [ae5cc532-6985-4b05-8d6c-4aaa992c1608]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "5fcde3e277a5a214fa98c82e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (54) [2ac0ecde-fd32-4a0c-b0b3-7787d3a03826]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "1e280d45e6342f6500fd8571",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (56) [df2a6ff7-241a-47f5-a024-77e6b311fcf5]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "45e8da430c83337bc4ec0b25",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (57) [da63937f-34fe-4398-8d1d-1b7edcad7f34]": [
+    {
+      "share": 0.00369,
+      "items": [
+        {
+          "_id": "e96ba80d90392e313147d341",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00369,
+      "items": [
+        {
+          "_id": "6a596a78c1169f952babb87d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (58) [0283a56e-4468-412e-93c3-48dfcc413b15]": [
+    {
+      "share": 0.0078,
+      "items": [
+        {
+          "_id": "aa7b0877e3371b3a1e59e3ca",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (59) [ae766dee-e09a-4ae2-95a4-4eb8466ad16b]": [
+    {
+      "share": 0.00375,
+      "items": [
+        {
+          "_id": "908ab23806382ad4ab7ec5b8",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (6) [92214c24-5cac-4a12-8d52-1a6bb4dc928d]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "e9d0ef89150c84670a0b5b6b",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (60) [52b91c2c-466d-4ac4-8504-461157dbdb4a]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "b8434029dcf18f6ea37590e5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (62) [f9111162-4e3a-43e3-94bc-4cda747177bb]": [
+    {
+      "share": 0.00177,
+      "items": [
+        {
+          "_id": "cf9f7b9cd723567c01797cb7",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (629) [974075c7-fde4-4a0e-8895-edcf7b88a0b0]": [
+    {
+      "share": 0.00368,
+      "items": [
+        {
+          "_id": "348d8d0e7f6f011c12baaae9",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (63) [5f44b5c6-24e8-4aae-bb55-ebcb7624bde0]": [
+    {
+      "share": 0.00368,
+      "items": [
+        {
+          "_id": "7f4e39a85affe8a26ddb0dd5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (630) [363b2e06-eeaf-48ad-8331-84029e1bfc7c]": [
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "c8e23cb02b10c1dad0fd789f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (631) [5f633e6b-c2fa-40da-8768-25cc6d84c9ee]": [
+    {
+      "share": 0.0075,
+      "items": [
+        {
+          "_id": "3ddf0d3dbd047cc711fdc0a6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (635) [5b181047-f641-49c4-91c5-64e56698a6c4]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "33bb135212daf5c214723d4e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (636) [2588b2cd-5076-45f6-a7f6-96205a202825]": [
+    {
+      "share": 0.00588,
+      "items": [
+        {
+          "_id": "7a64adaaa56b6cbb6e49214d",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (637) [99365895-5590-42d0-a08c-e70c8730cdb4]": [
+    {
+      "share": 0.00372,
+      "items": [
+        {
+          "_id": "af722bb6a046ae6344b28f48",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (638) [d0e105ba-502c-4a9a-9f40-d5e0125af115]": [
+    {
+      "share": 0.00367,
+      "items": [
+        {
+          "_id": "d84d56b61b172a8db29cb0ac",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (639) [459d8ee2-7c55-4f89-8d6a-66f11e6a43b0]": [
+    {
+      "share": 0.00175,
+      "items": [
+        {
+          "_id": "2eb98e8cb820e63b6a81eebd",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00175,
+      "items": [
+        {
+          "_id": "4fee3d113c40c9d8c7d5c357",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (641) [67b9172e-8ef8-4d7f-bcab-f1ac0fc4cd41]": [
+    {
+      "share": 0.00364,
+      "items": [
+        {
+          "_id": "7567c29b5fa00b4d84b04e6e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (642) [c00a8dc0-00d7-4f95-8a52-71d4d0c9f43a]": [
+    {
+      "share": 0.00368,
+      "items": [
+        {
+          "_id": "2a7d2bc045d3efffa49ded82",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (646) [9da115d3-aa14-4afe-b8c5-bb6dd9824c78]": [
+    {
+      "share": 0.00375,
+      "items": [
+        {
+          "_id": "4667cc97a306aa6e9180ac23",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (647) [6e7232ea-6730-4855-8c1f-1fbd10659040]": [
+    {
+      "share": 0.00588,
+      "items": [
+        {
+          "_id": "e146be2007a164dda78de89d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00196,
+      "items": [
+        {
+          "_id": "a8a397ae27b8fbcb298a50e3",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (648) [25e9fa93-ffbb-44a6-b715-8b8dd35659b9]": [
+    {
+      "share": 0.00358,
+      "items": [
+        {
+          "_id": "a4cf3174ccf16afe1e2abb90",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (651) [ea3f09ac-d427-4348-a121-7391ff38afdc]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "c6398c4af4403b6a38e7c7c2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (652) [c1031d8a-87e0-49c2-a9c9-c0e4312d67a0]": [
+    {
+      "share": 0.00388,
+      "items": [
+        {
+          "_id": "91d1138f71875612833fadea",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (654) [d9786ef3-cb1b-49aa-8509-ed8f0ea5411c]": [
+    {
+      "share": 0.00194,
+      "items": [
+        {
+          "_id": "3fc9f212e0aef049c91bd57f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (657) [6f802b8b-32cc-473b-b708-fd991d30603c]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "f144d1619e99ea1ad2c29da5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (659) [06d8a4f9-e526-4e17-9b79-f62ee3c423ab]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "0a4fba1179819ac7195ff717",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "993269abbfec1d09e8a35b06",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (660) [4ad3bd74-d6b4-4b2e-96a6-d090e79a1f6d]": [
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "45dde0badf3882fe6b3a0765",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (661) [ec6b1367-c201-4abd-ba04-9471c854eeba]": [
+    {
+      "share": 0.00362,
+      "items": [
+        {
+          "_id": "101e7ff33b704d40507aac34",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (662) [17013362-b9c6-415d-94fa-1e255670a226]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "cf45833e93b519f3d0dd0af5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (663) [42e2b881-1820-4157-a051-a9273f3dca18]": [
+    {
+      "share": 0.00362,
+      "items": [
+        {
+          "_id": "f9557c4b353505ca4b4b60d0",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "5972ea44508815429fa7458f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (664) [248c0976-b982-4db6-845c-b3c082a48fae]": [
+    {
+      "share": 0.0036,
+      "items": [
+        {
+          "_id": "eb4ce1c321cfe79626b53b6c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (665) [2395722b-b355-4462-a365-612cc6d474e2]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "47d3f70d1cbe09f61f4ba410",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (667) [c2073134-030b-4704-8b48-ba4d1a106d97]": [
+    {
+      "share": 0.00395,
+      "items": [
+        {
+          "_id": "408d5243d12ee3a81bd9d7c5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (668) [071e797a-152a-4ba3-8c35-68baf22b395b]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "e99d65acbe1fccd739b81328",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (669) [b6bcc184-1de6-4ffc-8b3d-ec12c18f3f53]": [
+    {
+      "share": 0.00198,
+      "items": [
+        {
+          "_id": "ba6c8e6e1b9e0383af2e3a8e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (67) [2a5d316e-6a9b-4424-96bb-7cec4b2af8f1]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "12fc90bdd7ad618a89c1075e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (670) [be91b46d-7761-4160-ba54-d75fde70cdd6]": [
+    {
+      "share": 0.00165,
+      "items": [
+        {
+          "_id": "3be3b4248ceabd10d37d8d16",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (674) [096bd0f0-6357-426a-a987-ebdec4ccdc57]": [
+    {
+      "share": 0.00189,
+      "items": [
+        {
+          "_id": "a76d7c73ee9ae4a1b4e33e58",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (675) [e8e3dc6e-436a-4e1b-b003-2a251e931c86]": [
+    {
+      "share": 0.00366,
+      "items": [
+        {
+          "_id": "829f9dd43c7827cd7b1f1e56",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "7910ea7b13486573874324c4",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (676) [d9504db4-0699-4233-82c8-126b08a6cbbe]": [
+    {
+      "share": 0.00203,
+      "items": [
+        {
+          "_id": "7794f5def60d474894af48ee",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (677) [503c15a8-a7e7-4778-bbb4-9a3c80c43b9a]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "683f967114f14be25cde4be3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (679) [a2053ce0-709a-4448-a04f-8e8fdaf2ee23]": [
+    {
+      "share": 0.00559,
+      "items": [
+        {
+          "_id": "b09c20f91274a63a172b756c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (68) [43b37b50-c9c1-4866-b0fb-10053c3035d7]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "d01f507e46575477100b2555",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (681) [5af9215f-f125-4890-b47c-98dcd08a0de8]": [
+    {
+      "share": 0.00727,
+      "items": [
+        {
+          "_id": "0939b2004d1db6b9175afce4",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "54ec429171df46c88aaf0b8a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (682) [945f7027-6f1a-4a68-a280-795fe761125a]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "217276bcd665ee29f1a43903",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (683) [d5798c16-70cb-46f3-843c-7be93c1728df]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "b9a1c20a3f9d1f732ff327cb",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (684) [4c014cb1-78ef-4dac-8d16-eda5bd794fe3]": [
+    {
+      "share": 0.00766,
+      "items": [
+        {
+          "_id": "0d1592d25f8fd02a024fe23a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "25da90776f0cb54acc5f4206",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (685) [93600a02-20a7-4580-a9b5-6461f1d88549]": [
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "dcaa4dce8ad85aa82897ae34",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (687) [390eb2a9-25c7-44c9-8ee5-5ba99d708323]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "7bf42bbe3ae258c0c8239947",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (689) [ffa4aef0-40c9-4115-a97a-0b04cb42a09e]": [
+    {
+      "share": 0.00363,
+      "items": [
+        {
+          "_id": "2c0a6bc0bff4ac4f45f06a0e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "9131effa9392a19149d102dd",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (690) [2f9ff8a9-bb31-447c-a8d3-5d0dbb2d6a90]": [
+    {
+      "share": 0.00174,
+      "items": [
+        {
+          "_id": "ebe82cc5fb926a193964fa1c",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00174,
+      "items": [
+        {
+          "_id": "6b494005f5c7498d1516641d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (691) [9b8e9ca7-580a-4170-a6a9-f1506b61e7d4]": [
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "454f28e78489ee7e92fb26a6",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "505ee71829a27e223cff33d6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (692) [99e4878c-b138-4031-9d8d-369c187e5e22]": [
+    {
+      "share": 0.00391,
+      "items": [
+        {
+          "_id": "a813c3993d27d0fb33aa8fa2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (693) [64071b93-e909-4a41-bd8f-b44b5a4167e6]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "18beb43057c40bc7975a3d6e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (694) [672f8067-3c76-4084-bcc4-21d0a6ae5558]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "ee4f6f82d37ddbfeb0f0fe11",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (695) [cd10b22f-a038-474c-bbde-358367df46a9]": [
+    {
+      "share": 0.00345,
+      "items": [
+        {
+          "_id": "38f531fb4dca4e21501ccc0c",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (696) [599b8f6f-0a4c-4cc4-bb32-004842fab211]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "737c8ceca9dc71779ef38370",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (697) [ad4bd954-ac22-488e-9ed4-756284224788]": [
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "3d9f6d21ca154cc91d76c76a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "43cbd6ba3ea25a1e61ab52f9",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (698) [011110a1-590a-45dc-843a-162855d3b2f8]": [
+    {
+      "share": 0.01087,
+      "items": [
+        {
+          "_id": "c506a2710c287b6c902fa91c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (699) [c92389a2-d5c2-414d-82f4-e534ff647a3e]": [
+    {
+      "share": 0.00176,
+      "items": [
+        {
+          "_id": "ba52b297562f916b94cdbafd",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (70) [72502024-6015-4f3e-8505-b31ad4248e00]": [
+    {
+      "share": 0.00374,
+      "items": [
+        {
+          "_id": "7b0b6106773bd0c630891505",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00374,
+      "items": [
+        {
+          "_id": "c4cfd8123b7cf24015f55ff2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (702) [b4ba46b1-ab3a-4c12-b444-02bbedc705c5]": [
+    {
+      "share": 0.00357,
+      "items": [
+        {
+          "_id": "04b1345084582f951eac56a6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (703) [c8e6ace6-fb55-47a3-becf-d9175f6ca96e]": [
+    {
+      "share": 0.00194,
+      "items": [
+        {
+          "_id": "ebbe0d02133b193a0071764a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (704) [fd566377-66c8-4664-937e-9233a74c3f27]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "f02cf2af092246a45c3333b3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "84f48d06b67af4ce01e5bd6b",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (705) [62a9be63-0679-4d2a-932d-cfe26ee0bd4f]": [
+    {
+      "share": 0.00576,
+      "items": [
+        {
+          "_id": "80b04c5b1e9544a47ffa6cb5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (707) [8d437e79-288b-4af0-8068-671bdc772465]": [
+    {
+      "share": 0.00376,
+      "items": [
+        {
+          "_id": "410295d5ad5ab4e48c91c33e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "58718d049fadc019fabc53c6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (708) [bf77bcf8-9aec-402f-9ea7-345c760450bd]": [
+    {
+      "share": 0.00189,
+      "items": [
+        {
+          "_id": "073f76a811a41cf4ee5d80f3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (709) [f0b23dcc-d7bb-4837-b141-adec5206bb6a]": [
+    {
+      "share": 0.00383,
+      "items": [
+        {
+          "_id": "873d7e72826813b64f514b48",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (71) [a8d211b3-3d96-44aa-860f-03c34fa474ba]": [
+    {
+      "share": 0.0037,
+      "items": [
+        {
+          "_id": "47885ffd82aa3607cae9c3c6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (711) [43491a28-c4f1-4d81-b319-5497922a792b]": [
+    {
+      "share": 0.00543,
+      "items": [
+        {
+          "_id": "0d5eb6bf4ad94f4cc6f44c32",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (712) [7a3a423e-dece-44be-ad6d-b4ea863b7a3b]": [
+    {
+      "share": 0.00535,
+      "items": [
+        {
+          "_id": "0f8301b1a2c49f5c3e9f0e1e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (713) [2ecf56c8-99c6-47de-a0bf-ebf8076fb441]": [
+    {
+      "share": 0.0019,
+      "items": [
+        {
+          "_id": "5394bae5aeeb35e794c19afb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (716) [5e24010b-b204-45b3-be7e-420c0cc74b93]": [
+    {
+      "share": 0.00352,
+      "items": [
+        {
+          "_id": "3161ef6fa9d6d2ae09c99e26",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (717) [1cc9ac61-5390-45ba-a0fd-518ffcbca0d1]": [
+    {
+      "share": 0.00197,
+      "items": [
+        {
+          "_id": "52b0f68691cebff4c0300343",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (717) [27d32d51-922d-499a-893d-68a1b6791750]": [
+    {
+      "share": 0.00566,
+      "items": [
+        {
+          "_id": "9eaf63bffd8952a845434546",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (718) [cd8ed352-2d7f-493f-9be5-fe6237c7e72d]": [
+    {
+      "share": 0.00361,
+      "items": [
+        {
+          "_id": "ba222067898d17ac2ad3cc42",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (718) [e9ef8081-2e38-42ac-872b-0c619a5b3a93]": [
+    {
+      "share": 0.00076,
+      "items": [
+        {
+          "_id": "f255bcfbd7f67e243ffaf03e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (719) [bac9bff9-b723-4f3a-9ef7-44d520cb43d3]": [
+    {
+      "share": 0.00355,
+      "items": [
+        {
+          "_id": "3b41d1e47df1e4d224c3bce3",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (720) [a7c49c3f-9551-4db8-8f1a-69e2c60e0624]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "fbe9996dadbdd043a7d3d470",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (721) [91aedd15-3d2c-45f5-b748-c4e60281466c]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "67140b6c58ae43420ba40b0a",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (722) [d1329976-f6a1-4137-bdf8-4ca8638be0b6]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "89afe4f199395ef5b86cee98",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "17affe49dc63204cc6cc5ee1",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (723) [8555cb4e-51f3-4dea-8c13-1945afc88440]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "b498a5399ba438ec96181b5c",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (725) [0c938fd1-0863-4ab6-90ac-9e062ae329ad]": [
+    {
+      "share": 0.00365,
+      "items": [
+        {
+          "_id": "4a2640627cfc9b99578310b8",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (725) [f2683e5d-04b4-4927-9a88-41218faa16b1]": [
+    {
+      "share": 0.00182,
+      "items": [
+        {
+          "_id": "020aa3e0fc9a50ed2d2c92eb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (726) [95367dd6-b022-4af4-98f0-50265f246c63]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "c9e2794f16b8b89e676af5f8",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (727) [62745994-6d9e-4c54-83c7-1002999eeeed]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "bdeb86f108afcfc7e9b03dcb",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (727) [7bff331d-f162-4cdb-b0eb-ea64e816f6ce]": [
+    {
+      "share": 0.00373,
+      "items": [
+        {
+          "_id": "420ec46a508ddf4473662fbd",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (728) [1bbd71ee-bc5a-4274-8fd1-ba9252f40c6c]": [
+    {
+      "share": 0.00378,
+      "items": [
+        {
+          "_id": "1dba336ccfdc3361190e6b27",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (728) [8cdd843b-e44b-427a-a2b0-6aaba57bf9ed]": [
+    {
+      "share": 0.00363,
+      "items": [
+        {
+          "_id": "406dd32f6dff4287fe417134",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (729) [165dfa42-19b2-4d8a-8465-fd60e809cf58]": [
+    {
+      "share": 0.00194,
+      "items": [
+        {
+          "_id": "244633d1f3a3949951145b3b",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (729) [8ff0b934-533b-49bc-83e2-260fd9e634c1]": [
+    {
+      "share": 0.00372,
+      "items": [
+        {
+          "_id": "6b7b2b4091c9a780653ae13c",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (73) [277a83da-4f48-4839-b5bd-4c1a0fa85e9e]": [
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "4b7f77aadaa57c0407ec6a84",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00178,
+      "items": [
+        {
+          "_id": "591507f34538934f7db920ff",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (730) [18d0018b-e3a2-446c-8ba1-52d33796e73e]": [
+    {
+      "share": 0.00567,
+      "items": [
+        {
+          "_id": "b60fd2b1cd8e74bf2ca41949",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (730) [7044cef1-59b6-4695-af0a-1f11e2e3735a]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "3ee27216573f3621c3beeff5",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (731) [7ccf44eb-8392-4f03-86e1-3654fa72b8f5]": [
+    {
+      "share": 0.00555,
+      "items": [
+        {
+          "_id": "6216923000ae87ae54be98ec",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "1aca8a9c2236b3a143f43f7b",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (731) [cfe23bbc-b4da-45bd-8aa5-6917ccc14a77]": [
+    {
+      "share": 0.00368,
+      "items": [
+        {
+          "_id": "8c61196b66184447121d7691",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (732) [54121e3b-37f8-4726-9abf-9d6094e047e2]": [
+    {
+      "share": 0.00187,
+      "items": [
+        {
+          "_id": "f47483bfbf4cac4cf63aae39",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (733) [1db3ccf2-3264-4826-b670-ea10afd3ae6e]": [
+    {
+      "share": 0.00195,
+      "items": [
+        {
+          "_id": "5a7ba32305ea132d19caf1bb",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (733) [feee682f-4616-4419-99f9-bfaaac5669f4]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "f938fd04023a759144d102ed",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "aa37326a8d17e90417cb9974",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (734) [880c35c5-67ff-4ec0-81f9-b4f27d562fa9]": [
+    {
+      "share": 0.00556,
+      "items": [
+        {
+          "_id": "1a426e3c31af51a8ccb47ac3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (735) [9ad37bdc-aa42-46c9-8223-6070a92dd31e]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "3fe5b830537af659562bc920",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "8de0d7c2ce0e12232ff09221",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (735) [b0fb7ba5-eedd-40ba-a15d-455318e43800]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "d972d449757f4480640cf9d1",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "d96f418edbf97e864ecd16a1",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (737) [993b5aca-1b37-40dc-a145-b273ff56dd82]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "742e441ee236d6b35da7fe66",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (738) [2dd2f69a-9b33-49b0-a24c-bb908247fd6f]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "9a201d0300526899fc355eb1",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "0a40c1093cf7b8f19634e0ce",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (738) [de6b3d3e-035a-4814-82ad-e5957dce48fd]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "06e5ba3850149fdd7bfa3b64",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (739) [588c4034-91ab-4e12-a605-0fb19aa39271]": [
+    {
+      "share": 0.00357,
+      "items": [
+        {
+          "_id": "84f6500f61426039c6303f46",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (739) [b6319e16-edd2-4dee-a2bf-2798f818d9f1]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "bcc8db8f7027bc186501b602",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (74) [dd64db8f-5489-4943-be35-3c769d88a59e]": [
+    {
+      "share": 0.00193,
+      "items": [
+        {
+          "_id": "9e168108c5bb720197019dc3",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (740) [20394bdb-406f-4853-bf3e-0ea72dac5077]": [
+    {
+      "share": 0.00575,
+      "items": [
+        {
+          "_id": "23a07acacdebb998889bb1d2",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (740) [984f79ac-5521-4578-bfcb-422d9a560489]": [
+    {
+      "share": 0.00176,
+      "items": [
+        {
+          "_id": "9431c98f24e9c80b93e10ae6",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (741) [5be39ed4-ee7a-402a-9e5d-8c872f1760e5]": [
+    {
+      "share": 0.00396,
+      "items": [
+        {
+          "_id": "058ee04e4aeee6134f4b1d95",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (742) [8b8eb40f-ee1a-48e3-bcf0-6ca317945a1f]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "92ec041433a069c62ec25c31",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (743) [9a279440-c5aa-41c3-ba0f-c4e43be66eaf]": [
+    {
+      "share": 0.0038,
+      "items": [
+        {
+          "_id": "cd987887cb421ab3810b1014",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (744) [1872b015-6e4c-4c04-baa1-e1976cff9ef5]": [
+    {
+      "share": 0.00758,
+      "items": [
+        {
+          "_id": "68701adc7e978a7ea225362e",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00189,
+      "items": [
+        {
+          "_id": "cc13e173cc1da9a2581d0d73",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (746) [3b7f311c-0643-4e34-9524-2cc811a35f70]": [
+    {
+      "share": 0.00377,
+      "items": [
+        {
+          "_id": "14e47050302a762059847084",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (747) [22f1ec0e-646e-4a6c-b24a-3e12a3045a5d]": [
+    {
+      "share": 0.00194,
+      "items": [
+        {
+          "_id": "badcf271f60418ff5608eec7",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00194,
+      "items": [
+        {
+          "_id": "328aedc855118cede4a148c3",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (748) [a7c97c8d-38cf-4274-a0d9-57d44f95eb31]": [
+    {
+      "share": 0.00172,
+      "items": [
+        {
+          "_id": "bcf3483c79ac79b601562228",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (75) [d49b2d1f-0bcf-4644-a41e-5864215a93ed]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "db2e15dd32d267faa20efeb7",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (751) [27f23ad9-00c1-4355-9523-d86e8a4ebd96]": [
+    {
+      "share": 0.00395,
+      "items": [
+        {
+          "_id": "aa379e4e9684fabcbe632771",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (752) [65a9dacc-3cd2-4fb7-b449-34a3573cc296]": [
+    {
+      "share": 0.00188,
+      "items": [
+        {
+          "_id": "ac0fca4e6c573c9372271a52",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (76) [fc87cb02-7109-408d-936a-faaa15ddc326]": [
+    {
+      "share": 0.00354,
+      "items": [
+        {
+          "_id": "6545273154801b8ae4383e87",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (77) [f6ed83d3-ab72-4d37-8489-0efe0770205b]": [
+    {
+      "share": 0.00183,
+      "items": [
+        {
+          "_id": "c0eee24ab4ff6fc793f84007",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (79) [ffaa7379-2c9a-40f0-a0dc-5527aead5de6]": [
+    {
+      "share": 0.0051,
+      "items": [
+        {
+          "_id": "40f0ba5dd64f438e275b05a4",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (80) [42d0a9e4-4350-4ae0-a083-105fff0148ae]": [
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "9546385091ef74db3d39f383",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00185,
+      "items": [
+        {
+          "_id": "955d5c0457edd18b6ca8924b",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (83) [3bea6b32-915e-48ac-9290-1115253f5b88]": [
+    {
+      "share": 0.00344,
+      "items": [
+        {
+          "_id": "ae0bba6f55d533f6bf6a9ab7",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00172,
+      "items": [
+        {
+          "_id": "9f98fe5fe86820fc25cfe7ce",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (84) [52378d78-dcf1-4f23-8f36-f4a15b0038ac]": [
+    {
+      "share": 0.00181,
+      "items": [
+        {
+          "_id": "38da2f682f5e5fcdce6cff15",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (87) [00e79247-514d-4591-80ab-9798a2e32434]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "62a84a9f0926092d457cb6c7",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (89) [8221c32d-3852-42ac-9bb0-d67b1eb86922]": [
+    {
+      "share": 0.00357,
+      "items": [
+        {
+          "_id": "1efa1b95f49f84adee32127a",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00179,
+      "items": [
+        {
+          "_id": "0843245c67cb1bf4ac4ee55d",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (91) [1affec3a-42ce-4c78-a873-de6622fd33b8]": [
+    {
+      "share": 0.00542,
+      "items": [
+        {
+          "_id": "1c61b2b0b025d7b2ba2f7764",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (92) [fc7fd2a7-9601-4d23-ae65-1d6d085631c5]": [
+    {
+      "share": 0.00367,
+      "items": [
+        {
+          "_id": "3694692ba330e2b916240d78",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (93) [9685432f-725e-4745-85dc-00845fde19fa]": [
+    {
+      "share": 0.0018,
+      "items": [
+        {
+          "_id": "bf199f87ad27495244688d95",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (95) [5c66d26b-6c5a-4b99-a09b-9edd399319e9]": [
+    {
+      "share": 0.00191,
+      "items": [
+        {
+          "_id": "45a7affeda6bab7db2ef18dd",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (96) [a272e3d3-c132-4868-a7d2-1c7d9a2665f5]": [
+    {
+      "share": 0.00353,
+      "items": [
+        {
+          "_id": "fccbab7560e48fbc7e201f6f",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common (98) [e0f0593e-0776-46c5-856d-81c48155053f]": [
+    {
+      "share": 0.00558,
+      "items": [
+        {
+          "_id": "e043ae2192fa432e5c6b8ac3",
+          "_tpl": "67586af7036d7f3da60c3612",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    },
+    {
+      "share": 0.00186,
+      "items": [
+        {
+          "_id": "650c0c37f40cdbf576c5bec0",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ],
+  "Loot_street_Leo_common [0ee8d049-fd1a-4b84-8820-4a416a4c1fa0]": [
+    {
+      "share": 0.00192,
+      "items": [
+        {
+          "_id": "6fa2f94edfd4c8f6d0d8824e",
+          "_tpl": "67586b7e49c2fa592e0d8ed9",
+          "upd": {
+            "StackObjectsCount": 1
+          }
+        }
+      ]
+    }
+  ]
+}
