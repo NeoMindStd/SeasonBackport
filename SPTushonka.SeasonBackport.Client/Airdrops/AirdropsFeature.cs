@@ -9,6 +9,5 @@ public static class AirdropsFeature
         new AirdropCooldownPatch().Enable();
         new AirdropEventPatch().Enable();
         new AirdropFlarePatch().Enable();
-        new AutoAirdropPatch().Enable();
     }
 }

@@ -13,6 +13,7 @@ public class GpsUiPanel(IntPtr pointer) : MonoBehaviour(pointer)
     private const float Gap = 1.6f;
     private const float Height = 58f;
     private const float TextWidth = 133f;
+    private const int ArrivedDistance = -2;
 
     private static readonly Color BackgroundColor = new(0f, 0f, 0f, 0.71f);
     private static readonly Color TextColor = new(0.69f, 0.729f, 0.757f);
@@ -101,8 +102,12 @@ public class GpsUiPanel(IntPtr pointer) : MonoBehaviour(pointer)
         _arrived.SetActive(isNear);
         if (isNear)
         {
-            _shownDistance = -1;
-            _distance.text = "UI/Gps/YouAreHere".Localized();
+            if (_shownDistance != ArrivedDistance)
+            {
+                _shownDistance = ArrivedDistance;
+                _distance.text = "UI/Gps/YouAreHere".Localized();
+            }
+
             return;
         }
 

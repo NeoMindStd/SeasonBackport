@@ -41,4 +41,9 @@ internal static class SeasonScreens
 
         new BattlePassListScreen.BattlePassListScreenController(session, seasonalRewardController).ShowScreen(EScreenState.Queued);
     }
+
+    public static void Clear()
+    {
+        _list = null;
+    }
 }

@@ -44,6 +44,11 @@ internal static class RewardTiles
         }
     }
 
+    public static void Clear()
+    {
+        _spriteSwaps.Clear();
+    }
+
     private static List<SeasonalRewardSpriteSwap> FindSwaps(Component tile)
     {
         List<SeasonalRewardSpriteSwap> swaps = [];

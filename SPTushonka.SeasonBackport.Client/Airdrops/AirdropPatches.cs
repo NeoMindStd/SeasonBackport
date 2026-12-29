@@ -24,7 +24,8 @@ public class AirdropInitPatch : ModulePatch
     [PatchPostfix]
     public static void PatchPostfix(ServerAirdropManager __instance)
     {
-        var minPlayers = SummonPolicy.Current.MinPlayers;
+        var policy = SummonPolicy.Current;
+        var minPlayers = policy.AutoDropEnabled ? policy.MinPlayers : int.MaxValue;
         if (minPlayers == null)
         {
             return;
@@ -78,19 +79,5 @@ public class AirdropFlarePatch : ModulePatch
     public static bool PatchPrefix()
     {
         return SummonPolicy.Current.FlareEnabled;
-    }
-}
-
-public class AutoAirdropPatch : ModulePatch
-{
-    protected override MethodBase GetTargetMethod()
-    {
-        return AccessTools.Method(typeof(ServerAirdropManager), nameof(ServerAirdropManager.HasLeftPlayersCount));
-    }
-
-    [PatchPrefix]
-    public static bool PatchPrefix()
-    {
-        return SummonPolicy.Current.AutoDropEnabled;
     }
 }

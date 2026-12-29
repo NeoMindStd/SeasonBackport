@@ -57,6 +57,7 @@ public static class ScreensFeature
         PassSounds.Init(logger);
         PassSession.WatchFields();
         UnlockedDocuments.Init();
+        new MenuDestroyPatch().Enable();
         new HubShowPatch().Enable();
         new HubTabOrderPatch().Enable();
         new SeasonTilePatch().Enable();

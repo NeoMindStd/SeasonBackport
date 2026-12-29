@@ -36,6 +36,15 @@ internal static class PassHub
         return _root != null && _root.View.TabBattlePass.Pointer == tab.Pointer;
     }
 
+    public static void Clear()
+    {
+        _screen = null;
+        _controller = null;
+        _firstRoot = null;
+        _secondRoot = null;
+        _root = null;
+    }
+
     private static void Build(SeasonsHubScreen screen)
     {
         _screen = screen;

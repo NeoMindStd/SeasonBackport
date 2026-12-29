@@ -9,16 +9,14 @@ public sealed class LocalesLoader(LocaleTable localeTable, ModDatabase database)
 {
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
-        var english = Load("en");
         foreach (var (language, locale) in localeTable.Global)
         {
             if (File.Exists(Path.Combine(database.DatabaseFolder, GetFile(language))))
             {
-                var texts = Load(language);
-                locale.AddTransformer(known => Replace(known, texts));
+                locale.AddTransformer(known => Replace(known, Load(language)));
             }
 
-            locale.AddTransformer(known => AddMissing(known, english));
+            locale.AddTransformer(known => AddMissing(known, Load("en")));
         }
 
         return Task.CompletedTask;

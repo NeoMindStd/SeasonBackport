@@ -90,7 +90,7 @@ internal sealed class AcidIntoxicationHearingEffect : IChanceCueTarget
             return;
         }
 
-        if (!_bundle.IsLoaded)
+        if (!_hasSounds && !_bundle.IsLoaded)
         {
             return;
         }

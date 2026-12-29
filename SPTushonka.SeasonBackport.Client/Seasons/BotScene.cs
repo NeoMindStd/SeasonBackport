@@ -21,6 +21,18 @@ internal static class BotScene
             return;
         }
 
+        try
+        {
+            Replace(map, scene, bundle, prefab);
+        }
+        finally
+        {
+            bundle.Release();
+        }
+    }
+
+    private static void Replace(BotMap map, Scene scene, PrefabBundle bundle, GameObject prefab)
+    {
         foreach (var root in scene.GetRootGameObjects())
         {
             if (prefab.transform.Find(root.name) != null)
@@ -51,7 +63,6 @@ internal static class BotScene
         }
 
         ReplaceNavMesh(bundle);
-        bundle.Release();
     }
 
     private static void ReplaceCovers(PrefabBundle bundle, GameObject objects)

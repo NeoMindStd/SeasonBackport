@@ -43,6 +43,7 @@ internal static class SoundRooms
         rooms.name = Root;
         SceneManager.MoveGameObjectToScene(rooms, scene);
         _routes = routes.bytes;
+        Resources.UnloadAsset(routes);
         _limits = rooms.GetComponentInChildren<SpatialAudioSystem>(true)._locationInfo;
         _scene = scene;
     }

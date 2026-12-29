@@ -12,6 +12,8 @@ namespace SPTushonka.SeasonBackport.Screens.SceneValues;
 
 public class SplashPicturesPatch : ModulePatch
 {
+    private static readonly string[] Pictures = ["splash_21_season_2", "splash_22_boss_povodyr"];
+
     protected override MethodBase GetTargetMethod()
     {
         return AccessTools.Method(typeof(SplashScreenPanel), nameof(SplashScreenPanel.Awake));
@@ -21,7 +23,7 @@ public class SplashPicturesPatch : ModulePatch
     public static void PatchPrefix(SplashScreenPanel __instance)
     {
         __instance._useEventSplashes = true;
-        __instance._eventSprites = new Sprite[] { UiAssets.GetSprite("splash_21_season_2"), UiAssets.GetSprite("splash_22_boss_povodyr") };
+        __instance._eventSprites = new Sprite[] { UiAssets.LoadOnce(Pictures[Random.Range(0, Pictures.Length)]) };
     }
 }
 

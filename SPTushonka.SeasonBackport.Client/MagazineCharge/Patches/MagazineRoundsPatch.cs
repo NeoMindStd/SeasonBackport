@@ -54,6 +54,11 @@ internal class MagazineRoundsPatch : ModulePatch
     [PatchPrefix]
     public static void Prefix(MagazineInHandsVisualController __instance)
     {
+        if (Time.frameCount % 2 != 0)
+        {
+            return;
+        }
+
         var visual = __instance._magazineInHandsVisual;
         var magazine = visual?._magazine;
         if (magazine == null || !_shownCounts.TryGetValue(visual.Pointer, out var shown))

@@ -90,5 +90,6 @@ public class PovodyrRaid(IntPtr pointer) : MonoBehaviour(pointer)
     private void OnDestroy()
     {
         _director?.Dispose();
+        _director = null;
     }
 }

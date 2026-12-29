@@ -59,7 +59,7 @@ internal static class RaidSeason
 
         var shown = hasSnow || !level._useTimeOfYear ? season : level._timeOfYear;
         WinterFeature.Log.LogInfo($"The server sent {season}, the map shows {shown}");
-        if (season == ESeason.Winter)
+        if (hasSnow)
         {
             _bundle = SeasonBundle.Open(WinterBundle);
         }
