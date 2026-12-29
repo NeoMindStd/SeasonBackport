@@ -18,6 +18,7 @@ public sealed class TemplatesLoader(TemplateTable templateTable, ModDatabase dat
         AddMissing(templateTable.Customization, database.Load<Dictionary<MongoId, CustomizationItem>>("templates/customization.json"));
 
         templateTable.CustomisationStorage.AddRange(database.Load<List<CustomisationStorage>>("templates/customisationStorage.json"));
+        templateTable.Achievements.AddRange(database.Load<List<Achievement>>("templates/achievements.json"));
         templateTable.CustomAchievements.AddRange(database.Load<List<Achievement>>("templates/customAchievements.json"));
         templateTable.Tapes.AddRange(database.Load<List<SubtitleGroupData>>("templates/tapes.json"));
         templateTable.VariableGroups.AddRange(database.Load<List<VariableGroupData>>("templates/variableGroups.json"));
