@@ -1,4 +1,5 @@
 using Audio.SpatialSystem;
+using Audio.SpatialSystem.Data;
 using BepInEx.Logging;
 using Il2CppInterop.Runtime.InteropTypes.Arrays;
 using Il2CppSystem.Collections;
@@ -17,6 +18,7 @@ internal static class SoundRooms
     private const int SettingsSize = 24;
 
     private static Il2CppStructArray<byte> _routes;
+    private static SpatialAudioLocationInfo _limits;
     private static Scene _scene;
 
     public static void Replace(PrefabBundle bundle, Scene scene, ManualLogSource logger)
@@ -41,6 +43,7 @@ internal static class SoundRooms
         rooms.name = Root;
         SceneManager.MoveGameObjectToScene(rooms, scene);
         _routes = routes.bytes;
+        _limits = rooms.GetComponentInChildren<SpatialAudioSystem>(true)._locationInfo;
         _scene = scene;
     }
 
@@ -68,6 +71,9 @@ internal static class SoundRooms
         file.ReadBytes(SettingsSize);
         container.roomPairMaxRoutesCapacity = file.ReadUInt32();
         container.roomPairMaxPortalsCapacity = file.ReadUInt32();
+        // The game sizes its route buffers with these limits and writes past the end when a room pair has more routes
+        _limits.maxRoutesCount = System.Math.Max(_limits.maxRoutesCount, container.roomPairMaxRoutesCapacity);
+        _limits.maxRoutePortalsCount = System.Math.Max(_limits.maxRoutePortalsCount, container.roomPairMaxPortalsCapacity);
     }
 
     private static void Finish(IEnumerator steps)
