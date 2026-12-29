@@ -2703,7 +2703,7 @@
             ],
             "exclude": []
           },
-          "randomSlotCount": 1,
+          "randomSlotCount": 4,
           "appliedRandomEffectCount": 1,
           "subEffects": {
             "pain": {

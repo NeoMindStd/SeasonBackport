@@ -417,5 +417,13 @@
   "69c41632d7a7b2ca660e0c59 description": "• 四肢を骨折する確率が 50% 低下する\n• 高所からの落下によるダメージが 30% 低下する",
   "69c41a19cd28c936320a7523 description": "• レイド前にアイテムに保険をかけられない",
   "69ce62886e199f4bbe0ab19b description": "• 移動速度が 2% 低下する\n• Therapist からアイテム購入する際の価格が 5% 割引される",
-  "69ce64fe6e199f4bbe0ab1a1 description": "• セキュアコンテナ Kappa を即座に入手する"
+  "69ce64fe6e199f4bbe0ab1a1 description": "• セキュアコンテナ Kappa を即座に入手する",
+  "6a5df73d77ed7453330c176f name": "In Search of an Allergy",
+  "6a5df73d77ed7453330c176f description": "Use every item from the Drug and Stimulant categories with the Allergic modifier selected",
+  "69c3ce913ffdba4e68086bdb description": "• Arm and leg stamina is reduced by 20 points",
+  "69c3d21749d7d7c520026425 description": "• Skills cannot be progressed normally and can only be gained through other modifiers",
+  "69c3da13eaf97663fb0bb36d description": "• Secure container can only be filled with cash, keys, dogtags, stimulants, special equipment, certain containers, and Battle Pass documents",
+  "69c405332f253132020be099 description": "• Mechanical keys and keycards have a 40% chance not to lose durability when used",
+  "69c40e131f8903ce7a06984c description": "• Start with the Bolt-action Rifles skill at level 51",
+  "69ce64064e0a1c7ca20781d3 description": "• All character skills are set to level 30 but cannot be leveled further"
 }
