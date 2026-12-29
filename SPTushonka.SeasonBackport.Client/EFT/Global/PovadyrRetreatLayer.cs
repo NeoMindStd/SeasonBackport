@@ -19,6 +19,7 @@ public class PovadyrRetreatLayer : BaseLogicLayer
     private readonly BossPovadyr _bosslogic;
     private readonly HashSet<int> _failedCoverIds = [];
     private readonly List<Vector3> _failedCoverPositions = [];
+    private readonly Il2CppSystem.Collections.Generic.HashSet<Vector3> _enemyPositions;
     private CustomNavigationPoint _hideCover;
     private float _nextRefresh;
     private float _nextSearch;
@@ -35,6 +36,7 @@ public class PovadyrRetreatLayer : BaseLogicLayer
         ClassInjector.DerivedConstructorBody(this);
         ClassInjector.InvokeBaseConstructor<BaseLogicLayer>(this, bot, LayerPriority);
         _bosslogic = boss;
+        _enemyPositions = new Il2CppSystem.Collections.Generic.HashSet<Vector3>();
     }
 
     private bool IsInHideCover
@@ -267,12 +269,18 @@ public class PovadyrRetreatLayer : BaseLogicLayer
 
     private bool IsHideCoverValid(CustomNavigationPoint cover)
     {
-        return !cover.IsSpotted && cover.GroupPoint.HidesFrom(_owner.GetEnemyPositions(), MIN_DIST_TO_ENEMY);
+        if (cover.IsSpotted)
+        {
+            return false;
+        }
+
+        _owner.CollectEnemyPositions(_enemyPositions);
+        return cover.GroupPoint.HidesFrom(_enemyPositions, MIN_DIST_TO_ENEMY);
     }
 
     private CustomNavigationPoint SearchHideCover()
     {
-        var enemies = _owner.GetEnemyPositions();
+        _owner.CollectEnemyPositions(_enemyPositions);
         var position = _owner.Position;
         var hasTarget = _owner.TryGetTargetPosition(out var target);
 
@@ -281,7 +289,7 @@ public class PovadyrRetreatLayer : BaseLogicLayer
             return !_failedCoverIds.Contains(point.Id)
                 && !IsCloseToFailed(point.Position)
                 && (!hasTarget || (point.Position - target).sqrMagnitude >= _minTargetDist * _minTargetDist)
-                && point.HidesFrom(enemies, MIN_DIST_TO_ENEMY);
+                && point.HidesFrom(_enemyPositions, MIN_DIST_TO_ENEMY);
         }
 
         bool IsOnOwnSide(GroupPoint point)

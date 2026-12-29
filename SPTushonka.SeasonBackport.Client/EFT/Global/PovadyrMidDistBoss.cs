@@ -210,7 +210,8 @@ public class PovadyrMidDistBoss : PovadyrMidDist
 
     private CustomNavigationPoint SearchHideFurtherPass(Vector3 target, float minimum)
     {
-        var enemies = _owner.GetEnemyPositions();
+        var enemies = new Il2CppSystem.Collections.Generic.HashSet<Vector3>();
+        _owner.CollectEnemyPositions(enemies);
         var current = _owner.Memory.BotCurrentCoverInfo.CovPoint?.GroupPoint.Id;
         return _owner.FindClosestCover(point =>
             point.Id != current

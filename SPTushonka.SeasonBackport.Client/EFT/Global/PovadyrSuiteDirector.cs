@@ -46,9 +46,14 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
         get { return _stageList.Count; }
     }
 
-    public IReadOnlyList<PovadyrStage> ActiveStages
+    public List<PovadyrStage> ActiveStages
     {
         get { return _activeStages; }
+    }
+
+    public List<SuiteBot> Members
+    {
+        get { return _members; }
     }
 
     public IReadOnlyCollection<string> StageEventNames
@@ -81,7 +86,15 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
 
     public SuiteBot Find(BotOwner bot)
     {
-        return _members.Find(member => member.Bot == bot);
+        foreach (var member in _members)
+        {
+            if (member.Bot == bot)
+            {
+                return member;
+            }
+        }
+
+        return null;
     }
 
     public bool IsStageHandled(string eventId)
@@ -100,14 +113,19 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
         return false;
     }
 
-    public List<FollowerPovadyrPhantomLayersStrategy> GetPhantoms()
+    public int CountActive<T>()
+        where T : SuiteBot
     {
-        return GetAlive<FollowerPovadyrPhantomLayersStrategy>();
-    }
+        var count = 0;
+        foreach (var member in _members)
+        {
+            if (member is T { IsActive: true })
+            {
+                count++;
+            }
+        }
 
-    public List<FollowerPovadyrLayersStrategy> GetHelpers()
-    {
-        return GetAlive<FollowerPovadyrLayersStrategy>();
+        return count;
     }
 
     public PovadyrStage GetStage(int index)
@@ -117,7 +135,7 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
 
     public PovadyrStage FindBossStage()
     {
-        return BossStageEventId == null ? null : _stageList.Find(stage => stage.EventId == BossStageEventId);
+        return BossStageEventId == null ? null : FindStage(BossStageEventId);
     }
 
     public void Tick()
@@ -148,7 +166,7 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
 
     private void AddDoorFilter(SuiteBot member)
     {
-        if (member is FollowerPovadyrPhantomLayersStrategy { IsWithBoss: true, IsReady: true } && _doorFilterBots.Add(member))
+        if (member is FollowerPovadyrPhantomLayersStrategy { IsActive: true } && _doorFilterBots.Add(member))
         {
             DoorOpenerState.Get(member.Bot.DoorOpener).AddInteractFilter(this);
         }
@@ -227,19 +245,17 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
         }
     }
 
-    private List<T> GetAlive<T>()
-        where T : SuiteBot
+    private PovadyrStage FindStage(string eventId)
     {
-        List<T> alive = [];
-        foreach (var member in _members)
+        foreach (var stage in _stageList)
         {
-            if (member is T match && match.IsWithBoss && match.IsReady)
+            if (stage.EventId == eventId)
             {
-                alive.Add(match);
+                return stage;
             }
         }
 
-        return alive;
+        return null;
     }
 
     private void OnGlobalEvent(string id)
@@ -249,7 +265,7 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
             return;
         }
 
-        var stage = _stageList.Find(known => known.EventId == id);
+        var stage = FindStage(id);
         if (stage != null)
         {
             _activeStages.Add(stage);

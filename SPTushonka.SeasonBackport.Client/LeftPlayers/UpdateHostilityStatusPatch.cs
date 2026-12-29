@@ -1,14 +1,19 @@
+using System.Collections.Generic;
 using System.Reflection;
 using Comfort.Common;
 using EFT;
 using HarmonyLib;
 using SPTushonka.Reflection.Patching;
 using PlayerList = Il2CppSystem.Collections.Generic.List<EFT.Player>;
+using Players = Il2CppSystem.Collections.Generic.IEnumerable<EFT.Player>;
 
 namespace SPTushonka.SeasonBackport.LeftPlayers;
 
 public class UpdateHostilityStatusPatch : ModulePatch
 {
+    private static readonly List<string> _leftIds = [];
+    private static PlayerList _remaining;
+
     protected override MethodBase GetTargetMethod()
     {
         return AccessTools.Method(typeof(BotGroupHostility), nameof(BotGroupHostility.UpdateHostilityStatusForAllPlayers));
@@ -18,6 +23,11 @@ public class UpdateHostilityStatusPatch : ModulePatch
     public static void PatchPrefix(BotGroupHostility __instance, out PlayerList __state)
     {
         __state = null;
+        if (_leftIds.Count == 0)
+        {
+            return;
+        }
+
         var group = __instance.OwnedGroup;
         if (group._members.Count == 0)
         {
@@ -25,24 +35,29 @@ public class UpdateHostilityStatusPatch : ModulePatch
         }
 
         var world = Singleton<GameWorld>.Instance;
-        var players = world.AllAlivePlayersList;
         var spawner = group.BotGame.BotsController.BotSpawner;
-        if (!HasExtractedPlayer(players, spawner))
+        foreach (var id in _leftIds)
         {
-            return;
-        }
-
-        var remaining = new PlayerList();
-        foreach (var player in players)
-        {
-            if (!IsPlayerExtracted(player, spawner))
+            var player = world.GetAlivePlayerByProfileID(id);
+            if (player == null || !IsPlayerExtracted(player, spawner))
             {
-                remaining.Add(player);
+                continue;
             }
+
+            if (__state == null)
+            {
+                __state = world.AllAlivePlayersList;
+                _remaining ??= new PlayerList();
+                _remaining.AddRange(__state.Cast<Players>());
+            }
+
+            _remaining.Remove(player);
         }
 
-        world.AllAlivePlayersList = remaining;
-        __state = players;
+        if (__state != null)
+        {
+            world.AllAlivePlayersList = _remaining;
+        }
     }
 
     [PatchFinalizer]
@@ -51,20 +66,21 @@ public class UpdateHostilityStatusPatch : ModulePatch
         if (__state != null)
         {
             Singleton<GameWorld>.Instance.AllAlivePlayersList = __state;
+            _remaining.Clear();
         }
     }
 
-    private static bool HasExtractedPlayer(PlayerList players, BotSpawner spawner)
+    internal static void Remember(Player player)
     {
-        foreach (var player in players)
+        if (!player.IsAI && !_leftIds.Contains(player.ProfileId))
         {
-            if (IsPlayerExtracted(player, spawner))
-            {
-                return true;
-            }
+            _leftIds.Add(player.ProfileId);
         }
+    }
 
-        return false;
+    internal static void Clear()
+    {
+        _leftIds.Clear();
     }
 
     private static bool IsPlayerExtracted(Player player, BotSpawner spawner)

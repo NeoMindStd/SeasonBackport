@@ -38,9 +38,7 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
 
     public void TickMaintain()
     {
-        var phantoms = director.GetPhantoms();
-        var followers = director.GetHelpers();
-        CaptureInitialCounts(phantoms.Count, followers.Count);
+        CaptureInitialCounts();
         if (Time.time < _nextCheckAt)
         {
             return;
@@ -51,16 +49,12 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
         {
             if (stage.HasEnemies)
             {
-                TickStage(stage, phantoms, followers);
+                TickStage(stage);
             }
         }
     }
 
-    private void TickStage(
-        PovadyrStage stage,
-        List<FollowerPovadyrPhantomLayersStrategy> phantoms,
-        List<FollowerPovadyrLayersStrategy> followers
-    )
+    private void TickStage(PovadyrStage stage)
     {
         if (Time.time < _stageNextCheckAt.GetValueOrDefault(stage))
         {
@@ -75,8 +69,8 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
             return;
         }
 
-        var needsPhantom = CountFightingPhantoms(phantoms, stage) < stage.MaxPhantoms;
-        var needsFollower = director.BossAlive && CountFightingFollowers(followers, stage) < stage.MaxFollowers;
+        var needsPhantom = CountFightingPhantoms(stage) < stage.MaxPhantoms;
+        var needsFollower = director.BossAlive && CountFightingFollowers(stage) < stage.MaxFollowers;
         if (!needsPhantom && !needsFollower)
         {
             _stageNextCheckAt[stage] = Time.time + NO_RELEASE_RETRY_SEC;
@@ -84,7 +78,7 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
         }
 
         var isPhantomNext = needsPhantom && (!needsFollower || Random.value >= BossPovadyrStableSettings.FollowerReleaseChance);
-        if (isPhantomNext ? TryReleaseOnePhantom(phantoms, stage) : TryReleaseOneFollower(followers, stage))
+        if (isPhantomNext ? TryReleaseOnePhantom(stage) : TryReleaseOneFollower(stage))
         {
             _stageLastReleaseAt[stage] = Time.time;
             _stageNextCheckAt[stage] = Time.time + Mathf.Max(CHECK_INTERVAL_SEC, interval);
@@ -98,25 +92,49 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
         }
         else
         {
-            TryRequestFollowerSpawn(stage, followers.Count);
+            TryRequestFollowerSpawn(stage);
         }
     }
 
-    private int CountFightingPhantoms(List<FollowerPovadyrPhantomLayersStrategy> phantoms, PovadyrStage stage)
+    private int CountFightingPhantoms(PovadyrStage stage)
     {
-        return phantoms.FindAll(phantom => !phantom.IsWaiting && _botStage.GetValueOrDefault(phantom) == stage).Count;
-    }
-
-    private int CountFightingFollowers(List<FollowerPovadyrLayersStrategy> followers, PovadyrStage stage)
-    {
-        return followers.FindAll(follower => !follower.IsAvailableForRelease && _botStage.GetValueOrDefault(follower) == stage).Count;
-    }
-
-    private bool TryReleaseOnePhantom(List<FollowerPovadyrPhantomLayersStrategy> phantoms, PovadyrStage stage)
-    {
-        foreach (var phantom in phantoms)
+        var count = 0;
+        foreach (var member in director.Members)
         {
-            if (!phantom.IsWaiting)
+            if (
+                member is FollowerPovadyrPhantomLayersStrategy { IsActive: true, IsWaiting: false }
+                && _botStage.GetValueOrDefault(member) == stage
+            )
+            {
+                count++;
+            }
+        }
+
+        return count;
+    }
+
+    private int CountFightingFollowers(PovadyrStage stage)
+    {
+        var count = 0;
+        foreach (var member in director.Members)
+        {
+            if (
+                member is FollowerPovadyrLayersStrategy { IsActive: true, IsAvailableForRelease: false }
+                && _botStage.GetValueOrDefault(member) == stage
+            )
+            {
+                count++;
+            }
+        }
+
+        return count;
+    }
+
+    private bool TryReleaseOnePhantom(PovadyrStage stage)
+    {
+        foreach (var member in director.Members)
+        {
+            if (member is not FollowerPovadyrPhantomLayersStrategy { IsActive: true, IsWaiting: true } phantom)
             {
                 continue;
             }
@@ -132,11 +150,11 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
         return false;
     }
 
-    private bool TryReleaseOneFollower(List<FollowerPovadyrLayersStrategy> followers, PovadyrStage stage)
+    private bool TryReleaseOneFollower(PovadyrStage stage)
     {
-        foreach (var follower in followers)
+        foreach (var member in director.Members)
         {
-            if (follower.TryReleaseAsHelper(stage))
+            if (member is FollowerPovadyrLayersStrategy { IsActive: true } follower && follower.TryReleaseAsHelper(stage))
             {
                 _botStage[follower] = stage;
                 return true;
@@ -169,16 +187,16 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
         }
     }
 
-    private void CaptureInitialCounts(int phantoms, int followers)
+    private void CaptureInitialCounts()
     {
         if (_initialPhantomCount == 0)
         {
-            _initialPhantomCount = phantoms;
+            _initialPhantomCount = director.CountActive<FollowerPovadyrPhantomLayersStrategy>();
         }
 
         if (_initialFollowerCount == 0)
         {
-            _initialFollowerCount = followers;
+            _initialFollowerCount = director.CountActive<FollowerPovadyrLayersStrategy>();
         }
     }
 
@@ -198,8 +216,9 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
         }
     }
 
-    private void TryRequestFollowerSpawn(PovadyrStage stage, int alive)
+    private void TryRequestFollowerSpawn(PovadyrStage stage)
     {
+        var alive = director.CountActive<FollowerPovadyrLayersStrategy>();
         if (alive >= _initialFollowerCount || alive > FOLLOWER_RESPAWN_MAX_ALIVE)
         {
             return;

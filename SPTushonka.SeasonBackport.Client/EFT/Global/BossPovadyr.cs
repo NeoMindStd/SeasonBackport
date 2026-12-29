@@ -1,4 +1,5 @@
 using System;
+using Comfort.Common;
 using EFT;
 using EFT.InventoryLogic;
 using SPTushonka.SeasonBackport.Povodyr.Suite;
@@ -149,9 +150,14 @@ internal sealed class BossPovadyr
     public bool IsSeenByEnemies()
     {
         var position = _owner.Position;
-        foreach (var enemy in Sight.GetEnemyPositions())
+        foreach (var player in Singleton<GameWorld>.Instance.AllAlivePlayersList)
         {
-            if ((enemy - position).sqrMagnitude <= HIDE_UNSEEN_RADIUS * HIDE_UNSEEN_RADIUS && !Sight.IsBlocked(enemy, position))
+            var enemy = player.Position;
+            if (
+                (enemy - position).sqrMagnitude <= HIDE_UNSEEN_RADIUS * HIDE_UNSEEN_RADIUS
+                && AIPlaceInfoPovadyrPhantom.IsPovadyrEnemy(player)
+                && !Sight.IsBlocked(enemy, position)
+            )
             {
                 return true;
             }

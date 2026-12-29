@@ -3,6 +3,7 @@ using EFT;
 using HarmonyLib;
 using SPTushonka.Reflection.Patching;
 using SPTushonka.SeasonBackport.Bots.Doors;
+using SPTushonka.SeasonBackport.LeftPlayers;
 using UnityEngine;
 
 namespace SPTushonka.SeasonBackport.Bots.Patches;
@@ -107,5 +108,6 @@ public class BotsRaidEndPatch : ModulePatch
         ZryachiyIntruders.Clear();
         DoorOpenerState.Clear();
         DoorLinks.Clear();
+        UpdateHostilityStatusPatch.Clear();
     }
 }

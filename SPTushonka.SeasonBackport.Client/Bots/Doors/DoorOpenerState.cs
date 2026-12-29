@@ -686,8 +686,15 @@ internal sealed partial class DoorOpenerState(BotDoorOpener opener)
             return _currentDoorLink;
         }
 
-        var links = DoorLinks.Get(_owner.NearDoorData.CurrentDoorLinks());
-        return Array.Find(links, link => link.HasDoor && link.Door.Pointer == door.Pointer);
+        foreach (var link in DoorLinks.Get(_owner.NearDoorData.CurrentDoorLinks()))
+        {
+            if (link.HasDoor && link.Door.Pointer == door.Pointer)
+            {
+                return link;
+            }
+        }
+
+        return null;
     }
 
     private bool IsMyInteractingDoor(DoorLinkState link)

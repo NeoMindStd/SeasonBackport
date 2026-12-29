@@ -40,18 +40,17 @@ internal static class BotExtensions
             return cover != null && bot.Memory.IsInCover && bot.Memory.BotCurrentCoverInfo.CovPoint.GroupPoint.Id == cover.GroupPoint.Id;
         }
 
-        public Il2CppGeneric.HashSet<Vector3> GetEnemyPositions()
+        public void CollectEnemyPositions(Il2CppGeneric.HashSet<Vector3> positions)
         {
-            var positions = new Il2CppGeneric.HashSet<Vector3>();
+            positions.Clear();
             foreach (var pair in bot.EnemiesController.EnemyInfos)
             {
-                if (pair.Value.IsAlive)
+                var enemy = pair.Value;
+                if (enemy.IsAlive)
                 {
-                    positions.Add(pair.Value.CurrPosition);
+                    positions.Add(enemy.CurrPosition);
                 }
             }
-
-            return positions;
         }
 
         public bool TryGetGoalPosition(out Vector3 position)
@@ -70,13 +69,21 @@ internal static class BotExtensions
             }
 
             var closest = float.MaxValue;
-            foreach (var enemy in bot.GetEnemyPositions())
+            var botPosition = bot.Position;
+            foreach (var pair in bot.EnemiesController.EnemyInfos)
             {
-                var distance = (enemy - bot.Position).sqrMagnitude;
+                var enemy = pair.Value;
+                if (!enemy.IsAlive)
+                {
+                    continue;
+                }
+
+                var enemyPosition = enemy.CurrPosition;
+                var distance = (enemyPosition - botPosition).sqrMagnitude;
                 if (distance < closest)
                 {
                     closest = distance;
-                    position = enemy;
+                    position = enemyPosition;
                 }
             }
 

@@ -29,7 +29,7 @@ internal static class PovadyrPhantomTeleport
         List<Vector3> inRange = [];
         foreach (var point in points)
         {
-            if (!enemies.TrueForAll(enemy => Sight.IsBlocked(point, enemy)))
+            if (!IsHidden(point, enemies))
             {
                 continue;
             }
@@ -48,6 +48,19 @@ internal static class PovadyrPhantomTeleport
         }
 
         return hidden.Count > 0 ? GetRandom(hidden) : PickFarthestRandomDirection(points, enemies);
+    }
+
+    private static bool IsHidden(Vector3 point, List<Vector3> enemies)
+    {
+        foreach (var enemy in enemies)
+        {
+            if (!Sight.IsBlocked(point, enemy))
+            {
+                return false;
+            }
+        }
+
+        return true;
     }
 
     private static Vector3 GetRandom(List<Vector3> points)

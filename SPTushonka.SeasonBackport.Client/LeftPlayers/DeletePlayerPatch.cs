@@ -17,6 +17,7 @@ public class DeletePlayerPatch : ModulePatch
     [PatchPostfix]
     public static void PatchPostfix(BotSpawner __instance, Player player)
     {
+        UpdateHostilityStatusPatch.Remember(player);
         var groups = new HashSet<IntPtr>();
         foreach (var bot in __instance._bots.BotOwners)
         {

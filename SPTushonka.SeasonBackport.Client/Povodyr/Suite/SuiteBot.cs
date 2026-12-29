@@ -18,6 +18,11 @@ internal abstract class SuiteBot(BotOwner bot, Vector3 hidePoint)
         get { return Bot != null && !Bot.IsDead && Bot.BotState == EBotState.Active; }
     }
 
+    public bool IsActive
+    {
+        get { return IsWithBoss && IsReady; }
+    }
+
     public void Join()
     {
         IsWithBoss = true;
@@ -26,7 +31,7 @@ internal abstract class SuiteBot(BotOwner bot, Vector3 hidePoint)
 
     public void Update()
     {
-        if (IsWithBoss && IsReady)
+        if (IsActive)
         {
             ManualUpdate();
         }

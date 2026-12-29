@@ -22,19 +22,23 @@ internal sealed class PovadyrSuiteRecall(PovadyrSuiteDirector director)
             return;
         }
 
-        foreach (var phantom in director.GetPhantoms())
+        foreach (var member in director.Members)
         {
-            if (phantom.FightDurationSec >= BossPovadyrStableSettings.EmptyAreaRecallSec && stage.Area.Contains(phantom.Bot.Position))
+            if (!member.IsActive || !stage.Area.Contains(member.Bot.Position))
+            {
+                continue;
+            }
+
+            if (
+                member is FollowerPovadyrPhantomLayersStrategy phantom
+                && phantom.FightDurationSec >= BossPovadyrStableSettings.EmptyAreaRecallSec
+            )
             {
                 phantom.TryRecallToHide();
             }
-        }
-
-        foreach (var follower in director.GetHelpers())
-        {
-            if (
-                follower.ReleasedFightDurationSec >= BossPovadyrStableSettings.EmptyAreaRecallSec
-                && stage.Area.Contains(follower.Bot.Position)
+            else if (
+                member is FollowerPovadyrLayersStrategy follower
+                && follower.ReleasedFightDurationSec >= BossPovadyrStableSettings.EmptyAreaRecallSec
             )
             {
                 follower.TryRecallToHide();
