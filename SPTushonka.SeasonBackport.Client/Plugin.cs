@@ -17,6 +17,7 @@ using SPTushonka.SeasonBackport.Chat;
 using SPTushonka.SeasonBackport.CorpseSounds;
 using SPTushonka.SeasonBackport.DailyTasks;
 using SPTushonka.SeasonBackport.DestroyedParts;
+using SPTushonka.SeasonBackport.Enums;
 using SPTushonka.SeasonBackport.Exfiltration;
 using SPTushonka.SeasonBackport.ExitCars;
 using SPTushonka.SeasonBackport.FrameRate;
@@ -81,6 +82,7 @@ public class Plugin : BasePlugin
     public override void Load()
     {
         ExtraFields.Enable();
+        EnumsFeature.Enable();
         MapsFeature.Enable();
         QuestZonesFeature.Enable();
         SeasonsFeature.Enable(Log);

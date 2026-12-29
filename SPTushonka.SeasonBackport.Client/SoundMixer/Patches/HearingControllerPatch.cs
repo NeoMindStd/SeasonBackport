@@ -2,7 +2,6 @@ using System.Reflection;
 using Audio.Data;
 using Audio.Effects;
 using HarmonyLib;
-using Il2CppInterop.Runtime.InteropTypes.Arrays;
 using SPTushonka.Reflection.Patching;
 using UnityEngine.Audio;
 
@@ -23,12 +22,9 @@ internal sealed class HearingControllerPatch : ModulePatch
     [PatchPostfix]
     private static void Postfix(HearingEffectsController __instance)
     {
-        __instance._names = new Il2CppStringArray([.. __instance._names, nameof(EchoLowpassFreq)]);
-        __instance._defaultValues = new Il2CppStructArray<float>([.. __instance._defaultValues, EchoLowpassDefault])
-        {
-            [(int)EHearingMixerParameter.WorldHighpassFreq] = HighpassDefault,
-        };
-        __instance._isApplied = new Il2CppStructArray<bool>(__instance._names.Length);
+        __instance._names[(int)EchoLowpassFreq] = nameof(EchoLowpassFreq);
+        __instance._defaultValues[(int)EchoLowpassFreq] = EchoLowpassDefault;
+        __instance._defaultValues[(int)EHearingMixerParameter.WorldHighpassFreq] = HighpassDefault;
         HearingHighpass.Watch(__instance._mixer, __instance._isApplied);
     }
 }

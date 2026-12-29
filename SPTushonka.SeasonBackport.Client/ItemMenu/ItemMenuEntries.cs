@@ -1,4 +1,3 @@
-using System.Globalization;
 using EFT.InventoryLogic;
 using EFT.UI;
 using Il2CppSystem.Collections.Generic;
@@ -11,6 +10,7 @@ namespace SPTushonka.SeasonBackport.ItemMenu;
 public static class ItemMenuEntries
 {
     private static readonly System.Collections.Generic.Dictionary<EItemInfoButton, ItemMenuEntry> Entries = [];
+    private static readonly System.Collections.Generic.Dictionary<string, ItemMenuEntry> EntriesByName = [];
     private static readonly List<EItemInfoButton> Added = new();
 
     internal static IEnumerable<EItemInfoButton> Buttons { get; } = Added.Cast<IEnumerable<EItemInfoButton>>();
@@ -44,6 +44,7 @@ public static class ItemMenuEntries
         foreach (var entry in entries)
         {
             Entries[entry.Button] = entry;
+            EntriesByName[entry.Name] = entry;
             Added.Add(entry.Button);
             buttons.Insert(position++, entry.Button);
         }
@@ -56,8 +57,8 @@ public static class ItemMenuEntries
         return Entries.TryGetValue(button, out var entry) ? entry : null;
     }
 
-    internal static ItemMenuEntry Find(string key)
+    internal static ItemMenuEntry Find(string name)
     {
-        return int.TryParse(key, NumberStyles.None, CultureInfo.InvariantCulture, out var value) ? Find((EItemInfoButton)value) : null;
+        return EntriesByName.TryGetValue(name, out var entry) ? entry : null;
     }
 }

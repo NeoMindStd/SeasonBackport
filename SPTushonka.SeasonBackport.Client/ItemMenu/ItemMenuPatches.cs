@@ -140,7 +140,7 @@ public class ItemMenuCaptionPatch : ModulePatch
     }
 
     [PatchPrefix]
-    public static void PatchPrefix(ref string key, ref string caption, ref Sprite sprite)
+    public static void PatchPrefix(string key, ref string caption, ref Sprite sprite)
     {
         var entry = ItemMenuEntries.Find(key);
         if (entry == null)
@@ -148,7 +148,6 @@ public class ItemMenuCaptionPatch : ModulePatch
             return;
         }
 
-        key = entry.Name;
         caption = entry.Name;
         sprite = EmbeddedSprites.Get(entry.Icon);
     }

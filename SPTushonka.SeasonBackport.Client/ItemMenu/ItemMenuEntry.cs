@@ -7,8 +7,8 @@ namespace SPTushonka.SeasonBackport.ItemMenu;
 /// <summary>
 ///     An entry of the item context menu that opens a sub menu
 /// </summary>
-/// <param name="button">Unused button value of the entry</param>
-/// <param name="name">Locale key of the caption</param>
+/// <param name="button">Button value of the entry</param>
+/// <param name="name">Name of the button value, which is also the locale key of the caption</param>
 /// <param name="icon">Embedded sprite of the entry</param>
 public sealed class ItemMenuEntry(EItemInfoButton button, string name, string icon)
 {
