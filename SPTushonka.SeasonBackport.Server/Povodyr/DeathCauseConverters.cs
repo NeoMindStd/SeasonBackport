@@ -26,6 +26,11 @@ internal sealed class DeathCauseConverter : JsonConverter<DeathCause>
         ["bossPovadyr"] = 86,
         ["followerPovadyr"] = 87,
         ["followerPovadyrPhantom"] = 88,
+        ["untarPatrolman"] = 89,
+        ["untarSecurity"] = 90,
+        ["untarSniper"] = 91,
+        ["untarQRF"] = 92,
+        ["EOLFollower"] = 93,
     };
 
     private JsonSerializerOptions? _options;

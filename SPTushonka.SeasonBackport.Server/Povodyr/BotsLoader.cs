@@ -15,7 +15,7 @@ public sealed class BotsLoader(BotTable botTable, BotConfig botConfig, JsonUtil 
 {
     public Task OnLoadAsync(CancellationToken cancellationToken)
     {
-        foreach (var role in GetRoles(database))
+        foreach (var role in GetRoles(database, "types"))
         {
             botTable.Types[role] = database.Load<BotType>(System.IO.Path.Combine("bots", "types", $"{role}.json"));
         }
@@ -31,10 +31,10 @@ public sealed class BotsLoader(BotTable botTable, BotConfig botConfig, JsonUtil 
         return Task.CompletedTask;
     }
 
-    internal static List<string> GetRoles(ModDatabase database)
+    internal static List<string> GetRoles(ModDatabase database, string folder)
     {
         List<string> roles = [];
-        foreach (var file in Directory.EnumerateFiles(System.IO.Path.Combine(database.DatabaseFolder, "bots", "types"), "*.json"))
+        foreach (var file in Directory.EnumerateFiles(System.IO.Path.Combine(database.DatabaseFolder, "bots", folder), "*.json"))
         {
             roles.Add(System.IO.Path.GetFileNameWithoutExtension(file));
         }

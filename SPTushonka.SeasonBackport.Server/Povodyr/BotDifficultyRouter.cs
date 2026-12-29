@@ -29,9 +29,16 @@ public sealed class BotDifficultyRouter(JsonUtil jsonUtil, BotTable botTable, Mo
             return output;
         }
 
-        foreach (var role in BotsLoader.GetRoles(database))
+        foreach (var role in BotsLoader.GetRoles(database, "types"))
         {
             difficulties[role] = botTable.Types[role]!.BotDifficulty;
+        }
+
+        foreach (var role in BotsLoader.GetRoles(database, "difficulties"))
+        {
+            difficulties[role] = database.Load<Dictionary<string, DifficultyCategories>>(
+                System.IO.Path.Combine("bots", "difficulties", $"{role}.json")
+            );
         }
 
         return jsonUtil.Serialize(difficulties) ?? output;

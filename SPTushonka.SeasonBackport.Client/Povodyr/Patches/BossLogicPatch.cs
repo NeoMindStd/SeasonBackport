@@ -27,9 +27,9 @@ public class BossLogicPatch : ModulePatch
     [PatchPostfix]
     private static void PatchPostfix(BotBoss __instance, WildSpawnType __state)
     {
-        __instance._owner.Profile.Info.Settings.Role = __state;
         if (__state == PovodyrRoles.Boss)
         {
+            __instance._owner.Profile.Info.Settings.Role = __state;
             __instance.BossLogic.Cast<BossWedge>()._useCheatVision = true;
         }
     }

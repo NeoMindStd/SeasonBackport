@@ -57,6 +57,7 @@ using SPTushonka.SeasonBackport.Screens;
 using SPTushonka.SeasonBackport.Screens.Prefabs;
 using SPTushonka.SeasonBackport.Screens.SceneValues;
 using SPTushonka.SeasonBackport.Seasons;
+using SPTushonka.SeasonBackport.Soldiers;
 using SPTushonka.SeasonBackport.SoundBanks;
 using SPTushonka.SeasonBackport.SoundMixer;
 using SPTushonka.SeasonBackport.TextInput;
@@ -88,6 +89,7 @@ public class Plugin : BasePlugin
         SeasonsFeature.Enable(Log);
         TransitsFeature.Enable();
         PovodyrFeature.Enable();
+        SoldiersFeature.Enable();
         BodyHitReactionsFeature.Enable(Log);
         ItemViewsFeature.Enable(Log);
         AcidGasFeature.Enable();

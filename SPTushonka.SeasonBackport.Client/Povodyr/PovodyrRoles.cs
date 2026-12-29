@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using EFT;
+using SPTushonka.SeasonBackport.Bots;
 using SPTushonka.SeasonBackport.Json;
 using Il2CppGeneric = Il2CppSystem.Collections.Generic;
 
@@ -32,19 +33,9 @@ public static class PovodyrRoles
     {
         EnumNames.Refresh(Names);
 
-        WildSpawnTypeExtension._spawnTypeSettings[Boss] = new WildSpawnTypeSettings(
-            true,
-            true,
-            false,
-            WildSpawnTypeExtension.SCAV_ROLE_BOSS
-        );
-        WildSpawnTypeExtension._spawnTypeSettings[Follower] = CreateFollowerSettings();
-        WildSpawnTypeExtension._spawnTypeSettings[Phantom] = CreateFollowerSettings();
-
-        foreach (var role in Names.Keys)
-        {
-            ExcludeDifficulties(role);
-        }
+        AddSettings(Boss, new WildSpawnTypeSettings(true, true, false, WildSpawnTypeExtension.SCAV_ROLE_BOSS));
+        AddSettings(Follower, CreateFollowerSettings());
+        AddSettings(Phantom, CreateFollowerSettings());
 
         if (WildSpawnTypeExtension._isInited)
         {
@@ -74,12 +65,8 @@ public static class PovodyrRoles
         return new WildSpawnTypeSettings(false, true, false, WildSpawnTypeExtension.SCAV_ROLE_FOLLOWER);
     }
 
-    private static void ExcludeDifficulties(WildSpawnType role)
+    private static void AddSettings(WildSpawnType role, WildSpawnTypeSettings settings)
     {
-        var difficulties = new Il2CppGeneric.List<BotDifficulty>();
-        difficulties.Add(BotDifficulty.easy);
-        difficulties.Add(BotDifficulty.hard);
-        difficulties.Add(BotDifficulty.impossible);
-        BotInternalSettingsController.ExcludedDifficulties[role] = difficulties;
+        RoleSettings.Add(role, settings, BotDifficulty.easy, BotDifficulty.hard, BotDifficulty.impossible);
     }
 }

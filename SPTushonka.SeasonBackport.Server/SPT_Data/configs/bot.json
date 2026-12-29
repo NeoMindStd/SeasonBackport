@@ -37,6 +37,62 @@
           "minDelta": 0,
           "minLimitPercent": 100
         }
+      },
+      "untarpatrolman": {
+        "armor": {
+          "maxDelta": 0,
+          "minDelta": 0,
+          "minLimitPercent": 100
+        },
+        "weapon": {
+          "highestMax": 100,
+          "lowestMax": 85,
+          "maxDelta": 25,
+          "minDelta": 0,
+          "minLimitPercent": 75
+        }
+      },
+      "untarsecurity": {
+        "armor": {
+          "maxDelta": 0,
+          "minDelta": 0,
+          "minLimitPercent": 100
+        },
+        "weapon": {
+          "highestMax": 100,
+          "lowestMax": 85,
+          "maxDelta": 25,
+          "minDelta": 0,
+          "minLimitPercent": 75
+        }
+      },
+      "untarsniper": {
+        "armor": {
+          "maxDelta": 0,
+          "minDelta": 0,
+          "minLimitPercent": 100
+        },
+        "weapon": {
+          "highestMax": 100,
+          "lowestMax": 85,
+          "maxDelta": 25,
+          "minDelta": 0,
+          "minLimitPercent": 75
+        }
+      },
+      "untarqrf": {
+        "armor": {
+          "maxDelta": 0,
+          "minDelta": 0,
+          "minLimitPercent": 100
+        },
+        "weapon": {
+          "highestMax": 100,
+          "lowestMax": 85,
+          "maxDelta": 25,
+          "minDelta": 0,
+          "minLimitPercent": 75
+        }
       }
     }
   },
@@ -70,6 +126,46 @@
       "lightIsActiveNightChancePercent": 0,
       "nvgIsActiveChanceDayPercent": 100,
       "nvgIsActiveChanceNightPercent": 100
+    },
+    "untarpatrolman": {
+      "faceShieldIsActiveChancePercent": 100,
+      "forceStock": true,
+      "laserIsActiveChancePercent": 0,
+      "lightIsActiveDayChancePercent": 0,
+      "lightIsActiveNightChancePercent": 0,
+      "nvgIsActiveChanceDayPercent": 100,
+      "nvgIsActiveChanceNightPercent": 100,
+      "forceOnlyArmoredRigWhenNoArmor": false
+    },
+    "untarsecurity": {
+      "faceShieldIsActiveChancePercent": 100,
+      "forceStock": true,
+      "laserIsActiveChancePercent": 0,
+      "lightIsActiveDayChancePercent": 0,
+      "lightIsActiveNightChancePercent": 0,
+      "nvgIsActiveChanceDayPercent": 100,
+      "nvgIsActiveChanceNightPercent": 100,
+      "forceOnlyArmoredRigWhenNoArmor": false
+    },
+    "untarsniper": {
+      "faceShieldIsActiveChancePercent": 100,
+      "forceStock": true,
+      "laserIsActiveChancePercent": 0,
+      "lightIsActiveDayChancePercent": 0,
+      "lightIsActiveNightChancePercent": 0,
+      "nvgIsActiveChanceDayPercent": 100,
+      "nvgIsActiveChanceNightPercent": 100,
+      "forceOnlyArmoredRigWhenNoArmor": true
+    },
+    "untarqrf": {
+      "faceShieldIsActiveChancePercent": 100,
+      "forceStock": true,
+      "laserIsActiveChancePercent": 0,
+      "lightIsActiveDayChancePercent": 0,
+      "lightIsActiveNightChancePercent": 0,
+      "nvgIsActiveChanceDayPercent": 100,
+      "nvgIsActiveChanceNightPercent": 100,
+      "forceOnlyArmoredRigWhenNoArmor": true
     }
   },
   "guaranteedLoot": {
@@ -77,16 +173,65 @@
       "6b0cdddbc894c2293f00fe40": 71,
       "6b1054ec890e372afd0ae56f": 100,
       "6b0845d2e75ad38c4d093c41": 100
+    },
+    "untarpatrolman/easy": {
+      "590c678286f77426c9660122": 100,
+      "56742c284bdc2d98058b456d": 69,
+      "60098af40accd37ef2175f27": 52,
+      "573476d324597737da2adc13": 47
+    },
+    "untarpatrolman": {
+      "60098ad7c2240c0fe85c570a": 100,
+      "56742c2e4bdc2d95058b456d": 69,
+      "60098af40accd37ef2175f27": 55
+    },
+    "untarqrf/easy": {
+      "590c678286f77426c9660122": 100,
+      "56742c284bdc2d98058b456d": 75,
+      "60098af40accd37ef2175f27": 49
+    },
+    "untarqrf": {
+      "60098ad7c2240c0fe85c570a": 100,
+      "56742c2e4bdc2d95058b456d": 75,
+      "60098af40accd37ef2175f27": 48
+    },
+    "untarsecurity/easy": {
+      "590c678286f77426c9660122": 100,
+      "56742c284bdc2d98058b456d": 74,
+      "60098af40accd37ef2175f27": 49
+    },
+    "untarsecurity": {
+      "60098ad7c2240c0fe85c570a": 100,
+      "56742c2e4bdc2d95058b456d": 74,
+      "60098af40accd37ef2175f27": 53
+    },
+    "untarsniper/easy": {
+      "590c678286f77426c9660122": 93,
+      "56742c284bdc2d98058b456d": 57,
+      "60098af40accd37ef2175f27": 52
+    },
+    "untarsniper": {
+      "60098ad7c2240c0fe85c570a": 93,
+      "5e2af37686f774755a234b65": 75,
+      "60098af40accd37ef2175f27": 48
     }
   },
   "itemSpawnLimits": {
     "bosspovadyr": {},
     "followerpovadyr": {},
-    "followerpovadyrphantom": {}
+    "followerpovadyrphantom": {},
+    "untarpatrolman": {},
+    "untarsecurity": {},
+    "untarsniper": {},
+    "untarqrf": {}
   },
   "presetBatch": {
     "bossPovadyr": 5,
     "followerPovadyr": 10,
-    "followerPovadyrPhantom": 10
+    "followerPovadyrPhantom": 10,
+    "untarPatrolman": 10,
+    "untarSecurity": 10,
+    "untarSniper": 10,
+    "untarQRF": 10
   }
 }
