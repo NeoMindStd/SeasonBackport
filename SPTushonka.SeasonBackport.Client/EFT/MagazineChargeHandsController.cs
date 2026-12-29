@@ -223,6 +223,7 @@ internal sealed class MagazineChargeHandsController(IntPtr pointer) : MagazineHa
     private void SwitchMagazine(Magazine magazine)
     {
         _magazine = magazine;
+        _session.MagazineInHands = magazine;
         _state = _state with { MagazineId = magazine.Id };
         _readySource = new TaskCompletionSource<bool>();
         Publish();
@@ -294,10 +295,11 @@ internal sealed class MagazineChargeHandsController(IntPtr pointer) : MagazineHa
     private async Task RunSession()
     {
         var session = _session;
+        var isDone = false;
         try
         {
             using ChargeInterruption interruption = new(_player, Cancel);
-            await session.Run(WaitReady);
+            isDone = await session.Run(WaitReady);
         }
         catch (Exception ex)
         {
@@ -309,7 +311,7 @@ internal sealed class MagazineChargeHandsController(IntPtr pointer) : MagazineHa
             return;
         }
 
-        if (session.IsCancelled || _state.Active)
+        if (!isDone || _state.Active)
         {
             BreakLoop();
             await Task.Yield();

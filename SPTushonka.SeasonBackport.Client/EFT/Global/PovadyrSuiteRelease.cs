@@ -3,13 +3,12 @@ using System.Collections.Generic;
 using Comfort.Common;
 using EFT;
 using SPTushonka.SeasonBackport.Povodyr;
+using SPTushonka.SeasonBackport.Povodyr.Suite;
 using UnityEngine;
 using Random = UnityEngine.Random;
 
 internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
 {
-    private const int DEFAULT_MAX_PHANTOMS = 4;
-    private const int DEFAULT_MAX_FOLLOWERS = 2;
     private const int DEFAULT_SPAWN_REQUEST_COUNT = 4;
     private const float CHECK_INTERVAL_SEC = 1f;
     private const float NO_RELEASE_RETRY_SEC = 3f;
@@ -19,8 +18,9 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
     private const float PHANTOM_SPAWN_PENDING_SEC = 30f;
     private const float WaveTime = 61f;
 
-    private int _maxPhantoms = DEFAULT_MAX_PHANTOMS;
-    private int _maxFollowers = DEFAULT_MAX_FOLLOWERS;
+    private readonly Dictionary<PovadyrStage, float> _stageLastReleaseAt = [];
+    private readonly Dictionary<PovadyrStage, float> _stageNextCheckAt = [];
+    private readonly Dictionary<SuiteBot, PovadyrStage> _botStage = [];
     private int _spawnRequestCount = DEFAULT_SPAWN_REQUEST_COUNT;
     private int _initialPhantomCount;
     private int _initialFollowerCount;
@@ -28,10 +28,9 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
     private int _phantomPendingTarget;
     private float _phantomPendingUntil;
     private float _nextCheckAt;
-    private float _lastReleaseAt = float.NegativeInfinity;
     private float _reserveSpawnBlockUntil;
 
-    public void OnStageChanged()
+    public void OnStageActivated()
     {
         ApplyStageCapsFromPlace();
         _nextCheckAt = 0f;
@@ -47,48 +46,73 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
             return;
         }
 
-        var interval = director.ReleaseSettings.ReleaseIntervalSec;
-        if (Time.time < _lastReleaseAt + interval)
+        _nextCheckAt = Time.time + CHECK_INTERVAL_SEC;
+        foreach (var stage in director.ActiveStages)
         {
-            _nextCheckAt = Mathf.Max(Time.time + CHECK_INTERVAL_SEC, _lastReleaseAt + interval);
+            if (stage.HasEnemies)
+            {
+                TickStage(stage, phantoms, followers);
+            }
+        }
+    }
+
+    private void TickStage(
+        PovadyrStage stage,
+        List<FollowerPovadyrPhantomLayersStrategy> phantoms,
+        List<FollowerPovadyrLayersStrategy> followers
+    )
+    {
+        if (Time.time < _stageNextCheckAt.GetValueOrDefault(stage))
+        {
             return;
         }
 
-        var needsPhantom = phantoms.FindAll(phantom => !phantom.IsWaiting).Count < _maxPhantoms;
-        var needsFollower = director.BossAlive && followers.FindAll(follower => !follower.IsAvailableForRelease).Count < _maxFollowers;
+        var interval = director.ReleaseSettings.ReleaseIntervalSec;
+        var nextReleaseAt = _stageLastReleaseAt.GetValueOrDefault(stage, float.NegativeInfinity) + interval;
+        if (Time.time < nextReleaseAt)
+        {
+            _stageNextCheckAt[stage] = nextReleaseAt;
+            return;
+        }
+
+        var needsPhantom = CountFightingPhantoms(phantoms, stage) < stage.MaxPhantoms;
+        var needsFollower = director.BossAlive && CountFightingFollowers(followers, stage) < stage.MaxFollowers;
         if (!needsPhantom && !needsFollower)
         {
-            _nextCheckAt = Time.time + NO_RELEASE_RETRY_SEC;
-            return;
-        }
-
-        var stage = director.FindStage();
-        if (stage == null)
-        {
-            _nextCheckAt = Time.time + CHECK_INTERVAL_SEC;
+            _stageNextCheckAt[stage] = Time.time + NO_RELEASE_RETRY_SEC;
             return;
         }
 
         var isPhantomNext = needsPhantom && (!needsFollower || Random.value >= BossPovadyrStableSettings.FollowerReleaseChance);
         if (isPhantomNext ? TryReleaseOnePhantom(phantoms, stage) : TryReleaseOneFollower(followers, stage))
         {
-            _lastReleaseAt = Time.time;
-            _nextCheckAt = Time.time + Mathf.Max(CHECK_INTERVAL_SEC, interval);
+            _stageLastReleaseAt[stage] = Time.time;
+            _stageNextCheckAt[stage] = Time.time + Mathf.Max(CHECK_INTERVAL_SEC, interval);
             return;
         }
 
-        _nextCheckAt = Time.time + NO_RELEASE_RETRY_SEC;
+        _stageNextCheckAt[stage] = Time.time + NO_RELEASE_RETRY_SEC;
         if (isPhantomNext)
         {
             TryRequestPhantomSpawn();
         }
         else
         {
-            TryRequestFollowerSpawn(followers.Count);
+            TryRequestFollowerSpawn(stage, followers.Count);
         }
     }
 
-    private static bool TryReleaseOnePhantom(List<FollowerPovadyrPhantomLayersStrategy> phantoms, PovadyrStage stage)
+    private int CountFightingPhantoms(List<FollowerPovadyrPhantomLayersStrategy> phantoms, PovadyrStage stage)
+    {
+        return phantoms.FindAll(phantom => !phantom.IsWaiting && _botStage.GetValueOrDefault(phantom) == stage).Count;
+    }
+
+    private int CountFightingFollowers(List<FollowerPovadyrLayersStrategy> followers, PovadyrStage stage)
+    {
+        return followers.FindAll(follower => !follower.IsAvailableForRelease && _botStage.GetValueOrDefault(follower) == stage).Count;
+    }
+
+    private bool TryReleaseOnePhantom(List<FollowerPovadyrPhantomLayersStrategy> phantoms, PovadyrStage stage)
     {
         foreach (var phantom in phantoms)
         {
@@ -100,6 +124,7 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
             phantom.MarkReleaseAttempt();
             if (phantom.EnterFight(stage))
             {
+                _botStage[phantom] = stage;
                 return true;
             }
         }
@@ -107,9 +132,18 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
         return false;
     }
 
-    private static bool TryReleaseOneFollower(List<FollowerPovadyrLayersStrategy> followers, PovadyrStage stage)
+    private bool TryReleaseOneFollower(List<FollowerPovadyrLayersStrategy> followers, PovadyrStage stage)
     {
-        return followers.Exists(follower => follower.TryReleaseAsHelper(stage));
+        foreach (var follower in followers)
+        {
+            if (follower.TryReleaseAsHelper(stage))
+            {
+                _botStage[follower] = stage;
+                return true;
+            }
+        }
+
+        return false;
     }
 
     private static int CountAlivePhantomsOnMap()
@@ -128,10 +162,11 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
 
     private void ApplyStageCapsFromPlace()
     {
-        var stage = director.LastStage;
-        _maxPhantoms = stage?.MaxPhantoms ?? DEFAULT_MAX_PHANTOMS;
-        _maxFollowers = stage?.MaxFollowers ?? DEFAULT_MAX_FOLLOWERS;
-        _spawnRequestCount = Math.Max(1, stage?.SpawnRequestCount ?? DEFAULT_SPAWN_REQUEST_COUNT);
+        _spawnRequestCount = DEFAULT_SPAWN_REQUEST_COUNT;
+        foreach (var stage in director.ActiveStages)
+        {
+            _spawnRequestCount = Math.Max(_spawnRequestCount, stage.SpawnRequestCount);
+        }
     }
 
     private void CaptureInitialCounts(int phantoms, int followers)
@@ -163,20 +198,19 @@ internal sealed class PovadyrSuiteRelease(PovadyrSuiteDirector director)
         }
     }
 
-    private void TryRequestFollowerSpawn(int alive)
+    private void TryRequestFollowerSpawn(PovadyrStage stage, int alive)
     {
         if (alive >= _initialFollowerCount || alive > FOLLOWER_RESPAWN_MAX_ALIVE)
         {
             return;
         }
 
-        var stage = director.LastStage;
         var left = BossPovadyrStableSettings.MaxFollowerRespawns - _followersRespawned;
-        var count = Math.Min(FOLLOWER_RESPAWN_BATCH, Math.Min(left, stage?.FollowerRespawnsLeft ?? int.MaxValue));
+        var count = Math.Min(FOLLOWER_RESPAWN_BATCH, Math.Min(left, stage.FollowerRespawnsLeft));
         if (count > 0 && TryRequestSpawn(PovodyrRoles.Follower, count))
         {
             _followersRespawned += count;
-            stage?.AddFollowersRespawned(count);
+            stage.AddFollowersRespawned(count);
         }
     }
 

@@ -19,15 +19,23 @@ internal class UnloadInHandsPatch : ModulePatch
     public static bool Prefix(ItemUiContext __instance, ItemContext itemContext, ref Il2CppTask __result)
     {
         var magazine = itemContext.Item?.TryCast<Magazine>();
-        if (magazine == null || itemContext.ViewType == EItemViewType.InventoryDuringMatching)
+        if (magazine == null)
         {
             return true;
         }
 
-        var player = __instance._inventoryController?.TryCast<Player.PlayerInventoryController>()?.Player;
-        if (player == null || !MagazineCharger.TryUnload(player, magazine))
+        if (!__instance._itemController.HasUninterruptibleAction())
         {
-            return true;
+            if (itemContext.ViewType == EItemViewType.InventoryDuringMatching)
+            {
+                return true;
+            }
+
+            var player = __instance._inventoryController?.TryCast<Player.PlayerInventoryController>()?.Player;
+            if (player == null || !MagazineCharger.TryUnload(player, magazine))
+            {
+                return true;
+            }
         }
 
         __result = Il2CppTask.CompletedTask;

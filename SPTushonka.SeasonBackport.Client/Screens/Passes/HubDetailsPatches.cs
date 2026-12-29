@@ -1,4 +1,5 @@
 using System.Reflection;
+using EFT;
 using EFT.Quests;
 using EFT.SeasonBP;
 using EFT.UI;
@@ -95,6 +96,26 @@ public class RewardsBackgroundPatch : ModulePatch
         }
 
         return false;
+    }
+}
+
+public class RewardsCaptionPatch : ModulePatch
+{
+    private const string NotSeasonalKey = "SeasonalRewards/Infotext/NotSeasonal";
+
+    protected override MethodBase GetTargetMethod()
+    {
+        return AccessTools.Method(typeof(SeasonsSeasonRewardsTab), nameof(SeasonsSeasonRewardsTab.UpdateInfoCaption));
+    }
+
+    // The game writes this text in red
+    [PatchPostfix]
+    public static void PatchPostfix(SeasonsSeasonRewardsTab __instance)
+    {
+        if (__instance._context.Session.GameMode != EGameMode.PvpSeason)
+        {
+            __instance._infoCaptionLabel.SetText(NotSeasonalKey.Localized());
+        }
     }
 }
 

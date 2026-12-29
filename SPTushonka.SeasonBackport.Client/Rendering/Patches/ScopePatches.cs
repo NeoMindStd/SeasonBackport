@@ -3,6 +3,7 @@ using EFT.CameraControl;
 using HarmonyLib;
 using RenderStackStructure.ScopeMaskRenderingStructure;
 using SPTushonka.Reflection.Patching;
+using UnityEngine;
 
 namespace SPTushonka.SeasonBackport.Rendering.Patches;
 
@@ -47,6 +48,57 @@ public class OpticGlassPatch : ModulePatch
     public static void PatchPostfix(OpticSight __instance)
     {
         RenderProfile.ChangeGlass(__instance.Material);
+    }
+}
+
+public class ScopeGlassPatch : ModulePatch
+{
+    private const int GlassQueue = 3200;
+    private const int GlassQueueBeforeLens = 2999;
+
+    protected override MethodBase GetTargetMethod()
+    {
+        return AccessTools.Method(typeof(ScopePrefabCache), nameof(ScopePrefabCache.Awake));
+    }
+
+    [PatchPostfix]
+    public static void PatchPostfix(ScopePrefabCache __instance)
+    {
+        foreach (var renderer in __instance.GetComponentsInChildren<Renderer>(true))
+        {
+            foreach (var material in renderer.sharedMaterials)
+            {
+                if (material != null && material.renderQueue == GlassQueue)
+                {
+                    material.renderQueue = GlassQueueBeforeLens;
+                }
+            }
+        }
+    }
+}
+
+public class DecorLensPatch : ModulePatch
+{
+    private static readonly int DecorLensOnly = Shader.PropertyToID("_DecorLensOnly");
+
+    protected override MethodBase GetTargetMethod()
+    {
+        return AccessTools.Method(typeof(OpticSight), nameof(OpticSight.ApplyLensSwitch));
+    }
+
+    [PatchPostfix]
+    public static void PatchPostfix(OpticSight __instance)
+    {
+        var lens = __instance.LensRenderer;
+        var values = __instance._lensPropertyBlock;
+        if (lens == null || values == null)
+        {
+            return;
+        }
+
+        var isDecorLensOnly = !__instance._hasCameraFeed && __instance.DecorLensRenderer != null;
+        values.SetFloat(DecorLensOnly, isDecorLensOnly ? 1f : 0f);
+        lens.SetPropertyBlock(values);
     }
 }
 

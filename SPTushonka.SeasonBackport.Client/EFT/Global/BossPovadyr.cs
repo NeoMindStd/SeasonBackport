@@ -101,9 +101,9 @@ internal sealed class BossPovadyr
         }
     }
 
-    public void OnStageActivated()
+    public void OnStageActivated(bool isBossStageBound)
     {
-        if (_member.IsReady)
+        if (_member.IsReady && (isBossStageBound || State == EBossPovadyrState.WaitStage))
         {
             EnterHidden(false);
         }

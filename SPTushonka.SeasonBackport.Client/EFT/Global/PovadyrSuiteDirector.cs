@@ -13,6 +13,7 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
     private const string STAGE_EVENT_TOKEN = "PovadyrState";
 
     private readonly List<PovadyrStage> _stageList = [];
+    private readonly List<PovadyrStage> _activeStages = [];
     private readonly List<SuiteBot> _members = [];
     private readonly HashSet<string> _stageEventNames = [];
     private readonly HashSet<string> _handledStageEvents = [];
@@ -38,11 +39,16 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
 
     public BossPovadyrReleaseSettings ReleaseSettings { get; }
     public BotsGroup Group { get; private set; }
-    public PovadyrStage LastStage { get; private set; }
+    public string BossStageEventId { get; private set; }
 
     public int StageCount
     {
         get { return _stageList.Count; }
+    }
+
+    public IReadOnlyList<PovadyrStage> ActiveStages
+    {
+        get { return _activeStages; }
     }
 
     public IReadOnlyCollection<string> StageEventNames
@@ -109,14 +115,9 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
         return _stageList[index];
     }
 
-    public PovadyrStage FindStage()
-    {
-        return LastStage != null && LastStage.HasEnemies ? LastStage : _stageList.Find(stage => stage.HasEnemies);
-    }
-
     public PovadyrStage FindBossStage()
     {
-        return LastStage != null && LastStage.BossDoFight ? LastStage : null;
+        return BossStageEventId == null ? null : _stageList.Find(stage => stage.EventId == BossStageEventId);
     }
 
     public void Tick()
@@ -199,9 +200,9 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
 
         Group = _bossStrategy.Bot.BotsGroup;
         _bossStrategy.Join();
-        if (LastStage != null)
+        if (_handledStageEvents.Count > 0)
         {
-            _bossStrategy.Boss.OnStageActivated();
+            _bossStrategy.Boss.OnStageActivated(BossStageEventId != null);
         }
 
         return true;
@@ -248,11 +249,22 @@ internal sealed class PovadyrSuiteDirector : IBotDoorInteractFilter
             return;
         }
 
-        LastStage = _stageList.Find(stage => stage.EventId == id);
-        _release.OnStageChanged();
+        var stage = _stageList.Find(known => known.EventId == id);
+        if (stage != null)
+        {
+            _activeStages.Add(stage);
+        }
+
+        var isBossStageBound = BossStageEventId == null && stage != null && stage.BossDoFight;
+        if (isBossStageBound)
+        {
+            BossStageEventId = id;
+        }
+
+        _release.OnStageActivated();
         if (Group != null)
         {
-            _bossStrategy.Boss.OnStageActivated();
+            _bossStrategy.Boss.OnStageActivated(isBossStageBound);
         }
     }
 }

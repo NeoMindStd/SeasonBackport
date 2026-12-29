@@ -21,12 +21,14 @@ internal sealed class ChargeSession
         _inventory = inventory;
         Ammo = ammo;
         Magazines = magazines;
+        MagazineInHands = magazines[0];
     }
 
     public ChargeSession(Player.PlayerInventoryController inventory, Magazine magazine)
     {
         _inventory = inventory;
         Magazines = [magazine];
+        MagazineInHands = magazine;
         IsUnload = true;
     }
 
@@ -42,6 +44,11 @@ internal sealed class ChargeSession
     ///     The magazine after the current one, null when the current one is the last
     /// </summary>
     public Magazine NextMagazine { get; private set; }
+
+    /// <summary>
+    ///     The magazine the player holds, already the next one while the last round of the current one goes in
+    /// </summary>
+    public Magazine MagazineInHands { get; set; }
 
     public bool IsCancelled { get; private set; }
 
@@ -69,12 +76,7 @@ internal sealed class ChargeSession
 
     public bool Uses(Item item)
     {
-        if (item == null)
-        {
-            return false;
-        }
-
-        return item.Pointer == Ammo?.Pointer || (Magazine != null && (item.Pointer == Magazine.Pointer || item.IsChildOf(Magazine)));
+        return item != null && (item.Pointer == Ammo?.Pointer || IsPartOf(item, MagazineInHands));
     }
 
     public bool TakeFirstRound()
@@ -86,8 +88,7 @@ internal sealed class ChargeSession
 
     public bool Locks(Item item)
     {
-        var magazine = Magazine ?? Magazines[0];
-        return item.Pointer == Ammo?.Pointer || item.Pointer == magazine.Pointer || item.IsChildOf(magazine);
+        return Uses(item) || (Magazine != null && IsPartOf(item, Magazine));
     }
 
     public float GetRoundTime(Magazine magazine)
@@ -121,16 +122,18 @@ internal sealed class ChargeSession
         }
     }
 
-    public async Task Run(Func<Magazine, Task> prepareHands)
+    public async Task<bool> Run(Func<Magazine, Task> prepareHands)
     {
         while (MoveNext())
         {
             await prepareHands(Magazine);
             if (IsCancelled || !await ProcessMagazine())
             {
-                return;
+                return false;
             }
         }
+
+        return !IsCancelled;
     }
 
     private bool MoveNext()
@@ -149,13 +152,25 @@ internal sealed class ChargeSession
     {
         for (var i = _index + 1; i < Magazines.Count; i++)
         {
-            if (IsUnload || ChargeableMagazines.CanTake(_inventory, Magazines[i], Ammo))
+            if (IsUnload || CanLoad(Magazines[i]))
             {
                 return i;
             }
         }
 
         return -1;
+    }
+
+    private bool CanLoad(Magazine magazine)
+    {
+        return magazine.Pointer == MagazineInHands.Pointer
+            ? CountRounds(magazine) > 0
+            : ChargeableMagazines.CanTake(_inventory, magazine, Ammo);
+    }
+
+    private int CountRounds(Magazine magazine)
+    {
+        return Math.Min(Ammo.StackObjectsCount, ChargeableMagazines.MissingRounds(magazine));
     }
 
     private Magazine FindNextMagazine(int rounds)
@@ -180,7 +195,7 @@ internal sealed class ChargeSession
                 return Magazine.Count == 0;
             }
 
-            var rounds = Math.Min(Ammo.StackObjectsCount, ChargeableMagazines.MissingRounds(Magazine));
+            var rounds = CountRounds(Magazine);
             _targetCount = Magazine.Count + rounds;
             // A round on its way locks the ammo, and a magazine that could be next looks unusable then
             NextMagazine = FindNextMagazine(rounds);
@@ -208,6 +223,11 @@ internal sealed class ChargeSession
         {
             return _inventory.UnloadMagazine(Magazine, false).AsManaged();
         }
+    }
+
+    private static bool IsPartOf(Item item, Magazine magazine)
+    {
+        return item.Pointer == magazine.Pointer || item.IsChildOf(magazine);
     }
 
     private static bool IsInventoryOpen()

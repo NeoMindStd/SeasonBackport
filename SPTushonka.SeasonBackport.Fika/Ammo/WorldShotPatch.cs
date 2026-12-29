@@ -16,9 +16,9 @@ internal class WorldShotPatch : ModulePatch
     }
 
     [PatchPrefix]
-    public static void Prefix(Shot shotResult)
+    public static bool Prefix(Shot shotResult)
     {
-        ShotDelegatePatch.Prefix(shotResult);
+        return ShotDelegatePatch.Prefix(shotResult);
     }
 
     [PatchFinalizer]

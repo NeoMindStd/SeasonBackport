@@ -24,11 +24,19 @@ internal class LoadByDropPatch : ModulePatch
             return true;
         }
 
-        var player = __instance._itemController?.TryCast<Player.PlayerInventoryController>()?.Player;
         var magazine = __instance.GetTargetItem(targetItemContext)?.TryCast<Magazine>();
-        if (player == null || magazine == null || !MagazineCharger.TryLoad(player, ammo, magazine))
+        if (magazine == null)
         {
             return true;
+        }
+
+        if (!__instance._itemController.HasUninterruptibleAction())
+        {
+            var player = __instance._itemController.TryCast<Player.PlayerInventoryController>()?.Player;
+            if (player == null || !MagazineCharger.TryLoad(player, ammo, [magazine]))
+            {
+                return true;
+            }
         }
 
         __result = Il2CppTask.CompletedTask;

@@ -1221,7 +1221,7 @@
       {"scene": "woods_light", "path": ["SBG_Woods_Light", "OO", "OFF", "Searchlight_01_A_source_off", "Searchlight_01_source_stand_LOD0"], "position": [-543.731, 6.147, 275.423]}
     ],
     "attached": [
-      {"index": 2962, "scene": "woods_design_stuff", "path": ["NewYear_Event", "XMASS_STUFF"], "position": [0.0, 0.0, 0.0]}
+      {"index": 2959, "scene": "woods_design_stuff", "path": ["NewYear_Event", "XMASS_STUFF"], "position": [0.0, 0.0, 0.0]}
     ],
     "removed": [
       {"scene": "woods_Scripts", "path": ["woods_DryPlanes"], "position": [0.0, 0.0, 0.0]},

@@ -35,5 +35,6 @@
     <EmbeddedResource Include="Screens/Values/*.json;Screens/Values/*.png" LogicalName="Screens.Values.%(Filename)%(Extension)" />
     <EmbeddedResource Include="Seasons/*.json;Seasons/*.bin" LogicalName="Seasons.%(Filename)%(Extension)" />
     <EmbeddedResource Include="Transits/transits.json" LogicalName="Transits.transits.json" />
+    <EmbeddedResource Include="Voices/voices.json" LogicalName="Voices.voices.json" />
   </ItemGroup>
 </Project>

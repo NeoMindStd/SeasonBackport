@@ -10,6 +10,9 @@ internal sealed class HubRoot
 {
     private const string TutorialTooltipKey = "UI/BattlePass/TutorialTooltip";
 
+    // Size of the picture in the pass, which the reward window covers
+    private static readonly Vector2 _rewardImageSize = new(896f, 744f);
+
     private readonly GameObject _root;
 
     private HubRoot(SeasonsHubScreen screen)
@@ -33,6 +36,7 @@ internal sealed class HubRoot
         ListButton = links.Find<Button>(panel.name + "|BattlePassPanel._battlePassesListButton");
         panel._tutorial._step8FocusArea = PrefabLinks.Find<UITutorialFocusArea>(panel._tutorial, "_finalFocusArea");
         panel._tutorialButton.gameObject.AddComponent<HoverTooltipAreaBattlepass>().SetMessageText(TutorialTooltipKey);
+        panel._rewardReceivedPanel._image.rectTransform.sizeDelta = _rewardImageSize;
 
         HubSounds.ApplyToHub(root);
     }

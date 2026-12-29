@@ -1,3 +1,4 @@
+using System;
 using DG.Tweening;
 using EFT.SeasonBP;
 using EFT.UI.Seasons;
@@ -71,6 +72,7 @@ internal static class ClaimedSign
         image.localScale = Vector3.one * WindowStartScale;
         _windowTween = DOTween
             .Sequence()
+            .AppendCallback(new Action(PassSounds.PlayRewardStamp))
             .Append(sign.DOFade(1f, WindowFadeDuration).SetEase(Ease.OutQuad))
             .Join(image.DOScale(1f, WindowScaleDuration).SetEase(Ease.OutQuad))
             .PrependInterval(WindowDelay);

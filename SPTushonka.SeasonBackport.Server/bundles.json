@@ -3698,6 +3698,39 @@
       ]
     },
     {
+      "key": "assets/content/items/mods/scopes/scope_30mm_eotech_vudu_1_6x24.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/opticsight/opticsightsmasks.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/mods/scopes/scope_base_trijicon_acog_ta01nsn_4x32.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/mods/scopes/scope_base_trijicon_acog_ta01nsn_4x32_mark",
+        "assets/content/items/mods/scopes/scope_base_trijicon_acog_ta01nsn_4x32_mesh",
+        "assets/content/items/mods/scopes/scope_base_trijicon_acog_ta01nsn_4x32_textures",
+        "assets/systems/effects/opticsight/opticsightsmasks.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/mods/scopes/scope_base_trijicon_acog_ta01nsn_4x32_tan.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/mods/scopes/scope_base_trijicon_acog_ta01nsn_4x32_mark",
+        "assets/content/items/mods/scopes/scope_base_trijicon_acog_ta01nsn_4x32_mesh",
+        "assets/content/items/mods/scopes/scope_base_trijicon_acog_ta01nsn_4x32_textures",
+        "assets/systems/effects/opticsight/opticsightsmasks.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
       "key": "assets/content/items/mods/sights rear/sight_rear_mp9_bt_mp9_std.bundle",
       "dependencyKeys": [
         "assets/commonassets/physics/physicsmaterials.bundle",

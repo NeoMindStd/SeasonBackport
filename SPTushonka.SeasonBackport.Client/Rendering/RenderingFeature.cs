@@ -31,6 +31,8 @@ internal static class RenderingFeature
         new ScopeLensPatch().Enable();
         new ScopeLensEndPatch().Enable();
         new OpticGlassPatch().Enable();
+        new ScopeGlassPatch().Enable();
+        new DecorLensPatch().Enable();
         new LaserPatch().Enable();
         new CollimatorEnabledPatch().Enable();
         new CollimatorDisabledPatch().Enable();

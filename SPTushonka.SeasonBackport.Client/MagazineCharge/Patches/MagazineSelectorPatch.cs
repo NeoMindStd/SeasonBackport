@@ -81,7 +81,7 @@ internal class MagazineSelectorPatch : ModulePatch
             var chosen = selected?.TryCast<Magazine>();
             if (chosen != null)
             {
-                MagazineCharger.TryLoad(player, ammo, chosen);
+                MagazineCharger.TryLoad(player, ammo, [chosen]);
             }
         }
         catch (Exception ex)

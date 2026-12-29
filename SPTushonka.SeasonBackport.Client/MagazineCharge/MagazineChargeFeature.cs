@@ -33,6 +33,7 @@ public static class MagazineChargeFeature
             new EmptyHandsPosePatch(),
             new LoadByDropPatch(),
             new UnloadInHandsPatch(),
+            new MagazineBusyPatch(),
             new RoundTimePatch(),
             new QuickDrawPatch(),
             new UtilityLayerPatch(),

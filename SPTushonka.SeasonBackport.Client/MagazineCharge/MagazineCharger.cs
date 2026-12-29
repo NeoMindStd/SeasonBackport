@@ -31,9 +31,14 @@ public static class MagazineCharger
         return IsActive() && !_session.IsUnload && _session.Ammo.Pointer == ammo.Pointer;
     }
 
+    public static bool IsLoading(Magazine magazine)
+    {
+        return IsActive() && !_session.IsUnload && _session.MagazineInHands.Pointer == magazine.Pointer;
+    }
+
     public static bool IsUnloading(Magazine magazine)
     {
-        return IsActive() && _session.IsUnload && _session.Magazines[0].Pointer == magazine.Pointer;
+        return IsActive() && _session.IsUnload && _session.MagazineInHands.Pointer == magazine.Pointer;
     }
 
     /// <summary>
@@ -45,19 +50,7 @@ public static class MagazineCharger
     /// <returns>True when the loading started or was already running</returns>
     public static bool TryLoad(Player player, Ammo ammo, List<Magazine> magazines)
     {
-        return IsLoading(ammo) || Begin(player, CreateLoadSession(player, ammo, magazines));
-    }
-
-    /// <summary>
-    ///     Loads the ammo into the magazine
-    /// </summary>
-    /// <param name="player">Player who loads</param>
-    /// <param name="ammo">Stack to take the rounds from</param>
-    /// <param name="magazine">Magazine to fill</param>
-    /// <returns>True when the loading started or was already running</returns>
-    public static bool TryLoad(Player player, Ammo ammo, Magazine magazine)
-    {
-        return IsLoading(ammo) || Begin(player, CreateLoadSession(player, ammo, [magazine]));
+        return (magazines.Count > 0 && IsLoading(magazines[0])) || Begin(player, CreateLoadSession(player, ammo, magazines));
     }
 
     /// <summary>

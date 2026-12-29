@@ -71,6 +71,7 @@ public static class ScreensFeature
         new RewardTileStatusPatch().Enable();
         new PageSoundPatch().Enable();
         new RewardsBackgroundPatch().Enable();
+        new RewardsCaptionPatch().Enable();
         new ModifiersScrollPatch().Enable();
         new MenuShowPatch().Enable();
         new WidgetBlocksPatch().Enable();
