@@ -38,6 +38,11 @@ internal sealed class ChargeSession
 
     public Magazine Magazine { get; private set; }
 
+    /// <summary>
+    ///     The magazine after the current one, null when the current one is the last
+    /// </summary>
+    public Magazine NextMagazine { get; private set; }
+
     public bool IsCancelled { get; private set; }
 
     public bool IsProcessRunning { get; private set; }
@@ -83,12 +88,6 @@ internal sealed class ChargeSession
     {
         var magazine = Magazine ?? Magazines[0];
         return item.Pointer == Ammo?.Pointer || item.Pointer == magazine.Pointer || item.IsChildOf(magazine);
-    }
-
-    public Magazine PeekNext()
-    {
-        var index = Ammo != null && Ammo.StackObjectsCount > 1 ? FindNext() : -1;
-        return index < 0 ? null : Magazines[index];
     }
 
     public float GetRoundTime(Magazine magazine)
@@ -159,6 +158,12 @@ internal sealed class ChargeSession
         return -1;
     }
 
+    private Magazine FindNextMagazine(int rounds)
+    {
+        var index = Ammo.StackObjectsCount > rounds ? FindNext() : -1;
+        return index < 0 ? null : Magazines[index];
+    }
+
     private async Task<bool> ProcessMagazine()
     {
         _inventory.StopProcesses();
@@ -177,6 +182,8 @@ internal sealed class ChargeSession
 
             var rounds = Math.Min(Ammo.StackObjectsCount, ChargeableMagazines.MissingRounds(Magazine));
             _targetCount = Magazine.Count + rounds;
+            // A round on its way locks the ammo, and a magazine that could be next looks unusable then
+            NextMagazine = FindNextMagazine(rounds);
             await StartLoad(rounds);
             return Magazine.Count == _targetCount;
         }

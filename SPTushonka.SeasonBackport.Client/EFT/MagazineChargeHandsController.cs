@@ -260,14 +260,13 @@ internal sealed class MagazineChargeHandsController(IntPtr pointer) : MagazineHa
 
     private void PrepareNextMagazine()
     {
-        var next = _session.PeekNext();
-        if (next == null)
+        if (_session.NextMagazine == null)
         {
             StopLoop();
         }
         else
         {
-            SwitchMagazine(next);
+            SwitchMagazine(_session.NextMagazine);
         }
     }
 
