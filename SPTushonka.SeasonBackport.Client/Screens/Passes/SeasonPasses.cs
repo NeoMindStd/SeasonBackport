@@ -21,6 +21,10 @@ internal static class SeasonPasses
         _controller = profile.BattlePass;
         Storage = new BattlePassStorage(new PassSession(profile, session.ProfileOfPet));
         Storage.Init();
+        if (Storage.SelectedId != null)
+        {
+            PassSession.SendSelected(Storage.SelectedId);
+        }
     }
 
     // The profile holds only the selected pass once it is loaded

@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using Comfort.Common;
 using EFT;
 using EFT.SeasonBP;
+using SPTushonka.Common.Http;
 using SPTushonka.SeasonBackport.Json;
 using DocumentLimits = Il2CppSystem.Collections.Generic.Dictionary<EFT.MongoID, EFT.Profile.BattlePassDocumentLimitData>;
 using PageCollection = Il2CppSystem.Collections.Generic.IReadOnlyCollection<EFT.SeasonBP.BattlePassPageData>;
@@ -10,7 +11,7 @@ using RewardCollection = Il2CppSystem.Collections.Generic.IReadOnlyCollection<EF
 
 namespace SPTushonka.SeasonBackport.Screens.Passes;
 
-// The server has no routes for these requests
+// The server only has a route for the selected pass
 internal sealed class PassSession
 {
     private const string SelectedKey = "SeasonBackport/SelectedBattlePass";
@@ -95,9 +96,15 @@ internal sealed class PassSession
         if (response != null)
         {
             PrefsUtils.SetStringForProfile(SelectedKey, id);
+            SendSelected(id);
         }
 
         return response;
+    }
+
+    public static void SendSelected(string id)
+    {
+        _ = RequestHandler.PostJsonAsync($"/client/battle-pass/{id}/activate", "{}");
     }
 
     private void UpdateProgress()
