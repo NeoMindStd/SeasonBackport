@@ -22,12 +22,6 @@ internal class ClickToCancelPatch : ModulePatch
             return true;
         }
 
-        if ((doubleClick && !InventoryModifiers.Shift) || !MagazineCharger.IsUsing(__instance.Item))
-        {
-            return true;
-        }
-
-        MagazineCharger.Cancel();
-        return false;
+        return (doubleClick && !InventoryModifiers.Shift) || !MagazineCharger.TryCancelMagazineCharge(__instance.Item);
     }
 }

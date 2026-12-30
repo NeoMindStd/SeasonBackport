@@ -15,7 +15,7 @@ internal class LoadSoundPatch : ModulePatch
     [PatchPrefix]
     public static bool Prefix()
     {
-        return !MagazineCharger.HasOwnSounds;
+        return !MagazineProcess.IsRunning;
     }
 }
 
@@ -29,6 +29,6 @@ internal class UnloadSoundPatch : ModulePatch
     [PatchPrefix]
     public static bool Prefix()
     {
-        return !MagazineCharger.HasOwnSounds;
+        return !MagazineProcess.IsRunning;
     }
 }

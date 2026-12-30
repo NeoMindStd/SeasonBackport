@@ -16,20 +16,13 @@ internal class AmmoQuickSlotPatch : ModulePatch
     [PatchPrefix]
     public static bool Prefix(Player __instance, EBoundItem quickSlot)
     {
-        var inventory = __instance.InventoryController;
-        var ammo = inventory.Inventory.FastAccess.GetBoundItem(quickSlot)?.TryCast<Ammo>();
+        var ammo = __instance.InventoryController.Inventory.FastAccess.GetBoundItem(quickSlot)?.TryCast<Ammo>();
         if (ammo == null)
         {
             return true;
         }
 
-        if (!MagazineCharger.IsLoading(ammo))
-        {
-            var magazines = ChargeableMagazines.Find(inventory, ammo);
-            ChargeableMagazines.SortByMissingRounds(inventory, magazines);
-            MagazineCharger.TryLoad(__instance, ammo, magazines);
-        }
-
+        MagazineCharger.RequestMagazineChargeFromHotkey(__instance, ammo);
         return false;
     }
 }

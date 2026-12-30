@@ -1,151 +1,183 @@
 using System;
+using System.Collections.Generic;
+using System.Threading;
 using System.Threading.Tasks;
 using Comfort.Common;
 using EFT.InventoryLogic;
+using Il2CppInterop.Runtime;
 using Il2CppInterop.Runtime.Attributes;
 using SPTushonka.SeasonBackport.MagazineCharge;
-using UnityEngine;
+using OperationFactories = Il2CppSystem.Collections.Generic.Dictionary<
+    Il2CppSystem.Type,
+    EFT.Player.ItemHandsController.OperationFactoryDelegate
+>;
 
 namespace EFT;
 
-internal sealed class MagazineChargeHandsController(IntPtr pointer) : MagazineHandsController(pointer), IMagazineChargeHandsController
+internal sealed partial class MagazineChargeHandsController(IntPtr pointer)
+    : MagazineHandsController(pointer),
+        IMagazineChargeHandsController
 {
-    private const float MaxPhaseTime = 3f;
-
-    private ChargeSession _session;
     private MagazineChargeState _state;
     private MagazineChargeState _publishedState;
     private Magazine _magazine;
+    private Ammo _ammo;
+    private List<Magazine> _queue;
+    private IDisposable _itemsLock;
+    private IDisposable _previousLock;
+    private CancellationTokenSource _cancellation;
     private Callback<IQuickUseItem> _onUsedCallback;
-    private Il2CppSystem.Action _onSpawned;
-    private Il2CppSystem.Action _onHidden;
     private TaskCompletionSource<bool> _readySource;
-    private EPhase _phase;
-    private float _phaseTime;
+    private Il2CppSystem.Action<bool> _onSprintStateChanged;
+    private MovementContext.OnStateChangeDelegate _onMovementStateChanged;
+    private bool _readyLatched;
+    private bool _swapPending;
+    private bool _sessionStarted;
+    private bool _finished;
+    private bool _restoreInvoked;
+    private bool _weaponAppeared;
+    private bool _weaponHidden;
+    private bool _spawnCompleted;
+    private bool _disposed;
 
-    private enum EPhase
+    [HideFromIl2Cpp]
+    public MagazineChargeState State => _state;
+
+    [HideFromIl2Cpp]
+    public Ammo QuickSlotSelectionItem => _ammo;
+
+    internal string ChargeAmmoTemplateId { get; private set; }
+
+    [HideFromIl2Cpp]
+    private new MagazineChargeOperation CurrentOperation => CurrentHandsOperation?.TryCast<MagazineChargeOperation>();
+
+    private bool Cancelled => _cancellation.IsCancellationRequested;
+
+    private Player.PlayerInventoryController PlayerInventory
     {
-        Created,
-        Spawning,
-        Charging,
-        Removing,
-        Hidden,
+        get { return _player.InventoryController.Cast<Player.PlayerInventoryController>(); }
     }
 
     [HideFromIl2Cpp]
-    public static void Take(Player player, ChargeSession session)
+    public static MagazineChargeHandsController CreateController(
+        Player player,
+        Magazine magazine,
+        Ammo ammo,
+        List<Magazine> queue,
+        bool isUnload,
+        float roundTime,
+        IDisposable itemsLock
+    )
     {
-        player.HandsController?.TryCast<Player.MedsController>()?.SetOnUsedCallback(new Action<Result<IQuickUseItem>>(_ => { }));
-        player.HandsChangingEventField?.Invoke();
+        var controller = Create<MagazineChargeHandsController>(player);
+        controller._magazine = magazine;
+        controller._ammo = ammo;
+        controller._queue = queue;
+        controller._itemsLock = itemsLock;
+        controller._cancellation = new CancellationTokenSource();
+        controller._state = new MagazineChargeState(magazine.Id, isUnload, true, false, roundTime);
+        controller._publishedState = controller._state;
+        controller.ChargeAmmoTemplateId = ammo?.TemplateId.ToString();
+        controller.Hands.ShowPatron(ammo ?? magazine.Cartridges.Last);
+        player.HandsChangedEventField?.Invoke(controller.Cast<IHandsController>());
+        return controller;
+    }
 
-        void OnCompleted(Result<IQuickUseItem> result)
-        {
-            if (result.Failed)
-            {
-                MagazineCharger.Finish(session);
-            }
-        }
-
-        var process = new Player.Process<Player.QuickUseItemController, IQuickUseItem>(
-            player,
-            new Func<Player.QuickUseItemController>(() => CreateController(player, session)),
-            null,
-            true
+    public override OperationFactories GetOperationFactoryDelegates()
+    {
+        OperationFactories factories = new();
+        factories.Add(Il2CppType.Of<SpawnOperation>(), new Func<Player.ObjectInHandsOperation>(() => new SpawnOperation(this)));
+        factories.Add(Il2CppType.Of<ChargeOperation>(), new Func<Player.ObjectInHandsOperation>(() => new ChargeOperation(this)));
+        factories.Add(
+            Il2CppType.Of<RemoveMagazineOperation>(),
+            new Func<Player.ObjectInHandsOperation>(() => new RemoveMagazineOperation(this))
         );
-        process.Proceed(null, new Action<Result<IQuickUseItem>>(OnCompleted), true);
+        return factories;
     }
 
     public override void Spawn(float animationSpeed, Il2CppSystem.Action callback)
     {
-        _onSpawned = callback;
-        EnterPhase(EPhase.Spawning);
-        Hands.Reset();
-        _state = _state with { Active = true };
-        Publish();
-        Hands.Show(animationSpeed);
+        FirearmsAnimator.SetAnimationSpeed(animationSpeed);
+        InitiateOperation<SpawnOperation>().Start(callback);
     }
 
     public override void Drop(float animationSpeed, Il2CppSystem.Action callback, bool fastDrop, Item nextControllerItem = null)
     {
-        Destroyed = true;
-        Cancel();
-
-        if (_phase == EPhase.Hidden)
+        if (!Destroyed)
         {
-            callback?.Invoke();
-            return;
+            Destroyed = true;
+            Cancel();
         }
 
-        _onHidden += callback;
-        FirearmsAnimator.SetAnimationSpeed(animationSpeed);
-        if (_phase == EPhase.Spawning)
-        {
-            FinishSpawn();
-            FinishRemove();
-        }
-        else if (_phase == EPhase.Charging)
-        {
-            BeginRemove();
-        }
+        CurrentOperation.HideWeapon(callback);
     }
 
     public override void Destroy()
     {
-        EnterPhase(EPhase.Hidden);
+        _disposed = true;
+        UnsubscribeMovement();
         Cancel();
-        if (_session != null)
-        {
-            BreakLoop();
-            MagazineCharger.Finish(_session);
-        }
-
+        ReleaseLocks();
+        SendBreak();
+        ResetAnimator();
         base.Destroy();
 
-        _session = null;
+        // These keep their il2cpp objects alive, and through them the whole raid
+        _magazine = null;
+        _ammo = null;
+        _queue = null;
         _onUsedCallback = null;
-        _onSpawned = null;
-        _onHidden = null;
     }
 
     public override void ManualUpdate(float deltaTime)
     {
-        _phaseTime += deltaTime;
-        FollowRoundTime();
-        switch (_phase)
-        {
-            case EPhase.Spawning when _phaseTime > MaxPhaseTime:
-                FinishSpawn();
-                break;
-            case EPhase.Removing when _phaseTime > MaxPhaseTime:
-                FinishRemove();
-                break;
-            case EPhase.Charging when _state.Active && _session.IsOnLastRound && _magazine.Pointer == _session.Magazine.Pointer:
-                PrepareNextMagazine();
-                break;
-        }
+        CurrentOperation?.Update(deltaTime);
     }
 
     public override void FastForwardCurrentState()
     {
-        if (_phase == EPhase.Spawning)
+        CurrentOperation.FastForward();
+    }
+
+    public override void FastForwardCurrentOutdatedState()
+    {
+        if (CurrentOperation.IsOutdate())
         {
-            FinishSpawn();
-        }
-        else if (_phase == EPhase.Removing)
-        {
-            FinishRemove();
+            CurrentOperation.FastForward();
         }
     }
 
     public override void OnPlayerDead()
     {
+        _finished = true;
+        _restoreInvoked = true;
         _onUsedCallback = null;
         Cancel();
     }
 
+    public override void SetInventoryOpened(bool opened)
+    {
+        CurrentOperation.SetInventoryOpened(opened);
+        _player.CurrentManagedState?.OnInventory(opened);
+    }
+
+    public override bool IsInventoryOpen()
+    {
+        return FirearmsAnimator.IsInInventory;
+    }
+
     public override void SetOnUsedCallback(Callback<IQuickUseItem> callback)
     {
+        if (_restoreInvoked)
+        {
+            return;
+        }
+
         _onUsedCallback = callback;
+        if (_finished)
+        {
+            InvokeUsedCallback();
+        }
     }
 
     public override Callback<IQuickUseItem> GetOnUsedCallback()
@@ -155,32 +187,28 @@ internal sealed class MagazineChargeHandsController(IntPtr pointer) : MagazineHa
 
     public override void IEventsConsumerOnWeapIn()
     {
-        if (_phase == EPhase.Spawning)
-        {
-            FinishSpawn();
-        }
-        else
-        {
-            _readySource?.TrySetResult(true);
-        }
+        _weaponAppeared = true;
+        CurrentOperation.WeaponAppeared();
     }
 
     public override void IEventsConsumerOnWeapOut()
     {
-        if (_phase == EPhase.Removing)
-        {
-            FinishRemove();
-        }
+        CurrentOperation.HideWeaponComplete();
+    }
+
+    public override void IEventsConsumerOnThirdAction(int IntParam)
+    {
+        TranslateAnimatorParameter(IntParam);
     }
 
     public override void IEventsConsumerOnMagShow()
     {
-        Hands?.ShowMagazine();
+        Hands.ShowMagazine();
     }
 
     public override void IEventsConsumerOnMagHide()
     {
-        Hands?.HideMagazine();
+        Hands.HideMagazine();
     }
 
     [HideFromIl2Cpp]
@@ -192,51 +220,221 @@ internal sealed class MagazineChargeHandsController(IntPtr pointer) : MagazineHa
     [HideFromIl2Cpp]
     public void CheckAmmo()
     {
-        if (_phase != EPhase.Charging)
+        if (_magazine == null || _finished || _player.PointOfView != EPointOfView.FirstPerson)
         {
             return;
         }
 
-        var cartridge = _magazine.Cartridges.Last;
         _player.OnShowAmmoDetailsField?.Invoke(
             _magazine.Count,
             _magazine.MaxCount,
             Math.Max(_player.Profile.MagDrillsMastering, _magazine.CheckOverride),
-            cartridge?.Name.Localized(),
+            _magazine.Cartridges.Last?.Name.Localized(),
             false
         );
         _player.InventoryController.StrictCheckMagazine(_magazine, true);
     }
 
-    private static MagazineChargeHandsController CreateController(Player player, ChargeSession session)
+    [HideFromIl2Cpp]
+    public bool IsSameCharge(Magazine magazine, bool isUnload)
     {
-        var magazine = session.Magazines[0];
-        var controller = Create<MagazineChargeHandsController>(player);
-        controller._session = session;
-        controller._magazine = magazine;
-        controller._state = new MagazineChargeState(magazine.Id, session.IsUnload, false, false, session.GetRoundTime(magazine));
-        controller.Hands.ShowPatron(session.IsUnload ? magazine.Cartridges.Last : session.Ammo);
-        return controller;
+        return IsCharging() && _state.IsUnload == isUnload && _magazine.Pointer == magazine.Pointer;
+    }
+
+    [HideFromIl2Cpp]
+    public bool IsLoadingWith(Ammo ammo)
+    {
+        return IsCharging() && !_state.IsUnload && _ammo.Pointer == ammo.Pointer;
+    }
+
+    [HideFromIl2Cpp]
+    public bool Involves(Item item)
+    {
+        return item != null
+            && _magazine != null
+            && (item.Pointer == _ammo?.Pointer || item.Pointer == _magazine.Pointer || item.IsChildOf(_magazine));
+    }
+
+    public bool IsCharging()
+    {
+        return !_finished && !Cancelled;
+    }
+
+    public void Cancel()
+    {
+        if (_cancellation == null || Cancelled)
+        {
+            return;
+        }
+
+        _cancellation.Cancel();
+        ReleaseReady();
+        if (!_sessionStarted)
+        {
+            HandleExceptions(FinishSession(true));
+        }
+    }
+
+    private void SignalReady()
+    {
+        if (_readySource == null)
+        {
+            _readyLatched = true;
+            return;
+        }
+
+        var readySource = _readySource;
+        _readySource = null;
+        readySource.TrySetResult(true);
+    }
+
+    private void ReleaseReady()
+    {
+        var readySource = _readySource;
+        _readySource = null;
+        _readyLatched = false;
+        readySource?.TrySetResult(false);
+    }
+
+    private void BeginSession()
+    {
+        if (_queue != null && !_sessionStarted && IsCharging())
+        {
+            _sessionStarted = true;
+            HandleExceptions(RunSession());
+        }
+    }
+
+    [HideFromIl2Cpp]
+    private async Task RunSession()
+    {
+        var interrupted = true;
+        SubscribeMovement();
+        try
+        {
+            if (Cancelled)
+            {
+                return;
+            }
+
+            interrupted = _state.IsUnload ? !await RunUnload() : !await RunLoad();
+        }
+        finally
+        {
+            UnsubscribeMovement();
+            await FinishSession(interrupted || Cancelled);
+        }
+    }
+
+    [HideFromIl2Cpp]
+    private async Task<bool> RunLoad()
+    {
+        var inventory = PlayerInventory;
+        MagazineProcessOwner owner = new() { Token = _cancellation.Token, RoundTimeChanged = SetRoundTime };
+        for (var i = 0; i < _queue.Count; i++)
+        {
+            var magazine = _queue[i];
+            var count = Math.Min(_ammo.StackObjectsCount, magazine.MaxCount - magazine.Count);
+            if (count <= 0)
+            {
+                continue;
+            }
+
+            if (magazine != _magazine)
+            {
+                if (!inventory.CanChargeMagazine(magazine, _ammo))
+                {
+                    continue;
+                }
+
+                SwitchMagazine(magazine);
+            }
+
+            if (_swapPending && !await WaitReady())
+            {
+                return false;
+            }
+
+            SetRoundTime(inventory.GetMagazineRoundTime(magazine, false));
+            var next = FindNextMagazine(i, magazine, count);
+            owner.RoundStarted = isLast =>
+            {
+                if (!isLast)
+                {
+                    return;
+                }
+
+                if (next == null)
+                {
+                    StopLoop();
+                }
+                else
+                {
+                    SwitchMagazine(next);
+                }
+            };
+
+            var isLoaded = await inventory.RunLoadMagazine(_ammo, magazine, count, false, owner);
+            _previousLock?.Dispose();
+            _previousLock = null;
+            if (!isLoaded || Cancelled)
+            {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
+    [HideFromIl2Cpp]
+    private async Task<bool> RunUnload()
+    {
+        MagazineProcessOwner owner = new()
+        {
+            Token = _cancellation.Token,
+            RoundTimeChanged = SetRoundTime,
+            RoundStarted = isLast =>
+            {
+                if (isLast)
+                {
+                    StopLoop();
+                }
+            },
+        };
+        return await PlayerInventory.RunUnloadMagazine(_magazine, owner) && !Cancelled;
+    }
+
+    [HideFromIl2Cpp]
+    private Magazine FindNextMagazine(int index, Magazine magazine, int count)
+    {
+        if (_ammo.StackObjectsCount <= count || magazine.Count + count < magazine.MaxCount)
+        {
+            return null;
+        }
+
+        var inventory = PlayerInventory;
+        for (var i = index + 1; i < _queue.Count; i++)
+        {
+            if (inventory.CanChargeMagazine(_queue[i], _ammo))
+            {
+                return _queue[i];
+            }
+        }
+
+        return null;
     }
 
     [HideFromIl2Cpp]
     private void SwitchMagazine(Magazine magazine)
     {
         _magazine = magazine;
-        _session.MagazineInHands = magazine;
         _state = _state with { MagazineId = magazine.Id };
-        _readySource = new TaskCompletionSource<bool>();
+        _readyLatched = false;
+        _swapPending = true;
+        _previousLock?.Dispose();
+        _previousLock = _itemsLock;
+        _itemsLock = PlayerInventory.LockItems(magazine, _ammo);
         Publish();
-    }
-
-    [HideFromIl2Cpp]
-    private void SetRoundTime(float roundTime)
-    {
-        if (!Mathf.Approximately(roundTime, _state.RoundTime))
-        {
-            _state = _state with { RoundTime = roundTime };
-            Publish();
-        }
     }
 
     private void StopLoop()
@@ -245,146 +443,201 @@ internal sealed class MagazineChargeHandsController(IntPtr pointer) : MagazineHa
         Publish();
     }
 
-    private void BreakLoop()
+    private void SetRoundTime(float roundTime)
     {
-        _state = _state with { Active = false, Break = true };
+        _state = _state with { RoundTime = roundTime };
         Publish();
     }
 
-    private void FollowRoundTime()
+    [HideFromIl2Cpp]
+    private async Task<bool> WaitReady()
     {
-        if (_phase == EPhase.Charging && _state.Active && _session.Magazine?.Pointer == _magazine.Pointer)
+        _swapPending = false;
+        if (_readyLatched)
         {
-            SetRoundTime(_session.GetCurrentRoundTime(_state.RoundTime));
+            _readyLatched = false;
+            return true;
+        }
+
+        if (Cancelled)
+        {
+            return false;
+        }
+
+        _readySource = new TaskCompletionSource<bool>();
+        return await _readySource.Task && !Cancelled;
+    }
+
+    private void Publish()
+    {
+        if (_disposed)
+        {
+            return;
+        }
+
+        ApplyAnimation();
+        if (_queue != null && !Destroyed && _state != _publishedState)
+        {
+            _publishedState = _state;
+            MagazineCharger.SendMagazineChargeState(_player, _state, ChargeAmmoTemplateId);
         }
     }
 
-    private void PrepareNextMagazine()
+    private void SendBreak()
     {
-        if (_session.NextMagazine == null)
+        if (_publishedState.Active)
         {
-            StopLoop();
-        }
-        else
-        {
-            SwitchMagazine(_session.NextMagazine);
+            _publishedState = _state with { Active = false, Break = true };
+            MagazineCharger.SendMagazineChargeState(_player, _publishedState, ChargeAmmoTemplateId);
         }
     }
 
     [HideFromIl2Cpp]
-    private async Task WaitReady(Magazine magazine)
+    private async Task FinishSession(bool interrupted)
     {
-        if (_magazine.Pointer != magazine.Pointer)
+        if (_finished)
         {
-            SwitchMagazine(magazine);
+            return;
         }
 
-        if (_readySource != null)
+        _finished = true;
+        if (_disposed)
         {
-            await Task.WhenAny(_readySource.Task, Task.Delay(TimeSpan.FromSeconds(MaxPhaseTime)));
-            _readySource = null;
+            return;
         }
 
-        if (_phase == EPhase.Charging)
+        ReleaseLocks();
+        if (interrupted)
         {
-            SetRoundTime(_session.GetRoundTime(magazine));
+            _state = _state with { Active = false, Break = true };
+            Publish();
+            await Task.Yield();
+        }
+
+        TryRestoreAfterFinish();
+    }
+
+    private void TryRestoreAfterFinish()
+    {
+        if (_finished && !_disposed && !Destroyed)
+        {
+            InvokeUsedCallback();
         }
     }
 
-    [HideFromIl2Cpp]
-    private async Task RunSession()
+    private void ReleaseLocks()
     {
-        var session = _session;
-        var isDone = false;
+        _itemsLock?.Dispose();
+        _itemsLock = null;
+        _previousLock?.Dispose();
+        _previousLock = null;
+    }
+
+    private void InvokeUsedCallback()
+    {
+        if (_restoreInvoked || !_spawnCompleted)
+        {
+            return;
+        }
+
+        var callback = _onUsedCallback;
+        _onUsedCallback = null;
+        if (callback != null)
+        {
+            _restoreInvoked = true;
+            callback.Invoke(this);
+        }
+    }
+
+    private void SubscribeMovement()
+    {
+        _onSprintStateChanged = new Action<bool>(SprintStateChanged);
+        _onMovementStateChanged = new Action<EPlayerState, EPlayerState>(MovementStateChanged);
+        _player.Physical.add_OnSprintStateChangedEvent(_onSprintStateChanged);
+        _player.MovementContext.add_OnStateChanged(_onMovementStateChanged);
+        if (_player.Physical.Sprinting || IsBreakState(_player.MovementContext.CurrentState))
+        {
+            Cancel();
+        }
+    }
+
+    private void UnsubscribeMovement()
+    {
+        if (_onSprintStateChanged == null)
+        {
+            return;
+        }
+
+        _player.Physical.remove_OnSprintStateChangedEvent(_onSprintStateChanged);
+        _player.MovementContext.remove_OnStateChanged(_onMovementStateChanged);
+        _onSprintStateChanged = null;
+        _onMovementStateChanged = null;
+    }
+
+    private void SprintStateChanged(bool isSprinting)
+    {
+        if (isSprinting)
+        {
+            Cancel();
+        }
+    }
+
+    private void MovementStateChanged(EPlayerState previousState, EPlayerState nextState)
+    {
+        if (IsBreakState(_player.MovementContext.CurrentState))
+        {
+            Cancel();
+        }
+    }
+
+    private static bool IsBreakState(BaseMovementState state)
+    {
+        if (state == null)
+        {
+            return false;
+        }
+
+        var vaulting = state.TryCast<VaultingMovementState>();
+        return vaulting != null
+            ? VaultingHands.AreNeeded(vaulting)
+            : state.Name is EPlayerState.ProneMove or EPlayerState.Prone2Stand or EPlayerState.Transit2Prone;
+    }
+
+    private void ResetAnimator()
+    {
+        if (Hands == null)
+        {
+            return;
+        }
+
+        Hands.Reset();
+        FirearmsAnimator.SetInventory(false);
+        FirearmsAnimator.SetAnimationSpeed(1f);
+    }
+
+    private void ApplyAnimation()
+    {
+        Hands.Apply(_state, _magazine);
+    }
+
+    private void StartHideAnimation()
+    {
+        _state = _state with { Active = false, Break = true };
+        ApplyAnimation();
+        SendBreak();
+        FirearmsAnimator.SetActiveParam(false, true);
+    }
+
+    [HideFromIl2Cpp]
+    private static async void HandleExceptions(Task task)
+    {
         try
         {
-            using ChargeInterruption interruption = new(_player, Cancel);
-            isDone = await session.Run(WaitReady);
+            await task;
         }
         catch (Exception ex)
         {
             MagazineChargeFeature.Log.LogError(ex);
         }
-
-        if (_phase != EPhase.Charging)
-        {
-            return;
-        }
-
-        if (!isDone || _state.Active)
-        {
-            BreakLoop();
-            await Task.Yield();
-        }
-
-        MagazineCharger.Finish(session);
-        if (_phase == EPhase.Charging && !Destroyed)
-        {
-            var onUsed = _onUsedCallback;
-            _onUsedCallback = null;
-            onUsed?.Invoke(this);
-        }
-    }
-
-    private void Cancel()
-    {
-        _session?.Cancel();
-        _readySource?.TrySetResult(true);
-    }
-
-    private void FinishSpawn()
-    {
-        SetupProp();
-        EnterPhase(EPhase.Charging);
-        Hands.OnShown();
-
-        var onSpawned = _onSpawned;
-        _onSpawned = null;
-        onSpawned?.Invoke();
-
-        if (_phase == EPhase.Charging && !Destroyed)
-        {
-            if (IsInventoryOpen())
-            {
-                FirearmsAnimator.SetInventory(true);
-            }
-
-            _ = RunSession();
-        }
-    }
-
-    private void BeginRemove()
-    {
-        EnterPhase(EPhase.Removing);
-        BreakLoop();
-        Hands.Hide();
-    }
-
-    private void FinishRemove()
-    {
-        EnterPhase(EPhase.Hidden);
-        Hands.Reset();
-        Hands.Clear();
-
-        var onHidden = _onHidden;
-        _onHidden = null;
-        onHidden?.Invoke();
-    }
-
-    private void Publish()
-    {
-        Hands.Apply(_state, _magazine);
-        if (_state != _publishedState)
-        {
-            _publishedState = _state;
-            MagazineCharger.OnHandsChanged(_player, _state, _session.Ammo?.TemplateId.ToString());
-        }
-    }
-
-    [HideFromIl2Cpp]
-    private void EnterPhase(EPhase phase)
-    {
-        _phase = phase;
-        _phaseTime = 0f;
     }
 }

@@ -13,12 +13,12 @@ internal class MagazineHandsInputPatch : ModulePatch
     }
 
     [PatchPostfix]
-    public static void Postfix(PlayerOwner __instance)
+    public static void Postfix(PlayerOwner __instance, IHandsController controller)
     {
-        var controller = __instance.Player.HandsController?.TryCast<MagazineChargeHandsController>();
-        if (controller != null)
+        var magazineController = controller?.TryCast<MagazineChargeHandsController>();
+        if (magazineController != null)
         {
-            __instance.HandsInputTranslator = new MagazineChargeInputTranslator(controller);
+            __instance.HandsInputTranslator = new MagazineChargeInputTranslator(magazineController);
         }
     }
 }

@@ -1,15 +1,13 @@
 using System;
 using System.Collections.Generic;
+using Comfort.Common;
 using EFT;
 using EFT.InventoryLogic;
-using Task = Il2CppSystem.Threading.Tasks.Task;
 
 namespace SPTushonka.SeasonBackport.MagazineCharge;
 
 public static class MagazineCharger
 {
-    private static ChargeSession _session;
-
     /// <summary>
     ///     Runs when the hands of a loading player start to show something else, first when they appear.
     ///     The text is the template id of the rounds, null while unloading
@@ -21,24 +19,26 @@ public static class MagazineCharger
     /// </summary>
     public static Ammo AmmoInHands
     {
-        get { return IsActive() ? _session.Ammo : null; }
+        get
+        {
+            var controller = GetController(GamePlayerOwner.MyPlayer);
+            return controller?.IsCharging() == true ? controller.QuickSlotSelectionItem : null;
+        }
     }
-
-    internal static bool HasOwnSounds => _session?.IsProcessRunning == true;
 
     public static bool IsLoading(Ammo ammo)
     {
-        return IsActive() && !_session.IsUnload && _session.Ammo.Pointer == ammo.Pointer;
+        return GetController(GamePlayerOwner.MyPlayer)?.IsLoadingWith(ammo) == true;
     }
 
     public static bool IsLoading(Magazine magazine)
     {
-        return IsActive() && !_session.IsUnload && _session.MagazineInHands.Pointer == magazine.Pointer;
+        return GetController(GamePlayerOwner.MyPlayer)?.IsSameCharge(magazine, false) == true;
     }
 
     public static bool IsUnloading(Magazine magazine)
     {
-        return IsActive() && _session.IsUnload && _session.MagazineInHands.Pointer == magazine.Pointer;
+        return GetController(GamePlayerOwner.MyPlayer)?.IsSameCharge(magazine, true) == true;
     }
 
     /// <summary>
@@ -50,7 +50,32 @@ public static class MagazineCharger
     /// <returns>True when the loading started or was already running</returns>
     public static bool TryLoad(Player player, Ammo ammo, List<Magazine> magazines)
     {
-        return (magazines.Count > 0 && IsLoading(magazines[0])) || Begin(player, CreateLoadSession(player, ammo, magazines));
+        if (magazines.Count > 0 && GetController(player)?.IsSameCharge(magazines[0], false) == true)
+        {
+            return true;
+        }
+
+        if (!CanUseHands(player) || !IsCarried(player, ammo))
+        {
+            return false;
+        }
+
+        List<Magazine> queue = [];
+        foreach (var magazine in magazines)
+        {
+            if (CanAnimateMagazineCharge(player, magazine) && ChargeableMagazines.CanTake(player.InventoryController, magazine, ammo))
+            {
+                queue.Add(magazine);
+            }
+        }
+
+        if (queue.Count == 0)
+        {
+            return false;
+        }
+
+        StartMagazineCharge(player, queue[0], ammo, queue, false);
+        return true;
     }
 
     /// <summary>
@@ -61,7 +86,23 @@ public static class MagazineCharger
     /// <returns>True when the unloading started or was already running</returns>
     public static bool TryUnload(Player player, Magazine magazine)
     {
-        return IsUnloading(magazine) || Begin(player, CreateUnloadSession(player, magazine));
+        if (GetController(player)?.IsSameCharge(magazine, true) == true)
+        {
+            return true;
+        }
+
+        if (
+            magazine.Count == 0
+            || !CanUseHands(player)
+            || !CanAnimateMagazineCharge(player, magazine)
+            || !HasPlaceToUnload(player.InventoryController, magazine)
+        )
+        {
+            return false;
+        }
+
+        StartMagazineCharge(player, magazine, null, [magazine], true);
+        return true;
     }
 
     /// <summary>
@@ -69,106 +110,100 @@ public static class MagazineCharger
     /// </summary>
     public static void Cancel()
     {
-        _session?.Cancel();
+        GetController(GamePlayerOwner.MyPlayer)?.Cancel();
     }
 
-    internal static void OnHandsChanged(Player player, MagazineChargeState state, string ammoTemplateId)
+    internal static bool TryCancelMagazineCharge(Item item)
     {
-        HandsChanged?.Invoke(player, state, ammoTemplateId);
-    }
-
-    internal static bool IsUsing(Item item)
-    {
-        return IsActive() && _session.Uses(item);
-    }
-
-    internal static bool IsLocked(InventoryController inventory, Item item)
-    {
-        return IsActive() && !ItemsLockBypass.IsActive && !_session.IsMovingRound && _session.Owns(inventory) && _session.Locks(item);
-    }
-
-    internal static void OnRoundWait(InventoryController inventory, Task wait)
-    {
-        if (Owns(inventory))
-        {
-            _session.RoundWait = wait;
-        }
-    }
-
-    internal static bool Owns(InventoryController inventory)
-    {
-        return IsActive() && _session.Owns(inventory);
-    }
-
-    internal static bool TakeFirstRound(InventoryController inventory)
-    {
-        return Owns(inventory) && _session.TakeFirstRound();
-    }
-
-    internal static void Finish(ChargeSession session)
-    {
-        if (_session == session)
-        {
-            _session = null;
-        }
-    }
-
-    private static bool Begin(Player player, ChargeSession session)
-    {
-        if (session == null || !MagazineAnimations.IsLoaded)
+        var controller = GetController(GamePlayerOwner.MyPlayer);
+        if (controller?.Involves(item) != true)
         {
             return false;
         }
 
-        _session?.Cancel();
-        _session = session;
-        MagazineChargeHandsController.Take(player, session);
+        controller.Cancel();
         return true;
     }
 
-    private static bool IsActive()
+    internal static void RequestMagazineChargeFromHotkey(Player player, Ammo ammo)
     {
-        return _session != null && !_session.IsCancelled;
-    }
-
-    private static ChargeSession CreateLoadSession(Player player, Ammo ammo, List<Magazine> magazines)
-    {
-        var inventory = player.InventoryController.TryCast<Player.PlayerInventoryController>();
-        if (inventory == null || !CanUseHands(player) || !IsCarried(inventory, ammo))
+        if (GetController(player)?.IsLoadingWith(ammo) == true)
         {
-            return null;
+            return;
         }
 
-        List<Magazine> usable = [];
-        foreach (var magazine in magazines)
+        var magazines = ChargeableMagazines.Find(player.InventoryController, ammo);
+        ChargeableMagazines.SortByMissingRounds(player.InventoryController, magazines);
+        TryLoad(player, ammo, magazines);
+    }
+
+    internal static void SendMagazineChargeState(Player player, MagazineChargeState state, string ammoTemplateId)
+    {
+        HandsChanged?.Invoke(player, state, ammoTemplateId);
+    }
+
+    private static MagazineChargeHandsController GetController(Player player)
+    {
+        return player?.HandsController?.TryCast<MagazineChargeHandsController>();
+    }
+
+    private static void StartMagazineCharge(Player player, Magazine magazine, Ammo ammo, List<Magazine> queue, bool isUnload)
+    {
+        var inventory = player.InventoryController.Cast<Player.PlayerInventoryController>();
+        var itemsLock = inventory.LockItems(magazine, ammo);
+        var roundTime = inventory.GetMagazineRoundTime(magazine, isUnload);
+        player.HandsController?.TryCast<Player.MedsController>()?.SetOnUsedCallback(new Action<Result<IQuickUseItem>>(_ => { }));
+        player.HandsChangingEventField?.Invoke();
+
+        Player.QuickUseItemController CreateController()
         {
-            if (CanHold(inventory, magazine) && ChargeableMagazines.CanTake(inventory, magazine, ammo))
+            var controller = MagazineChargeHandsController.CreateController(player, magazine, ammo, queue, isUnload, roundTime, itemsLock);
+            SendMagazineChargeState(player, controller.State, controller.ChargeAmmoTemplateId);
+            return controller;
+        }
+
+        void OnCompleted(Result<IQuickUseItem> result)
+        {
+            if (result.Failed)
             {
-                usable.Add(magazine);
+                itemsLock.Dispose();
             }
         }
 
-        return usable.Count == 0 ? null : new ChargeSession(inventory, ammo, usable);
+        var process = new Player.Process<Player.QuickUseItemController, IQuickUseItem>(
+            player,
+            new Func<Player.QuickUseItemController>(CreateController),
+            ammo,
+            true
+        );
+        process.Proceed(null, new Action<Result<IQuickUseItem>>(OnCompleted), true);
     }
 
-    private static ChargeSession CreateUnloadSession(Player player, Magazine magazine)
+    private static bool CanUseHands(Player player)
     {
-        var inventory = player.InventoryController.TryCast<Player.PlayerInventoryController>();
-        if (inventory == null || !CanUseHands(player) || !CanHold(inventory, magazine) || magazine.Count == 0)
-        {
-            return null;
-        }
-
-        return HasRoomFor(inventory, magazine.Cartridges.Last) ? new ChargeSession(inventory, magazine) : null;
+        return MagazineAnimations.IsLoaded
+            && player.IsYourPlayer
+            && player.InventoryController.TryCast<Player.PlayerInventoryController>() != null
+            && player.HealthController.IsAlive
+            && !player.InventoryController.IsChangingWeapon
+            && (!player.IsInBufferZone || player.CanManipulateWithHandsInBufferZone);
     }
 
-    private static bool HasRoomFor(Player.PlayerInventoryController inventory, Item round)
+    private static bool CanAnimateMagazineCharge(Player player, Magazine magazine)
+    {
+        return IsCarried(player, magazine)
+            && magazine.ReloadMagType == Weapon.EReloadMode.ExternalMagazine
+            && !magazine.IsMagazineWithBelt
+            && !ChargeableMagazines.IsInWeapon(magazine);
+    }
+
+    private static bool HasPlaceToUnload(InventoryController inventory, Magazine magazine)
     {
         var targets = new Il2CppSystem.Collections.Generic.List<CompoundItem>();
         targets.Add(inventory.Inventory.Equipment);
         return ItemManipulator
             .QuickFindAppropriatePlace(
-                round,
+                magazine.Cartridges.Last,
                 inventory,
                 targets.Cast<Il2CppSystem.Collections.Generic.IEnumerable<CompoundItem>>(),
                 ItemManipulator.EMoveItemOrder.UnloadAmmo,
@@ -177,24 +212,8 @@ public static class MagazineCharger
             .Succeeded;
     }
 
-    private static bool CanUseHands(Player player)
+    private static bool IsCarried(Player player, Item item)
     {
-        return player.IsYourPlayer
-            && player.HealthController.IsAlive
-            && !player.InventoryController.IsChangingWeapon
-            && (!player.IsInBufferZone || player.CanManipulateWithHandsInBufferZone);
-    }
-
-    private static bool IsCarried(InventoryController inventory, Item item)
-    {
-        return item.CurrentAddress != null && item.IsChildOf(inventory.Inventory.Equipment);
-    }
-
-    private static bool CanHold(InventoryController inventory, Magazine magazine)
-    {
-        return IsCarried(inventory, magazine)
-            && magazine.ReloadMagType == Weapon.EReloadMode.ExternalMagazine
-            && !magazine.IsMagazineWithBelt
-            && !ChargeableMagazines.IsInWeapon(magazine);
+        return item.CurrentAddress != null && item.IsChildOf(player.InventoryController.Inventory.Equipment);
     }
 }

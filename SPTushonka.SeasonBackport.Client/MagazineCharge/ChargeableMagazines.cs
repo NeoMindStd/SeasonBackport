@@ -89,14 +89,11 @@ public static class ChargeableMagazines
             return false;
         }
 
-        using (new ItemsLockBypass())
-        {
-            return inventory.Examined(magazine)
-                && inventory.Examined(ammo)
-                && magazine.CheckCompatibility(ammo)
-                && !magazine.CheckAction(null).Failed
-                && !magazine.Apply(inventory, ammo, 1, true).Failed;
-        }
+        return inventory.Examined(magazine)
+            && inventory.Examined(ammo)
+            && magazine.CheckCompatibility(ammo)
+            && !magazine.CheckAction(null).Failed
+            && !magazine.Apply(inventory, ammo, 1, true).Failed;
     }
 
     public static bool IsInWeapon(Magazine magazine)

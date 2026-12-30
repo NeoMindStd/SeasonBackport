@@ -15,7 +15,7 @@ internal class KeepChargeRunningPatch : ModulePatch
     [PatchPrefix]
     public static bool Prefix(Player.PlayerInventoryController __instance)
     {
-        if (!MagazineCharger.HasOwnSounds || !MagazineCharger.Owns(__instance))
+        if (!MagazineProcess.Owns(__instance))
         {
             return true;
         }

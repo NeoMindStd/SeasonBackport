@@ -21,6 +21,10 @@ public static class MagazineChargeFeature
 
         ClassInjector.RegisterTypeInIl2Cpp<MagazineHandsController>();
         ClassInjector.RegisterTypeInIl2Cpp<MagazineChargeHandsController>();
+        ClassInjector.RegisterTypeInIl2Cpp<MagazineChargeHandsController.MagazineChargeOperation>();
+        ClassInjector.RegisterTypeInIl2Cpp<MagazineChargeHandsController.SpawnOperation>();
+        ClassInjector.RegisterTypeInIl2Cpp<MagazineChargeHandsController.ChargeOperation>();
+        ClassInjector.RegisterTypeInIl2Cpp<MagazineChargeHandsController.RemoveMagazineOperation>();
         var patches = new PatchManager(plugin);
         patches.AddPatches([
             new AmmoIsBindablePatch(),
@@ -34,7 +38,6 @@ public static class MagazineChargeFeature
             new LoadByDropPatch(),
             new UnloadInHandsPatch(),
             new MagazineBusyPatch(),
-            new RoundTimePatch(),
             new QuickDrawPatch(),
             new UtilityLayerPatch(),
             new LoadSoundPatch(),

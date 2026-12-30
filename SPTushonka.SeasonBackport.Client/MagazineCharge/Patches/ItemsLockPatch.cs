@@ -17,7 +17,7 @@ public class ItemsLockPatch : ModulePatch
     [PatchPostfix]
     public static void PatchPostfix(Player.PlayerInventoryController __instance, Item __0, ref Option __result)
     {
-        if (!__result.Failed && __0.CurrentAddress != null && MagazineCharger.IsLocked(__instance, __0))
+        if (!__result.Failed && __0.CurrentAddress != null && ItemsLock.IsLocked(__instance, __0))
         {
             __result = new Option(new PlayerIsBusyError(__0, __instance.RootItem.GetRootItem()));
         }
