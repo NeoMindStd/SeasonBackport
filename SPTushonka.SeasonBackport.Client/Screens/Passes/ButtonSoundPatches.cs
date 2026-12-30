@@ -38,8 +38,8 @@ public class DisabledButtonHoverPatch : ModulePatch
         }
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(ButtonFeedback __instance, bool __state)
+    [PatchFinalizer]
+    public static void PatchFinalizer(ButtonFeedback __instance, bool __state)
     {
         if (__state)
         {

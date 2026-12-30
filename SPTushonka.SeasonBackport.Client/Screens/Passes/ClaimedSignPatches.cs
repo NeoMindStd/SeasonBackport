@@ -20,8 +20,8 @@ public class RewardRequirementsShowPatch : ModulePatch
         ClaimedSign.Begin(reward);
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix()
+    [PatchFinalizer]
+    public static void PatchFinalizer()
     {
         ClaimedSign.End();
     }

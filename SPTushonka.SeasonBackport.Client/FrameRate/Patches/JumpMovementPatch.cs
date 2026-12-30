@@ -15,22 +15,29 @@ public class JumpMovementPatch : ModulePatch
     }
 
     [PatchPrefix]
-    public static void PatchPrefix(JumpPlayerState __instance, float __0, out JumpValues __state)
+    public static void PatchPrefix(JumpPlayerState __instance, float __0, out JumpValues? __state)
     {
-        __state = new JumpValues(__instance._liftForce, __instance._skilledBoost, __instance._stateTime);
+        var jump = new JumpValues(__instance._liftForce, __instance._skilledBoost, __instance._stateTime);
+        __state = jump;
 
         // The game adds gravity for the time since the lift delay, which is none when both are equal
-        __instance._liftForce = GetAverageVelocity(__state, __instance._liftDelay, __0);
+        __instance._liftForce = GetAverageVelocity(jump, __instance._liftDelay, __0);
         __instance._skilledBoost = 1f;
         __instance._stateTime = __instance._liftDelay;
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(JumpPlayerState __instance, JumpValues __state)
+    [PatchFinalizer]
+    public static void PatchFinalizer(JumpPlayerState __instance, JumpValues? __state)
     {
-        __instance._liftForce = __state.LiftForce;
-        __instance._skilledBoost = __state.SkilledBoost;
-        __instance._stateTime = __state.StateTime;
+        if (__state == null)
+        {
+            return;
+        }
+
+        var jump = __state.Value;
+        __instance._liftForce = jump.LiftForce;
+        __instance._skilledBoost = jump.SkilledBoost;
+        __instance._stateTime = jump.StateTime;
     }
 
     private static Vector3 GetAverageVelocity(JumpValues jump, float liftDelay, float deltaTime)

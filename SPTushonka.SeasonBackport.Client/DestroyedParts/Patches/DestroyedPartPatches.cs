@@ -21,8 +21,8 @@ public class ApplyDamagePatch : ModulePatch
             __0 is EBodyPart.Head or EBodyPart.Chest && !DoesDamage(__instance, __0, __1, __2) && __instance.BodyState[__0].IsDestroyed;
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(bool __state)
+    [PatchFinalizer]
+    public static void PatchFinalizer(bool __state)
     {
         TryToKillAfterDestroyPartPatch.IsHarmless = __state;
     }

@@ -14,15 +14,19 @@ public class ClampRotationPatch : ModulePatch
     }
 
     [PatchPrefix]
-    public static void PatchPrefix(MovementState __instance, out float __state)
+    public static void PatchPrefix(MovementState __instance, out float? __state)
     {
-        __state = __instance.RotationSpeedClamp;
-        __instance.RotationSpeedClamp = __state * Time.deltaTime * FrameRateFeature.ReferenceFrameRate;
+        var clamp = __instance.RotationSpeedClamp;
+        __state = clamp;
+        __instance.RotationSpeedClamp = clamp * Time.deltaTime * FrameRateFeature.ReferenceFrameRate;
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(MovementState __instance, float __state)
+    [PatchFinalizer]
+    public static void PatchFinalizer(MovementState __instance, float? __state)
     {
-        __instance.RotationSpeedClamp = __state;
+        if (__state != null)
+        {
+            __instance.RotationSpeedClamp = __state.Value;
+        }
     }
 }

@@ -46,8 +46,8 @@ public class EquipItemPatch : ModulePatch
         return true;
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(ItemUiContext __instance, InventoryEquipment __state)
+    [PatchFinalizer]
+    public static void PatchFinalizer(ItemUiContext __instance, InventoryEquipment __state)
     {
         if (__state == null)
         {

@@ -54,10 +54,13 @@ public class BannerSidePatch : ModulePatch
         side = ESideType.Pmc;
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(Location location, Banners __state)
+    [PatchFinalizer]
+    public static void PatchFinalizer(Location location, Banners __state)
     {
-        location.Banners = __state;
+        if (__state != null)
+        {
+            location.Banners = __state;
+        }
     }
 }
 

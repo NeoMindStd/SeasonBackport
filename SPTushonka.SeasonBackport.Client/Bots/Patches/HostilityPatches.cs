@@ -105,8 +105,8 @@ public class ZryachiyCloseCheckPatch : ModulePatch
         ZryachiyIntruders.IsMarking = true;
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix()
+    [PatchFinalizer]
+    public static void PatchFinalizer()
     {
         ZryachiyIntruders.IsMarking = false;
     }
@@ -125,8 +125,8 @@ public class ZryachiyGesturePatch : ModulePatch
         ZryachiyIntruders.IsMarking = true;
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix()
+    [PatchFinalizer]
+    public static void PatchFinalizer()
     {
         ZryachiyIntruders.IsMarking = false;
     }

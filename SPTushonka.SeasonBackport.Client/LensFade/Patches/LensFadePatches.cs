@@ -19,8 +19,8 @@ public class UpdateOpticSightsPatch : ModulePatch
         ForceLensFadePatch.KeepsLens = __0 && __instance.ScopeAimTransforms.Count > 0 && !__instance.CurrentScope.UsesOpticCamera;
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix()
+    [PatchFinalizer]
+    public static void PatchFinalizer()
     {
         ForceLensFadePatch.KeepsLens = false;
     }

@@ -14,16 +14,21 @@ public class IdleMotionPatch : ModulePatch
     }
 
     [PatchPrefix]
-    public static void PatchPrefix(float __1, out float __state)
+    public static void PatchPrefix(float __1, out float? __state)
     {
         var settings = EFTHardSettings.Instance;
-        __state = settings.IdleStateMotionPreservation;
-        settings.IdleStateMotionPreservation = MotionPreservation.GetFactor(__state, __1);
+        var preservation = settings.IdleStateMotionPreservation;
+        __state = preservation;
+        settings.IdleStateMotionPreservation = MotionPreservation.GetFactor(preservation, __1);
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(float __state)
+    // All players and bots share this setting. A postfix would leave it changed when the game's method throws
+    [PatchFinalizer]
+    public static void PatchFinalizer(float? __state)
     {
-        EFTHardSettings.Instance.IdleStateMotionPreservation = __state;
+        if (__state != null)
+        {
+            EFTHardSettings.Instance.IdleStateMotionPreservation = __state.Value;
+        }
     }
 }

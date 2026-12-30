@@ -14,22 +14,23 @@ public class AimSwayPatch : ModulePatch
     }
 
     [PatchPrefix]
-    public static void PatchPrefix(ProceduralWeaponAnimation __instance, float __0, out Vector3 __state)
+    public static void PatchPrefix(ProceduralWeaponAnimation __instance, float __0, out Vector3? __state)
     {
-        __state = default;
+        __state = null;
         if (__instance._aimSwayStrength > 0f)
         {
-            __state = __instance._aimSwayDirection;
-            __instance._aimSwayDirection = __state * (__0 * FrameRateFeature.ReferenceFrameRate);
+            var direction = __instance._aimSwayDirection;
+            __state = direction;
+            __instance._aimSwayDirection = direction * (__0 * FrameRateFeature.ReferenceFrameRate);
         }
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(ProceduralWeaponAnimation __instance, Vector3 __state)
+    [PatchFinalizer]
+    public static void PatchFinalizer(ProceduralWeaponAnimation __instance, Vector3? __state)
     {
-        if (__instance._aimSwayStrength > 0f)
+        if (__state != null)
         {
-            __instance._aimSwayDirection = __state;
+            __instance._aimSwayDirection = __state.Value;
         }
     }
 }
@@ -42,14 +43,14 @@ public class MountedAimSwayPatch : ModulePatch
     }
 
     [PatchPrefix]
-    public static void PatchPrefix(ProceduralWeaponAnimation __instance, float __0, out Vector3 __state)
+    public static void PatchPrefix(ProceduralWeaponAnimation __instance, float __0, out Vector3? __state)
     {
         AimSwayPatch.PatchPrefix(__instance, __0, out __state);
     }
 
-    [PatchPostfix]
-    public static void PatchPostfix(ProceduralWeaponAnimation __instance, Vector3 __state)
+    [PatchFinalizer]
+    public static void PatchFinalizer(ProceduralWeaponAnimation __instance, Vector3? __state)
     {
-        AimSwayPatch.PatchPostfix(__instance, __state);
+        AimSwayPatch.PatchFinalizer(__instance, __state);
     }
 }
