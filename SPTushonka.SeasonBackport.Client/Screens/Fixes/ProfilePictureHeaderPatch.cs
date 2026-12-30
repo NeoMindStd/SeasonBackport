@@ -5,7 +5,7 @@ using SPTushonka.Reflection.Patching;
 
 namespace SPTushonka.SeasonBackport.Screens.Fixes;
 
-// Without a picture the game hides the image in the header
+// The character window draws this picture itself
 public class ProfilePictureHeaderPatch : ModulePatch
 {
     protected override MethodBase GetTargetMethod()
@@ -14,8 +14,8 @@ public class ProfilePictureHeaderPatch : ModulePatch
     }
 
     [PatchPrefix]
-    public static void PatchPrefix(ref ProfileDisplayOption option)
+    public static bool PatchPrefix()
     {
-        option = null;
+        return false;
     }
 }
