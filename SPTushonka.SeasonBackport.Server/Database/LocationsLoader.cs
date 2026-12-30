@@ -50,6 +50,13 @@ public sealed class LocationsLoader(
                 ChangeItemLimits(known.Base, added);
             }
 
+            if (File.Exists(Path.Combine(folder, "looseLootChanges.json")))
+            {
+                known.LooseLoot?.AddTransformer(loot =>
+                    ChangeLoot(loot, database.Load<LooseLootChanges>($"locations/{name}/looseLootChanges.json"))
+                );
+            }
+
             if (File.Exists(Path.Combine(folder, "looseLoot.json")))
             {
                 known.LooseLoot?.AddTransformer(loot => AddLoot(loot, database.Load<LooseLoot>($"locations/{name}/looseLoot.json")));
@@ -66,6 +73,36 @@ public sealed class LocationsLoader(
         }
 
         locationConfig.ContainerRandomisationSettings.Maps[EndOfLine] = true;
+    }
+
+    private static LooseLoot? ChangeLoot(LooseLoot? known, LooseLootChanges changes)
+    {
+        if (known?.Spawnpoints is null || known.SpawnpointCount is null)
+        {
+            return known;
+        }
+
+        List<Spawnpoint> kept = [];
+        foreach (var spawnpoint in known.Spawnpoints)
+        {
+            var place = spawnpoint.LocationId ?? "";
+            if (changes.Removed.Contains(place))
+            {
+                known.SpawnpointCount.Mean -= spawnpoint.Probability ?? 0;
+                continue;
+            }
+
+            if (spawnpoint.Template is not null && changes.Moved.TryGetValue(place, out var moved))
+            {
+                spawnpoint.Template.Position = moved.Position;
+                spawnpoint.Template.Rotation = moved.Rotation;
+            }
+
+            kept.Add(spawnpoint);
+        }
+
+        known.Spawnpoints = kept;
+        return known;
     }
 
     private static LooseLoot? AddLoot(LooseLoot? known, LooseLoot added)
