@@ -912,6 +912,7 @@
       {"scene": "City_Roads_Rohlina", "path": ["SBG_City_Roads_Rohlina", "OO", "PROPS", "Rocla"], "position": [219.633, -1.705, -99.432]},
       {"scene": "City_Roads_Rohlina", "path": ["SBG_City_Roads_Rohlina", "OO", "PROPS", "metal_barrel_04"], "position": [214.414, -1.886, -91.214]},
       {"scene": "City_Roads_Rohlina", "path": ["SBG_City_Roads_Rohlina", "OO", "PROPS", "Garbage_set_01"], "position": [215.172, -1.721, -98.389]},
+      {"scene": "City_Roads_Rohlina", "path": ["city(Clone)", "tool_jackscrew_COLLIDER"], "position": [185.17, 4.287, 300.652]},
       {"scene": "City_NW_03_Light", "path": ["SBG_City_NW_03_LIGHT", "OO", "klimova_1a*", "INDOOR", "Building_1*", "Lamp_Chalet_01_enabled (1)", "Light_Square_Bright_900", "Volumetric (1)"], "position": [239.156, 2.132, -52.113]},
       {"scene": "City_NW_03_Light", "path": ["SBG_City_NW_03_LIGHT", "OO", "klimova_1a*", "INDOOR", "Building_1*", "Lamp_Chalet_01_enabled", "Light_Square_Bright_900", "Volumetric"], "position": [238.937, 1.201, -71.71]},
       {"scene": "City_NW_03_Light", "path": ["SBG_City_NW_03_LIGHT", "OO", "klimova_1a*", "INDOOR", "Building_1*", "Barrel_fire_on_sound"], "position": [239.339, -3.056, -50.876]},
