@@ -20,6 +20,7 @@ internal static class BodyHitReactionsFeature
         BodyHitReactionsConfig.Watch();
         new BotCreationPatch().Enable();
         new BodyHitPatch().Enable();
+        new CorpsePatch().Enable();
         new PlayerBodyDisposePatch().Enable();
     }
 

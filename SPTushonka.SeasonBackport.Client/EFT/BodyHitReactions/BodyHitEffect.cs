@@ -60,6 +60,12 @@ public sealed class BodyHitEffect(IntPtr pointer) : BodyHitReaction(pointer)
     }
 
     [HideFromIl2Cpp]
+    public override void OnDeath()
+    {
+        StopAll();
+    }
+
+    [HideFromIl2Cpp]
     protected override void OnHit(in BodyHitContext context)
     {
         if ((context.SuppressedFeedback & EHitFeedbackSuppress.BodyHitEffects) != 0)

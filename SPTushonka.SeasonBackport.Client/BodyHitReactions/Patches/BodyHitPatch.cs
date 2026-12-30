@@ -17,7 +17,8 @@ public class BodyHitPatch : ModulePatch
     [PatchPrefix]
     private static void PatchPrefix(Player __instance, DamageInfo damageInfo, EBodyPartColliderType colliderType)
     {
-        if (__instance.ActiveHealthController != null)
+        var health = __instance.ActiveHealthController;
+        if (health != null && health.IsAlive)
         {
             HitReactionsRaid.Current?.Notify(__instance, damageInfo, colliderType, CurrentHit.Info.SuppressedFeedback);
         }

@@ -107,6 +107,23 @@ public class HitReactionsRaid(IntPtr pointer) : MonoBehaviour(pointer)
     }
 
     [HideFromIl2Cpp]
+    internal void OnDeath(PlayerBody playerBody)
+    {
+        if (!_reactions.TryGetValue(playerBody.Pointer, out var reactions))
+        {
+            return;
+        }
+
+        foreach (var reaction in reactions)
+        {
+            if (reaction != null)
+            {
+                reaction.OnDeath();
+            }
+        }
+    }
+
+    [HideFromIl2Cpp]
     internal void DestroyHitEffects(PlayerBody playerBody)
     {
         if (!_reactions.Remove(playerBody.Pointer, out var reactions))

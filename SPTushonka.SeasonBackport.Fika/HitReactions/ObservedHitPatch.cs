@@ -20,7 +20,7 @@ internal class ObservedHitPatch : ModulePatch
     [PatchPostfix]
     public static void Postfix(Player __instance, DamageInfo shot)
     {
-        if (__instance is ObservedPlayer)
+        if (__instance is ObservedPlayer && __instance.HealthController.IsAlive)
         {
             HitReactionsRaid.Current?.Notify(__instance, shot, shot.BodyPartColliderType, CurrentHit.Info.SuppressedFeedback);
         }

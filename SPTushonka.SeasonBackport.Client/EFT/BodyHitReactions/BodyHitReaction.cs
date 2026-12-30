@@ -35,6 +35,9 @@ public abstract class BodyHitReaction(IntPtr pointer) : MonoBehaviour(pointer)
     }
 
     [HideFromIl2Cpp]
+    public virtual void OnDeath() { }
+
+    [HideFromIl2Cpp]
     protected abstract void OnHit(in BodyHitContext context);
 
     [HideFromIl2Cpp]
