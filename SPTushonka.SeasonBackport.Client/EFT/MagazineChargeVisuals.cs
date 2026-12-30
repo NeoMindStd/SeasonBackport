@@ -19,7 +19,12 @@ internal sealed class MagazineChargeVisuals
     {
         _player = player;
         _magPivot = TransformTools.FindTransformRecursive(hands, "magPivotPoint");
-        _patronPivot = TransformTools.FindTransformRecursiveContains(hands, "patron_000");
+        // The magazine holds a bone with the same name, which this search finds after the one in the left hand
+        var patrons = TransformTools.FindAllTransformsWithNameContains(hands, "patron_000", false, new Il2CppStringArray([]));
+        if (patrons.Count > 0)
+        {
+            _patronPivot = patrons[0];
+        }
     }
 
     public void ShowMagazine(Magazine magazine)
