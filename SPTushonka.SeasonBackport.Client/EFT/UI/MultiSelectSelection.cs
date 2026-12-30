@@ -102,7 +102,7 @@ public static class MultiSelectSelection
             {
                 _limitShown = true;
                 var text = MultiSelectTexts.Format(MultiSelectTexts.SelectionLimit, MultiSelectTexts.Highlight(Limit));
-                NotificationManager.DisplaySingletonWarningNotification(text);
+                NotificationManager.DisplaySingletonNotification(text);
             }
 
             return false;

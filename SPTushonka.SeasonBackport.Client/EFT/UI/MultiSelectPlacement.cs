@@ -287,7 +287,7 @@ public sealed class MultiSelectPlacement
 
     private void SetError(Error error, Item item)
     {
-        if (IsBetterReason(error, Error))
+        if (Error == null && error != null && error is not ItemManipulator.ItemAlreadyThereError)
         {
             Error = error;
             ErrorItem = item;

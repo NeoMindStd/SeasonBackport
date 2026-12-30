@@ -12,6 +12,7 @@ public static class ItemViewsFeature
         Log = log;
         new OwnPlaceHighlightPatch().Enable();
         new OwnContainerDropPatch().Enable();
+        new RefusedItemReasonPatch().Enable();
         new BrokenGridItemPatch().Enable();
         new BrokenItemViewPatch().Enable();
         new EmptyStackCountPatch().Enable();
