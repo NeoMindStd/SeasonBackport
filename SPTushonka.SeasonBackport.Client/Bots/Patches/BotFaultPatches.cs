@@ -66,3 +66,25 @@ public class PlayerWarningPatch : ModulePatch
         executor.WarnData._warnPlayerRequest?.Dispose();
     }
 }
+
+public class KillerReportPatch : ModulePatch
+{
+    protected override MethodBase GetTargetMethod()
+    {
+        return AccessTools.Method(typeof(BotOwner), nameof(BotOwner.OnBeenKilledByAggressor));
+    }
+
+    // A killer who died or left the raid has no body that the group could look for
+    [PatchPrefix]
+    public static bool PatchPrefix(IPlayer lastAggressor)
+    {
+        if (lastAggressor == null)
+        {
+            return false;
+        }
+
+        var health = lastAggressor.HealthController;
+        var body = lastAggressor.Transform;
+        return health != null && health.IsAlive && body != null && body.Original != null;
+    }
+}

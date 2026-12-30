@@ -25,9 +25,13 @@ internal static class BotsFeature
 
         new BossSpawnPatch().Enable();
         new BossEscortPatch().Enable();
+        new FollowerJoinPatch().Enable();
+        new FollowerCatchUpPatch().Enable();
 
         new AutomaticFirePatch().Enable();
         new AutomaticFireBlockPatch().Enable();
+        new FlatThrowPatch().Enable();
+        new ThrowAnglePatch().Enable();
 
         new NeutralRolesPatch().Enable();
         new BackendHostilityPatch().Enable();
@@ -50,6 +54,7 @@ internal static class BotsFeature
         new BotActivationPatch().Enable();
         new BotDeathPatch().Enable();
         new PlayerWarningPatch().Enable();
+        new KillerReportPatch().Enable();
 
         new DoorLinkPatch().Enable();
         new DoorCarvePatch().Enable();

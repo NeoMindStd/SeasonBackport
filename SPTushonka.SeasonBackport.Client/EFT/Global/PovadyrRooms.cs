@@ -68,7 +68,7 @@ public class PovadyrRooms : WedgeRooms
             return AttackMovingFlankToPointWithGroupCooldown("flank");
         }
 
-        var lastPosition = enemy.GroupInfo.EnemyLastPosition + Vector3.up;
+        var lastPosition = enemy.GroupInfo.EnemyLastVisiblePosition + Vector3.up;
         var isFar = (_owner.Position - lastPosition).sqrMagnitude > MinSuppressDistance * MinSuppressDistance;
         if ((hasArrived || unseen < SuppressSeconds) && isFar && ShouldDoSuppress())
         {
@@ -96,7 +96,7 @@ public class PovadyrRooms : WedgeRooms
 
         return !memory.IsInCover || GetHitRecently()
             ? LayerResult.Do(BotLogicDecision.attackMoving, "no cover")
-            : LookOrHold("wait", 5f, 10f);
+            : this.LookOrHoldPosition("wait", 5f, 10f);
     }
 
     public override AICoreActionEnd EndHoldPosition()
@@ -141,7 +141,7 @@ public class PovadyrRooms : WedgeRooms
     {
         if (Time.time - _lastChangeCover <= CoverChangeSeconds)
         {
-            return LookOrHold("wait", 6f, 10f);
+            return this.LookOrHoldPosition("wait", 6f, 10f);
         }
 
         _lastChangeCover = Time.time;

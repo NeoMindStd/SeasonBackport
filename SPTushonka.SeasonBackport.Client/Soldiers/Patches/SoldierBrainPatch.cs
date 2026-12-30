@@ -24,9 +24,9 @@ public class SoldierBrainPatch : ModulePatch
         }
     }
 
-    [PatchPostfix]
+    [PatchFinalizer]
     [HarmonyPriority(Priority.First)]
-    private static void PatchPostfix(StandartBotBrain __instance, WildSpawnType __state)
+    private static void PatchFinalizer(StandartBotBrain __instance, WildSpawnType __state)
     {
         if (SoldierRoles.Contains(__state))
         {

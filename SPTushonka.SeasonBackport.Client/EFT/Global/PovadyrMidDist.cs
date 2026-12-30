@@ -153,7 +153,7 @@ public class PovadyrMidDist : BaseWedgeLayer
             return LayerResult.End("held long enough");
         }
 
-        if (_boss.BossLogic.WannaChangeLook(false))
+        if (this.WannaChangeLook(false))
         {
             return LayerResult.End("change look");
         }
@@ -188,7 +188,7 @@ public class PovadyrMidDist : BaseWedgeLayer
 
     public override AICoreActionEnd EndShootFromCover()
     {
-        if (_boss.BossLogic.WannaChangeLook(true))
+        if (this.WannaChangeLook(true))
         {
             return LayerResult.End("change look");
         }
@@ -310,10 +310,10 @@ public class PovadyrMidDist : BaseWedgeLayer
         var memory = _owner.Memory;
         if (memory.IsInCover && (!SawEnemyLongTime() || Time.time - memory.ComeToCoverTime < NewCoverSeconds))
         {
-            return Hold();
+            return Hold(HoldSeconds);
         }
 
-        return LookOrHold("wait", MyExtensions.Random(4f, 8f), MyExtensions.Random(3f, 5f));
+        return this.LookOrHoldPosition("wait", MyExtensions.Random(4f, 8f), MyExtensions.Random(3f, 5f));
     }
 
     private AICoreActionResult<BotLogicDecision, CoreActionResultParams> DecideHelp()
@@ -324,12 +324,14 @@ public class PovadyrMidDist : BaseWedgeLayer
         }
 
         _endAttackMoving = Time.time + NO_ROUND_HOLD_SEC;
-        return _owner.Memory.IsInCover && IsAlreadyAtMidCoverTarget() ? Hold() : LayerResult.Do(BotLogicDecision.attackMoving, "help");
+        return _owner.Memory.IsInCover && IsAlreadyAtMidCoverTarget()
+            ? Hold(NO_ROUND_HOLD_SEC)
+            : LayerResult.Do(BotLogicDecision.attackMoving, "help");
     }
 
-    private AICoreActionResult<BotLogicDecision, CoreActionResultParams> Hold()
+    private AICoreActionResult<BotLogicDecision, CoreActionResultParams> Hold(float seconds)
     {
-        return LayerResult.Do(HoldFor(HoldSeconds), "hold");
+        return LayerResult.Do(HoldFor(seconds), "hold");
     }
 
     private bool IsAlreadyAtMidCoverTarget()

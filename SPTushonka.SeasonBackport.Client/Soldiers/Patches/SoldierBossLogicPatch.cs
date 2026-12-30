@@ -24,8 +24,8 @@ public class SoldierBossLogicPatch : ModulePatch
         }
     }
 
-    [PatchPostfix]
-    private static void PatchPostfix(BotBoss __instance, WildSpawnType __state)
+    [PatchFinalizer]
+    private static void PatchFinalizer(BotBoss __instance, WildSpawnType __state)
     {
         if (SoldierRoles.Contains(__state))
         {

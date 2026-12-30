@@ -213,11 +213,15 @@ public class PovadyrMidDistBoss : PovadyrMidDist
         var enemies = new Il2CppSystem.Collections.Generic.HashSet<Vector3>();
         _owner.CollectEnemyPositions(enemies);
         var current = _owner.Memory.BotCurrentCoverInfo.CovPoint?.GroupPoint.Id;
-        return _owner.FindClosestCover(point =>
-            point.Id != current
-            && (minimum == 0f || (point.Position - target).sqrMagnitude >= minimum * minimum)
-            && point.HidesFrom(enemies, HIDE_FURTHER_MIN_DIST_TO_ENEMY)
-        );
+
+        bool IsGood(GroupPoint point)
+        {
+            return point.Id != current
+                && (minimum == 0f || (point.Position - target).sqrMagnitude >= minimum * minimum)
+                && point.HidesFrom(enemies, HIDE_FURTHER_MIN_DIST_TO_ENEMY);
+        }
+
+        return _owner.Covers.FindClosestPoint(_owner.Position, 0f, _owner.Position, false, (Func<GroupPoint, bool>)IsGood, false);
     }
 
     private void StartPeek()
