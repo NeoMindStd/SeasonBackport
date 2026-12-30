@@ -11,7 +11,6 @@ internal static class SoundMixerFeature
         if (MixerData.Replace(new PrefabBundle("mixer14", logger), logger))
         {
             new HearingControllerPatch().Enable();
-            new HearingResetPatch().Enable();
             new HearingApplyPatch().Enable();
         }
     }

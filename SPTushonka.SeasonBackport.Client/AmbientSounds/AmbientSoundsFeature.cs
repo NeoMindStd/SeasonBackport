@@ -10,5 +10,6 @@ public static class AmbientSoundsFeature
         new RandomClipFinishedPatch().Enable();
         new RandomClipRestoredPatch().Enable();
         new ReverbVolumePatch().Enable();
+        new ReverbClipPatch().Enable();
     }
 }

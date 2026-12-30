@@ -69,7 +69,7 @@ internal sealed class ChanceCueScheduler(ChanceCueSettings settings)
         var step = settings.HearDurationSeconds / _schedule.Length;
         for (var i = 0; i < _schedule.Length; i++)
         {
-            _schedule[i] = (i + Random.value) * step;
+            _schedule[i] = i * step + Random.Range(0f, step * 0.5f);
         }
 
         return true;

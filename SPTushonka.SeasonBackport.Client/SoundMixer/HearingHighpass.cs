@@ -22,12 +22,6 @@ internal static class HearingHighpass
         _isOpen = false;
     }
 
-    public static void Close()
-    {
-        _isOpen = false;
-        _mixer.SetFloat(WetLevel, Closed);
-    }
-
     public static void Update()
     {
         var isOpen =
