@@ -1,5 +1,7 @@
 using System.Reflection;
+using Comfort.Common;
 using EFT;
+using EFT.InputSystem;
 using EFT.UI;
 using EFT.UI.Seasons;
 using HarmonyLib;
@@ -23,6 +25,52 @@ public class HubShowPatch : ModulePatch
     public static void PatchPrefix(SeasonsHubScreen __instance, SeasonsHubScreen.SeasonsHubScreenController __0)
     {
         PassHub.Prepare(__instance, __0);
+    }
+}
+
+// The game closes only this screen, which leads back to a hub that opened the list of passes before
+public class HubBackPatch : ModulePatch
+{
+    protected override MethodBase GetTargetMethod()
+    {
+        // The Back button calls it as a listener
+#pragma warning disable SPT0001
+        return AccessTools.Method(typeof(SeasonsHubScreen), nameof(SeasonsHubScreen.CloseScreen));
+#pragma warning restore SPT0001
+    }
+
+    [PatchPrefix]
+    public static bool PatchPrefix(SeasonsHubScreen __instance)
+    {
+        if (__instance is BattlePassListScreen)
+        {
+            return true;
+        }
+
+        __instance.ScreenController.ReturnToRootScreen().HandleExceptions();
+        return false;
+    }
+}
+
+public class HubEscapePatch : ModulePatch
+{
+    protected override MethodBase GetTargetMethod()
+    {
+        return AccessTools.Method(typeof(SeasonsHubScreen), nameof(SeasonsHubScreen.TranslateCommand));
+    }
+
+    [PatchPrefix]
+    public static bool PatchPrefix(SeasonsHubScreen __instance, ECommand command, ref InputNode.ETranslateResult __result)
+    {
+        if (command != ECommand.Escape || __instance is BattlePassListScreen)
+        {
+            return true;
+        }
+
+        Singleton<GUISounds>.Instance.PlayUISound(EUISoundType.MenuEscape);
+        __instance.CloseScreen();
+        __result = InputNode.ETranslateResult.BlockAll;
+        return false;
     }
 }
 

@@ -14,7 +14,8 @@ internal static class BackgroundSwitcher
 {
     public static async Task Switch(EnvironmentUI ui, MenuBackground background)
     {
-        if (ui._currentEnvironmentUiType == background.Type)
+        var loading = ui._loadingEnvironmentUiType;
+        if (ui._currentEnvironmentUiType == background.Type || (loading.HasValue && loading.Value == background.Type))
         {
             return;
         }
@@ -28,7 +29,24 @@ internal static class BackgroundSwitcher
         CancelLoading(ui);
         var cancellation = new CancellationTokenSource();
         ui._environmentLoadCancellation = cancellation;
+        ui._loadingEnvironmentUiType = background.Type;
+        try
+        {
+            await Load(ui, prefab, background.Type, cancellation);
+        }
+        finally
+        {
+            if (ui._environmentLoadCancellation?.Pointer == cancellation.Pointer)
+            {
+                cancellation.Dispose();
+                ui._environmentLoadCancellation = null;
+                ui._loadingEnvironmentUiType = new Il2CppSystem.Nullable<EEnvironmentUIType>();
+            }
+        }
+    }
 
+    private static async Task Load(EnvironmentUI ui, GameObject prefab, EEnvironmentUIType type, CancellationTokenSource cancellation)
+    {
         var root = Create(ui, prefab);
         try
         {
@@ -42,7 +60,7 @@ internal static class BackgroundSwitcher
             return;
         }
 
-        Show(ui, root, background.Type);
+        Show(ui, root, type);
     }
 
     private static void CancelLoading(EnvironmentUI ui)

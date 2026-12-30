@@ -59,6 +59,8 @@ public static class ScreensFeature
         UnlockedDocuments.Init();
         new MenuDestroyPatch().Enable();
         new HubShowPatch().Enable();
+        new HubBackPatch().Enable();
+        new HubEscapePatch().Enable();
         new HubTabOrderPatch().Enable();
         new SeasonTilePatch().Enable();
         new PassTutorialSeenPatch().Enable();

@@ -44,7 +44,7 @@ public class StashHandbookFilterPanel(IntPtr pointer) : HandbookFilterPanel(poin
             return;
         }
 
-        this.IgnoreCategories("65bcab6877b93a04772ae2d8");
+        this.IgnoreCategories("65bcab6877b93a04772ae2d8", "67a23465e3515dec41059278");
         base.Awake();
 
         if (HasTabs && _barterCategoryIndex >= 0)

@@ -124,7 +124,10 @@ internal sealed class GameModeLoadingScreen
     private void HandleFirstFrameReady(VideoPlayer player, long frame)
     {
         player.sendFrameReadyEvents = false;
-        var delay = Math.Max(0f, BackgroundFadeDuration - _backgroundTween.Elapsed() - FadeOverlap);
+
+        // A finished tween no longer knows its elapsed time
+        var elapsed = _backgroundTween.active ? _backgroundTween.Elapsed() : BackgroundFadeDuration;
+        var delay = Math.Max(0f, BackgroundFadeDuration - elapsed - FadeOverlap);
         _logoTween = _logoGroup.DOFade(1f, LogoFadeDuration).SetDelay(delay).SetEase(Ease.InOutSine);
     }
 
