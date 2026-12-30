@@ -8,6 +8,7 @@ public static class WeaponHandlingFeature
     {
         new ToggleBipodPatch().Enable();
         new FirstLoadedCamoraPatch().Enable();
+        new LoadedCamoraCasesPatch().Enable();
         new MenuFireModePatch().Enable();
     }
 }

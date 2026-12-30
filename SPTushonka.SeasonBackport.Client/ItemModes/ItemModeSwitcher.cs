@@ -44,6 +44,12 @@ public static class ItemModeSwitcher
     public static void EndChange(Player player, FirearmController firearm, ModeSound sound)
     {
         SkippedAnimators.Remove(firearm.FirearmsAnimator.Pointer);
+        if (sound == ModeSound.Selector)
+        {
+            // The game blends the body into the skipped animation and only blends it back when that ends
+            player.BodyAnimatorCommon.SetFloat(PlayerAnimator.RELOAD_FLOAT_PARAM_HASH, 0f);
+        }
+
         if (sound == ModeSound.Tactical)
         {
             player.PlayTacticalSound();
