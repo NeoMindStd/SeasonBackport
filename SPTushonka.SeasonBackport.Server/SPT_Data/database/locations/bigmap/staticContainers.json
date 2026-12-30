@@ -1888,38 +1888,6 @@
           }
         ]
       }
-    },
-    {
-      "probability": 0,
-      "template": {
-        "Id": "container_custom_DesignStuff_00139",
-        "IsContainer": true,
-        "useGravity": false,
-        "randomRotation": false,
-        "Position": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "Rotation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        },
-        "IsAlwaysSpawn": true,
-        "IsGroupPosition": false,
-        "GroupPositions": [],
-        "Root": "6b15afe1d61bc2746417ca86",
-        "Items": [
-          {
-            "_id": "6b15afe1d61bc2746417ca86",
-            "_tpl": "578f8782245977354405a1e3",
-            "upd": {
-              "StackObjectsCount": 1
-            }
-          }
-        ]
-      }
     }
   ],
   "staticForced": []
