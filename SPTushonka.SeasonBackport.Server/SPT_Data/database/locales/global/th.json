@@ -392,5 +392,9 @@
   "69ce62886e199f4bbe0ab19b description": "• Movement speed is decreased by 2%\n• Buying items at Therapist is 5% cheaper",
   "69ce64064e0a1c7ca20781d3 description": "• All character skills are set to level 30 but cannot be leveled further",
   "69ce64fe6e199f4bbe0ab1a1 description": "• Start with Secure container Kappa",
-  "6a578102e7737aa469066518 description": "• Skill progression speed is increased by 20%"
+  "6a578102e7737aa469066518 description": "• Skill progression speed is increased by 20%",
+  "UI/BattlePass/ExchangeDocuments/Tooltip/ExchangeDescription": "● You can exchange your documents for other documents or gear crate",
+  "UITutorial/BattlePass2": "To unlock a reward, you must <style=accent>meet all of its requirements</style>.<br>Most often, you'll need to <style=accent>find a certain number of documents</color>.",
+  "UITutorial/BattlePass3": "<style=accent>Documents</color> are a special Battle Pass currency used <style=accent>to unlock rewards</style>.<br>Like task items, documents are special items that are <style=accent>visible only to you during a raid</style>.",
+  "UITutorial/BattlePass8_l12": "Special gear crates are not synchronized between game modes and are only available in the mode where they were obtained."
 }

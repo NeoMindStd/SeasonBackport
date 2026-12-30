@@ -291,5 +291,9 @@
   "69c3da13eaf97663fb0bb36d description": "• Secure container can only be filled with cash, keys, dogtags, stimulants, special equipment, certain containers, and Battle Pass documents",
   "69c405332f253132020be099 description": "• Mechanical keys and keycards have a 40% chance not to lose durability when used",
   "69c40e131f8903ce7a06984c description": "• Start with the Bolt-action Rifles skill at level 51",
-  "69ce64064e0a1c7ca20781d3 description": "• All character skills are set to level 30 but cannot be leveled further"
+  "69ce64064e0a1c7ca20781d3 description": "• All character skills are set to level 30 but cannot be leveled further",
+  "UI/BattlePass/ExchangeDocuments/Tooltip/ExchangeDescription": "● You can exchange your documents for other documents or gear crate",
+  "UITutorial/BattlePass2": "To unlock a reward, you must <style=accent>meet all of its requirements</style>.<br>Most often, you'll need to <style=accent>find a certain number of documents</color>.",
+  "UITutorial/BattlePass3": "<style=accent>Documents</color> are a special Battle Pass currency used <style=accent>to unlock rewards</style>.<br>Like task items, documents are special items that are <style=accent>visible only to you during a raid</style>.",
+  "UITutorial/BattlePass8_l12": "Special gear crates are not synchronized between game modes and are only available in the mode where they were obtained."
 }
