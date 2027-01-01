@@ -1,15 +1,26 @@
 using BepInEx.Logging;
+using BepInEx.Unity.IL2CPP;
 using SPTushonka.SeasonBackport.MultiSelect.Patches;
 
 namespace SPTushonka.SeasonBackport.MultiSelect;
 
 public static class MultiSelectFeature
 {
+    internal const string UiFixesId = "com.tyfon.uifixes";
+
     public static ManualLogSource Log { get; private set; }
 
     public static void Enable(ManualLogSource log)
     {
         Log = log;
+
+        // UI Fixes maintains its own selection and drag state, including in raids.
+        // Only one controller should handle modifier clicks and group moves.
+        if (IL2CPPChainloader.Instance.Plugins.ContainsKey(UiFixesId))
+        {
+            log.LogInfo("UI Fixes is loaded, leaving multi-select and group moves to it.");
+            return;
+        }
 
         new ViewRegisteredPatch().Enable();
         new ViewKilledPatch().Enable();

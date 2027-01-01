@@ -75,6 +75,7 @@ namespace SPTushonka.SeasonBackport;
 [BepInPlugin(Id, "SPTushonka Season Backport", Version)]
 [BepInDependency("com.sptushonka.core")]
 [BepInDependency("com.sptushonka.custom")]
+[BepInDependency(MultiSelectFeature.UiFixesId, BepInDependency.DependencyFlags.SoftDependency)]
 public class Plugin : BasePlugin
 {
     public const string Id = "com.sptushonka.seasonbackport.client";
