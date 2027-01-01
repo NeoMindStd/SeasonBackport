@@ -431,14 +431,14 @@
         "6afff81825e7cd0e1237ebb5 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ebb5 name": "The Guiding Hand - Failed Retreat",
+        "6afff81825e7cd0e1237ebb5 name": "인도하는 손길 - 실패한 철수",
         "6afff81825e7cd0e1237ebb5 description": "Come in, kid. Tell me, you never knew this nature reserve back when people still lived in nearby villages, did you? Generations of people lived there, and they even rebuilt everything after the Germans... But in the 2000s, the fish disappeared, and people started getting sick. So they all left.\n\nAnd I think I know what caused it. After the war, a secret facility was built beneath the mountain, maybe even military. It seems to have fallen into disrepair and was later partially handed over to TerraGroup.\n\nNot long after that, everything started going wrong. I tried to find out what kind of facility it was and what work was being done there, but they always turned me away. Journalists were given the same treatment, and environmental inspections were shut down under state secrecy laws.\n\nI found out that one of those classified reports was left in a bunker at the Reserve base, so I sent some reliable people to retrieve it. They found the folder and took it, but they still haven't come back. Can you check the extraction point from the military base?",
         "6afff81825e7cd0e1237ebb5 failMessageText": "",
         "6afff81825e7cd0e1237ebb5 successMessageText": "What are you saying... They were ambushed, then. But you only mentioned two bodies. You didn't see Boris, did you? He'd never abandon his men, so it looks like they took him too.\n\nI don't like how this is turning out, but we have to find Borya. He's a tough man. I'm sure he kept the report with him, and he can hold out in captivity for a long time if he has to.",
         "6afff81825e7cd0e1237ebb5 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ebc4": "Investigate the Woods transit area on Reserve",
-        "6afff81825e7cd0e1237ebc7": "Investigate the first guard barracks on Reserve",
-        "6afff81825e7cd0e1237ebca": "Investigate the second guard barracks on Reserve",
+        "6afff81825e7cd0e1237ebc4": "리저브에서 삼림으로 가는 이동 구역 조사하기",
+        "6afff81825e7cd0e1237ebc7": "리저브의 첫 번째 경비대 막사 조사하기",
+        "6afff81825e7cd0e1237ebca": "리저브의 두 번째 경비대 막사 조사하기",
         "6afff81825e7cd0e1237ebb5 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ebb5 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ebb5 completePlayerMessage": ""
@@ -1908,17 +1908,17 @@
         "6b23950e626dbe7e720e00a7 completePlayerMessage": ""
       },
       "kr": {
-        "6b23950e626dbe7e720e00a7 name": "Christmas Dinner",
+        "6b23950e626dbe7e720e00a7 name": "크리스마스 만찬",
         "6b23950e626dbe7e720e00a7 description": "How's it going my friend! Not cold, are you? Well, here's the thing... We're going to arrange a feast with our comrades-in-arms at the base, it's Christmas after all!\n\nBut you know how it is in inventory warehouses. According to the records everything is there, but in reality there's only tushonka and a shitload of potatoes. We wanted to make olivier salad, maybe two bowls. Amd we need some booze, too. \n\nCan you get it? Just don't bring the potatoes, we have enough of it.",
         "6b23950e626dbe7e720e00a7 failMessageText": "",
         "6b23950e626dbe7e720e00a7 successMessageText": "Well done! Oh and yeah, I can't invite you too, sorry. It's for old acquaintances, officers and stuff, you know?\n\nBut you do deserve the reward for procuring the resources, so here you go.",
         "6b23950e626dbe7e720e00a7 whileAvailableMessageText": "",
-        "6b23950e626dbe7e720e00a9": "Hand over the found in raid item: Salty Dog beef sausage",
-        "6b23950e626dbe7e720e00aa": "Hand over the found in raid item: Can of green peas",
-        "6b23950e626dbe7e720e00ab": "Hand over the found in raid item: Jar of DevilDog mayo",
-        "6b23950e626dbe7e720e00ac": "Hand over the found in raid item: Bottle of Tarkovskaya vodka",
-        "6b23950e626dbe7e720e00ad": "Hand over the found in raid item: Bottle of Dan Jackiel whiskey",
-        "6b23950e626dbe7e720e00ae": "Hand over the found in raid item: Jar of pickles",
+        "6b23950e626dbe7e720e00a9": "레이드에서 발견한 Salty Dog 소고기 소시지 건네주기",
+        "6b23950e626dbe7e720e00aa": "레이드에서 발견한 완두콩 통조림 건네주기",
+        "6b23950e626dbe7e720e00ab": "레이드에서 발견한 DevilDog 마요네즈 건네주기",
+        "6b23950e626dbe7e720e00ac": "레이드에서 발견한 타르코프스카야 보드카 건네주기",
+        "6b23950e626dbe7e720e00ad": "레이드에서 발견한 댄 잭키엘 위스키 건네주기",
+        "6b23950e626dbe7e720e00ae": "레이드에서 발견한 피클 병 건네주기",
         "6b23950e626dbe7e720e00a7 acceptPlayerMessage": "",
         "6b23950e626dbe7e720e00a7 declinePlayerMessage": "",
         "6b23950e626dbe7e720e00a7 completePlayerMessage": ""
@@ -3630,12 +3630,12 @@
         "6b23954a94fc85aa490af7d4 completePlayerMessage": ""
       },
       "kr": {
-        "6b23954a94fc85aa490af7d4 name": "Cheer Up",
+        "6b23954a94fc85aa490af7d4 name": "기운 내",
         "6b23954a94fc85aa490af7d4 description": "Have you even prepared for the holiday? And don't give me that bullshit about the fighting going on. I've seen plenty of soldiers and let me tell you this: if a man doesn't have a good soul, he won't last long in the field.\n\nYou may not like holidays. You can laugh at people who talk to pictures of their relatives before they go to bed. \n\nBut if there's nothing left in you but your fighting skills, you're gonna die quick. If not today, then tomorrow. Because you need a good fighting spirit. \n\nAnd where's it gonna come from if you don't have anything to hold on to? Ah well, I've rambled for too long, I'm getting old... But you get the point. So even if you don't have anyone to celebrate with, at least put up a Christmas tree in your bunker or wherever you live now.",
         "6b23954a94fc85aa490af7d4 failMessageText": "",
         "6b23954a94fc85aa490af7d4 successMessageText": "Well, there you go, that's something! There's still time, maybe you'll get some friends together.\n\nHere's a little something to keep your spirits up, so to speak.",
         "6b23954a94fc85aa490af7d4 whileAvailableMessageText": "",
-        "6b23954a94fc85aa490af7d6": "Construct a Christmas Tree in the Hideout",
+        "6b23954a94fc85aa490af7d6": "은신처에 크리스마스트리 설치하기",
         "6b23954a94fc85aa490af7d4 acceptPlayerMessage": "",
         "6b23954a94fc85aa490af7d4 declinePlayerMessage": "",
         "6b23954a94fc85aa490af7d4 completePlayerMessage": ""
@@ -4879,12 +4879,12 @@
         "6b2396a07833ef20140f9f64 completePlayerMessage": ""
       },
       "kr": {
-        "6b2396a07833ef20140f9f64 name": "Holiday Beyond the Means",
+        "6b2396a07833ef20140f9f64 name": "분에 넘치는 연휴",
         "6b2396a07833ef20140f9f64 description": "Hello mate. Have you seen that they've started decorating the whole town for the celebrations?\n\nAs if all that pretty tinsel is worth the fuel that gives light to their garlands and lights. People are fucking stupid enough to spend all their resources on it. And apparently not just their own.\n\nThe other day, some wankers tried to rob a couple of my fuel depots. My guys are repelling the attacks alright, but I'm not going to risk the goods because of some dumb celebration!\n\nYou have to clearly show all those mercs that raising a hand on Skier during festivities is as dangerous as at any other time. \n\nAnd to make sure my message doesn't get confused with random casualties, take the appropriate outfit, something flashy.",
         "6b2396a07833ef20140f9f64 failMessageText": "",
         "6b2396a07833ef20140f9f64 successMessageText": "Did you do what I said? Good.\n\nNow they'll stay off my turf with their shitty parties.",
         "6b2396a07833ef20140f9f64 whileAvailableMessageText": "",
-        "6b2396a07833ef20140f9f66": "Eliminate PMC operatives while dressed as Ded Moroz or Santa (hat and beard)",
+        "6b2396a07833ef20140f9f66": "데드 모로스 또는 산타로 분장하고(모자 및 수염 착용) PMC 사살하기",
         "6b2396a07833ef20140f9f64 acceptPlayerMessage": "",
         "6b2396a07833ef20140f9f64 declinePlayerMessage": "",
         "6b2396a07833ef20140f9f64 completePlayerMessage": ""
@@ -6164,15 +6164,15 @@
         "6b239795eceaeca68203fa4d completePlayerMessage": ""
       },
       "kr": {
-        "6b239795eceaeca68203fa4d name": "Illegal Logging",
+        "6b239795eceaeca68203fa4d name": "불법 벌목",
         "6b239795eceaeca68203fa4d description": "You know what hasn't changed since the peace times? This whole Christmas mess.\n\nEveryone's stocking up on groceries like it's the last time. And even normal-looking people get the stupid idea of cutting down a live tree in the forest for their celebrations.\n\nThese savages can't even tell the difference between a 200-year-old juniper and the weeds in their backyards.\n\nSo they come into my woods at night in groups. I can't shoot them all by myself. I need help. You seem like an alright kid, and you're a good shot, too. \n\nCan you help me save this nature reserve?",
         "6b239795eceaeca68203fa4d failMessageText": "",
         "6b239795eceaeca68203fa4d successMessageText": "Good, good! Now they'll think ten times before going to my forest for Christmas trees.\n\nJust go to IDEA for your stupid plastic ones. They have no business in my nature reserve.",
         "6b239795eceaeca68203fa4d whileAvailableMessageText": "",
-        "6b239795eceaeca68203fa4f": "Eliminate Scavs in the forest area during 22:00-10:00 on Woods",
-        "6b239795eceaeca68203fa51": "Eliminate Scavs in the forest area during 22:00-10:00 on Shoreline",
-        "6b239795eceaeca68203fa53": "Eliminate Scavs in the forest area during 22:00-10:00 on Lighthouse",
-        "6b239795eceaeca68203fa55": "Eliminate Scavs in the forest area during 22:00-10:00 on Customs",
+        "6b239795eceaeca68203fa4f": "22:00~10:00 사이에 삼림의 숲속에서 스캐브 사살하기",
+        "6b239795eceaeca68203fa51": "22:00~10:00 사이에 해안선의 숲속에서 스캐브 사살하기",
+        "6b239795eceaeca68203fa53": "22:00~10:00 사이에 등대의 숲속에서 스캐브 사살하기",
+        "6b239795eceaeca68203fa55": "22:00~10:00 사이에 세관의 숲속에서 스캐브 사살하기",
         "6b239795eceaeca68203fa4d acceptPlayerMessage": "",
         "6b239795eceaeca68203fa4d declinePlayerMessage": "",
         "6b239795eceaeca68203fa4d completePlayerMessage": ""
@@ -6895,19 +6895,19 @@
         "6afff81825e7cd0e1237ed7f completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed7f name": "No One Walks Away from This Business",
+        "6afff81825e7cd0e1237ed7f name": "이 일에서 손을 뗄 수 있는 사람은 없다",
         "6afff81825e7cd0e1237ed7f description": "I value you for your reliability, bro. But something rather fucking unpleasant has just happened!\n\nI've set up a whole GPS tracking system across Tarkov for my guys and mercs like you. It's meant to keep better track of things and make sure squads don't get lost.\n\nBut instead of showing some gratitude, a few ungrateful vochkhars decided to rip me off right along my own route! And they played it clever, too, making it look like they'd lost their way and come under attack. Imagine that! But I was expecting something like this, so I slipped another tracker right into the case with the goods. Now I know their whole little scheme.\n\nThey followed my route from the customs zone all the way to the shore, destroying the trackers along the way. Then, instead of heading to the smugglers' camp, they went off to Sanitar to sell him my goods! And they're still hiding somewhere around there.\n\nPeople need to pay for this sort of thing. Will you help me out? Get the goods back, teach those backstabbers a lesson, and replace the GPS trackers along the route.",
         "6afff81825e7cd0e1237ed7f failMessageText": "",
         "6afff81825e7cd0e1237ed7f successMessageText": "Good work deserves good pay! I knew I could count on you, ahper.\n\nIf any of my people still thought Ragman couldn't keep his business under control, they can shove their rotten ambitions right back up their asses.",
         "6afff81825e7cd0e1237ed7f whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed80": "Mark the Trailer Park extract with an MS2000 Marker on Customs",
-        "6afff81825e7cd0e1237ed81": "Mark the Crossroads extract with an MS2000 Marker on Customs",
-        "6afff81825e7cd0e1237ed82": "Mark the Road to Customs extract with an MS2000 Marker on Shoreline",
-        "6afff81825e7cd0e1237ed83": "Locate and obtain Ragman's case marked by the GPS",
-        "6afff81825e7cd0e1237ed84": "Hand over the case",
-        "6afff81825e7cd0e1237ed89": "Eliminate Scavs at the cottage village on Shoreline",
-        "6afff81825e7cd0e1237ed7f gpsPoint 6b232928d4914ebb58ecc5dd name": "No One Walks Away from This Business",
-        "6afff81825e7cd0e1237ed7f gpsPoint 6b232928d4914ebb58ecc5dd description": "Locate Ragman's goods",
+        "6afff81825e7cd0e1237ed80": "세관의 Trailer Park 탈출구에 MS2000 마커 설치하기",
+        "6afff81825e7cd0e1237ed81": "세관의 Crossroads 탈출구에 MS2000 마커 설치하기",
+        "6afff81825e7cd0e1237ed82": "해안선의 Road to Customs 탈출구에 MS2000 마커 설치하기",
+        "6afff81825e7cd0e1237ed83": "GPS에 표시된 래그맨의 가방을 찾아 확보하기",
+        "6afff81825e7cd0e1237ed84": "가방 건네주기",
+        "6afff81825e7cd0e1237ed89": "해안선의 별장 마을에서 스캐브 사살하기",
+        "6afff81825e7cd0e1237ed7f gpsPoint 6b232928d4914ebb58ecc5dd name": "이 일에서 손을 뗄 수 있는 사람은 없다",
+        "6afff81825e7cd0e1237ed7f gpsPoint 6b232928d4914ebb58ecc5dd description": "래그맨의 물품 찾기",
         "6afff81825e7cd0e1237ed7f acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed7f declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed7f completePlayerMessage": ""
@@ -7531,14 +7531,14 @@
         "6afff81825e7cd0e1237ebbb completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ebbb name": "The Guiding Hand - Trails",
+        "6afff81825e7cd0e1237ebbb name": "인도하는 손길 - 흔적",
         "6afff81825e7cd0e1237ebbb description": "The more I look into it, the more I think Borya and the report were taken by some sick bastards, maybe even those \"witnesses\". I've never seen markings like that at their usual spots, though, and the symbols you described are different too.\n\nEither way, we need to get into these freaks' lair and bring Boris and his folder back. What was written in that bloodied message, again? \"Povodyr will find you on the trail\"?\n\nWell, then we'll start with the trails. Look for traces of this Povodyr in the outdoors paths and report anything you find.",
         "6afff81825e7cd0e1237ebbb failMessageText": "",
         "6afff81825e7cd0e1237ebbb successMessageText": "What, corpses with notes? Alright, give them here. I hope you didn't have open wounds on your palms when you pulled those notes out...",
         "6afff81825e7cd0e1237ebbb whileAvailableMessageText": "",
-        "6b15dd90810fa920354254ad": "Find traces of Povodyr at the transition areas between Lighthouse and Shoreline",
-        "6b15dda042e9ff9561210ba3": "Find traces of Povodyr at the transition areas between Lighthouse and Woods",
-        "6b15ddaa68041eabcb483c52": "Find traces of Povodyr at the transition areas between Customs and Reserve",
+        "6b15dd90810fa920354254ad": "등대와 해안선 사이의 이동 구역에서 포보디르의 흔적 찾기",
+        "6b15dda042e9ff9561210ba3": "등대와 삼림 사이의 이동 구역에서 포보디르의 흔적 찾기",
+        "6b15ddaa68041eabcb483c52": "세관과 리저브 사이의 이동 구역에서 포보디르의 흔적 찾기",
         "6afff81825e7cd0e1237ebbb acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ebbb declinePlayerMessage": "",
         "6afff81825e7cd0e1237ebbb completePlayerMessage": ""
@@ -7957,12 +7957,12 @@
         "6b15df609298d1d930024d69 completePlayerMessage": ""
       },
       "kr": {
-        "6b15df609298d1d930024d69 name": "The Guiding Hand - In Beast's Skin",
+        "6b15df609298d1d930024d69 name": "인도하는 손길 - 짐승의 가죽을 쓰고",
         "6b15df609298d1d930024d69 description": "Three bodies and three messages, each marked with Povodyr's symbol. Cultist or not, there's clearly something wrong with the man if he tortures people like that and stuffs letters inside them like they're damn mailboxes.\n\nIf Boris wasn't among the victims, then he's still at Povodyr's base. And judging by the notes, that bunker beneath the mountain must be where this sick bastard is holed up. There's no time to look for some underground passage, and we don't even know if one exists...\n\nThat leaves us with one option: get inside by playing along. You'll have to go through all his trials and hope he opens the doors for you. After that, you and Boris can figure things out yourselves. You're both capable enough.",
         "6b15df609298d1d930024d69 failMessageText": "",
         "6b15df609298d1d930024d69 successMessageText": "All done? Good. While you were busy with Povodyr's trials, I asked Partisan to scout the surrounding area. We haven't found any new \"marks\".",
         "6b15df609298d1d930024d69 whileAvailableMessageText": "",
-        "6b15e09d9d2eb28ea82e8fb4": "Complete all three Povodyr's trials",
+        "6b15e09d9d2eb28ea82e8fb4": "포보디르의 시련 세 가지를 모두 통과하기",
         "6b15df609298d1d930024d69 acceptPlayerMessage": "",
         "6b15df609298d1d930024d69 declinePlayerMessage": "",
         "6b15df609298d1d930024d69 completePlayerMessage": ""
@@ -8856,21 +8856,21 @@
         "6afff81825e7cd0e1237ec0b completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ec0b name": "The Guiding Hand - Invitation",
+        "6afff81825e7cd0e1237ec0b name": "인도하는 손길 - 초대",
         "6afff81825e7cd0e1237ec0b description": "So, time to try knocking on Povodyr's door at his own base. There are several bunker entrances in the mountain, so you can try going in through any of them.\n\nAfter that, you're on your own. If it's an abandoned military bunker under Povodyr's control, it'll be difficult to find your way around. And don't expect him to welcome you peacefully.\n\nA maniac like that might try to strangle you, torture you, or come up with something even worse as his next little test. He's clearly got a twisted imagination...\n\nJust remember the mission. Find Boris, and if something's already happened to him, at least bring back the Rostekhnadzor report I sent them after. And while you're there, look around and try to find out more about the facility.",
         "6afff81825e7cd0e1237ec0b failMessageText": "",
         "6afff81825e7cd0e1237ec0b successMessageText": "I see... If even Borya couldn't make it, then these freaks really do have their own way of doing things. Show me what you found and give me a moment to take it all in. Don't disappear yet, we've got a lot to figure out.",
         "6afff81825e7cd0e1237ec0b whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ec2b": "Use the transit from Woods to End of the Line",
-        "6afff81825e7cd0e1237ec2e": "Follow the symbols and find Boris",
-        "6afff81825e7cd0e1237ec2f": "Find Boris's last message",
-        "6afff81825e7cd0e1237ec31": "Locate and obtain the Rostekhnadzor report on the facility beneath the mountain",
-        "6afff81825e7cd0e1237ec32": "Hand over the report",
-        "6afff81825e7cd0e1237ec33": "Locate and obtain the internal TerraGroup data on the facility",
-        "6afff81825e7cd0e1237ec34": "Hand over the data",
-        "6afff81825e7cd0e1237ec37": "Investigate the place where Povodyr held his prisoners",
-        "6afff81825e7cd0e1237ec3a": "Investigate Povodyr's torture room",
-        "6afff81825e7cd0e1237ec3b": "Locate and obtain a tunnel map providing direct access to the bunker",
+        "6afff81825e7cd0e1237ec2b": "삼림에서 이동 구역을 통해 종착역으로 이동하기",
+        "6afff81825e7cd0e1237ec2e": "표식을 따라 보리스 찾기",
+        "6afff81825e7cd0e1237ec2f": "보리스가 남긴 마지막 메시지 찾기",
+        "6afff81825e7cd0e1237ec31": "산 아래 시설에 관한 러시아 연방 기술감독청 보고서를 찾아 확보하기",
+        "6afff81825e7cd0e1237ec32": "보고서 건네주기",
+        "6afff81825e7cd0e1237ec33": "시설에 관한 테라그룹 내부 자료를 찾아 확보하기",
+        "6afff81825e7cd0e1237ec34": "자료 건네주기",
+        "6afff81825e7cd0e1237ec37": "포보디르가 포로를 가두던 장소 조사하기",
+        "6afff81825e7cd0e1237ec3a": "포보디르의 고문실 조사하기",
+        "6afff81825e7cd0e1237ec3b": "벙커로 바로 이어지는 터널 지도를 찾아 확보하기",
         "6afff81825e7cd0e1237ec0b acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ec0b declinePlayerMessage": "",
         "6afff81825e7cd0e1237ec0b completePlayerMessage": ""
@@ -9753,17 +9753,17 @@
         "6afff81825e7cd0e1237ec23 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ec23 name": "The Guiding Hand - Price of Scientific Discovery",
+        "6afff81825e7cd0e1237ec23 name": "인도하는 손길 - 과학적 발견의 대가",
         "6afff81825e7cd0e1237ec23 description": "I've read through those papers. The Rostekhnadzor inspections were legitimate, and they knew exactly what was going on. There's an old nuclear reactor in that bunker. TerraGroup somehow arranged to take control of it and built their own facility there.\n\nIt looks like the research conducted there was what caused the nature reserve to start dying... They wanted to shut it down, but for some reason they didn't. Or maybe they simply didn't have time.\n\nThe second folder contains some kind of internal directive from their management, apparently issued right after the Contract Wars began. They wanted to evacuate everyone except the engineers, seal all the blast doors, and switch the reactor to minimum power.\n\nIf the reactor really is almost shut down, then the nature reserve is no longer in danger. But I'm not letting this go. We need to find out what those scientists were trying to achieve that made them willing to destroy the very region they were working in.\n\nSearch their laboratory complex and see if any documents were left behind after the scientists were evacuated. And don't go easy on those Povodyr followers if you run into them.",
         "6afff81825e7cd0e1237ec23 failMessageText": "",
         "6afff81825e7cd0e1237ec23 successMessageText": "Well, I'll be! I need a moment to think this over. Put the kettle on, will you?",
         "6afff81825e7cd0e1237ec23 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ec4c": "Eliminate Povodyr's followers",
-        "6afff81825e7cd0e1237ec4f": "Search the laboratory lobby on End of the Line",
-        "6afff81825e7cd0e1237ec52": "Search the laboratory checkpoint on End of the Line",
-        "6afff81825e7cd0e1237ec55": "Search the laboratory operating room on End of the Line",
-        "6afff81825e7cd0e1237ec57": "Hand over the found clue",
-        "6b1f2dc1ff9259e3be70a5fc": "Locate and obtain a clue about where the documents might be",
+        "6afff81825e7cd0e1237ec4c": "포보디르의 추종자 사살하기",
+        "6afff81825e7cd0e1237ec4f": "종착역에서 연구실 로비 수색하기",
+        "6afff81825e7cd0e1237ec52": "종착역에서 연구실 검문소 수색하기",
+        "6afff81825e7cd0e1237ec55": "종착역에서 연구실 수술실 수색하기",
+        "6afff81825e7cd0e1237ec57": "찾은 단서 건네주기",
+        "6b1f2dc1ff9259e3be70a5fc": "문서의 위치를 알아낼 단서를 찾아 확보하기",
         "6afff81825e7cd0e1237ec23 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ec23 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ec23 completePlayerMessage": ""
@@ -10570,13 +10570,13 @@
         "6afff81825e7cd0e1237ec46 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ec46 name": "The Guiding Hand - Last Trump Card",
+        "6afff81825e7cd0e1237ec46 name": "인도하는 손길 - 마지막 비장의 카드",
         "6afff81825e7cd0e1237ec46 description": "I understand now. First, the engineers received an order from above to let everyone else out and seal the facility. But the chief engineer, this Filipenko, disobeyed the order and refused to let the scientists leave the bunker with their data.\n\nThat's what caused the conflict between the engineers and the scientists. The note from the laboratory mentions a case where they gathered all the important data. Looks like they planned to arm themselves, force Filipenko to open the doors, take the case, and escape.\n\nBut the lab assistant is dead, and as you said, the case wasn't with him. So the negotiations clearly didn't go as planned. Someone took the case from the assistant and hid it somewhere.\n\nWe need to check the place where the scientists held their negotiations with Filipenko. There should be some kind of guard post or lobby in the bunker, where the technical areas of the nuclear reactor begin. It can't be far from the laboratory wing.\n\nLook around and see if you can find any more clues.",
         "6afff81825e7cd0e1237ec46 failMessageText": "",
         "6afff81825e7cd0e1237ec46 successMessageText": "I wonder if anyone even respected this Filipenko. Even the engineers working under him were thinking about how to sneak out of that bunker...\n\nMaybe he was afraid that without the scientists and their data, the engineering team would be forgotten and left behind during the evacuation. Or maybe he simply realized what was happening on the surface and wanted to keep all the cards for himself.\n\nAnd all that for what? If the engineers didn't kill each other after those negotiations, they're probably still barricaded inside by the reactor. And after Povodyr showed up, they had no chance of getting out at all.",
         "6afff81825e7cd0e1237ec46 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ec63": "Locate the lobby that leads to the nuclear reactor on End of the Line",
-        "6afff81825e7cd0e1237ec64": "Search the lobby that leads to the nuclear reactor on End of the Line",
+        "6afff81825e7cd0e1237ec63": "종착역에서 원자로로 이어지는 로비 찾기",
+        "6afff81825e7cd0e1237ec64": "종착역에서 원자로로 이어지는 로비 수색하기",
         "6afff81825e7cd0e1237ec46 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ec46 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ec46 completePlayerMessage": ""
@@ -11238,15 +11238,15 @@
         "6afff81825e7cd0e1237ebb0 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ebb0 name": "The Guiding Hand - Dead Land",
+        "6afff81825e7cd0e1237ebb0 name": "인도하는 손길 - 죽은 땅",
         "6afff81825e7cd0e1237ebb0 description": "The last people who could've had the case with the data were those two engineers, Vasya and Seva. According to the note from the checkpoint, they never made it back to their people and instead tried to escape through the maintenance shafts.\n\nSo the task is clear. Try to remember where the elevators were, or maybe the ventilation shafts... Anyway, you'll know better than me how the place is laid out.\n\nIf those two escaped through some kind of maintenance passage, we'll never learn anything else about the scientists' work in that bunker. And if their plan failed, you'll definitely find some kind of trace.",
         "6afff81825e7cd0e1237ebb0 failMessageText": "",
         "6afff81825e7cd0e1237ebb0 successMessageText": "And here I was thinking Vasya and Seva had made it out. Let's open it right away. I don't need these papers, so I'll give them to you. All I want to know is why those bastards destroyed the nature reserve. Give me a minute.\n\nWell, would you look at that... Things in Tarkov could've been much worse if they'd completed this research. They wanted to use radiation to poison entire regions, then enter the market with a ready-made solution to the problem. All so they could take control of the territories they wanted.\n\nAnd they didn't care about the casualties. So the conflict in Tarkov might have saved some other place, like Rwanda or the Czech Republic. I'll give you the reports. But if this data ever surfaces, or if disasters like the ones described in these documents start happening, I'll find you, no matter where you hide.",
         "6afff81825e7cd0e1237ebb0 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ec70": "Investigate the elevator shaft on End of the Line",
-        "6afff81825e7cd0e1237ec74": "Investigate the ventilation shaft on End of the Line",
-        "6afff81825e7cd0e1237ec75": "Locate and obtain the case with NODE-3 research report on End of the Line",
-        "6afff81825e7cd0e1237ec76": "Hand over the found item",
+        "6afff81825e7cd0e1237ec70": "종착역에서 승강기 통로 조사하기",
+        "6afff81825e7cd0e1237ec74": "종착역에서 환기 통로 조사하기",
+        "6afff81825e7cd0e1237ec75": "종착역에서 NODE-3 연구 보고서가 든 가방을 찾아 확보하기",
+        "6afff81825e7cd0e1237ec76": "찾은 물품 건네주기",
         "6afff81825e7cd0e1237ebb0 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ebb0 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ebb0 completePlayerMessage": ""
@@ -11699,12 +11699,12 @@
         "6afff81825e7cd0e1237ec7d completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ec7d name": "Suspicious Med History",
+        "6afff81825e7cd0e1237ec7d name": "수상한 진료 기록",
         "6afff81825e7cd0e1237ec7d description": "Hello. As far as I know, you have gained access to an underground TerraGroup laboratory somewhere in Priozersk. Previously, we discovered suspicious equipment lists indicating that supplies had been sent to an unknown facility somewhere within the city limits... I believe this is the complex you've found.\n\nThe medical wing's equipment makes this laboratory one of the most advanced and self-sufficient medical facilities in Tarkov. But I don't understand why they needed it.\n\nThe surviving medical records may explain the reason behind such extensive equipment. I'm interested in the employees' diagnoses and causes of death. Would you help me gather this information?",
         "6afff81825e7cd0e1237ec7d failMessageText": "",
         "6afff81825e7cd0e1237ec7d successMessageText": "Let's see... Oncology, radiation-induced cataracts, and even cases of chronic radiation sickness. This is interesting.\n\nThe employees must have been aware of all the risks and wouldn't have neglected protective equipment or safety protocols. That means that at some point, they were forced to work in a great hurry and bypass established procedures, leading to violations and simple human errors.\n\nSomeone was very eager to have this research completed as quickly as possible, and was willing to pay for the results not only with resources, but with human lives.\n\nIf you help me collect more data and radioprotectors, I may be able to salvage something useful from this tragedy.",
         "6afff81825e7cd0e1237ec7d whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ec8b": "Hand over the found in raid item: NODE-3 patient medical records",
+        "6afff81825e7cd0e1237ec8b": "레이드에서 발견한 NODE-3 환자 진료 기록 건네주기",
         "6afff81825e7cd0e1237ec7d acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ec7d declinePlayerMessage": "",
         "6afff81825e7cd0e1237ec7d completePlayerMessage": ""
@@ -12257,13 +12257,13 @@
         "6afff81825e7cd0e1237ec7f completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ec7f name": "Dangerous Prototype",
+        "6afff81825e7cd0e1237ec7f name": "위험한 시제품",
         "6afff81825e7cd0e1237ec7f description": "Good afternoon. This substance, traces of which were discovered in the laboratory you recently found... It's likely that the madman you encountered in the bunker is deliberately dispersing it.\n\nIt's obvious that he and his followers are either less affected by these substances or not affected at all. Most likely, this is due to regular use and the development of tolerance to certain psychoactive compounds in the mixture.\n\nI doubt they developed and manufactured this substance themselves.\n\nI think Povodyr found a stockpile of experimental TerraGroup compounds or precursors somewhere and suffered severe poisoning. Combined with his injuries and possible state of shock, this could have permanently affected the soldier's psyche.\n\nIn any case, this substance clearly has potential... Could you obtain Povodyr's injector case, or one belonging to one of his men?",
         "6afff81825e7cd0e1237ec7f failMessageText": "",
         "6afff81825e7cd0e1237ec7f successMessageText": "Excellent! Judging by the injectors inside, this is a prototype of the 3-(b-TG) compound. You may have used this substance yourself in Tarkov, but the injectors you had contained an already stabilized and safe formulation.\n\nPovodyr and his people are clearly using an earlier version. It produces a noticeable positive effect, but only with regular use. For outsiders like you, it works more like an aggressive psychedelic. And if it contains derivatives of phosphonic acids, then standard gas masks will definitely not help you.\n\nPerhaps it's the regular rituals, during which Povodyr forces his followers to take the substance and exerts psychological pressure on them, that have allowed him to gain complete control over these people.",
         "6afff81825e7cd0e1237ec7f whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ec9d": "Locate and obtain the Injector pouch from the Povodyr follower quarters",
-        "6afff81825e7cd0e1237ec9e": "Hand over the found item",
+        "6afff81825e7cd0e1237ec9d": "포보디르 추종자 숙소에서 주사기 파우치를 찾아 확보하기",
+        "6afff81825e7cd0e1237ec9e": "찾은 물품 건네주기",
         "6afff81825e7cd0e1237ec7f acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ec7f declinePlayerMessage": "",
         "6afff81825e7cd0e1237ec7f completePlayerMessage": ""
@@ -12953,16 +12953,16 @@
         "6afff81825e7cd0e1237ec92 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ec92 name": "Sunset of the Old World - Part 1",
+        "6afff81825e7cd0e1237ec92 name": "구세계의 황혼 - 1부",
         "6afff81825e7cd0e1237ec92 description": "You say you've found a secret TerraGroup facility in a bunker beneath the Priozersk mountain? Interesting. I've wanted to know what's behind those blast doors for a long time. This facility might be connected to a project I've been unable to find any reliable information about.\n\nCould you look around the TerraGroup complex and find a conference room? We need a room where data might've been stored locally. There could be a lot of equipment there, or perhaps a dedicated server rack. You'll need to connect a flash drive to the server and start downloading the data, then come back for it and hand it over to me.\n\nNaturally, I'll pay you for the work, and I'll share anything important I find on the flash drive.",
         "6afff81825e7cd0e1237ec92 failMessageText": "",
         "6afff81825e7cd0e1237ec92 successMessageText": "Good. I doubt the download will take long.",
         "6afff81825e7cd0e1237ec92 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ecb0": "Stash a secure flash drive in the server rack in one of the laboratory meeting rooms on End of the Line",
-        "6afff81825e7cd0e1237ecb6": "Inspect the TerraGroup meeting room in the dead end next to the server room on End of the Line",
-        "6afff81825e7cd0e1237ecba": "Inspect the TerraGroup open-plan office on End of the Line",
-        "6afff81825e7cd0e1237ecbe": "Inspect the TerraGroup meeting room next to the offices on End of the Line",
-        "6b03f0923f1411a3780e07dc": "Survive and extract from the location",
+        "6afff81825e7cd0e1237ecb0": "종착역에서 연구실 회의실 중 한 곳의 서버 랙에 보안 플래시 드라이브 숨기기",
+        "6afff81825e7cd0e1237ecb6": "종착역에서 서버실 옆 막다른 곳에 있는 테라그룹 회의실 조사하기",
+        "6afff81825e7cd0e1237ecba": "종착역에서 테라그룹의 개방형 사무실 조사하기",
+        "6afff81825e7cd0e1237ecbe": "종착역에서 사무실 옆 테라그룹 회의실 조사하기",
+        "6b03f0923f1411a3780e07dc": "해당 지역에서 생존해 탈출하기",
         "6afff81825e7cd0e1237ec92 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ec92 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ec92 completePlayerMessage": ""
@@ -13611,13 +13611,13 @@
         "6b03f0923f1411a3780e07dd completePlayerMessage": ""
       },
       "kr": {
-        "6b03f0923f1411a3780e07dd name": "Sunset of the Old World - Part 2",
+        "6b03f0923f1411a3780e07dd name": "구세계의 황혼 - 2부",
         "6b03f0923f1411a3780e07dd description": "I don't know what condition the electronics in that bunker are in, but the data should've finished downloading by now. That means it's time for you to head back to the laboratory beneath the mountain and retrieve the flash drive before someone else gets to it. Are you ready?",
         "6b03f0923f1411a3780e07dd failMessageText": "",
         "6b03f0923f1411a3780e07dd successMessageText": "Gimme the flash drive, let's not put this off. The security protocols haven't been updated. Seems like the facility was cut off from TerraGroup's infrastructure for a long time... Done!\n\nWe're in luck. There's information here that I've been looking for. This bunker in the forest was considered for \"Protocol Sunset\". According to these files, the program involves an entire list of corporations, and TerraGroup is just one of them.\n\nUnder this protocol, someone was selecting and preparing large bunkers all over the planet, designed to accommodate dozens or even hundreds of people with special clearance.\n\nNODE-3 was considered, but it didn't pass approval due to several technical issues and TerraGroup Labs' priority on radiological research. But what bothers me most is that the protocol isn't even run by TerraGroup. It's run by someone above them.",
         "6b03f0923f1411a3780e07dd whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ecb1": "Retrieve the flash drive with server data from the TerraGroup meeting room on End of the Line",
-        "6afff81825e7cd0e1237ecb2": "Hand over the retrieved item",
+        "6afff81825e7cd0e1237ecb1": "종착역에서 테라그룹 회의실에 있는 서버 데이터가 담긴 플래시 드라이브 회수하기",
+        "6afff81825e7cd0e1237ecb2": "회수한 물품 건네주기",
         "6b03f0923f1411a3780e07dd acceptPlayerMessage": "",
         "6b03f0923f1411a3780e07dd declinePlayerMessage": "",
         "6b03f0923f1411a3780e07dd completePlayerMessage": ""
@@ -14246,13 +14246,13 @@
         "6afff81825e7cd0e1237eca6 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237eca6 name": "Risk Management",
+        "6afff81825e7cd0e1237eca6 name": "위험 관리",
         "6afff81825e7cd0e1237eca6 description": "Hello. According to my information, you've gained access to one of TerraGroup's mothballed facilities in the nature reserve. You may not understand how much the data stored there is worth.\n\nOne of our important partners has demanded that as much data as possible be evacuated from the facility before other looters or mercenaries gain access to the bunker. I need servers marked \"NODE-3\".\n\nYou should look for them in the TerraGroup research block. As always, if you attempt to hack the servers or draw attention to this contract, no payment will be made. I need a professional contractor for this job, you understand.",
         "6afff81825e7cd0e1237eca6 failMessageText": "",
         "6afff81825e7cd0e1237eca6 successMessageText": "I hope this is really everything you managed to find. Payment has already been transferred, you can collect your reward. It would be best not to discuss this matter with anyone. If there's a leak, I'll know about it.",
         "6afff81825e7cd0e1237eca6 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ecd1": "Find the item in raid: NODE-3 facility server",
-        "6afff81825e7cd0e1237ecd2": "Hand over the found items",
+        "6afff81825e7cd0e1237ecd1": "레이드에서 NODE-3 시설 서버 찾기",
+        "6afff81825e7cd0e1237ecd2": "찾은 물품 건네주기",
         "6afff81825e7cd0e1237eca6 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237eca6 declinePlayerMessage": "",
         "6afff81825e7cd0e1237eca6 completePlayerMessage": ""
@@ -14725,13 +14725,13 @@
         "6afff81825e7cd0e1237ecc8 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ecc8 name": "Junction Station",
+        "6afff81825e7cd0e1237ecc8 name": "분기역",
         "6afff81825e7cd0e1237ecc8 description": "Barev! How are you doing, bro? Found that bunker in the woods? That's good news, because we can't let an opportunity like this pass us by. If there's a whole TG lab down there, there must be plenty of different gear, too!\n\nYou get what your boy Ragman's getting at, right? Let's find out what they were bringing in, what kind of cargo, and what it was for. I'll be interested in any equipment, even if it's not military.\n\nYou mentioned there's some kind of railway station at the very bottom of the bunker. That's where they must've unloaded everything. Search the trains, maybe the locomotives, and if there's a logistics office, check that out, too. There must be some shipping manifests left behind.",
         "6afff81825e7cd0e1237ecc8 failMessageText": "",
         "6afff81825e7cd0e1237ecc8 successMessageText": "You're a real gem, bro! You found some good stuff! The manifests list plenty of ordinary goods that I can get my hands on here, too. But there's also a shipment of some highly experimental chemical protection suits. And radiation protection suits, of course.",
         "6afff81825e7cd0e1237ecc8 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ece3": "Find the item in raid: NODE-3 logistics hub invoices",
-        "6afff81825e7cd0e1237ece4": "Hand over the found items",
+        "6afff81825e7cd0e1237ece3": "레이드에서 NODE-3 물류 거점 송장 찾기",
+        "6afff81825e7cd0e1237ece4": "찾은 물품 건네주기",
         "6afff81825e7cd0e1237ecc8 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ecc8 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ecc8 completePlayerMessage": ""
@@ -15251,13 +15251,13 @@
         "6afff81825e7cd0e1237ecdb completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ecdb name": "Next-Gen Gear",
+        "6afff81825e7cd0e1237ecdb name": "차세대 장비",
         "6afff81825e7cd0e1237ecdb description": "So, about those chemsuits. If there's really a nuclear reactor in that bunker, then it all makes sense: TerraGroup would've been crazy not to test their experimental gear at a facility like that.\n\nAnd you know what their supply standards are like. Materials, seams, protection — the whole nine yards, and money's no object. I need those suits. Even if I can't sell them as unique items, I can take them apart for useful supplies.\n\nAccording to the manifest, there was only one shipment, and some of it was left at the junction station. The suits they managed to take away must be somewhere in the lab.\n\nI won't be stingy with the payment. Just find them for me, alright? The suits are packed in cases, like the ones you keep your gear in down in your hideout.",
         "6afff81825e7cd0e1237ecdb failMessageText": "",
         "6afff81825e7cd0e1237ecdb successMessageText": "Beautiful work, ahper! Hand them over. We'll get started on... what's it called... reverse engineering.",
         "6afff81825e7cd0e1237ecdb whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ecf1": "Find the item in raid: HM-v2 suit kit",
-        "6afff81825e7cd0e1237ecf2": "Hand over the found items",
+        "6afff81825e7cd0e1237ecf1": "레이드에서 HM-v2 방호복 세트 찾기",
+        "6afff81825e7cd0e1237ecf2": "찾은 물품 건네주기",
         "6afff81825e7cd0e1237ecdb acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ecdb declinePlayerMessage": "",
         "6afff81825e7cd0e1237ecdb completePlayerMessage": ""
@@ -15762,12 +15762,12 @@
         "6afff81825e7cd0e1237eceb completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237eceb name": "Break the Leash",
+        "6afff81825e7cd0e1237eceb name": "목줄을 끊어라",
         "6afff81825e7cd0e1237eceb description": "I can't take this anymore. Partisan and I have already mourned Borya and his men. But we can't just leave things as they are.\n\nPovodyr knows every hole and corridor in that bunker, so I can't send Partisan after him. But you know your way around there, and you're more familiar with that psychopath's methods than anyone else.\n\nI don't care how you do it, but Borya needs to be avenged. Stop this Povodyr.",
         "6afff81825e7cd0e1237eceb failMessageText": "",
         "6afff81825e7cd0e1237eceb successMessageText": "How did it go? Huh... And no more hallucinations? Good. The important thing is that you got the job done and you're standing here alive in front of me.\n\nEven if this land is cursed and we can't rid it completely of those bastards, we still can't back down.",
         "6afff81825e7cd0e1237eceb whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed01": "Locate and neutralize Povodyr",
+        "6afff81825e7cd0e1237ed01": "포보디르를 찾아 사살하기",
         "6afff81825e7cd0e1237eceb acceptPlayerMessage": "",
         "6afff81825e7cd0e1237eceb declinePlayerMessage": "",
         "6afff81825e7cd0e1237eceb completePlayerMessage": ""
@@ -16472,12 +16472,12 @@
         "6afff81825e7cd0e1237ecf9 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ecf9 name": "No Knock Entry",
+        "6afff81825e7cd0e1237ecf9 name": "불시 진입",
         "6afff81825e7cd0e1237ecf9 description": "I've been wondering how Povodyr got out of the bunker without drawing attention or opening the bunker doors in the woods. Looks like there's a special passage there, or maybe some kind of maintenance tunnels.\n\nPartisan said he wants to check something out in the bunker himself, but he won't go through the blast doors — too conspicuous. Check whether there's an exit from the upper part of the bunker that we don't know about yet.\n\nOnce you've scouted it out, come back to me. You can tell me all about it over some tea.",
         "6afff81825e7cd0e1237ecf9 failMessageText": "",
         "6afff81825e7cd0e1237ecf9 successMessageText": "Here, have a cup. You're covered in cobwebs. So you found the secret passage, then? Don't worry, you'll get it cleaned up. Now tell me how the place is laid out...\n\nWell, that's quite a complicated route. You could get completely lost without a map. Still, it's useful information. Partisan sent you an advance reward. Use it carefully.",
         "6afff81825e7cd0e1237ecf9 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed11": "Survive and extract from End of the Line through Povodyr's Path",
+        "6afff81825e7cd0e1237ed11": "종착역에서 포보디르의 길을 통해 생존해 탈출하기",
         "6afff81825e7cd0e1237ecf9 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ecf9 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ecf9 completePlayerMessage": ""
@@ -16985,12 +16985,12 @@
         "6afff81825e7cd0e1237ed4f completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed4f name": "Stirred, Not Shaken",
+        "6afff81825e7cd0e1237ed4f name": "흔들지 말고 저어서",
         "6afff81825e7cd0e1237ed4f description": "How are you feeling? No signs of intoxication after leaving the bunker? No complaints? Interesting...\n\nI've been studying the medical records you retrieved for me, and I've learned something else. There may have been a leak of dangerous but rare compounds somewhere in the laboratory complex. No, I can't risk sending you. A single mistake during transportation could leave a mark on you for the rest of your life.\n\nIt would be better to have my people collect the materials. They'll have the proper equipment and protective gear, and the entire shipment will come directly to me. No unnecessary middlemen.\n\nI need you, too, however. Clear the laboratory grounds and the adjacent floors so my people can work safely. If you don't, the entire city may one day regret our negligence.",
         "6afff81825e7cd0e1237ed4f failMessageText": "",
         "6afff81825e7cd0e1237ed4f successMessageText": "Splendid work. I hope you are still feeling well. Here's your reward.",
         "6afff81825e7cd0e1237ed4f whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed60": "Eliminate any target on the laboratory, residential, or medical floor on End of the Line",
+        "6afff81825e7cd0e1237ed60": "종착역에서 연구층, 주거층 또는 의료층에 있는 대상 사살하기",
         "6afff81825e7cd0e1237ed4f acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed4f declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed4f completePlayerMessage": ""
@@ -17739,12 +17739,12 @@
         "6afff81825e7cd0e1237ed5b completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed5b name": "Clear Your Head",
+        "6afff81825e7cd0e1237ed5b name": "머리 좀 식혀",
         "6afff81825e7cd0e1237ed5b description": "What, you say you're seeing things in that bunker of yours, warrior? Want me to teach you how to deal with that? Old-school method. Been working since '43!\n\nYou're probably trying to get into that bunker with some light and easy to handle pea shooter. That's the wrong approach. When you've got a machine gun in your hands and you let it rip, all that unnecessary crap gets blown right out of your head.\n\nSo if you don't want those ghosts haunting your hideout too, try my method. With a weapon like that in your hands, there'll only be room in your head for controlling recoil and keeping your target in sight.",
         "6afff81825e7cd0e1237ed5b failMessageText": "",
         "6afff81825e7cd0e1237ed5b successMessageText": "There you go, alive and well! At least you don't look as lost as you did last time. Hang in there. You can see all sorts of things in a war. Better have a drink and try not to think about those devils from the bunker too much.",
         "6afff81825e7cd0e1237ed5b whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed6b": "Eliminate Povodyr's followers with light machine guns on End of the Line",
+        "6afff81825e7cd0e1237ed6b": "종착역에서 경기관총으로 포보디르의 추종자 사살하기",
         "6afff81825e7cd0e1237ed5b acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed5b declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed5b completePlayerMessage": ""
@@ -18368,18 +18368,18 @@
         "6afff81825e7cd0e1237ed67 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed67 name": "Invisible Thread",
+        "6afff81825e7cd0e1237ed67 name": "보이지 않는 실",
         "6afff81825e7cd0e1237ed67 description": "Have you still got enough strength to do some more work in Povodyr's bunker? Partisan tried to follow the route you found, but ran into an ambush. He barely managed to get away, and he didn't complete his objective.\n\nHe's good at finding his way around in the dark and doesn't like using night vision. Maybe that's why he missed some sensors or cameras operating in the infrared spectrum.\n\nYou're more familiar with this kind of equipment, and you know your way around the facility. Can you inspect the perimeter of the laboratory complex and destroy any sensors you find?",
         "6afff81825e7cd0e1237ed67 failMessageText": "",
         "6afff81825e7cd0e1237ed67 successMessageText": "Yes, thermal optics and night vision devices have made it harder for our kind to survive. But I'll tell you this: the equipment itself is secondary. What's much more important is what's inside your head.\n\nA true hunter knows how to keep the advantage and avoid falling into a trap. And even when things go wrong, he always knows how to escape the threat.",
         "6afff81825e7cd0e1237ed67 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed76": "Destroy the motion sensor at the entrance to the laboratory loading area on End of the Line",
-        "6afff81825e7cd0e1237ed77": "Destroy the motion sensor at the entrance to the laboratory loading area's storage room on End of the Line",
-        "6afff81825e7cd0e1237ed78": "Destroy the motion sensor at the entrance to the lobby leading to the nuclear reactor on End of the Line",
-        "6b16a0546ce95f44c7321a8e": "Destroy the motion sensor at the exit from the black stairway leading to the recreation area on End of the Line",
-        "6b16a1d90a113d68f29841f3": "Destroy the motion sensor at the entrance to the residential block from the stairway leading down from the nuclear reactor hall on End of the Line",
-        "6b16bb87738525528524310f": "Destroy the motion sensor at the entrance to the residential block from the main stairway on End of the Line",
-        "6b16be46d5b8e6f4d71c09c5": "Destroy the motion sensor at the residential block entrance closest to the cafeteria on End of the Line",
+        "6afff81825e7cd0e1237ed76": "종착역에서 연구실 하역장 입구의 동작 감지기 파괴하기",
+        "6afff81825e7cd0e1237ed77": "종착역에서 연구실 하역장 창고 입구의 동작 감지기 파괴하기",
+        "6afff81825e7cd0e1237ed78": "종착역에서 원자로로 이어지는 로비 입구의 동작 감지기 파괴하기",
+        "6b16a0546ce95f44c7321a8e": "종착역에서 휴게 구역으로 이어지는 검은 계단 출구의 동작 감지기 파괴하기",
+        "6b16a1d90a113d68f29841f3": "종착역에서 원자로 홀에서 내려오는 계단과 연결된 주거 구역 입구의 동작 감지기 파괴하기",
+        "6b16bb87738525528524310f": "종착역에서 중앙 계단과 연결된 주거 구역 입구의 동작 감지기 파괴하기",
+        "6b16be46d5b8e6f4d71c09c5": "종착역에서 식당과 가장 가까운 주거 구역 입구의 동작 감지기 파괴하기",
         "6afff81825e7cd0e1237ed67 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed67 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed67 completePlayerMessage": ""
@@ -19019,13 +19019,13 @@
         "6afff81825e7cd0e1237ed09 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed09 name": "Strategic Reserve - Reconnaissance",
+        "6afff81825e7cd0e1237ed09 name": "전략 비축 물자 - 정찰",
         "6afff81825e7cd0e1237ed09 description": "Howdy, soldier! I was told you managed to get inside that old bunker in the woods. The facility is clearly Soviet-era, and it doesn't matter that TerraGroup later bought some part of it.\n\nAs I understand it, there's a whole railway station down there, with tunnels leading off in every direction. And if that's the case, there could be connections to other critically important facilities.\n\nSo I need you to get me some kind of plan or layout of those tunnels. Maybe you've already got one on you, eh? Naturally, I won't be asking you to do it for free.",
         "6afff81825e7cd0e1237ed09 failMessageText": "",
         "6afff81825e7cd0e1237ed09 successMessageText": "Right, got it. Think I've heard a thing or two about that bunker, but back then I didn't believe anyone could've built something that massive in the forest without anyone knowing. The Soviet engineers sure knew how to build things, huh!",
         "6afff81825e7cd0e1237ed09 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed1f": "Find the item in raid: Tunnel map",
-        "6afff81825e7cd0e1237ed20": "Hand over the found items",
+        "6afff81825e7cd0e1237ed1f": "레이드에서 터널 지도 찾기",
+        "6afff81825e7cd0e1237ed20": "찾은 물품 건네주기",
         "6afff81825e7cd0e1237ed09 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed09 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed09 completePlayerMessage": ""
@@ -19782,14 +19782,14 @@
         "6afff81825e7cd0e1237ed1b completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed1b name": "Strategic Reserve - Bunker",
+        "6afff81825e7cd0e1237ed1b name": "전략 비축 물자 - 벙커",
         "6afff81825e7cd0e1237ed1b description": "I've studied that map you got for me. Tell me, do you even understand why we call the military base Reserve? Yeah, that's what I thought!\n\nThat base doesn't exist on its own, it's connected to a few government facilities. There was a railway connection to that bunker of yours in the woods, and, most importantly, a Rosrezerv Storage Complex.\n\nYou've never seen storage facilities that big in your life. Stockpiles of just about everything you could possibly store, in case of a complete fucking disaster. I reckon they made active use of that warehouse at first, during the Contract Wars.\n\nThen they probably mothballed it when the army withdrew from the military base. So even if there are blast doors leading to that complex, I doubt anyone can open them. But here's what I was thinking: there must also be an underground passage to RSC from your forest bunker, right? There must've been a checkpoint there, too. The only question is what happened to it and where exactly that passage is.\n\nAnd that's your mission. Recon the area and find me some information from the army checkpoint, if it's still there.",
         "6afff81825e7cd0e1237ed1b failMessageText": "",
         "6afff81825e7cd0e1237ed1b successMessageText": "Found the report? So you got the job done, good.\n\nLooks like our guys kept that corridor leading to RSC even after the reactor was transferred to TerraGroup and they built their laboratory complex. I wonder how they all managed to coexist in one bunker: scientists, engineers, TerraGroup security, soldiers, logistics personnel...\n\nAnyway, after the Contract Wars began, a lot of humanitarian supplies were unloaded through that entrance and sent by rail to EMERCOM camps. Later, when the blockade was imposed, the checkpoint was abandoned, and they withdrew through RSC toward the military base.\n\nAnd later, the base itself was abandoned and handed over to BEARs. And, well, you know the rest. So there's a huge warehouse full of the things Tarkov needs most somewhere between the forest bunker and the military base, but every door leading there is sealed. Though who the hell knows, maybe some crafty Scavs or cultists found a crack and got inside from the surface...",
         "6afff81825e7cd0e1237ed1b whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed2e": "Inspect the RUAF checkpoint on End of the Line",
-        "6afff81825e7cd0e1237ed2f": "Locate and obtain the report from the garrison that leads to RSC-1",
-        "6afff81825e7cd0e1237ed30": "Hand over the found item",
+        "6afff81825e7cd0e1237ed2e": "종착역에서 러시아군 검문소 조사하기",
+        "6afff81825e7cd0e1237ed2f": "RSC-1로 가는 단서가 담긴 주둔군 보고서를 찾아 확보하기",
+        "6afff81825e7cd0e1237ed30": "찾은 물품 건네주기",
         "6afff81825e7cd0e1237ed1b acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed1b declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed1b completePlayerMessage": ""
@@ -20688,12 +20688,12 @@
         "6afff81825e7cd0e1237ed29 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed29 name": "Strategic Reserve - Securing The Perimeter",
+        "6afff81825e7cd0e1237ed29 name": "전략 비축 물자 - 외곽 확보",
         "6afff81825e7cd0e1237ed29 description": "Wanna serve the Motherland? Hey come on, where are you going? Hold on! It's honest work, and there's payment.\n\nToo many people already know about that bunker with the reactor. So your former merc buddies are rushing in to loot our Soviet heritage.\n\nYes, you can't get to the reactor, but that's only for now! And there's bound to be plenty of useful or dangerous cargo left at the railway station, which I don't need lying around on the surface or falling into the wrong hands.\n\nThe bunker was sealed for a reason, and all this activity from those mercenaries inside creates nothing but risks. So we need to thin out the number of your uninvited guests in there. Is that clear?",
         "6afff81825e7cd0e1237ed29 failMessageText": "",
         "6afff81825e7cd0e1237ed29 successMessageText": "At least the doors to RSC are still locked. If people find out how much stuff is in there, it'll be a complete fucking disaster. We can't take control of the bunker, so it's better to keep the RSC a secret from all the riffraff.",
         "6afff81825e7cd0e1237ed29 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed3b": "Eliminate PMC operatives on End of the Line",
+        "6afff81825e7cd0e1237ed3b": "종착역에서 PMC 사살하기",
         "6afff81825e7cd0e1237ed29 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed29 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed29 completePlayerMessage": ""
@@ -21428,14 +21428,14 @@
         "6afff81825e7cd0e1237ed37 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed37 name": "Strategic Reserve - Comms Check",
+        "6afff81825e7cd0e1237ed37 name": "전략 비축 물자 - 통신 점검",
         "6afff81825e7cd0e1237ed37 description": "I need you again, warrior. Remember when I told you about RSC? That bunker with the government's rainy-day supplies. I did some digging and found out there are definitely some passages leading into that bunker. I'm not gonna make you search for them.\n\nI'll gather some reliable guys, both soldiers and techies, and have them search the whole place for a way in. But that kind of work requires coordination and reliable communications. That's where you come in. You're the only person I've got who knows their way around that bunker.\n\nMy guys have put together some repeaters to boost the signal. Install them so the signal reaches all the way from the surface down to the parking lot, where you brought me that report from the RUAF checkpoint. And don't worry, I'll make it worth your while!",
         "6afff81825e7cd0e1237ed37 failMessageText": "",
         "6afff81825e7cd0e1237ed37 successMessageText": "The important thing is that nobody finds those repeaters and that the batteries don't run out at the worst possible moment. You checked the batteries before installing them, right, soldier?\n\nDamn right you did. Or else...",
         "6afff81825e7cd0e1237ed37 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ed45": "Install a Radio repeater in the control room on End of the Line",
-        "6afff81825e7cd0e1237ed46": "Install a Radio repeater in the storage room near the laboratory checkpoint on End of the Line",
-        "6afff81825e7cd0e1237ed47": "Install a Radio repeater in the medical unit duty room on End of the Line",
+        "6afff81825e7cd0e1237ed45": "종착역에서 제어실에 무선 중계기 설치하기",
+        "6afff81825e7cd0e1237ed46": "종착역에서 연구실 검문소 근처 창고에 무선 중계기 설치하기",
+        "6afff81825e7cd0e1237ed47": "종착역에서 의무실 당직실에 무선 중계기 설치하기",
         "6afff81825e7cd0e1237ed37 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed37 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed37 completePlayerMessage": ""
@@ -22077,15 +22077,15 @@
         "6afff81825e7cd0e1237ed44 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ed44 name": "Strategic Reserve - Expedition",
+        "6afff81825e7cd0e1237ed44 name": "전략 비축 물자 - 원정",
         "6afff81825e7cd0e1237ed44 description": "Alright, comms are working, my guys are ready. But the route is dangerous and long, and they'll have to go even deeper into the facility. Who knows how long they'll be down there. You really have no idea how easy it is to spend weeks wandering around in bunkers like the RSC!\n\nSo this is a dangerous expedition, and I don't want my squad losing any strength before they even get there. I'll pay you if you bring all the necessary supplies to the location. You can bring everything at once or make a few trips.\n\nYou'll get to go back to your nice warm bed and rest, while my guys go looking for a way to those supplies... And there's no guarantee they'll ever come back. But I'll pay you for your work either way, don't worry.",
         "6afff81825e7cd0e1237ed44 failMessageText": "",
         "6afff81825e7cd0e1237ed44 successMessageText": "Didn't forget anything? Good. I'll give my guys the signal. That's all they've been waiting for. Who the hell knows how this'll end, but I don't need anything else from you on this front. So stand down and go get some rest, alright?",
         "6afff81825e7cd0e1237ed44 whileAvailableMessageText": "",
-        "6b19180c84990480c3cb657b": "Stash a Gas mask air filter in the Ural truck bed near the RSC-1 hermetic door on End of the Line",
-        "6b1919580941112a3333eebc": "Stash any tactical flashlight in the Ural truck bed near the RSC-1 hermetic door on End of the Line",
-        "6b191b5d495d00fc00576cd0": "Stash a Can of thermite in the Ural truck bed near the RSC-1 hermetic door on End of the Line",
-        "6b191ba26e9333ca416d7e66": "Stash a TP-200 TNT brick in the Ural truck bed near the RSC-1 hermetic door on End of the Line",
+        "6b19180c84990480c3cb657b": "종착역에서 RSC-1 밀폐문 근처 우랄 트럭 적재함에 방독면 정화통 숨기기",
+        "6b1919580941112a3333eebc": "종착역에서 RSC-1 밀폐문 근처 우랄 트럭 적재함에 아무 전술 손전등이나 숨기기",
+        "6b191b5d495d00fc00576cd0": "종착역에서 RSC-1 밀폐문 근처 우랄 트럭 적재함에 테르밋 캔 숨기기",
+        "6b191ba26e9333ca416d7e66": "종착역에서 RSC-1 밀폐문 근처 우랄 트럭 적재함에 TP-200 TNT 블록 숨기기",
         "6afff81825e7cd0e1237ed44 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ed44 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ed44 completePlayerMessage": ""
@@ -22853,14 +22853,14 @@
         "6afff81825e7cd0e1237ebd3 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ebd3 name": "The Guiding Hand - The Mark",
+        "6afff81825e7cd0e1237ebd3 name": "인도하는 손길 - 표식",
         "6afff81825e7cd0e1237ebd3 description": "And how does he expect candidates for his cult to understand anything from such notes? Well, let's see what we can figure out. Looks like by \"the mark\" he means a knife with the dogtags of dead PMC soldiers, just like the one shown on the back of the note.\n\nAnd it's no ordinary knife, it's one of our army knives. The good old 6Kh5 was first used back in Afghanistan, though initially they were only issued to our special forces for field testing.\n\nI don't like any of this, but we can't just leave Boris and the report behind. So take care of it. You can get suitable knives from Prapor, and as for the dogtags... A hunter like you must have a few trophies lying around already.\n\nIf you run into trouble, I can help you make them. Try leaving them near the exits to the mountain trails. Quite a few people get caught out there without their gear.",
         "6afff81825e7cd0e1237ebd3 failMessageText": "",
         "6afff81825e7cd0e1237ebd3 successMessageText": "I hope you had enough trophy dogtags and didn't have to go hunting for actual \"victims\". If you start doing the same things those bastards do, what's the difference between you and them?\n\nDon't forget why you're doing this. If their base really is beneath the mountain in the nature reserve, just like the note says, we'll soon get Boris out and deal with that bunker.",
         "6afff81825e7cd0e1237ebd3 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ebf0": "Stash a Killer's knife at the sandbags near the Mountain Pass exit on Lighthouse",
-        "6afff81825e7cd0e1237ebf1": "Stash a Killer's knife at the red sand container near the Cliff Descent exit on Reserve",
-        "6afff81825e7cd0e1237ebf2": "Stash a Killer's knife at the spruce tree next to the Climber's Trail exit on Shoreline",
+        "6afff81825e7cd0e1237ebf0": "등대의 Mountain Pass 탈출구 근처 모래주머니에 살인자의 칼 숨기기",
+        "6afff81825e7cd0e1237ebf1": "리저브의 Cliff Descent 탈출구 근처 빨간 모래통에 살인자의 칼 숨기기",
+        "6afff81825e7cd0e1237ebf2": "해안선의 Climber's Trail 탈출구 옆 가문비나무에 살인자의 칼 숨기기",
         "6afff81825e7cd0e1237ebd3 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ebd3 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ebd3 completePlayerMessage": ""
@@ -23494,12 +23494,12 @@
         "6afff81825e7cd0e1237ebe3 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ebe3 name": "The Guiding Hand - Blind Ones",
+        "6afff81825e7cd0e1237ebe3 name": "인도하는 손길 - 눈먼 자들",
         "6afff81825e7cd0e1237ebe3 description": "\"Pluck out the eyes of the blind ones\". Right. The question is, who does he consider blind?\n\nJudging by the ambush on my people, he's hunting PMCs. Ordinary scavengers aren't what he's after.\n\nActually, I've heard before that some of your loner mercs linger around the area of operations and then go missing. I never thought someone was deliberately driving them into a trap like game.\n\nI doubt you'll have any trouble with this kind of hunt. Just work nearby so Povodyr notices you, and remember the main objective: get into their base beneath the mountain and bring Boris back.",
         "6afff81825e7cd0e1237ebe3 failMessageText": "You failed the trial, then. Povodyr doesn't seem to favor the weak, so if I were you, I wouldn't take any unnecessary risks. Rest, patch up, and try again. Only this time, do it in one go, no mistakes.",
         "6afff81825e7cd0e1237ebe3 successMessageText": "Let's hope we understood the task correctly. You know what? We need to get even with this Povodyr freak and put a stop to his whole band of psychopaths, but... his trials are something else.\n\nThey remind me of how I used to turn weaklings into proper fighters. And you've had to walk that same road yourself!",
         "6afff81825e7cd0e1237ebe3 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ec01": "Eliminate PMC operatives without dying on Woods, Lighthouse, or Reserve",
+        "6afff81825e7cd0e1237ec01": "삼림, 등대 또는 리저브에서 죽지 않고 PMC 사살하기",
         "6afff81825e7cd0e1237ebe3 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ebe3 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ebe3 completePlayerMessage": ""
@@ -24487,15 +24487,15 @@
         "6afff81825e7cd0e1237ebe4 completePlayerMessage": ""
       },
       "kr": {
-        "6afff81825e7cd0e1237ebe4 name": "The Guiding Hand - Master of The Dark",
+        "6afff81825e7cd0e1237ebe4 name": "인도하는 손길 - 어둠의 지배자",
         "6afff81825e7cd0e1237ebe4 description": "Looks like this Povodyr has forgotten how to speak properly... To become one of them, you have to \"become the master of the dark\". Well, we've been through that already.\n\nI've always said a true hunter isn't afraid of the night. You can plan a short morning excursion, but you must always be prepared to spend the night on someone else's turf and fight from an unfavorable position.\n\nThe only thing that's unclear is where exactly Povodyr wants you to complete this task. Better to be safe than sorry. We're short on time, and this may be our only chance to pass you off as one of them and get you inside that facility.",
         "6afff81825e7cd0e1237ebe4 failMessageText": "",
         "6afff81825e7cd0e1237ebe4 successMessageText": "You've turned out to be quite capable. But I reckon you'll have to go through even worse once you're inside that psychopath's base. And you'll have to get out alive, understood? I'm not about to lose you.",
         "6afff81825e7cd0e1237ebe4 whileAvailableMessageText": "",
-        "6afff81825e7cd0e1237ec12": "Eliminate any target during 22:00 to 06:00 on Woods",
-        "6afff81825e7cd0e1237ec16": "Eliminate any target during 22:00 to 06:00 on Interchange",
-        "6afff81825e7cd0e1237ec1a": "Eliminate any target during 22:00 to 06:00 on Lighthouse",
-        "6afff81825e7cd0e1237ec1e": "Eliminate any target during 22:00 to 06:00 on Customs",
+        "6afff81825e7cd0e1237ec12": "22:00~06:00 사이에 삼림에서 대상 사살하기",
+        "6afff81825e7cd0e1237ec16": "22:00~06:00 사이에 인터체인지에서 대상 사살하기",
+        "6afff81825e7cd0e1237ec1a": "22:00~06:00 사이에 등대에서 대상 사살하기",
+        "6afff81825e7cd0e1237ec1e": "22:00~06:00 사이에 세관에서 대상 사살하기",
         "6afff81825e7cd0e1237ebe4 acceptPlayerMessage": "",
         "6afff81825e7cd0e1237ebe4 declinePlayerMessage": "",
         "6afff81825e7cd0e1237ebe4 completePlayerMessage": ""
@@ -25494,13 +25494,13 @@
         "6b03f0923f1411a3780e07e1 completePlayerMessage": ""
       },
       "kr": {
-        "6b03f0923f1411a3780e07e1 name": "Clear Mind",
+        "6b03f0923f1411a3780e07e1 name": "맑은 정신",
         "6b03f0923f1411a3780e07e1 description": "",
         "6b03f0923f1411a3780e07e1 failMessageText": "",
         "6b03f0923f1411a3780e07e1 successMessageText": "",
         "6b03f0923f1411a3780e07e1 whileAvailableMessageText": "",
-        "6b03f0923f1411a3780e07e5": "Locate and neutralize Povodyr",
-        "6b03f0923f1411a3780e07e9": "Do not shoot Povodyr's phantoms",
+        "6b03f0923f1411a3780e07e5": "포보디르를 찾아 사살하기",
+        "6b03f0923f1411a3780e07e9": "포보디르의 환영을 쏘지 않기",
         "6b03f0923f1411a3780e07e1 acceptPlayerMessage": "",
         "6b03f0923f1411a3780e07e1 declinePlayerMessage": "",
         "6b03f0923f1411a3780e07e1 completePlayerMessage": ""
@@ -25957,7 +25957,7 @@
         "6b2d3f44fd09560a4611023c completePlayerMessage": ""
       },
       "kr": {
-        "6b2d3f44fd09560a4611023c name": "Reach LL 3 with Skier, Mechanic, Jaeger, Peacekeeper, Therapist, and Ragman",
+        "6b2d3f44fd09560a4611023c name": "스키어, 메카닉, 예거, 피스키퍼, 테라피스트, 래그맨의 우호도 3단계 달성하기",
         "6b2d3f44fd09560a4611023c description": "",
         "6b2d3f44fd09560a4611023c failMessageText": "",
         "6b2d3f44fd09560a4611023c successMessageText": "",
