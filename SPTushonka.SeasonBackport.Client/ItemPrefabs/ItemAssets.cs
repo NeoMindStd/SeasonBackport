@@ -16,6 +16,7 @@ internal static class ItemAssets
         new RigLayoutPatch().Enable();
         new NoteTemplatePatch().Enable();
         new TapeClipPatch().Enable();
+        new LooseCompassPatch().Enable();
     }
 
     public static AudioClip LoadClip(string name)
